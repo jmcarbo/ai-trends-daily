@@ -1,0 +1,61 @@
+name: Generate Daily AI Trends Graphics
+
+on:
+  schedule:
+    # Runs daily at 07:30 UTC (08:30 CET / 09:30 CEST)
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Optional edition date (YYYY-MM-DD); leave blank for today"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies and Playwright Chromium
+        run: |
+          pip install -r requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Generate, verify, and rebuild hierarchical READMEs
+        env:
+          # Optional: add GEMINI_API_KEY in repo Secrets for AI editorial headline polish.
+          # Without it, generate_daily.py runs cleanly in zero-key deterministic mode.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          DATE_ARG=""
+          if [ -n "${{ github.event.inputs.date }}" ]; then
+            DATE_ARG="--date ${{ github.event.inputs.date }}"
+          fi
+          python3 scripts/generate_daily.py --force $DATE_ARG
+          python3 tests/run_tests.py
+
+      - name: Commit and push new daily edition
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md editions/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          DAY="${{ github.event.inputs.date }}"
+          if [ -z "$DAY" ]; then
+            DAY="$(date -u +%Y-%m-%d)"
+          fi
+          git commit -m "archive: add verified daily edition ${DAY}"
+          git push

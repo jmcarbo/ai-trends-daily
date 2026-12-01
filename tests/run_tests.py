@@ -15,6 +15,7 @@ import audit_repo  # noqa: E402
 import backfill  # noqa: E402
 import build_readmes  # noqa: E402
 import common  # noqa: E402
+import generate_daily  # noqa: E402
 import render  # noqa: E402
 import render_linkedin  # noqa: E402
 import verify  # noqa: E402
@@ -243,6 +244,69 @@ class TestAiTrendsDailyRepo(unittest.TestCase):
         self.assertIn("Engineered by JM Carbo-Arnau, distilled by Neon.", html_out)
         self.assertNotIn("<script", html_out.lower())
         self.assertIn("Content-Security-Policy", html_out)
+
+    def test_generate_daily_curate_live_edition_passes_gates(self) -> None:
+        clusters = [
+            {
+                "cluster_id": f"c_{i}",
+                "canonical_title": title,
+                "raw_heat": 90 - i * 4,
+                "raw_velocity": 86 - i * 5,
+                "families": [fam],
+                "family_count": 1,
+                "signal_count": 1,
+                "suggested_category": cat,
+                "signals": [
+                    {
+                        "signal_id": f"s_{i}",
+                        "source": src,
+                        "family": fam,
+                        "title": title,
+                        "url": url,
+                        "ts": "2026-12-02T07:00:00Z",
+                        "metric_label": mlabel,
+                        "metrics": metrics,
+                        "snippet": desc,
+                    }
+                ],
+            }
+            for i, (title, cat, src, fam, url, mlabel, metrics, desc) in enumerate(
+                [
+                    ("DeepMind releases open protein model", "research", "rss_deepmind", "lab", "https://deepmind.google/blog/protein", "Lab release", {}, "Open weights model for protein folding on workstation GPUs."),
+                    ("Qwen4-Nano hits 1M context locally", "opensource", "hf_models", "code", "https://huggingface.co/Qwen/Qwen4-Nano", "920 HF likes", {"likes": 920}, "Compact open-weights reasoning model for local laptops."),
+                    ("Coding agent sandbox cuts test latency", "agents", "hn_top", "community", "https://example.com/agent-sandbox", "420 HN · 180 cmt", {"points": 420, "comments": 180}, "Isolated microVM sandbox accelerates autonomous agent test runs."),
+                    ("OpenAI unveils $2.4B compute cluster", "industry", "rss_openai", "lab", "https://openai.com/index/compute-cluster", "Lab release", {}, "New regional training facility expands enterprise capacity."),
+                    ("Sparse KV attention cuts inference RAM", "models", "hf_papers", "research", "https://huggingface.co/papers/2612.00123", "95 HF upvotes", {"upvotes": 95}, "Adaptive sparse KV-cache reduces long-context memory by half."),
+                    ("fast-eval/agent-bench: Open agent eval suite", "opensource", "gh_repos", "code", "https://github.com/fast-eval/agent-bench", "1.4k stars · 280/d", {"stars": 1400, "full_name": "fast-eval/agent-bench"}, "Open benchmark suite evaluating multi-step coding agents."),
+                ],
+                start=1,
+            )
+        ]
+        raw_doc = {"generated_at": "2026-12-02T07:30:00Z", "window_hours": 48, "clusters": clusters}
+        fetch_log = {"summary": {"ok": 20, "degraded": 1, "unavailable": 2, "unavailable_names": ["reddit_ml", "reddit_localllama"], "total_raw_signals": 180, "total_clusters": 6}}
+
+        with tempfile.TemporaryDirectory() as td:
+            old_env = os.environ.get("AI_TRENDS_REPO_ROOT")
+            os.environ["AI_TRENDS_REPO_ROOT"] = td
+            try:
+                rdir = common.run_dir_for_date("2026-12-02")
+                rdir.mkdir(parents=True, exist_ok=True)
+                common.write_json(rdir / "fetch-log.json", fetch_log)
+                common.write_json(rdir / "raw_signals.json", raw_doc)
+
+                ed = generate_daily.curate_live_edition(raw_doc, fetch_log, edition_date="2026-12-02")
+                render.render_edition_day(ed, force=True, skip_png=True)
+                render_linkedin.render_linkedin_day(ed, run_dir=rdir, force=True, skip_png=True)
+                ok_d, rep_d = verify.verify_run(common.edition_dir("2026-12-02"), skip_browser=True, run_dir=rdir)
+                ok_l, rep_l = verify.verify_linkedin_run(common.edition_dir("2026-12-02"), skip_browser=True, run_dir=rdir)
+                self.assertTrue(ok_d, rep_d)
+                self.assertTrue(ok_l, rep_l)
+                self.assertEqual(ed["radar"][3]["big_figure"], "$2.4B")
+            finally:
+                if old_env is None:
+                    os.environ.pop("AI_TRENDS_REPO_ROOT", None)
+                else:
+                    os.environ["AI_TRENDS_REPO_ROOT"] = old_env
 
 
 if __name__ == "__main__":
