@@ -1,0 +1,203 @@
+{
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "fetch_timeout_sec": 10,
+  "max_workers": 8,
+  "max_clusters": 70,
+  "min_ok_sources": 3,
+  "min_signals": 15,
+  "history_days": 14,
+  "lemma": "Engineered by JM Carbo-Arnau, distilled by Neon.",
+  "sources": {
+    "hn_top": {
+      "family": "community",
+      "type": "hn_algolia",
+      "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=50",
+      "filter_ai": true,
+      "optional": false
+    },
+    "hn_recent": {
+      "family": "community",
+      "type": "hn_algolia_recent",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&numericFilters=created_at_i>{cutoff_48h},points>25&hitsPerPage=100",
+      "filter_ai": true,
+      "optional": false
+    },
+    "lobsters_ai": {
+      "family": "community",
+      "type": "lobsters",
+      "url": "https://lobste.rs/t/ai.json",
+      "filter_ai": false,
+      "optional": false
+    },
+    "hf_papers": {
+      "family": "research",
+      "type": "hf_papers",
+      "url": "https://huggingface.co/api/daily_papers?limit=40",
+      "filter_ai": false,
+      "optional": false
+    },
+    "hf_models": {
+      "family": "code",
+      "type": "hf_models",
+      "url": "https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=30",
+      "filter_ai": false,
+      "optional": false
+    },
+    "hf_trending": {
+      "family": "code",
+      "type": "hf_trending",
+      "url": "https://huggingface.co/api/trending?limit=20",
+      "filter_ai": false,
+      "optional": false
+    },
+    "gh_repos": {
+      "family": "code",
+      "type": "github_search",
+      "url": "https://api.github.com/search/repositories",
+      "filter_ai": false,
+      "optional": false
+    },
+    "arxiv_rss": {
+      "family": "research",
+      "type": "arxiv_rss",
+      "url": "https://rss.arxiv.org/rss/cs.AI+cs.CL+cs.LG",
+      "fallback_url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=50",
+      "filter_ai": false,
+      "optional": false
+    },
+    "reddit_localllama": {
+      "family": "community",
+      "type": "reddit",
+      "url": "https://www.reddit.com/r/LocalLLaMA/top.rss?t=day&limit=20",
+      "fallback_url": "https://www.reddit.com/r/LocalLLaMA/top.json?t=day&limit=20",
+      "filter_ai": false,
+      "optional": true
+    },
+    "reddit_ml": {
+      "family": "community",
+      "type": "reddit",
+      "url": "https://www.reddit.com/r/MachineLearning/top.rss?t=day&limit=20",
+      "fallback_url": "https://www.reddit.com/r/MachineLearning/top.json?t=day&limit=20",
+      "filter_ai": false,
+      "optional": true
+    },
+    "rss_openai": {
+      "family": "lab",
+      "type": "rss",
+      "tier": 1,
+      "label": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "filter_ai": false,
+      "optional": false
+    },
+    "rss_deepmind": {
+      "family": "lab",
+      "type": "rss",
+      "tier": 1,
+      "label": "DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "filter_ai": false,
+      "optional": false
+    },
+    "rss_google_ai": {
+      "family": "lab",
+      "type": "rss",
+      "tier": 1,
+      "label": "Google AI",
+      "url": "https://blog.google/technology/ai/rss/",
+      "filter_ai": false,
+      "optional": false
+    },
+    "rss_hf_blog": {
+      "family": "lab",
+      "type": "rss",
+      "tier": 1,
+      "label": "HF Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "filter_ai": false,
+      "optional": false
+    },
+    "rss_nvidia": {
+      "family": "lab",
+      "type": "rss",
+      "tier": 2,
+      "label": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/feed/",
+      "filter_ai": true,
+      "optional": true
+    },
+    "rss_simonw": {
+      "family": "press",
+      "type": "rss",
+      "tier": 1,
+      "label": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "filter_ai": true,
+      "optional": false
+    },
+    "rss_interconnects": {
+      "family": "press",
+      "type": "rss",
+      "tier": 1,
+      "label": "Interconnects",
+      "url": "https://www.interconnects.ai/feed",
+      "filter_ai": false,
+      "optional": true
+    },
+    "rss_latent_space": {
+      "family": "press",
+      "type": "rss",
+      "tier": 1,
+      "label": "Latent Space",
+      "url": "https://www.latent.space/feed",
+      "filter_ai": false,
+      "optional": true
+    },
+    "rss_ahead_of_ai": {
+      "family": "press",
+      "type": "rss",
+      "tier": 1,
+      "label": "Ahead of AI",
+      "url": "https://magazine.sebastianraschka.com/feed",
+      "filter_ai": false,
+      "optional": true
+    },
+    "rss_import_ai": {
+      "family": "press",
+      "type": "rss",
+      "tier": 1,
+      "label": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "filter_ai": false,
+      "optional": true
+    },
+    "rss_techcrunch_ai": {
+      "family": "press",
+      "type": "rss",
+      "tier": 2,
+      "label": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "filter_ai": false,
+      "optional": false
+    },
+    "rss_verge_ai": {
+      "family": "press",
+      "type": "rss",
+      "tier": 2,
+      "label": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "filter_ai": false,
+      "optional": false
+    },
+    "rss_mit_tr": {
+      "family": "press",
+      "type": "rss",
+      "tier": 2,
+      "label": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "filter_ai": false,
+      "optional": true
+    }
+  }
+}
