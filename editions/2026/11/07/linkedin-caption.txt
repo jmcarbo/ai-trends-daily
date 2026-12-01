@@ -1,0 +1,38 @@
+What's cooking in AI today (7 NOV 2026) — Pulse 82/100 (HEATED) · AGENT TOOLING SURGE.
+
+Claude Code exposes passwords; Microsoft ends AI Frontiers.
+
+Top 7 signals from the last 48 hours:
+#1 Claude Code option exposes passwords in 1,122 files — "Don't Ask Again" exposed passwords on GitHub, drawing 433 HN comments.
+#2 Microsoft Research ends AI Frontiers — Group closure draws 515 HN points and 308 comments.
+#3 AI camera control with Seedance 2.5 — Uses reference video and 137 moves; 449 GitHub stars.
+#4 Mapping the components of agent memory — Agent memory guide draws 105 Hacker News comments.
+#5 Phonebox turns Android into desk panel — Touch deck with 124 widgets hits 10.0k GitHub stars.
+#6 AI draws editable homelab diagrams — Browser tool models VLANs, ports, servers, and VMs.
+#7 AI sell-off compared to past crashes — Compares the AI sell-off to historic market crashes.
+
+Builder Radar:
+• TOP REPO: ai-filmmaking-camera-control (449 stars · 449/d) — Directs AI cameras via reference video and three.js.
+• STANDOUT PAPER: VFlash Visual Planning (123 HF upvotes) — Uses visual plans for robotics and driving tasks.
+• TRENDING MODEL: 14B Video-Audio Diffusion (84 HN · 14 cmt) — Compresses a 31B video-audio model to 14B INT8.
+• BY THE NUMBERS: 629 pts — Hacker News points for Claude Code leak story. (HN · Nov 7)
+
+Compiled from 3/3 historical public archives (65 signals -> 64 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Claude Code option exposes passwords in 1,122 files: https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again
+#2 Microsoft Research ends AI Frontiers: https://hunch.net/?p=13764006
+#3 AI camera control with Seedance 2.5: https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5
+#4 Mapping the components of agent memory: https://www.anthropic.com/research/components-of-agent-memory
+#5 Phonebox turns Android into desk panel: https://github.com/ersinkoc/phonebox
+#6 AI draws editable homelab diagrams: https://github.com/Goblinmine/homelab-diagram
+#7 AI sell-off compared to past crashes: https://www.kadoa.com/companies/insights/ai-selloff-perspective
+[TOP REPO] ai-filmmaking-camera-control: https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5
+[STANDOUT PAPER] VFlash Visual Planning: https://huggingface.co/papers/2611.08449
+[TRENDING MODEL] 14B Video-Audio Diffusion: https://github.com/Video-Rebirth/hyperflow-h3-flash
+[BY THE NUMBERS] 629 pts (HN · Nov 7): https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again

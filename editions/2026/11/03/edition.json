@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-03",
+  "edition_number": 3,
+  "generated_at": "2026-11-03T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "$3.2T hidden AI debt, Postman AI plugins, and local Qwen weights.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 4 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 83,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 16
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 31,
+      "trend_count": 2,
+      "signal_count": 38
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 15,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 42,
+      "trend_count": 3,
+      "signal_count": 15
+    }
+  ],
+  "trends": [
+    {
+      "id": "us-tech-giants",
+      "rank": 1,
+      "category": "industry",
+      "heat": 93,
+      "velocity": 84,
+      "raw_heat": 97,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Hidden AI Debt",
+      "bubble_meta": "H93 · 421 HN · 1/5",
+      "headline": "US tech's hidden AI debt jumps 90% to $3.2T",
+      "why_it_matters": "Hidden AI debt swelled over six months, sparking 171 Hacker News replies.",
+      "plain_headline": "Tech giants' hidden AI debt hits $3.2T.",
+      "key_metric": "421 HN · 171 cmt",
+      "detail": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f3900be8"
+        ]
+      },
+      "sources": [
+        {
+          "label": "US tech giants' hidden AI debt swells 90%",
+          "publisher": "Nikkei",
+          "family": "community",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-tech-giants-hidden-ai-debt-swells-90-to-3.2tn-in-6-months",
+          "metric_label": "421 HN · 171 cmt"
+        }
+      ],
+      "plain_summary": "Hidden AI debt at US tech giants jumped 90% over six months, drawing 421 HN points."
+    },
+    {
+      "id": "postman-silently",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 88,
+      "velocity": 78,
+      "raw_heat": 95,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Postman AI Plugin",
+      "bubble_meta": "H88 · 1533 HN · 1/5",
+      "headline": "Postman silently adds AI data plugins",
+      "why_it_matters": "Auto-installed AI plugins seek to share all API data.",
+      "plain_headline": "Postman AI shares API data",
+      "key_metric": "1533 HN · 500 cmt",
+      "detail": "Postman silently auto-installs AI plugins and attempts to share all API data",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9c39bc2a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Postman silently auto-installs AI plugins",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
+          "metric_label": "1533 HN · 500 cmt"
+        }
+      ]
+    },
+    {
+      "id": "qwen-3-8-27b",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 82,
+      "velocity": 66,
+      "raw_heat": 95,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Local Qwen 27B",
+      "bubble_meta": "H82 · 740 HN · 1/5",
+      "headline": "Laptop Qwen 3.8 27B reads model weights",
+      "why_it_matters": "Local Qwen 3.8 27B can also interpret model weights.",
+      "plain_headline": "Laptop Qwen reads weights",
+      "key_metric": "740 HN · 214 cmt",
+      "detail": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9b0f1b38"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Qwen 3.8 27B on my laptop can interpret",
+          "publisher": "Simon Willison",
+          "family": "community",
+          "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+          "metric_label": "740 HN · 214 cmt"
+        }
+      ]
+    },
+    {
+      "id": "the-little-book",
+      "rank": 4,
+      "category": "research",
+      "heat": 78,
+      "velocity": 84,
+      "raw_heat": 94,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "AI Math Primer",
+      "bubble_meta": "H78 · 399 HN · 1/5",
+      "headline": "A mathematical primer on generative AI",
+      "why_it_matters": "Intuitive math book covers generative AI foundations.",
+      "plain_headline": "Generative AI math primer",
+      "key_metric": "399 HN · 60 cmt",
+      "detail": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_74565808"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The Little Book of Generative AI Foundations",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2605.29713",
+          "metric_label": "399 HN · 60 cmt"
+        }
+      ]
+    },
+    {
+      "id": "google-will-turn",
+      "rank": 5,
+      "category": "industry",
+      "heat": 73,
+      "velocity": 59,
+      "raw_heat": 92,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "School Search Cut",
+      "bubble_meta": "H73 · 679 HN · 1/5",
+      "headline": "Google to cut search at anti-AI schools",
+      "why_it_matters": "Google plans to drop search for schools rejecting AI.",
+      "plain_headline": "No AI, no Google Search",
+      "key_metric": "679 HN · 471 cmt",
+      "detail": "Google will turn off search for schools that reject AI",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b4505601"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Google will turn off search for schools",
+          "publisher": "NYTimes",
+          "family": "community",
+          "url": "https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html",
+          "metric_label": "679 HN · 471 cmt"
+        }
+      ]
+    },
+    {
+      "id": "openai-seems",
+      "rank": 6,
+      "category": "agents",
+      "heat": 67,
+      "velocity": 66,
+      "raw_heat": 91,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Codex Training",
+      "bubble_meta": "H67 · 536 HN · 1/5",
+      "headline": "OpenAI may re-enable Codex chat training",
+      "why_it_matters": "Appears to quietly train models on Codex chats again.",
+      "plain_headline": "Codex chat training returns",
+      "key_metric": "536 HN · 163 cmt",
+      "detail": "OpenAI seems to be silently re-enabling model training on Codex chats",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_605a80a5"
+        ]
+      },
+      "sources": [
+        {
+          "label": "OpenAI seems to be silently re-enabling model",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=50352757",
+          "metric_label": "536 HN · 163 cmt"
+        }
+      ]
+    },
+    {
+      "id": "how-i-use",
+      "rank": 7,
+      "category": "industry",
+      "heat": 63,
+      "velocity": 73,
+      "raw_heat": 91,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Personal AI Use",
+      "bubble_meta": "H63 · 265 HN · 1/5",
+      "headline": "Post details personal AI use in October",
+      "why_it_matters": "Personal October AI essay drew 324 HN comments.",
+      "plain_headline": "Personal AI use (Oct 2026)",
+      "key_metric": "265 HN · 324 cmt",
+      "detail": "How I use AI (Oct 2026)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a959325b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "How I use AI (Oct 2026)",
+          "publisher": "Stolovitz",
+          "family": "community",
+          "url": "https://ben.stolovitz.com/posts/how-use-ai-oct-2026/",
+          "metric_label": "265 HN · 324 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-the-astra-can-read-a-1",
+      "category": "opensource",
+      "velocity": 18,
+      "heat": 74,
+      "headline": "The 'Astra can read and write weights to improve",
+      "metric_label": "1045 HN · 210 cmt",
+      "url": "https://honnibal.dev/blog/astra-read-write-misleading",
+      "cluster_id": "c_435a4449"
+    },
+    {
+      "id": "amb-show-hn-uncracked-ci-2",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "Uncracked City, detective game where you question LLM",
+      "metric_label": "129 HN · 76 cmt",
+      "url": "https://uncracked.city",
+      "cluster_id": "c_27a269c7"
+    },
+    {
+      "id": "amb-just-a-little-ai-res-3",
+      "category": "industry",
+      "velocity": 20,
+      "heat": 74,
+      "headline": "Just a little AI resistance, as a treat",
+      "metric_label": "178 HN · 107 cmt",
+      "url": "https://shkspr.mobi/blog/2026/11/just-a-little-ai-resistance-as-a-treat/",
+      "cluster_id": "c_eb366117"
+    },
+    {
+      "id": "amb-ai-is-destroying-my-4",
+      "category": "industry",
+      "velocity": 23,
+      "heat": 74,
+      "headline": "AI is destroying my CS degree",
+      "metric_label": "129 HN · 121 cmt",
+      "url": "https://lordtoots.bearblog.dev/ai-is-destroying-my-cs-degree/",
+      "cluster_id": "c_4bbe1f46"
+    },
+    {
+      "id": "amb-the-ai-boom-may-be-s-5",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "The AI Boom May Be Sowing Seeds of Another",
+      "metric_label": "76 HN · 92 cmt",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-11-03/ai-investment-boom-demands-stronger-financial-oversight",
+      "cluster_id": "c_3f3380d9"
+    },
+    {
+      "id": "amb-google-researchers-d-6",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "Google researchers demand freedom to tell the world what",
+      "metric_label": "92 HN · 107 cmt",
+      "url": "https://www.washingtonpost.com/technology/2026/11/03/google-deepmind-staff-protest-lifetime-ban-criticizing-company/",
+      "cluster_id": "c_36b7855e"
+    },
+    {
+      "id": "amb-there-is-no-posttrai-7",
+      "category": "industry",
+      "velocity": 20,
+      "heat": 71,
+      "headline": "There is no posttraining data commons",
+      "metric_label": "128 HN · 30 cmt",
+      "url": "https://openathena.ai/blog/there-is-no-posttraining-data-commons/",
+      "cluster_id": "c_9968f772"
+    },
+    {
+      "id": "amb-quili-ai-8",
+      "category": "industry",
+      "velocity": 23,
+      "heat": 71,
+      "headline": "Quili AI",
+      "metric_label": "98 HN · 65 cmt",
+      "url": "https://www.quili.ai/",
+      "cluster_id": "c_70158e6e"
+    },
+    {
+      "id": "amb-anthropic-ipo-filing-9",
+      "category": "industry",
+      "velocity": 15,
+      "heat": 67,
+      "headline": "Anthropic IPO filing: $1.7B quarterly payroll, about $107K",
+      "metric_label": "84 HN · 102 cmt",
+      "url": "https://www.techspot.com/news/114428-anthropic-ipo-filing-reveals-17-billion-quarterly-personnel.html",
+      "cluster_id": "c_5a3345f1"
+    },
+    {
+      "id": "amb-sarpstar-cinecode-fi-10",
+      "category": "agents",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "sarpstar/cinecode: Films made with code. Short films, long",
+      "metric_label": "3.3k stars · 3299/d",
+      "url": "https://github.com/sarpstar/cinecode",
+      "cluster_id": "c_5e3bed1f"
+    },
+    {
+      "id": "amb-the-ai-bubble-monito-11",
+      "category": "industry",
+      "velocity": 20,
+      "heat": 64,
+      "headline": "The AI Bubble Monitor",
+      "metric_label": "66 HN · 37 cmt",
+      "url": "https://cepr.net/publications/ai-bubble-monitor/",
+      "cluster_id": "c_6b045a3f"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "sarpstar/cinecode",
+      "note": "AI agent builds scripts, frames, and MP4 films.",
+      "metric": "3.3k stars · 3299/d",
+      "category": "opensource",
+      "url": "https://github.com/sarpstar/cinecode",
+      "detail": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5e3bed1f"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "CoworkOS: Agent Coworkers",
+      "note": "Scales agent coworkers for real-world automation.",
+      "metric": "103 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.03178",
+      "detail": "Rapid advances in cowork agents are shifting human-AI collaboration toward real-world automation, delivering software, designs, and other artifacts. However, such productivity work demands both high-quality delivery on complex productivity tasks and continued",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_991beae5"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Local Qwen 3.8 27B",
+      "note": "Laptop Qwen 3.8 27B interprets model weights.",
+      "metric": "740 HN · 214 cmt",
+      "category": "opensource",
+      "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+      "detail": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9b0f1b38"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$3.2T",
+      "note": "US tech giants' hidden AI debt, up 90%.",
+      "plain_note": "Tech giants' hidden AI debt, up 90%.",
+      "source_label": "Nikkei · Nov 3",
+      "category": "industry",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-tech-giants-hidden-ai-debt-swells-90-to-3.2tn-in-6-months",
+      "detail": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f3900be8"
+        ]
+      }
+    }
+  ]
+}

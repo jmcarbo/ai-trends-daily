@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-01",
+  "edition_number": 1,
+  "generated_at": "2026-11-01T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Zero AI payoff, JS framework costs, and Proton charge debate.",
+    "pulse_index": 82,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "Archive baseline · 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 78,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 17
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 38
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 48,
+      "trend_count": 3,
+      "signal_count": 14
+    }
+  ],
+  "trends": [
+    {
+      "id": "ai-delivers-zero",
+      "rank": 1,
+      "category": "industry",
+      "heat": 91,
+      "velocity": 84,
+      "raw_heat": 92,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Zero AI Payoff",
+      "bubble_meta": "H91 · 247 HN · 1/5",
+      "headline": "Apollo economist: most firms see zero AI payoff",
+      "why_it_matters": "Debate over corporate AI returns drew 255 Hacker News comments.",
+      "plain_headline": "Most companies get zero AI payoff.",
+      "key_metric": "247 HN · 255 cmt",
+      "detail": "AI delivers 'zero financial payoff' to most companies, Apollo economist says",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b23877b8"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI delivers 'zero financial payoff' to most",
+          "publisher": "TechCrunch",
+          "family": "community",
+          "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
+          "metric_label": "247 HN · 255 cmt"
+        }
+      ],
+      "plain_summary": "An Apollo economist says AI yields zero financial return, sparking 255 Hacker News comments."
+    },
+    {
+      "id": "the-ai-cost",
+      "rank": 2,
+      "category": "industry",
+      "heat": 86,
+      "velocity": 68,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "JS AI Costs",
+      "bubble_meta": "H86 · 479 HN · 1/5",
+      "headline": "The AI cost of JavaScript frameworks",
+      "why_it_matters": "Post on JS frameworks' AI cost sparked 403 comments.",
+      "plain_headline": "AI cost of JS frameworks",
+      "key_metric": "479 HN · 403 cmt",
+      "detail": "The AI cost of JavaScript frameworks",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_761e5e0b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The AI cost of JavaScript frameworks",
+          "publisher": "Nolanlawson",
+          "family": "community",
+          "url": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
+          "metric_label": "479 HN · 403 cmt"
+        }
+      ]
+    },
+    {
+      "id": "it-wasn-t-ai",
+      "rank": 3,
+      "category": "industry",
+      "heat": 80,
+      "velocity": 57,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Proton Charge",
+      "bubble_meta": "H80 · 170 HN · 1/5",
+      "headline": "AI did not flip Proton's charge",
+      "why_it_matters": "Post rejects claims AI flipped Proton's charge.",
+      "plain_headline": "Proton charge was not AI",
+      "key_metric": "170 HN · 101 cmt",
+      "detail": "It wasn't AI that flipped Proton's charge",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4b795773"
+        ]
+      },
+      "sources": [
+        {
+          "label": "It wasn't AI that flipped Proton's charge",
+          "publisher": "Raed",
+          "family": "community",
+          "url": "https://blog.raed.dev/posts/proton-loser-thinking/",
+          "metric_label": "170 HN · 101 cmt"
+        }
+      ]
+    },
+    {
+      "id": "ai-agent-swarms",
+      "rank": 4,
+      "category": "agents",
+      "heat": 76,
+      "velocity": 60,
+      "raw_heat": 76,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Minecraft Swarms",
+      "bubble_meta": "H76 · 182 HN · 1/5",
+      "headline": "Minecraft AI swarms fail in bureaucracy",
+      "why_it_matters": "Minecraft agent swarms failed to build civilization.",
+      "plain_headline": "Minecraft AI swarms fail",
+      "key_metric": "182 HN · 92 cmt",
+      "detail": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e17eb6c5"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI agent swarms in Minecraft fail to build",
+          "publisher": "Tomshardware",
+          "family": "community",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy",
+          "metric_label": "182 HN · 92 cmt"
+        }
+      ]
+    },
+    {
+      "id": "muse-ai-agent",
+      "rank": 5,
+      "category": "agents",
+      "heat": 71,
+      "velocity": 71,
+      "raw_heat": 63,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Muse Surveillance",
+      "bubble_meta": "H71 · 60 HN · 1/5",
+      "headline": "Muse AI called a surveillance network",
+      "why_it_matters": "Accuses Muse AI assistant of commercial surveillance.",
+      "plain_headline": "Muse AI called surveillance",
+      "key_metric": "60 HN · 6 cmt",
+      "detail": "Muse AI agent is a commercial surveillance network disguised as an AI assistant",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ae416d7f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Muse AI agent is a commercial surveillance",
+          "publisher": "Substack",
+          "family": "community",
+          "url": "https://paulfwalsh.substack.com/p/metas-muse-ai-agent-is-a-commercial",
+          "metric_label": "60 HN · 6 cmt"
+        }
+      ]
+    },
+    {
+      "id": "alleged-mythos",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 65,
+      "velocity": 66,
+      "raw_heat": 56,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Checkpoint Leak",
+      "bubble_meta": "H65 · 37 HN · 1/5",
+      "headline": "Alleged Anthropic checkpoint leak posted",
+      "why_it_matters": "Claimed Mythos-class Anthropic checkpoint leak surfaced.",
+      "plain_headline": "Alleged Anthropic leak",
+      "key_metric": "37 HN · 14 cmt",
+      "detail": "Alleged Mythos Class Anthropic Checkpoint Leak",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_eeccdd99"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Alleged Mythos Class Anthropic Checkpoint Leak",
+          "publisher": "HuggingFace",
+          "family": "community",
+          "url": "https://huggingface.co/burner22/numbat",
+          "metric_label": "37 HN · 14 cmt"
+        }
+      ]
+    },
+    {
+      "id": "when-modernization",
+      "rank": 7,
+      "category": "research",
+      "heat": 61,
+      "velocity": 49,
+      "raw_heat": 53,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Legacy PHP Study",
+      "bubble_meta": "H61 · 22 HN · 1/5",
+      "headline": "Study: LLMs break working legacy PHP",
+      "why_it_matters": "Study finds LLM modernization breaks working PHP code.",
+      "plain_headline": "LLMs break legacy PHP",
+      "key_metric": "22 HN · 14 cmt",
+      "detail": "When Modernization Breaks Working Code: A Study of LLMs on Legacy PHP",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bb006742"
+        ]
+      },
+      "sources": [
+        {
+          "label": "When Modernization Breaks Working Code",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2610.40269",
+          "metric_label": "22 HN · 14 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-so-i-guess-everyone-1",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "So I guess everyone uses LLMs to think now",
+      "metric_label": "81 HN · 138 cmt",
+      "url": "https://eva.ac/blog/llms/",
+      "cluster_id": "c_20417798"
+    },
+    {
+      "id": "amb-i-am-the-reason-open-2",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 71,
+      "headline": "I Am the Reason OpenAI Is Killing Unlimited Chats",
+      "metric_label": "92 HN · 58 cmt",
+      "url": "https://chaosmanage.github.io/i-killed-unlimited-chatgpt/",
+      "cluster_id": "c_8536304e"
+    },
+    {
+      "id": "amb-we-re-training-a-fig-3",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "We're training a Figma-fluent editing model",
+      "metric_label": "150 HN · 71 cmt",
+      "url": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
+      "cluster_id": "c_c91316c9"
+    },
+    {
+      "id": "amb-in-llm-era-can-softw-4",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 64,
+      "headline": "In LLM era, can software startup survive?",
+      "metric_label": "37 HN · 48 cmt",
+      "url": "https://news.ycombinator.com/item?id=50331001",
+      "cluster_id": "c_1b6e5d6b"
+    },
+    {
+      "id": "amb-anthropic-s-mythos-c-5",
+      "category": "industry",
+      "velocity": 21,
+      "heat": 62,
+      "headline": "Anthropic's Mythos-class model allegedly leaked on Hugging",
+      "metric_label": "46 HN · 47 cmt",
+      "url": "https://news.ycombinator.com/item?id=50326727",
+      "cluster_id": "c_cb6a16e1"
+    },
+    {
+      "id": "amb-embedding-boolean-ci-6",
+      "category": "industry",
+      "velocity": 19,
+      "heat": 52,
+      "headline": "Embedding boolean circuits in a neural network",
+      "metric_label": "33 HN · 7 cmt",
+      "url": "https://edwardbenson.com/2026/10/embedding-boolean-circuits-in-a-neural-network",
+      "cluster_id": "c_d3b4df3a"
+    },
+    {
+      "id": "amb-proton-s-ai-manifest-7",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 52,
+      "headline": "Proton's AI manifesto for software engineering",
+      "metric_label": "22 HN · 9 cmt",
+      "url": "https://proton.me/blog/ai-manifesto",
+      "cluster_id": "c_3d5c0658"
+    },
+    {
+      "id": "amb-deepseek-ai-dsh-supe-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 61,
+      "headline": "deepseek-ai/dsh-superagent-prototype",
+      "metric_label": "25.0k stars · 12490/d",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "cluster_id": "c_9921545b"
+    },
+    {
+      "id": "amb-the-question-we-shou-9",
+      "category": "industry",
+      "velocity": 15,
+      "heat": 50,
+      "headline": "The question we should all be asking about AI",
+      "metric_label": "23 HN · 23 cmt",
+      "url": "https://www.cnn.com/2026/10/30/business/ai-stocks-bonds-debt",
+      "cluster_id": "c_e274d87a"
+    },
+    {
+      "id": "amb-look-only-when-neede-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "Look Only When Needed: Certificate-Guided Visual Routing",
+      "metric_label": "118 HF upvotes",
+      "url": "https://huggingface.co/papers/2610.36671",
+      "cluster_id": "c_d196dc8b"
+    },
+    {
+      "id": "amb-heretic-2-0-released-11",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 49,
+      "headline": "Heretic 2.0 Released: Training-free language model",
+      "metric_label": "22 HN · 4 cmt",
+      "url": "https://news.ycombinator.com/item?id=50328567",
+      "cluster_id": "c_e5c2a54e"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "dsh-superagent-prototype",
+      "note": "DeepSeek prototype for an autonomous agent system.",
+      "metric": "25.0k stars · 12490/d",
+      "category": "opensource",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "detail": "Towards a More Autonomous Agent System",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9921545b"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Look Only When Needed",
+      "note": "Uses visual routing to cut diffusion VLM compute.",
+      "metric": "118 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2610.36671",
+      "detail": "Diffusion vision-language models (DVLMs) process their entire input at every denoising step. Since visual tokens make up 89-97% of this input on the benchmarks we study, most of the decoding computation is spent repeatedly processing the same image. Visual tok",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d196dc8b"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Figma-Fluent Editing Model",
+      "note": "New editing model is being trained for Figma.",
+      "metric": "150 HN · 71 cmt",
+      "category": "industry",
+      "url": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
+      "detail": "We're training a Figma-fluent editing model",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c91316c9"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "479 pts",
+      "note": "Hacker News points for JS frameworks' AI cost.",
+      "plain_note": "HN score on JS frameworks' AI cost.",
+      "source_label": "HN · Nov 1",
+      "category": "industry",
+      "url": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
+      "detail": "Reached 479 points on Hacker News: The AI cost of JavaScript frameworks",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_761e5e0b"
+        ]
+      }
+    }
+  ]
+}

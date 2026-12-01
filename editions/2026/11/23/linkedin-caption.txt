@@ -1,0 +1,38 @@
+What's cooking in AI today (23 NOV 2026) — Pulse 85/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+GLM-5.4 debuts loop transformers alongside NariQ and Claude Ship.
+
+Top 7 signals from the last 48 hours:
+#1 GLM-5.4 debuts first loop transformer for coding — Generalized coding release drew 1,189 points and 387 comments on HN.
+#2 NariQ fits BF16 Qwen3.8-27B in 10 GB — Packs BF16-level Qwen3.8-27B into one 10 GB file.
+#3 Claude Ship debuts on Hacker News — Claude Ship post drew 92 points and 37 comments.
+#4 OpenAI, Cisco launch Shirudo for Linux — Open-source runtime shields unpatched Linux systems.
+#5 Claude skill builds scroll-driven sites — Free skill builds scroll films and parallax sites.
+#6 LLMs detect prior concept injections — Latent introspection work shows models spot injections.
+#7 Report cites 2015 Amodei remark on games — 2015 claim on games and AI job loss resurfaces.
+
+Builder Radar:
+• TOP REPO: scrolltide/ai-studio-skill (409 stars · 409/d) — Free Claude skill for scroll-driven websites.
+• STANDOUT PAPER: cmHC Stream Mixing (85 HF upvotes) — Balances stream mixing via geometric contraction.
+• TRENDING MODEL: How LLMs see a computer (59 HN · 25 cmt) — Explores how language models should view computers.
+• BY THE NUMBERS: 1.2k pts — HN points for GLM-5.4 loop transformer post. (HN · Nov 23)
+
+Compiled from 3/3 historical public archives (63 signals -> 63 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 GLM-5.4 debuts first loop transformer for coding: https://z.ai/blog/glm-5.4
+#2 NariQ fits BF16 Qwen3.8-27B in 10 GB: https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF
+#3 Claude Ship debuts on Hacker News: https://claude.com/resources/articles/introducing-claude-ship
+#4 OpenAI, Cisco launch Shirudo for Linux: https://openai.com/index/introducing-shirudo/
+#5 Claude skill builds scroll-driven sites: https://github.com/scrolltide/ai-studio-skill
+#6 LLMs detect prior concept injections: https://arxiv.org/abs/2602.20031
+#7 Report cites 2015 Amodei remark on games: https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness
+[TOP REPO] scrolltide/ai-studio-skill: https://github.com/scrolltide/ai-studio-skill
+[STANDOUT PAPER] cmHC Stream Mixing: https://huggingface.co/papers/2611.27193
+[TRENDING MODEL] How LLMs see a computer: https://www.greptile.com/blog/trex-computer-use
+[BY THE NUMBERS] 1.2k pts (HN · Nov 23): https://z.ai/blog/glm-5.4

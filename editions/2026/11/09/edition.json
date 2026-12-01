@@ -1,0 +1,564 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-09",
+  "edition_number": 9,
+  "generated_at": "2026-11-09T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "TPU 8tx and Claude 5.2 trend; Gemini routes personal files.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+1 vs prior day · 4 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 84,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 3
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 20
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 34
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 44,
+      "trend_count": 3,
+      "signal_count": 13
+    }
+  ],
+  "trends": [
+    {
+      "id": "tpu-8tx",
+      "rank": 1,
+      "category": "industry",
+      "heat": 92,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "TPU 8tx/8i Max",
+      "bubble_meta": "H92 · 259 HN · 1/5",
+      "headline": "TPU 8tx and TPU 8i Max spark HN buzz",
+      "why_it_matters": "Hacker News thread on the TPUs drew 259 points, 77 comments.",
+      "plain_headline": "TPU 8tx and TPU 8i Max trend.",
+      "key_metric": "259 HN · 77 cmt",
+      "detail": "TPU 8tx and TPU 8i Max",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ed213ade"
+        ]
+      },
+      "sources": [
+        {
+          "label": "TPU 8tx and TPU 8i Max",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/",
+          "metric_label": "259 HN · 77 cmt"
+        }
+      ],
+      "plain_summary": "A Hacker News thread on TPU 8tx and TPU 8i Max drew 259 points, 77 comments."
+    },
+    {
+      "id": "claude-fable-5-2",
+      "rank": 2,
+      "category": "models",
+      "heat": 87,
+      "velocity": 81,
+      "raw_heat": 97,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Claude 5.2 models",
+      "bubble_meta": "H87 · 1000 HN · 1/5",
+      "headline": "Claude Fable 5.2, Mythos 5.2 trend",
+      "why_it_matters": "Claude 5.2 thread draws 1,000 Hacker News points.",
+      "plain_headline": "Claude Fable, Mythos 5.2",
+      "key_metric": "1000 HN · 8 cmt",
+      "detail": "Claude Fable 5.2 and Mythos 5.2",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 4
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ffe8a09e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude Fable 5.2 and Mythos 5.2",
+          "publisher": "Anthropic",
+          "family": "community",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "metric_label": "1000 HN · 8 cmt"
+        },
+        {
+          "label": "Claude Fable 5.2",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/claudeai/status/2119867114450268322",
+          "metric_label": "33 HN · 6 cmt"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 81,
+      "velocity": 80,
+      "raw_heat": 96,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Gemini data review",
+      "bubble_meta": "H81 · 740 HN · 1/5",
+      "headline": "Gemini routes Drive, emails to humans",
+      "why_it_matters": "Personal Drive and emails go to human annotators.",
+      "plain_headline": "Gemini files go to humans",
+      "key_metric": "740 HN · 149 cmt",
+      "detail": "Google Gemini routes personal Drive files and emails to human annotators",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_04035316"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Google Gemini routes personal Drive files",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/thisisme6598/gemini_files/",
+          "metric_label": "740 HN · 149 cmt"
+        }
+      ]
+    },
+    {
+      "id": "claude-fable-5-2-4",
+      "rank": 4,
+      "category": "industry",
+      "heat": 77,
+      "velocity": 71,
+      "raw_heat": 96,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Fable 5.2 record",
+      "bubble_meta": "H77 · 380 HN · 1/5",
+      "headline": "Claude Fable 5.2 scores record 65",
+      "why_it_matters": "Hits 65 on Artificial Analysis, the highest yet.",
+      "plain_headline": "Fable 5.2 tops benchmark",
+      "key_metric": "380 HN · 280 cmt",
+      "detail": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_255b56db"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude Fable 5.2 scores 65 on Artificial",
+          "publisher": "Artificialanalysis",
+          "family": "community",
+          "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
+          "metric_label": "380 HN · 280 cmt"
+        }
+      ]
+    },
+    {
+      "id": "ste80-humanizer",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 72,
+      "velocity": 59,
+      "raw_heat": 100,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "STE80 Humanizer",
+      "bubble_meta": "H72 · 1.2k GH · 2/5",
+      "headline": "STE80 Humanizer strips AI writing tells",
+      "why_it_matters": "Rewrites text toward ASD-STE100 to strip AI tells.",
+      "plain_headline": "Remove AI tells from text",
+      "key_metric": "1.2k GH stars",
+      "detail": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "code",
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1344584a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Dodaios/ste80-humanizer",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/Dodaios/ste80-humanizer",
+          "metric_label": "1.2k stars · 1201/d"
+        }
+      ]
+    },
+    {
+      "id": "a-year-after",
+      "rank": 6,
+      "category": "industry",
+      "heat": 66,
+      "velocity": 54,
+      "raw_heat": 87,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Unreadable AI code",
+      "bubble_meta": "H66 · 163 HN · 1/5",
+      "headline": "After 100% AI mandate, code is opaque",
+      "why_it_matters": "A year on, nobody understands their own code.",
+      "plain_headline": "Nobody understands AI code",
+      "key_metric": "163 HN · 201 cmt",
+      "detail": "A year after the 100% AI mandate nobody understands our code",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5d332722"
+        ]
+      },
+      "sources": [
+        {
+          "label": "A year after the 100% AI mandate nobody",
+          "publisher": "Reddit",
+          "family": "community",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1xq2n3t/a_year_after_the_100_ai_mandate_nobody/",
+          "metric_label": "163 HN · 201 cmt"
+        }
+      ]
+    },
+    {
+      "id": "is-opus-5-5",
+      "rank": 7,
+      "category": "models",
+      "heat": 62,
+      "velocity": 40,
+      "raw_heat": 83,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Opus 5.5 shift",
+      "bubble_meta": "H62 · 827 HN · 1/5",
+      "headline": "Opus 5.5 thinking shifted Nov 3",
+      "why_it_matters": "Debate on Opus 5.5 shift draws 827 HN points.",
+      "plain_headline": "Opus 5.5 thinking shifted",
+      "key_metric": "827 HN · 520 cmt",
+      "detail": "Is Opus 5.5 nerfed? Thinking patterns changed on November 3",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f49487fb"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Is Opus 5.5 nerfed? Thinking patterns changed",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/shanemelaugh/status/2119192075505893695",
+          "metric_label": "827 HN · 520 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-chatgpt-desktop-forw-1",
+      "category": "agents",
+      "velocity": 13,
+      "heat": 73,
+      "headline": "ChatGPT Desktop forwards your SSH agent to remote machines",
+      "metric_label": "222 HN · 80 cmt",
+      "url": "https://news.ycombinator.com/item?id=50422628",
+      "cluster_id": "c_8ceada5f"
+    },
+    {
+      "id": "amb-erkamyaman-unslop-an-2",
+      "category": "agents",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "erkamyaman/unslop-anything",
+      "metric_label": "1.8k stars · 1772/d",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "cluster_id": "c_bdceff0c"
+    },
+    {
+      "id": "amb-alexeyw-lot-map-lot-3",
+      "category": "agents",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "alexeyw/lot-map: Lot Map for Claude Code: a live map",
+      "metric_label": "1.2k stars · 1228/d",
+      "url": "https://github.com/alexeyw/lot-map",
+      "cluster_id": "c_40ca41b8"
+    },
+    {
+      "id": "amb-apple-capped-enginee-4",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 66,
+      "headline": "Apple capped engineers at a $200 daily AI budget",
+      "metric_label": "114 HN · 126 cmt",
+      "url": "https://www.stork.ai/newsletter/2026-11-08-apple-capped-engineers-at-a-200-daily-ai-budget",
+      "cluster_id": "c_8b5d7ade"
+    },
+    {
+      "id": "amb-6-hours-of-youtube-a-5",
+      "category": "opensource",
+      "velocity": 15,
+      "heat": 61,
+      "headline": "6 Hours of YouTube and 85 handtyped pages",
+      "metric_label": "80 HN · 12 cmt",
+      "url": "https://github.com/samir-sarwar/samir-vllm",
+      "cluster_id": "c_3f4f7b3c"
+    },
+    {
+      "id": "amb-indie-game-developme-6",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 62,
+      "headline": "Indie Game Development with AI",
+      "metric_label": "31 HN · 43 cmt",
+      "url": "https://www.sandromaglione.com/articles/indie-game-development-with-ai",
+      "cluster_id": "c_a0b80c50"
+    },
+    {
+      "id": "amb-jushengzhang-robot-w-7",
+      "category": "agents",
+      "velocity": 11,
+      "heat": 73,
+      "headline": "jushengzhang/robot-weight-debugging",
+      "metric_label": "579 stars · 579/d",
+      "url": "https://github.com/jushengzhang/robot-weight-debugging",
+      "cluster_id": "c_73ca60ad"
+    },
+    {
+      "id": "amb-370-books-in-20-mont-8",
+      "category": "industry",
+      "velocity": 12,
+      "heat": 59,
+      "headline": "370 Books in 20 months: South African author defends",
+      "metric_label": "45 HN · 91 cmt",
+      "url": "https://www.enca.com/lifestyle/370-books-20-months-sa-author-defends-her-use-ai",
+      "cluster_id": "c_d7b907cc"
+    },
+    {
+      "id": "amb-asahi-linux-drops-mi-9",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "Asahi Linux Drops MIT, Goes Full GPL After AI",
+      "metric_label": "75 HN · 40 cmt",
+      "url": "https://itsfoss.com/news/asahi-linux-drops-mit-for-gpl/",
+      "cluster_id": "c_c88eb98b"
+    },
+    {
+      "id": "amb-agentes-chat-agentes-10",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 70,
+      "headline": "agentes-chat/agentes-chat",
+      "metric_label": "2.1k stars · 2149/d",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "cluster_id": "c_587c3848"
+    },
+    {
+      "id": "amb-ginux-a-new-kernel-r-11",
+      "category": "industry",
+      "velocity": 15,
+      "heat": 58,
+      "headline": "Ginux: A New Kernel Runs Linux Userspace, Made",
+      "metric_label": "32 HN · 69 cmt",
+      "url": "https://zenodo.org/records/23682548",
+      "cluster_id": "c_9e18e9d6"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "Dodaios/ste80-humanizer",
+      "note": "Rewrites text toward ASD-STE100 to strip AI tells.",
+      "metric": "1.2k stars · 1201/d",
+      "category": "opensource",
+      "url": "https://github.com/Dodaios/ste80-humanizer",
+      "detail": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1344584a"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "P^2-MOPD Distillation",
+      "note": "Speeds multi-teacher distillation with priors.",
+      "metric": "73 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.03953",
+      "detail": "Multi-teacher on-policy distillation consolidates expert capabilities by supervising student-generated trajectories, whereas task arithmetic offers a training-free alternative through linear parameter combinations. We view the linear combination of student and",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_10a2c761"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Lot Map for Claude Code",
+      "note": "Live local map showing Claude Code agent actions.",
+      "metric": "1.2k stars · 1228/d",
+      "category": "agents",
+      "url": "https://github.com/alexeyw/lot-map",
+      "detail": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_40ca41b8"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.2k pts",
+      "note": "Hacker News points for STE80 Humanizer tool.",
+      "plain_note": "Points for STE80 Humanizer on Hacker News.",
+      "source_label": "HN · Nov 9",
+      "category": "opensource",
+      "url": "https://github.com/Dodaios/ste80-humanizer",
+      "detail": "Reached 1201 points on Hacker News: STE80 Humanizer – de-AI text by writing 80% of the way to ASD-STE100",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1344584a"
+        ]
+      }
+    }
+  ]
+}

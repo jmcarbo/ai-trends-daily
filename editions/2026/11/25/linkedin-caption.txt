@@ -1,0 +1,38 @@
+What's cooking in AI today (25 NOV 2026) — Pulse 85/100 (SEISMIC) · OPEN-WEIGHTS WAVE.
+
+NYT Photoshop warning, shorter Lean proof, and bare-metal Qwen.
+
+Top 7 signals from the last 48 hours:
+#1 NYT warns photographers over Photoshop AI updates — New York Times update warning drew 694 points and 554 HN comments.
+#2 Shorter GRH Lean proof from Anthropic — Anthropic shared a far shorter GRH verification.
+#3 Bare Metal Qwen runs in x86-64 assembly — Qwen3-0.6B runs in 12 KB of pure NASM assembly.
+#4 GPT 6.2 Astra solves historical mystery — Model solved a historical mystery, drawing 347 comments.
+#5 Jev is probably Qwen3.5-35B-A3B — Post linking Jev to Qwen3.5-35B-A3B drew 349 HN points.
+#6 Sandboxed models talk via servers — Inference servers let sandboxed models communicate.
+#7 PenGPT targets handwriting and sketches — Transformer generates handwriting and sketches.
+
+Builder Radar:
+• TOP REPO: alesha-pro/llm.asm (4.5k stars · 4541/d) — Runs Qwen3-0.6B inference in pure x86-64 assembly.
+• STANDOUT PAPER: Rewirable Circuits (99 HF upvotes) — Loom attention rewires circuits at every token.
+• TRENDING MODEL: OpenGame (4.5k stars · 4505/d) — AI game agent built for Unity and Unreal.
+• BY THE NUMBERS: 4.5k pts — HN points for Bare Metal Qwen assembly post. (HN · Nov 25)
+
+Compiled from 3/3 historical public archives (77 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 NYT warns photographers over Photoshop AI updates: https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features
+#2 Shorter GRH Lean proof from Anthropic: https://github.com/lsernau/grh-lean
+#3 Bare Metal Qwen runs in x86-64 assembly: https://github.com/alesha-pro/llm.asm
+#4 GPT 6.2 Astra solves historical mystery: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical
+#5 Jev is probably Qwen3.5-35B-A3B: https://modaic.dev/blog/latency-doesnt-lie
+#6 Sandboxed models talk via servers: https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being
+#7 PenGPT targets handwriting and sketches: https://greydanus.github.io/2026/11/12/pengpt/
+[TOP REPO] alesha-pro/llm.asm: https://github.com/alesha-pro/llm.asm
+[STANDOUT PAPER] Rewirable Circuits: https://huggingface.co/papers/2611.30634
+[TRENDING MODEL] OpenGame: https://github.com/nexu-io/opengame
+[BY THE NUMBERS] 4.5k pts (HN · Nov 25): https://github.com/alesha-pro/llm.asm

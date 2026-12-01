@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-08",
+  "edition_number": 8,
+  "generated_at": "2026-11-08T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "AI bubble questioned as Goldman pulls Claude Code.",
+    "pulse_index": 84,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "+2 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 72,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 20
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 41
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 45,
+      "trend_count": 3,
+      "signal_count": 8
+    }
+  ],
+  "trends": [
+    {
+      "id": "i-m-not-convinced",
+      "rank": 1,
+      "category": "industry",
+      "heat": 94,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI bubble debate",
+      "bubble_meta": "H94 · 581 HN · 1/5",
+      "headline": "Why one writer doubts the AI bubble exists",
+      "why_it_matters": "Essay doubting an AI bubble draws 581 HN points and 975 comments.",
+      "plain_headline": "Not everyone agrees AI is a bubble.",
+      "key_metric": "581 HN · 975 cmt",
+      "detail": "I'm not convinced the AI bubble exists",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b4717b77"
+        ]
+      },
+      "sources": [
+        {
+          "label": "I'm not convinced the AI bubble exists",
+          "publisher": "Github",
+          "family": "community",
+          "url": "https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists",
+          "metric_label": "581 HN · 975 cmt"
+        }
+      ],
+      "plain_summary": "A post doubting the AI bubble exists drew 581 points and 975 Hacker News comments."
+    },
+    {
+      "id": "goldman-sachs",
+      "rank": 2,
+      "category": "agents",
+      "heat": 89,
+      "velocity": 79,
+      "raw_heat": 96,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Goldman pulls tool",
+      "bubble_meta": "H89 · 905 HN · 1/5",
+      "headline": "Goldman pulls Claude Code from bankers",
+      "why_it_matters": "Bank removes tool from traders; draws 905 HN points.",
+      "plain_headline": "Goldman drops Claude Code",
+      "key_metric": "905 HN · 497 cmt",
+      "detail": "Goldman Sachs is pulling Claude Code from its bankers and traders",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_68ff5ed6"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Goldman Sachs is pulling Claude Code",
+          "publisher": "Thestateofai",
+          "family": "community",
+          "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
+          "metric_label": "905 HN · 497 cmt"
+        }
+      ]
+    },
+    {
+      "id": "how-i-m-fighting",
+      "rank": 3,
+      "category": "industry",
+      "heat": 83,
+      "velocity": 70,
+      "raw_heat": 93,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI brain fry",
+      "bubble_meta": "H83 · 317 HN · 1/5",
+      "headline": "Fighting off AI brain fry",
+      "why_it_matters": "Essay on AI brain fry draws 216 HN comments.",
+      "plain_headline": "Fighting AI brain fry",
+      "key_metric": "317 HN · 216 cmt",
+      "detail": "How I'm fighting the AI brain fry",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_45fb196c"
+        ]
+      },
+      "sources": [
+        {
+          "label": "How I'm fighting the AI brain fry",
+          "publisher": "Sergeykuhne",
+          "family": "community",
+          "url": "https://sergeykuhne.com/blog/fighting-ai-brain-fry",
+          "metric_label": "317 HN · 216 cmt"
+        }
+      ]
+    },
+    {
+      "id": "llama-modchip-284b",
+      "rank": 4,
+      "category": "opensource",
+      "heat": 79,
+      "velocity": 60,
+      "raw_heat": 86,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "No-GPU DeepSeek",
+      "bubble_meta": "H79 · 487 HN · 1/5",
+      "headline": "DeepSeek 284B runs on 64GB RAM",
+      "why_it_matters": "Llama-modchip runs a 284B model without a GPU.",
+      "plain_headline": "Run 284B AI on 64GB",
+      "key_metric": "487 HN · 211 cmt",
+      "detail": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e4758665"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/synchopate/llama-modchip",
+          "metric_label": "487 HN · 211 cmt"
+        }
+      ]
+    },
+    {
+      "id": "goodbye-claude",
+      "rank": 5,
+      "category": "industry",
+      "heat": 74,
+      "velocity": 40,
+      "raw_heat": 79,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Claude to Pi",
+      "bubble_meta": "H74 · 833 HN · 1/5",
+      "headline": "Leaving Claude behind for Pi",
+      "why_it_matters": "Switching from Claude to Pi draws 833 HN points.",
+      "plain_headline": "Leaving Claude for Pi",
+      "key_metric": "833 HN · 493 cmt",
+      "detail": "Goodbye Claude, hello Pi",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e66f4eea"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Goodbye Claude, hello Pi",
+          "publisher": "Caleb",
+          "family": "community",
+          "url": "https://caleb.software/posts/claude-to-pi.html",
+          "metric_label": "833 HN · 493 cmt"
+        }
+      ]
+    },
+    {
+      "id": "capricore",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 68,
+      "velocity": 54,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "CapriCore Windows",
+      "bubble_meta": "H68 · 441 GH · 1/5",
+      "headline": "Capri is a Windows AI desktop companion",
+      "why_it_matters": "Supports local models, Hugging Face, and desktop tools.",
+      "plain_headline": "Windows AI desktop helper",
+      "key_metric": "441 GH stars",
+      "detail": "Capri — an AI desktop companion for Windows with local/API models, Hugging Face, optional voice, memory and permission-based desktop tools.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7bb08eca"
+        ]
+      },
+      "sources": [
+        {
+          "label": "CapriChooms/CapriCore: Capri",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/CapriChooms/CapriCore",
+          "metric_label": "441 stars · 441/d"
+        }
+      ]
+    },
+    {
+      "id": "phonedriver",
+      "rank": 7,
+      "category": "agents",
+      "heat": 64,
+      "velocity": 45,
+      "raw_heat": 78,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Phonedriver MCP",
+      "bubble_meta": "H64 · 454 GH · 1/5",
+      "headline": "Phonedriver lets AI agents control phones",
+      "why_it_matters": "MCP server reads phone screens; asks before paying.",
+      "plain_headline": "AI agents control phones",
+      "key_metric": "454 GH stars",
+      "detail": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e2cde9e2"
+        ]
+      },
+      "sources": [
+        {
+          "label": "hridaya423/phonedriver",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/hridaya423/phonedriver",
+          "metric_label": "454 stars · 454/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-openai-raises-11b-at-1",
+      "category": "industry",
+      "velocity": 22,
+      "heat": 74,
+      "headline": "OpenAI raises $11B at a $1.25T valuation",
+      "metric_label": "191 HN · 218 cmt",
+      "url": "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/",
+      "cluster_id": "c_1d660dc4"
+    },
+    {
+      "id": "amb-silicon-valley-promi-2",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "Silicon Valley Promises AI Will Cure Disease. Drugmaker",
+      "metric_label": "98 HN · 128 cmt",
+      "url": "https://www.wsj.com/tech/ai/silicon-valley-promises-ai-will-cure-disease-drugmaker-ceos-arent-buying-it-5218511c",
+      "cluster_id": "c_30d0aa07"
+    },
+    {
+      "id": "amb-why-i-will-not-be-us-3",
+      "category": "industry",
+      "velocity": 17,
+      "heat": 74,
+      "headline": "Why I will not be using LLMs in my",
+      "metric_label": "119 HN · 245 cmt",
+      "url": "https://www.polso.info/why-i-will-not-be-using-llms-coding",
+      "cluster_id": "c_70c6ac8d"
+    },
+    {
+      "id": "amb-wearable-device-make-4",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 63,
+      "headline": "Wearable device makers are using brain data to train",
+      "metric_label": "120 HN · 97 cmt",
+      "url": "https://www.science.org/content/article/wearable-device-makers-are-harvesting-brain-data-train-ai-without-telling-users",
+      "cluster_id": "c_c435ce43"
+    },
+    {
+      "id": "amb-apple-ceo-presses-so-5",
+      "category": "agents",
+      "velocity": 20,
+      "heat": 61,
+      "headline": "Apple CEO Presses Software Chief to Pursue More Ambitious",
+      "metric_label": "37 HN · 63 cmt",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-11-08/apple-explores-turning-siri-ai-into-chatgpt-dots-like-agent-ios-28-shake-up",
+      "cluster_id": "c_6ceb8f9e"
+    },
+    {
+      "id": "amb-tell-hn-a-flood-of-r-6",
+      "category": "models",
+      "velocity": 29,
+      "heat": 58,
+      "headline": "A flood of reports of Opus 5.5 being nerfed",
+      "metric_label": "32 HN · 17 cmt",
+      "url": "https://news.ycombinator.com/item?id=50419019",
+      "cluster_id": "c_df19d154"
+    },
+    {
+      "id": "amb-open-humanwam-an-ope-7",
+      "category": "opensource",
+      "velocity": 29,
+      "heat": 69,
+      "headline": "Open-HumanWAM: An Open Recipe for Scaling Human and Robot",
+      "metric_label": "36 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.06817",
+      "cluster_id": "c_b8df4857"
+    },
+    {
+      "id": "amb-anthropic-strikes-3-8",
+      "category": "industry",
+      "velocity": 16,
+      "heat": 57,
+      "headline": "Anthropic strikes $3.4B deal to generate gas-fired power",
+      "metric_label": "43 HN · 31 cmt",
+      "url": "https://www.ft.com/content/41bf5c6a-9735-4f1a-a8e3-2bcccad58ba0",
+      "cluster_id": "c_ca74880b"
+    },
+    {
+      "id": "amb-show-hn-recalc-sprea-9",
+      "category": "agents",
+      "velocity": 19,
+      "heat": 55,
+      "headline": "Recalc – Spreadsheet where cells can be Claude Code",
+      "metric_label": "37 HN · 16 cmt",
+      "url": "https://github.com/sshah03/recalc",
+      "cluster_id": "c_a4013667"
+    },
+    {
+      "id": "amb-ersinkoc-phonebox-tu-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "ersinkoc/phonebox: Turn an old Android phone",
+      "metric_label": "10.0k stars · 5004/d",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "cluster_id": "c_ed3d3b53"
+    },
+    {
+      "id": "amb-sirioberati-ai-filmm-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 66,
+      "headline": "sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+      "metric_label": "449 stars · 224/d",
+      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+      "cluster_id": "c_2a3dcdf8"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "CapriChooms/CapriCore",
+      "note": "Windows AI companion with local models and tools.",
+      "metric": "441 stars · 441/d",
+      "category": "opensource",
+      "url": "https://github.com/CapriChooms/CapriCore",
+      "detail": "Capri — an AI desktop companion for Windows with local/API models, Hugging Face, optional voice, memory and permission-based desktop tools.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7bb08eca"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Harness-S Agent Training",
+      "note": "Learns from sibling harnesses to train AI agents.",
+      "metric": "71 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.04277",
+      "detail": "Harness evolution from a common base exhibits Locality, Complementarity, and Nonstationarity: variants repair different failures, and their utility changes as the policy learns. Rather than seeking a universally superior harness, we introduce Harness-S to sele",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7da5db72"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Llama-modchip 284B",
+      "note": "Runs 284B DeepSeek on 64GB RAM, no GPU.",
+      "metric": "487 HN · 211 cmt",
+      "category": "opensource",
+      "url": "https://github.com/synchopate/llama-modchip",
+      "detail": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e4758665"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$11B",
+      "note": "New funding raised by OpenAI at $1.25T valuation.",
+      "plain_note": "OpenAI funding round at $1.25T value.",
+      "source_label": "247wallst · Nov 8",
+      "category": "industry",
+      "url": "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/",
+      "detail": "OpenAI raises $11B at a $1.25T valuation",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1d660dc4"
+        ]
+      }
+    }
+  ]
+}

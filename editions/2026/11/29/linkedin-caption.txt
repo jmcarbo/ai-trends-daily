@@ -1,0 +1,38 @@
+What's cooking in AI today (29 NOV 2026) — Pulse 85/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+Claude aids planet find; Anthropic cryptanalysis draws buzz.
+
+Top 7 signals from the last 48 hours:
+#1 User and Claude find dwarf planet candidate — Post on the joint discovery draws 529 HN points and 199 comments.
+#2 Anthropic achieves cryptanalysis advance — Theoretical cryptanalysis post draws 618 HN replies.
+#3 MIT panel reviews Anthropic results — MIT cryptography panel draws 291 Hacker News points.
+#4 Did Gemini usage trigger Google bans? — Gemini account-ban query sparks 373 HN comments.
+#5 Antigravity custom agent uses 4x quota — 4x quota issue draws 664 points and 321 comments.
+#6 TrojanMaxxing builds VLM backdoors — Weight-space VLM backdoor paper earns 256 HN points.
+#7 Paper weighs FP64, INT8, and FP4/6/8 — Numeric precision paper draws 248 Hacker News points.
+
+Builder Radar:
+• TOP REPO: liveportrait-webui (507 stars · 507/d) — Portable Windows FP8 CUDA web UI for LivePortrait.
+• STANDOUT PAPER: Forecasting Leaderboards (62 HF upvotes) — Evaluates zero-shot time-series benchmark evidence.
+• TRENDING MODEL: TrojanMaxxing VLM Backdoors (256 HN · 84 cmt) — Creates one-shot VLM backdoors in weight space.
+• BY THE NUMBERS: 664 pts — Hacker News points on Antigravity 4x quota post. (HN · Nov 29)
+
+Compiled from 3/3 historical public archives (67 signals -> 67 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 User and Claude find dwarf planet candidate: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+#2 Anthropic achieves cryptanalysis advance: https://twitter.com/AndrewCurran_/status/2127127873802911864
+#3 MIT panel reviews Anthropic results: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3
+#4 Did Gemini usage trigger Google bans?: https://twitter.com/complex_maths/status/2126864616538165581
+#5 Antigravity custom agent uses 4x quota: https://github.com/google-antigravity/antigravity-cli/issues/1890
+#6 TrojanMaxxing builds VLM backdoors: https://arxiv.org/abs/2611.27425
+#7 Paper weighs FP64, INT8, and FP4/6/8: https://arxiv.org/abs/2609.37693
+[TOP REPO] liveportrait-webui: https://github.com/Graysons504/liveportrait-webui
+[STANDOUT PAPER] Forecasting Leaderboards: https://huggingface.co/papers/2611.31619
+[TRENDING MODEL] TrojanMaxxing VLM Backdoors: https://arxiv.org/abs/2611.27425
+[BY THE NUMBERS] 664 pts (HN · Nov 29): https://github.com/google-antigravity/antigravity-cli/issues/1890

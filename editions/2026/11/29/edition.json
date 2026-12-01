@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-29",
+  "edition_number": 29,
+  "generated_at": "2026-11-29T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Claude aids planet find; Anthropic cryptanalysis draws buzz.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 67,
+    "total_clusters": 67
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 13,
+      "trend_count": 1,
+      "signal_count": 24
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 31
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 2
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 48,
+      "trend_count": 3,
+      "signal_count": 9
+    }
+  ],
+  "trends": [
+    {
+      "id": "claude-and-i",
+      "rank": 1,
+      "category": "industry",
+      "heat": 94,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Dwarf planet find",
+      "bubble_meta": "H94 · 529 HN · 1/5",
+      "headline": "User and Claude find dwarf planet candidate",
+      "why_it_matters": "Post on the joint discovery draws 529 HN points and 199 comments.",
+      "plain_headline": "AI and user spot dwarf planet candidate.",
+      "key_metric": "529 HN · 199 cmt",
+      "detail": "Claude and I found a dwarf planet candidate",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d29d74c6"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude and I found a dwarf planet candidate",
+          "publisher": "Joshuawolk",
+          "family": "community",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "metric_label": "529 HN · 199 cmt"
+        }
+      ],
+      "plain_summary": "A post about finding a dwarf planet candidate with Claude drew 529 points and 199 replies."
+    },
+    {
+      "id": "anthropic-has-made",
+      "rank": 2,
+      "category": "industry",
+      "heat": 89,
+      "velocity": 71,
+      "raw_heat": 98,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Cryptanalysis news",
+      "bubble_meta": "H89 · 645 HN · 1/5",
+      "headline": "Anthropic achieves cryptanalysis advance",
+      "why_it_matters": "Theoretical cryptanalysis post draws 618 HN replies.",
+      "plain_headline": "Anthropic cryptanalysis win",
+      "key_metric": "645 HN · 618 cmt",
+      "detail": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f85e2047"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic has made a major breakthrough",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "metric_label": "645 HN · 618 cmt"
+        }
+      ]
+    },
+    {
+      "id": "mit-cryptography",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 83,
+      "velocity": 84,
+      "raw_heat": 93,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "MIT crypto panel",
+      "bubble_meta": "H83 · 291 HN · 1/5",
+      "headline": "MIT panel reviews Anthropic results",
+      "why_it_matters": "MIT cryptography panel draws 291 Hacker News points.",
+      "plain_headline": "MIT reviews Anthropic work",
+      "key_metric": "291 HN · 202 cmt",
+      "detail": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_37808ba1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "MIT cryptography workshop had a panel",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "metric_label": "291 HN · 202 cmt"
+        }
+      ]
+    },
+    {
+      "id": "google-account",
+      "rank": 4,
+      "category": "industry",
+      "heat": 79,
+      "velocity": 60,
+      "raw_heat": 90,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Gemini account ban",
+      "bubble_meta": "H79 · 596 HN · 1/5",
+      "headline": "Did Gemini usage trigger Google bans?",
+      "why_it_matters": "Gemini account-ban query sparks 373 HN comments.",
+      "plain_headline": "Gemini tied to Google bans?",
+      "key_metric": "596 HN · 373 cmt",
+      "detail": "Google account banned due to Gemini usage?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_df7354f9"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Google account banned due to Gemini usage?",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "metric_label": "596 HN · 373 cmt"
+        }
+      ]
+    },
+    {
+      "id": "google-antigravity",
+      "rank": 5,
+      "category": "agents",
+      "heat": 74,
+      "velocity": 46,
+      "raw_heat": 87,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "4x agent quota",
+      "bubble_meta": "H74 · 664 HN · 1/5",
+      "headline": "Antigravity custom agent uses 4x quota",
+      "why_it_matters": "4x quota issue draws 664 points and 321 comments.",
+      "plain_headline": "Antigravity uses 4x quota",
+      "key_metric": "664 HN · 321 cmt",
+      "detail": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_51b37b2d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Google Antigravity ACP using \"custom-agent\"",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "metric_label": "664 HN · 321 cmt"
+        }
+      ]
+    },
+    {
+      "id": "trojanmaxxing",
+      "rank": 6,
+      "category": "research",
+      "heat": 68,
+      "velocity": 54,
+      "raw_heat": 84,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "VLM backdoors",
+      "bubble_meta": "H68 · 256 HN · 1/5",
+      "headline": "TrojanMaxxing builds VLM backdoors",
+      "why_it_matters": "Weight-space VLM backdoor paper earns 256 HN points.",
+      "plain_headline": "Fast vision AI backdoors",
+      "key_metric": "256 HN · 84 cmt",
+      "detail": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_38262b15"
+        ]
+      },
+      "sources": [
+        {
+          "label": "TrojanMaxxing: One-shotting VLM backdoors",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2611.27425",
+          "metric_label": "256 HN · 84 cmt"
+        }
+      ]
+    },
+    {
+      "id": "fp64-is-all",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 64,
+      "velocity": 40,
+      "raw_heat": 73,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "AI math precision",
+      "bubble_meta": "H64 · 248 HN · 1/5",
+      "headline": "Paper weighs FP64, INT8, and FP4/6/8",
+      "why_it_matters": "Numeric precision paper draws 248 Hacker News points.",
+      "plain_headline": "Comparing AI number formats",
+      "key_metric": "248 HN · 61 cmt",
+      "detail": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ca954c68"
+        ]
+      },
+      "sources": [
+        {
+          "label": "FP64 Is All You Want, INT8 Is All",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2609.37693",
+          "metric_label": "248 HN · 61 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-graysons504-liveport-1",
+      "category": "opensource",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "Graysons504/liveportrait-webui",
+      "metric_label": "507 stars · 507/d",
+      "url": "https://github.com/Graysons504/liveportrait-webui",
+      "cluster_id": "c_9ba34ee7"
+    },
+    {
+      "id": "amb-perplexity-and-cloud-2",
+      "category": "industry",
+      "velocity": 23,
+      "heat": 73,
+      "headline": "Perplexity and Cloudflare decision models carry China bias",
+      "metric_label": "113 HN · 97 cmt",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "cluster_id": "c_9a9856c8"
+    },
+    {
+      "id": "amb-crowdsourcing-ai-age-3",
+      "category": "agents",
+      "velocity": 18,
+      "heat": 69,
+      "headline": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "metric_label": "94 HN · 88 cmt",
+      "url": "https://pequalnp.com/pnp",
+      "cluster_id": "c_e32c8892"
+    },
+    {
+      "id": "amb-mocasus-unprompted-u-4",
+      "category": "agents",
+      "velocity": 23,
+      "heat": 74,
+      "headline": "mocasus/unprompted: Universal anti-slop web design skill",
+      "metric_label": "499 stars · 499/d",
+      "url": "https://github.com/mocasus/unprompted",
+      "cluster_id": "c_c1a8d2f7"
+    },
+    {
+      "id": "amb-leaked-gemini-api-ke-5",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 61,
+      "headline": "Leaked Gemini API Key Could Lead to Entire Google",
+      "metric_label": "51 HN · 6 cmt",
+      "url": "https://twitter.com/edandersen/status/2127012038471987306",
+      "cluster_id": "c_be13ad7d"
+    },
+    {
+      "id": "amb-evidence-claude-sile-6",
+      "category": "agents",
+      "velocity": 12,
+      "heat": 59,
+      "headline": "Evidence Claude silently degrades output, instructed",
+      "metric_label": "76 HN · 24 cmt",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "cluster_id": "c_0af536c0"
+    },
+    {
+      "id": "amb-show-hn-flat-fee-inf-7",
+      "category": "agents",
+      "velocity": 28,
+      "heat": 59,
+      "headline": "Flat fee inference limited by speed, not tokens",
+      "metric_label": "29 HN · 42 cmt",
+      "url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "cluster_id": "c_66e0b9c9"
+    },
+    {
+      "id": "amb-tell-hn-don-t-use-ai-8",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 55,
+      "headline": "Don't use AI to write your comments or they'll",
+      "metric_label": "45 HN · 69 cmt",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "cluster_id": "c_3168a8b0"
+    },
+    {
+      "id": "amb-gpt-sol-6-2-feels-ne-9",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 54,
+      "headline": "GPT Sol 6.2 feels Nerfed",
+      "metric_label": "25 HN · 16 cmt",
+      "url": "https://taoofmac.com/space/notes/2026/11/29/1133",
+      "cluster_id": "c_4342ac9d"
+    },
+    {
+      "id": "amb-claude-may-be-puttin-10",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 53,
+      "headline": "Claude may be putting a negative weight on solutions",
+      "metric_label": "25 HN · 9 cmt",
+      "url": "https://twitter.com/PatrickToulme/status/2126897383137071544",
+      "cluster_id": "c_83bf1936"
+    },
+    {
+      "id": "amb-stable-gated-deltane-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "Stable Gated DeltaNet-2: Understanding and Mitigating",
+      "metric_label": "148 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.34051",
+      "cluster_id": "c_2280d2fe"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "liveportrait-webui",
+      "note": "Portable Windows FP8 CUDA web UI for LivePortrait.",
+      "metric": "507 stars · 507/d",
+      "category": "opensource",
+      "url": "https://github.com/Graysons504/liveportrait-webui",
+      "detail": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9ba34ee7"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Forecasting Leaderboards",
+      "note": "Evaluates zero-shot time-series benchmark evidence.",
+      "metric": "62 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.31619",
+      "detail": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of the",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f73251ff"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "TrojanMaxxing VLM Backdoors",
+      "note": "Creates one-shot VLM backdoors in weight space.",
+      "metric": "256 HN · 84 cmt",
+      "category": "research",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "detail": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_38262b15"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "664 pts",
+      "note": "Hacker News points on Antigravity 4x quota post.",
+      "plain_note": "Points on Antigravity 4x quota post.",
+      "source_label": "HN · Nov 29",
+      "category": "agents",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "detail": "Reached 664 points on Hacker News: Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_51b37b2d"
+        ]
+      }
+    }
+  ]
+}

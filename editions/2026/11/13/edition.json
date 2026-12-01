@@ -1,0 +1,563 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-13",
+  "edition_number": 13,
+  "generated_at": "2026-11-13T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "AGENT TOOLING SURGE",
+    "tagline": "Blow questions AI coding; Godel notes, Claude errors lead.",
+    "pulse_index": 84,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "+1 vs prior day · 3 surging",
+    "dominant_pillar": "agents"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 77,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 43,
+      "trend_count": 3,
+      "signal_count": 24
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 34
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 41,
+      "trend_count": 3,
+      "signal_count": 11
+    }
+  ],
+  "trends": [
+    {
+      "id": "jonathan-blow",
+      "rank": 1,
+      "category": "agents",
+      "heat": 93,
+      "velocity": 84,
+      "raw_heat": 92,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "AI coding critique",
+      "bubble_meta": "H93 · 499 HN · 1/5",
+      "headline": "Blow asks why AI coding leaves software unchanged",
+      "why_it_matters": "Critique of AI coding impact sparked 758 Hacker News comments.",
+      "plain_headline": "Blow questions AI coding's impact.",
+      "key_metric": "499 HN · 758 cmt",
+      "detail": "Jonathan Blow – If AI solved coding, why is my software still the same?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0b67abad"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Jonathan Blow – If AI solved coding, why",
+          "publisher": "Youtube",
+          "family": "community",
+          "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+          "metric_label": "499 HN · 758 cmt"
+        }
+      ],
+      "plain_summary": "Jonathan Blow's video asking why software feels unchanged drew 499 points and 758 HN comments."
+    },
+    {
+      "id": "ai-unlocks",
+      "rank": 2,
+      "category": "research",
+      "heat": 88,
+      "velocity": 78,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Godel notebooks",
+      "bubble_meta": "H88 · 449 HN · 1/5",
+      "headline": "AI unlocks Godel's theorem notebooks",
+      "why_it_matters": "Notebooks are said to hold hundreds of proved theorems.",
+      "plain_headline": "AI unlocks Godel's notes",
+      "key_metric": "449 HN · 114 cmt",
+      "detail": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a1e895b9"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI unlocks Gödel's notebooks, said to contain",
+          "publisher": "Theguardian",
+          "family": "community",
+          "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
+          "metric_label": "449 HN · 114 cmt"
+        }
+      ]
+    },
+    {
+      "id": "no-ai-slop",
+      "rank": 3,
+      "category": "industry",
+      "heat": 82,
+      "velocity": 83,
+      "raw_heat": 88,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "No AI Slop",
+      "bubble_meta": "H82 · 238 HN · 1/5",
+      "headline": "No AI Slop manifesto sparks HN debate",
+      "why_it_matters": "Manifesto against AI slop drew 140 HN comments.",
+      "plain_headline": "Manifesto rejects AI slop",
+      "key_metric": "238 HN · 140 cmt",
+      "detail": "No AI Slop: A Manifesto",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cf03ad89"
+        ]
+      },
+      "sources": [
+        {
+          "label": "No AI Slop: A Manifesto",
+          "publisher": "Slopmanifesto",
+          "family": "community",
+          "url": "https://www.slopmanifesto.com/",
+          "metric_label": "238 HN · 140 cmt"
+        }
+      ]
+    },
+    {
+      "id": "elevated-errors",
+      "rank": 4,
+      "category": "agents",
+      "heat": 78,
+      "velocity": 60,
+      "raw_heat": 86,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Claude errors",
+      "bubble_meta": "H78 · 494 HN · 1/5",
+      "headline": "Claude services hit by elevated errors",
+      "why_it_matters": "Hit claude.ai, Claude Code, and platform.claude.com.",
+      "plain_headline": "Claude hit by errors",
+      "key_metric": "494 HN · 396 cmt",
+      "detail": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_44da454e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Elevated errors on claude.ai, Claude Code",
+          "publisher": "Claude",
+          "family": "community",
+          "url": "https://status.claude.com/incidents/nn11wk485zfn",
+          "metric_label": "494 HN · 396 cmt"
+        }
+      ]
+    },
+    {
+      "id": "ai-is-destroying",
+      "rank": 5,
+      "category": "industry",
+      "heat": 73,
+      "velocity": 47,
+      "raw_heat": 85,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Reader trust",
+      "bubble_meta": "H73 · 378 HN · 1/5",
+      "headline": "AI erodes trust for writers and readers",
+      "why_it_matters": "Post on AI eroding trust drew 239 HN comments.",
+      "plain_headline": "AI erodes reader trust",
+      "key_metric": "378 HN · 239 cmt",
+      "detail": "AI is destroying the trust between writers and readers",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2f44ca0e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI is destroying the trust between writers",
+          "publisher": "Theatlantic",
+          "family": "community",
+          "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
+          "metric_label": "378 HN · 239 cmt"
+        }
+      ]
+    },
+    {
+      "id": "claude-is-down",
+      "rank": 6,
+      "category": "industry",
+      "heat": 67,
+      "velocity": 68,
+      "raw_heat": 86,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Claude outage",
+      "bubble_meta": "H67 · 200 HN · 1/5",
+      "headline": "Claude goes down, sparking 179 comments",
+      "why_it_matters": "Outage report drew 200 points and 179 HN comments.",
+      "plain_headline": "Claude goes down",
+      "key_metric": "200 HN · 179 cmt",
+      "detail": "Claude Is Down",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_22bcd838"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude Is Down",
+          "publisher": "Claude",
+          "family": "community",
+          "url": "https://status.claude.com/history",
+          "metric_label": "200 HN · 179 cmt"
+        },
+        {
+          "label": "Claude Code Is Down",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=50480909",
+          "metric_label": "37 HN · 21 cmt"
+        }
+      ]
+    },
+    {
+      "id": "perplexity-decider",
+      "rank": 7,
+      "category": "agents",
+      "heat": 63,
+      "velocity": 49,
+      "raw_heat": 78,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Perplexity Decider",
+      "bubble_meta": "H63 · 147 HN · 1/5",
+      "headline": "Perplexity details Decider v1.3",
+      "why_it_matters": "Covers Decider v1.3 training, evals, and use cases.",
+      "plain_headline": "Perplexity details Decider",
+      "key_metric": "147 HN · 27 cmt",
+      "detail": "Perplexity Decider v1.3: Training, eval, and use cases",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_79d48ebc"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Perplexity Decider v1.3",
+          "publisher": "Perplexity",
+          "family": "community",
+          "url": "https://www.perplexity.ai/hub/blog/perplexity-decider",
+          "metric_label": "147 HN · 27 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-why-is-google-cuttin-1",
+      "category": "industry",
+      "velocity": 23,
+      "heat": 74,
+      "headline": "Why is Google cutting off Search from AI-free schools?",
+      "metric_label": "198 HN · 197 cmt",
+      "url": "https://text.npr.org/nx-s1-6029408",
+      "cluster_id": "c_5f1afeeb"
+    },
+    {
+      "id": "amb-openai-disbands-its-2",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "OpenAI disbands its robotics team as its general models",
+      "metric_label": "181 HN · 74 cmt",
+      "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
+      "cluster_id": "c_4a36f6ad"
+    },
+    {
+      "id": "amb-claude-meetings-3",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "Claude Meetings",
+      "metric_label": "113 HN · 92 cmt",
+      "url": "https://claude.com/resources/articles/claude-meetings",
+      "cluster_id": "c_21ab7432"
+    },
+    {
+      "id": "amb-brave-search-api-now-4",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 72,
+      "headline": "Brave Search API now accepts agentic payments",
+      "metric_label": "263 HN · 151 cmt",
+      "url": "https://brave.com/blog/search-api-agentic-payments/",
+      "cluster_id": "c_b3c84623"
+    },
+    {
+      "id": "amb-the-avalanche-that-h-5",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 73,
+      "headline": "The avalanche that hit math is coming for AI",
+      "metric_label": "68 HN · 121 cmt",
+      "url": "https://www.dwarkesh.com/p/rsi",
+      "cluster_id": "c_5413c880"
+    },
+    {
+      "id": "amb-forward-future-scarl-6",
+      "category": "agents",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "Forward-Future/scarlet: Scarlet is an AI video editor",
+      "metric_label": "1.1k stars · 1064/d",
+      "url": "https://github.com/Forward-Future/scarlet",
+      "cluster_id": "c_1505f507"
+    },
+    {
+      "id": "amb-are-we-just-going-to-7",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 69,
+      "headline": "Are we just going to ignore that books",
+      "metric_label": "61 HN · 75 cmt",
+      "url": "https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/",
+      "cluster_id": "c_41a7328b"
+    },
+    {
+      "id": "amb-opensetlabs-openset-8",
+      "category": "opensource",
+      "velocity": 18,
+      "heat": 74,
+      "headline": "opensetlabs/openset-llm: Fast local LLM inference on plain",
+      "metric_label": "3.1k stars · 3067/d",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "cluster_id": "c_f3c6466c"
+    },
+    {
+      "id": "amb-ysunyang4-nexus-a-lo-9",
+      "category": "agents",
+      "velocity": 20,
+      "heat": 74,
+      "headline": "ysunyang4/Nexus: A local runtime for AI agents",
+      "metric_label": "526 stars · 526/d",
+      "url": "https://github.com/ysunyang4/Nexus",
+      "cluster_id": "c_4cec2121"
+    },
+    {
+      "id": "amb-artificial-intellige-10",
+      "category": "industry",
+      "velocity": 22,
+      "heat": 66,
+      "headline": "Artificial Intelligence for the Z80",
+      "metric_label": "88 HN · 8 cmt",
+      "url": "https://www.dfsantos.com/en/libro-ia-z80",
+      "cluster_id": "c_59e83deb"
+    },
+    {
+      "id": "amb-deepseek-ultrafast-11",
+      "category": "opensource",
+      "velocity": 27,
+      "heat": 65,
+      "headline": "DeepSeek Ultrafast",
+      "metric_label": "71 HN · 19 cmt",
+      "url": "https://github.com/basetenlabs/deepseek-ultrafast",
+      "cluster_id": "c_43076c39"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "Forward-Future/scarlet",
+      "note": "AI video editor for macOS and Windows.",
+      "metric": "1.1k stars · 1064/d",
+      "category": "opensource",
+      "url": "https://github.com/Forward-Future/scarlet",
+      "detail": "Scarlet is an AI video editor for macOS and Windows.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1505f507"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "SO-Arena: System One Models",
+      "note": "Benchmarks fast System One model reliability.",
+      "metric": "69 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.15777",
+      "detail": "System One models promise fast, general-purpose decision-making without lengthy token generation. However, understanding their capability spectrum and decision reliability requires more than aggregate performance on current benchmarks. Existing evaluations oft",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_07479e65"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "opensetlabs/openset-llm",
+      "note": "OpenAI-compatible local LLM server on CPUs.",
+      "metric": "3.1k stars · 3067/d",
+      "category": "opensource",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "detail": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f3c6466c"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "499 pts",
+      "note": "HN points for Blow's AI coding critique.",
+      "plain_note": "HN score for Blow's AI coding critique.",
+      "source_label": "HN · Nov 13",
+      "category": "agents",
+      "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+      "detail": "Reached 499 points on Hacker News: Jonathan Blow – If AI solved coding, why is my software still the same?",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0b67abad"
+        ]
+      }
+    }
+  ]
+}

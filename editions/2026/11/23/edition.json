@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-23",
+  "edition_number": 23,
+  "generated_at": "2026-11-23T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "GLM-5.4 debuts loop transformers alongside NariQ and Claude Ship.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "-1 vs prior day · 4 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 63,
+    "total_clusters": 63
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 14,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 25,
+      "trend_count": 2,
+      "signal_count": 22
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 32
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 13,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 32,
+      "trend_count": 2,
+      "signal_count": 7
+    }
+  ],
+  "trends": [
+    {
+      "id": "glm-5-4-toward",
+      "rank": 1,
+      "category": "industry",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 86,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "GLM-5.4 Loop",
+      "bubble_meta": "H96 · 1189 HN · 1/5",
+      "headline": "GLM-5.4 debuts first loop transformer for coding",
+      "why_it_matters": "Generalized coding release drew 1,189 points and 387 comments on HN.",
+      "plain_headline": "GLM-5.4 uses loop transformers for coding.",
+      "key_metric": "1189 HN · 387 cmt",
+      "detail": "GLM-5.4: Toward generalized coding with our first loop transformer",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5094532b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GLM-5.4: Toward generalized coding",
+          "publisher": "Z",
+          "family": "community",
+          "url": "https://z.ai/blog/glm-5.4",
+          "metric_label": "1189 HN · 387 cmt"
+        }
+      ],
+      "plain_summary": "The generalized coding release sparked 387 comments and 1,189 points on Hacker News."
+    },
+    {
+      "id": "nariq-bf16-level",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 91,
+      "velocity": 80,
+      "raw_heat": 75,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "10 GB Qwen3.8",
+      "bubble_meta": "H91 · 196 HN · 1/5",
+      "headline": "NariQ fits BF16 Qwen3.8-27B in 10 GB",
+      "why_it_matters": "Packs BF16-level Qwen3.8-27B into one 10 GB file.",
+      "plain_headline": "Qwen 27B fits in 10GB",
+      "key_metric": "196 HN · 36 cmt",
+      "detail": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9e634abb"
+        ]
+      },
+      "sources": [
+        {
+          "label": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+          "publisher": "HuggingFace",
+          "family": "community",
+          "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+          "metric_label": "196 HN · 36 cmt"
+        }
+      ]
+    },
+    {
+      "id": "claude-ship",
+      "rank": 3,
+      "category": "industry",
+      "heat": 85,
+      "velocity": 71,
+      "raw_heat": 73,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Claude Ship",
+      "bubble_meta": "H85 · 92 HN · 1/5",
+      "headline": "Claude Ship debuts on Hacker News",
+      "why_it_matters": "Claude Ship post drew 92 points and 37 comments.",
+      "plain_headline": "Claude Ship makes its debut",
+      "key_metric": "92 HN · 37 cmt",
+      "detail": "Claude Ship",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e277391e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude Ship",
+          "publisher": "Claude",
+          "family": "community",
+          "url": "https://claude.com/resources/articles/introducing-claude-ship",
+          "metric_label": "92 HN · 37 cmt"
+        }
+      ]
+    },
+    {
+      "id": "shirudo-openai",
+      "rank": 4,
+      "category": "models",
+      "heat": 81,
+      "velocity": 84,
+      "raw_heat": 73,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Shirudo Linux",
+      "bubble_meta": "H81 · 90 HN · 1/5",
+      "headline": "OpenAI, Cisco launch Shirudo for Linux",
+      "why_it_matters": "Open-source runtime shields unpatched Linux systems.",
+      "plain_headline": "OpenAI, Cisco shield Linux",
+      "key_metric": "90 HN · 29 cmt",
+      "detail": "Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1d0c151f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Shirudo: OpenAI and Cisco's open-source runtime",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/introducing-shirudo/",
+          "metric_label": "90 HN · 29 cmt"
+        }
+      ]
+    },
+    {
+      "id": "ai-studio-skill",
+      "rank": 5,
+      "category": "agents",
+      "heat": 76,
+      "velocity": 67,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Scroll Web Skill",
+      "bubble_meta": "H76 · 409 GH · 1/5",
+      "headline": "Claude skill builds scroll-driven sites",
+      "why_it_matters": "Free skill builds scroll films and parallax sites.",
+      "plain_headline": "Claude builds scroll sites",
+      "key_metric": "409 GH stars",
+      "detail": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_031c1753"
+        ]
+      },
+      "sources": [
+        {
+          "label": "scrolltide/ai-studio-skill",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/scrolltide/ai-studio-skill",
+          "metric_label": "409 stars · 409/d"
+        }
+      ]
+    },
+    {
+      "id": "latent",
+      "rank": 6,
+      "category": "research",
+      "heat": 70,
+      "velocity": 54,
+      "raw_heat": 68,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "LLM Introspection",
+      "bubble_meta": "H70 · 72 HN · 1/5",
+      "headline": "LLMs detect prior concept injections",
+      "why_it_matters": "Latent introspection work shows models spot injections.",
+      "plain_headline": "LLMs spot injected concepts",
+      "key_metric": "72 HN · 7 cmt",
+      "detail": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d270e13a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Latent Introspection",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2602.20031",
+          "metric_label": "72 HN · 7 cmt"
+        }
+      ]
+    },
+    {
+      "id": "amodei-reportedly",
+      "rank": 7,
+      "category": "agents",
+      "heat": 66,
+      "velocity": 48,
+      "raw_heat": 67,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "2015 Amodei Quote",
+      "bubble_meta": "H66 · 79 HN · 1/5",
+      "headline": "Report cites 2015 Amodei remark on games",
+      "why_it_matters": "2015 claim on games and AI job loss resurfaces.",
+      "plain_headline": "2015 Amodei quote surfaces",
+      "key_metric": "79 HN · 85 cmt",
+      "detail": "Amodei reportedly suggested games could pacify masses after AI took their jobs (2015)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a05c3134"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Amodei reportedly suggested games could pacify",
+          "publisher": "The Verge",
+          "family": "community",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness",
+          "metric_label": "79 HN · 85 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-how-should-an-llm-se-1",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 63,
+      "headline": "How should an LLM see a computer?",
+      "metric_label": "59 HN · 25 cmt",
+      "url": "https://www.greptile.com/blog/trex-computer-use",
+      "cluster_id": "c_b1b9880b"
+    },
+    {
+      "id": "amb-lowering-perplexity-2",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 60,
+      "headline": "Lowering Perplexity Without Scaling",
+      "metric_label": "101 HN · 25 cmt",
+      "url": "https://micjm.com/blog/lowering-perplexity-without-scaling/",
+      "cluster_id": "c_ba1fde8b"
+    },
+    {
+      "id": "amb-buckle-up-the-ai-bub-3",
+      "category": "industry",
+      "velocity": 22,
+      "heat": 61,
+      "headline": "Buckle Up the AI Bubble Is Popping",
+      "metric_label": "35 HN · 58 cmt",
+      "url": "https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/",
+      "cluster_id": "c_191f1eb3"
+    },
+    {
+      "id": "amb-16-year-old-founded-4",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 57,
+      "headline": "16-Year-Old Founded an AI Missile Startup. He's Targeting",
+      "metric_label": "28 HN · 21 cmt",
+      "url": "https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
+      "cluster_id": "c_cc2401a7"
+    },
+    {
+      "id": "amb-jensen-huang-s-apolo-5",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 54,
+      "headline": "Jensen Huang's Apology May Be the Only Correct Use",
+      "metric_label": "29 HN · 4 cmt",
+      "url": "https://www.theatlantic.com/newsletters/2026/11/jensen-huang-ai-apology-nvidia/689366/",
+      "cluster_id": "c_4009aa03"
+    },
+    {
+      "id": "amb-mcp-gateway-how-snap-6",
+      "category": "agents",
+      "velocity": 29,
+      "heat": 54,
+      "headline": "MCP Gateway: How Snap Checks Both the Person",
+      "metric_label": "26 HN · 11 cmt",
+      "url": "https://eng.snap.com/mcp-gateway",
+      "cluster_id": "c_fc204bc6"
+    },
+    {
+      "id": "amb-erkamyaman-safe-anyt-7",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "erkamyaman/safe-anything",
+      "metric_label": "954 stars · 477/d",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "cluster_id": "c_45ea8791"
+    },
+    {
+      "id": "amb-clipy-recorder-clipy-8",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 64,
+      "headline": "clipy-recorder/clipy: The AI-native screen recorder.",
+      "metric_label": "1.8k stars · 912/d",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "cluster_id": "c_77722d6b"
+    },
+    {
+      "id": "amb-r44vc0rp-dashsplat-t-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "R44VC0RP/dashsplat: Turn a car's dashcam footage into a 3D",
+      "metric_label": "406 stars · 203/d",
+      "url": "https://github.com/R44VC0RP/dashsplat",
+      "cluster_id": "c_8268abc7"
+    },
+    {
+      "id": "amb-open-goat-pequalnp-p-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 64,
+      "headline": "open-goat/pequalnp-proofs",
+      "metric_label": "368 stars · 184/d",
+      "url": "https://github.com/open-goat/pequalnp-proofs",
+      "cluster_id": "c_f12033c8"
+    },
+    {
+      "id": "amb-el4cteo-fast-anythin-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "EL4CTEO/fast-anything: Don't rewrite it in Rust. Rewrite",
+      "metric_label": "5.3k stars · 1768/d",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "cluster_id": "c_59a0a9f5"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "scrolltide/ai-studio-skill",
+      "note": "Free Claude skill for scroll-driven websites.",
+      "metric": "409 stars · 409/d",
+      "category": "opensource",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "detail": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_031c1753"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "cmHC Stream Mixing",
+      "note": "Balances stream mixing via geometric contraction.",
+      "metric": "85 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.27193",
+      "detail": "Manifold-constrained Hyper-Connections (mHC) extends residual connections to multiple streams and stabilizes residual propagation by constraining stream-mixing residual matrices to the Birkhoff polytope, the set of doubly stochastic matrices. In this work, we",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7749c14b"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "How LLMs see a computer",
+      "note": "Explores how language models should view computers.",
+      "metric": "59 HN · 25 cmt",
+      "category": "industry",
+      "url": "https://www.greptile.com/blog/trex-computer-use",
+      "detail": "How should an LLM see a computer?",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b1b9880b"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.2k pts",
+      "note": "HN points for GLM-5.4 loop transformer post.",
+      "plain_note": "HN points for GLM-5.4 coding post.",
+      "source_label": "HN · Nov 23",
+      "category": "industry",
+      "url": "https://z.ai/blog/glm-5.4",
+      "detail": "Reached 1189 points on Hacker News: GLM-5.4: Toward generalized coding with our first loop transformer",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5094532b"
+        ]
+      }
+    }
+  ]
+}

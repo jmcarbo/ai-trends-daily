@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-17",
+  "edition_number": 17,
+  "generated_at": "2026-11-17T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "AGENT TOOLING SURGE",
+    "tagline": "Code review slows AI as GPT-6.2 draws buzz and CEOs warn.",
+    "pulse_index": 82,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "-2 vs prior day · 3 surging",
+    "dominant_pillar": "agents"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 75,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 2
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 43,
+      "trend_count": 3,
+      "signal_count": 30
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 31
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 41,
+      "trend_count": 3,
+      "signal_count": 7
+    }
+  ],
+  "trends": [
+    {
+      "id": "harvard-researchers",
+      "rank": 1,
+      "category": "agents",
+      "heat": 92,
+      "velocity": 84,
+      "raw_heat": 99,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Review bottleneck",
+      "bubble_meta": "H92 · 334 HN · 1/5",
+      "headline": "AI coding agents shift bottleneck to code review",
+      "why_it_matters": "The Harvard finding drew 471 comments on how AI reshapes coding workflows.",
+      "plain_headline": "AI coding shifts work to code review.",
+      "key_metric": "334 HN · 471 cmt",
+      "detail": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6e090bb9"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Harvard researchers find AI coding agents",
+          "publisher": "Complexdiscovery",
+          "family": "community",
+          "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+          "metric_label": "334 HN · 471 cmt"
+        }
+      ],
+      "plain_summary": "A Harvard finding drew 334 HN points and 471 comments on software review bottlenecks."
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "rank": 2,
+      "category": "models",
+      "heat": 87,
+      "velocity": 78,
+      "raw_heat": 95,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "GPT-6.2 Astra, Sol",
+      "bubble_meta": "H87 · 1348 HN · 1/5",
+      "headline": "GPT-6.2 Astra and Sol draw 1,348",
+      "why_it_matters": "Draws 1,348 points and 868 comments on Hacker.",
+      "plain_headline": "GPT-6.2 Astra and Sol buzz",
+      "key_metric": "1348 HN · 868 cmt",
+      "detail": "GPT‑6.2 Astra and Sol",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_549a7734"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GPT‑6.2 Astra and Sol",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "metric_label": "1348 HN · 868 cmt"
+        }
+      ]
+    },
+    {
+      "id": "baidu-xiaomi-ceos",
+      "rank": 3,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI hype gap",
+      "bubble_meta": "H81 · 191 HN · 1/5",
+      "headline": "Baidu, Xiaomi CEOs warn on AI returns",
+      "why_it_matters": "Chiefs flag a widening gap between hype and returns.",
+      "plain_headline": "CEOs warn on AI returns",
+      "key_metric": "191 HN · 259 cmt",
+      "detail": "Baidu, Xiaomi CEOs warn of growing gap between AI hype and returns",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_246f1a63"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Baidu, Xiaomi CEOs warn of growing gap between",
+          "publisher": "Scmp",
+          "family": "community",
+          "url": "https://www.scmp.com/tech/big-tech/article/3374774/baidu-xiaomi-ceos-warn-growing-gap-between-ai-hype-and-returns",
+          "metric_label": "191 HN · 259 cmt"
+        }
+      ]
+    },
+    {
+      "id": "how-the-claude",
+      "rank": 4,
+      "category": "agents",
+      "heat": 77,
+      "velocity": 60,
+      "raw_heat": 81,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Agent verification",
+      "bubble_meta": "H77 · 300 HN · 1/5",
+      "headline": "Claude Code team details verification",
+      "why_it_matters": "Shares how the Claude Code team handles verification.",
+      "plain_headline": "Claude Code verification",
+      "key_metric": "300 HN · 236 cmt",
+      "detail": "How the Claude Code team thinks about verification",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_069078b2"
+        ]
+      },
+      "sources": [
+        {
+          "label": "How the Claude Code team thinks",
+          "publisher": "Claude",
+          "family": "community",
+          "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+          "metric_label": "300 HN · 236 cmt"
+        }
+      ]
+    },
+    {
+      "id": "not-everything",
+      "rank": 5,
+      "category": "industry",
+      "heat": 72,
+      "velocity": 71,
+      "raw_heat": 81,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Skipping LLMs",
+      "bubble_meta": "H72 · 188 HN · 1/5",
+      "headline": "Why not every task needs an LLM",
+      "why_it_matters": "Argues against applying LLMs to every problem.",
+      "plain_headline": "Not everything needs AI",
+      "key_metric": "188 HN · 75 cmt",
+      "detail": "Not Everything Needs an LLM",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b8930a9a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Not Everything Needs an LLM",
+          "publisher": "Posthog",
+          "family": "community",
+          "url": "https://newsletter.posthog.com/p/decision-models",
+          "metric_label": "188 HN · 75 cmt"
+        }
+      ]
+    },
+    {
+      "id": "regulatory-capture",
+      "rank": 6,
+      "category": "industry",
+      "heat": 66,
+      "velocity": 48,
+      "raw_heat": 72,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Anthropic and METR",
+      "bubble_meta": "H66 · 140 HN · 1/5",
+      "headline": "Debate over Anthropic's ties to METR",
+      "why_it_matters": "Post sparks 76 comments on regulatory capture claims.",
+      "plain_headline": "Anthropic METR ties debated",
+      "key_metric": "140 HN · 76 cmt",
+      "detail": "Regulatory Capture by Anthropic Through METR",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8c5b4e01"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Regulatory Capture by Anthropic Through METR",
+          "publisher": "Nitter",
+          "family": "community",
+          "url": "https://nitter.cf/kevinnbass/status/2099621874279817638",
+          "metric_label": "140 HN · 76 cmt"
+        }
+      ]
+    },
+    {
+      "id": "advancing",
+      "rank": 7,
+      "category": "agents",
+      "heat": 62,
+      "velocity": 49,
+      "raw_heat": 64,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Healthcare agents",
+      "bubble_meta": "H62 · 53 HN · 1/5",
+      "headline": "Computer-use AI agents target healthcare",
+      "why_it_matters": "Highlights computer-use agents for healthcare teams.",
+      "plain_headline": "AI agents enter healthcare",
+      "key_metric": "53 HN · 32 cmt",
+      "detail": "Advancing computer-use agents for healthcare teams",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b0ded74e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Advancing computer-use agents for healthcare",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
+          "metric_label": "53 HN · 32 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-anthropic-paid-rubio-1",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 71,
+      "headline": "Anthropic Paid Rubio's Ex-Chief of Staff's Firm $740k.it",
+      "metric_label": "101 HN · 17 cmt",
+      "url": "https://www.zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc",
+      "cluster_id": "c_a6c7c2ca"
+    },
+    {
+      "id": "amb-show-hn-trnrt-an-ope-2",
+      "category": "opensource",
+      "velocity": 21,
+      "heat": 59,
+      "headline": "TrnRT – An open-source LLM inference engine for AWS",
+      "metric_label": "54 HN · 8 cmt",
+      "url": "https://github.com/RunanywhereAI/trnrt",
+      "cluster_id": "c_17815dda"
+    },
+    {
+      "id": "amb-jimliu-open-artifact-3",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "JimLiu/open-artifact: Open, agent- and model-agnostic",
+      "metric_label": "865 stars · 865/d",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "cluster_id": "c_ef350e39"
+    },
+    {
+      "id": "amb-gpt-6-2-astra-scores-4",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 58,
+      "headline": "GPT-6.2 Astra scores 100% on ARC-AGI-3",
+      "metric_label": "38 HN · 14 cmt",
+      "url": "https://twitter.com/arcprize/status/2122751233442156678",
+      "cluster_id": "c_811a21e5"
+    },
+    {
+      "id": "amb-sage-s2-1-flash-tech-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "Sage S2.1 Flash Technical Report",
+      "metric_label": "103 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.21072",
+      "cluster_id": "c_d7c6ad7a"
+    },
+    {
+      "id": "amb-sybil-solutions-infe-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 66,
+      "headline": "sybil-solutions/inference-optimisation-skill",
+      "metric_label": "3.0k stars · 1511/d",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "cluster_id": "c_ddb209aa"
+    },
+    {
+      "id": "amb-pierridotite-mobile-7",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 66,
+      "headline": "pierridotite/mobile-agent-testers",
+      "metric_label": "3.0k stars · 1500/d",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "cluster_id": "c_7774cb2e"
+    },
+    {
+      "id": "amb-i-hate-gpt-6-2-astra-8",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 53,
+      "headline": "I hate GPT-6.2 Astra",
+      "metric_label": "29 HN · 8 cmt",
+      "url": "https://twitter.com/theo/status/2122760447103484410",
+      "cluster_id": "c_339a74c9"
+    },
+    {
+      "id": "amb-claude-mythos-slashe-9",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 51,
+      "headline": "Claude Mythos slashed software work to onboard AMD GPUs",
+      "metric_label": "55 HN · 22 cmt",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
+      "cluster_id": "c_d4875a92"
+    },
+    {
+      "id": "amb-google-deepmind-robo-10",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "google-deepmind/robotics-antigravity-plugin",
+      "metric_label": "484 stars · 242/d",
+      "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
+      "cluster_id": "c_ef0d3c10"
+    },
+    {
+      "id": "amb-boringmarketer-borin-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 64,
+      "headline": "boringmarketer/boring-marketing-skills",
+      "metric_label": "942 stars · 471/d",
+      "url": "https://github.com/boringmarketer/boring-marketing-skills",
+      "cluster_id": "c_0d701f7e"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "JimLiu/open-artifact",
+      "note": "Saves and edits local agent-agnostic artifacts.",
+      "metric": "865 stars · 865/d",
+      "category": "opensource",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "detail": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ef350e39"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Sage S2.1 Flash Report",
+      "note": "320B MoE model reasons over scientific evidence.",
+      "metric": "103 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.21072",
+      "detail": "We introduce Sage S2.1 Flash, a 320-billion-parameter general-purpose mixture-of-experts model designed to reason over scientific evidence and act in interactive environments. Sage Sci-Perception uses dedicated encoders for molecular graphs and biological sequ",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d7c6ad7a"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Not Everything Needs an LLM",
+      "note": "Argues not every software task requires an LLM.",
+      "metric": "188 HN · 75 cmt",
+      "category": "industry",
+      "url": "https://newsletter.posthog.com/p/decision-models",
+      "detail": "Not Everything Needs an LLM",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b8930a9a"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.3k pts",
+      "note": "Hacker News points for GPT-6.2 Astra and Sol.",
+      "plain_note": "HN votes for GPT-6.2 Astra and Sol.",
+      "source_label": "HN · Nov 17",
+      "category": "models",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "detail": "Reached 1348 points on Hacker News: GPT‑6.2 Astra and Sol",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_549a7734"
+        ]
+      }
+    }
+  ]
+}

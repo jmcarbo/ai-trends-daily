@@ -1,0 +1,38 @@
+What's cooking in AI today (19 NOV 2026) — Pulse 86/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+Gemini 4 Neon tops rankings as Anthropic debuts on Nasdaq.
+
+Top 7 signals from the last 48 hours:
+#1 Gemini 4 Neon tops Models Engineering Index — The model drew 378 points and 249 comments after topping the index.
+#2 Claude solves two black hole problems — AI resolves two open problems in black hole physics.
+#3 Anthropic makes its debut on Nasdaq — Listing draws 1,148 points and 2,347 comments.
+#4 Post pushes back against AI safeguards — Critique of AI safeguards draws 619 HN points.
+#5 Pete Warden on local AI and hardware — Covers open models, voice UI, and future hardware.
+#6 Coxon, Hanson debate slowing frontier AI — Debates whether governments should slow frontier AI.
+#7 VideoTurko runs MiniMax H3 on 1050 Ti — Patches cut memory to render 209 frames at once.
+
+Builder Radar:
+• TOP REPO: alexturkey/VideoTurko (308 stars · 308/d) — Renders 209 MiniMax H3 frames on 1050 Ti.
+• STANDOUT PAPER: Jeveration System One Models (130 HF upvotes) — Generates images in one forward pass using Jev.
+• TRENDING MODEL: iamajmeena/neonclipping (3.2k stars · 3188/d) — Local engine turns links into captioned 9:16 clips.
+• BY THE NUMBERS: 1.1k pts — Hacker News points for Anthropic's Nasdaq debut. (HN · Nov 19)
+
+Compiled from 3/3 historical public archives (85 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Gemini 4 Neon tops Models Engineering Index: https://git-aarvin.github.io/mei/
+#2 Claude solves two black hole problems: https://www.anthropic.com/research/claude-black-hole-physics
+#3 Anthropic makes its debut on Nasdaq: https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/
+#4 Post pushes back against AI safeguards: https://ounapuu.ee/posts/2026/11/19/unsafeguards/
+#5 Pete Warden on local AI and hardware: https://thedataexchange.media/pete-warden-moonshine/
+#6 Coxon, Hanson debate slowing frontier AI: https://www.youtube.com/watch?v=lwfewYL7X0o
+#7 VideoTurko runs MiniMax H3 on 1050 Ti: https://github.com/alexturkey/VideoTurko
+[TOP REPO] alexturkey/VideoTurko: https://github.com/alexturkey/VideoTurko
+[STANDOUT PAPER] Jeveration System One Models: https://huggingface.co/papers/2611.24738
+[TRENDING MODEL] iamajmeena/neonclipping: https://github.com/iamajmeena/neonclipping
+[BY THE NUMBERS] 1.1k pts (HN · Nov 19): https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/

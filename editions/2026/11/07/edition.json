@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-07",
+  "edition_number": 7,
+  "generated_at": "2026-11-07T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "AGENT TOOLING SURGE",
+    "tagline": "Claude Code exposes passwords; Microsoft ends AI Frontiers.",
+    "pulse_index": 82,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "-4 vs prior day · 3 surging",
+    "dominant_pillar": "agents"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 65,
+    "total_clusters": 64
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 46,
+      "trend_count": 3,
+      "signal_count": 19
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 26,
+      "trend_count": 2,
+      "signal_count": 41
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 3
+    }
+  ],
+  "trends": [
+    {
+      "id": "claude-code-s",
+      "rank": 1,
+      "category": "agents",
+      "heat": 94,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Claude Code leak",
+      "bubble_meta": "H94 · 629 HN · 1/5",
+      "headline": "Claude Code option exposes passwords in 1,122 files",
+      "why_it_matters": "\"Don't Ask Again\" exposed passwords on GitHub, drawing 433 HN comments.",
+      "plain_headline": "Claude Code exposed passwords on GitHub.",
+      "key_metric": "629 HN · 433 cmt",
+      "detail": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5186d80b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude Code's \"Don't Ask Again\" exposes",
+          "publisher": "Apiiro",
+          "family": "community",
+          "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
+          "metric_label": "629 HN · 433 cmt"
+        }
+      ],
+      "plain_summary": "Its \"Don't Ask Again\" setting exposed passwords across 1,122 public GitHub files."
+    },
+    {
+      "id": "the-end",
+      "rank": 2,
+      "category": "industry",
+      "heat": 89,
+      "velocity": 79,
+      "raw_heat": 96,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI Frontiers ends",
+      "bubble_meta": "H89 · 515 HN · 1/5",
+      "headline": "Microsoft Research ends AI Frontiers",
+      "why_it_matters": "Group closure draws 515 HN points and 308 comments.",
+      "plain_headline": "Microsoft closes AI team",
+      "key_metric": "515 HN · 308 cmt",
+      "detail": "The end of Microsoft Research's AI Frontiers group",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9f1ff32d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The end of Microsoft Research's AI Frontiers",
+          "publisher": "Hunch",
+          "family": "community",
+          "url": "https://hunch.net/?p=13764006",
+          "metric_label": "515 HN · 308 cmt"
+        }
+      ]
+    },
+    {
+      "id": "sirioberati-ai-film",
+      "rank": 3,
+      "category": "agents",
+      "heat": 83,
+      "velocity": 72,
+      "raw_heat": 90,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Seedance camera AI",
+      "bubble_meta": "H83 · 449 GH · 1/5",
+      "headline": "AI camera control with Seedance 2.5",
+      "why_it_matters": "Uses reference video and 137 moves; 449 GitHub stars.",
+      "plain_headline": "AI filmmaking camera tool",
+      "key_metric": "449 GH stars",
+      "detail": "AI filmmaking camera control with Seedance 2.5 and three.js: direct the camera with a reference video. 137 cinematic camera moves and templates, prompts, Tein MCP and API setup. Get a Seedance 2.5 key: https://tein.ai",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2a3dcdf8"
+        ]
+      },
+      "sources": [
+        {
+          "label": "sirioberati/ai-filmmaking-camera-control-seedanc",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+          "metric_label": "449 stars · 449/d"
+        }
+      ]
+    },
+    {
+      "id": "the-components",
+      "rank": 4,
+      "category": "agents",
+      "heat": 79,
+      "velocity": 60,
+      "raw_heat": 71,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Agent memory",
+      "bubble_meta": "H79 · 190 HN · 1/5",
+      "headline": "Mapping the components of agent memory",
+      "why_it_matters": "Agent memory guide draws 105 Hacker News comments.",
+      "plain_headline": "How AI agent memory works",
+      "key_metric": "190 HN · 105 cmt",
+      "detail": "The Components of Agent Memory",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d8887a09"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The Components of Agent Memory",
+          "publisher": "Anthropic",
+          "family": "community",
+          "url": "https://www.anthropic.com/research/components-of-agent-memory",
+          "metric_label": "190 HN · 105 cmt"
+        }
+      ]
+    },
+    {
+      "id": "phonebox",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 74,
+      "velocity": 59,
+      "raw_heat": 84,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Phonebox deck",
+      "bubble_meta": "H74 · 10.0k GH · 1/5",
+      "headline": "Phonebox turns Android into desk panel",
+      "why_it_matters": "Touch deck with 124 widgets hits 10.0k GitHub stars.",
+      "plain_headline": "Old Android as desk panel",
+      "key_metric": "10.0k GH stars",
+      "detail": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ed3d3b53"
+        ]
+      },
+      "sources": [
+        {
+          "label": "ersinkoc/phonebox: Turn an old Android phone",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/ersinkoc/phonebox",
+          "metric_label": "10.0k stars · 10007/d"
+        }
+      ]
+    },
+    {
+      "id": "homelab-diagram",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 68,
+      "velocity": 52,
+      "raw_heat": 80,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Homelab diagrams",
+      "bubble_meta": "H68 · 2.2k GH · 1/5",
+      "headline": "AI draws editable homelab diagrams",
+      "why_it_matters": "Browser tool models VLANs, ports, servers, and VMs.",
+      "plain_headline": "AI homelab diagrams",
+      "key_metric": "2.2k GH stars",
+      "detail": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3ddb4064"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Goblinmine/homelab-diagram",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/Goblinmine/homelab-diagram",
+          "metric_label": "2.2k stars · 2170/d"
+        }
+      ]
+    },
+    {
+      "id": "the-ai-sell-off",
+      "rank": 7,
+      "category": "industry",
+      "heat": 64,
+      "velocity": 40,
+      "raw_heat": 61,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI market sell-off",
+      "bubble_meta": "H64 · 101 HN · 1/5",
+      "headline": "AI sell-off compared to past crashes",
+      "why_it_matters": "Compares the AI sell-off to historic market crashes.",
+      "plain_headline": "AI sell-off vs crashes",
+      "key_metric": "101 HN · 84 cmt",
+      "detail": "The AI sell-off compared to well-known stock market crashes",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6fdd8412"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The AI sell-off compared to well-known stock",
+          "publisher": "Kadoa",
+          "family": "community",
+          "url": "https://www.kadoa.com/companies/insights/ai-selloff-perspective",
+          "metric_label": "101 HN · 84 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-ask-hn-how-do-you-ma-1",
+      "category": "agents",
+      "velocity": 14,
+      "heat": 66,
+      "headline": "How do you manage your AI agents' context across",
+      "metric_label": "103 HN · 75 cmt",
+      "url": "https://news.ycombinator.com/item?id=50403153",
+      "cluster_id": "c_60d039a3"
+    },
+    {
+      "id": "amb-show-hn-we-compresse-2",
+      "category": "agents",
+      "velocity": 21,
+      "heat": 65,
+      "headline": "We compressed a 31B video+audio diffusion model",
+      "metric_label": "84 HN · 14 cmt",
+      "url": "https://github.com/Video-Rebirth/hyperflow-h3-flash",
+      "cluster_id": "c_77ea9c2d"
+    },
+    {
+      "id": "amb-open-humanwam-an-ope-3",
+      "category": "opensource",
+      "velocity": 29,
+      "heat": 69,
+      "headline": "Open-HumanWAM: An Open Recipe for Scaling Human and Robot",
+      "metric_label": "36 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.06817",
+      "cluster_id": "c_b8df4857"
+    },
+    {
+      "id": "amb-diygod-pinky-let-ai-4",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "DIYgod/pinky: Let AI use your iPhone or Android phone",
+      "metric_label": "2.9k stars · 1472/d",
+      "url": "https://github.com/DIYgod/pinky",
+      "cluster_id": "c_4e249eb5"
+    },
+    {
+      "id": "amb-thesysdev-opendashbo-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 66,
+      "headline": "thesysdev/opendashboards: Open Source Claude Dashboards",
+      "metric_label": "537 stars · 268/d",
+      "url": "https://github.com/thesysdev/opendashboards",
+      "cluster_id": "c_12c3f837"
+    },
+    {
+      "id": "amb-ai-timon-timon-timon-6",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "ai-timon/timon: Timon is an Agentic Workstation who let",
+      "metric_label": "846 stars · 423/d",
+      "url": "https://github.com/ai-timon/timon",
+      "cluster_id": "c_4b76164e"
+    },
+    {
+      "id": "amb-gogoymh-auto-ontolog-7",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 62,
+      "headline": "gogoymh/auto-ontology-mcp",
+      "metric_label": "571 stars · 286/d",
+      "url": "https://github.com/gogoymh/auto-ontology-mcp",
+      "cluster_id": "c_6218f420"
+    },
+    {
+      "id": "amb-vflash-fast-accurate-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "VFlash: Fast, Accurate Visual Planning via Flash Primitive",
+      "metric_label": "123 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.08449",
+      "cluster_id": "c_a5946317"
+    },
+    {
+      "id": "amb-devvmhq-devvm-one-vm-9",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 60,
+      "headline": "devvmhq/devvm: One VM for every project. An isolated",
+      "metric_label": "843 stars · 422/d",
+      "url": "https://github.com/devvmhq/devvm",
+      "cluster_id": "c_1519ee83"
+    },
+    {
+      "id": "amb-deepseek-ai-dsh-supe-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "deepseek-ai/dsh-superagent-prototype",
+      "metric_label": "25.0k stars · 3123/d",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "cluster_id": "c_9921545b"
+    },
+    {
+      "id": "amb-shanselman-gputaskma-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "shanselman/gputaskman: A GPU task manager for Windows",
+      "metric_label": "4.0k stars · 794/d",
+      "url": "https://github.com/shanselman/gputaskman",
+      "cluster_id": "c_2d567649"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "ai-filmmaking-camera-control",
+      "note": "Directs AI cameras via reference video and three.js.",
+      "metric": "449 stars · 449/d",
+      "category": "opensource",
+      "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+      "detail": "AI filmmaking camera control with Seedance 2.5 and three.js: direct the camera with a reference video. 137 cinematic camera moves and templates, prompts, Tein MCP and API setup. Get a Seedance 2.5 key: https://tein.ai",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2a3dcdf8"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "VFlash Visual Planning",
+      "note": "Uses visual plans for robotics and driving tasks.",
+      "metric": "123 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.08449",
+      "detail": "Models for physical AI tasks, such as robotics and autonomous driving, need not reason solely in language. They can use visual plans--points, bounding boxes, and trajectories--to represent spatial goals and anticipate motion. However, autoregressive vision-lan",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a5946317"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "14B Video-Audio Diffusion",
+      "note": "Compresses a 31B video-audio model to 14B INT8.",
+      "metric": "84 HN · 14 cmt",
+      "category": "agents",
+      "url": "https://github.com/Video-Rebirth/hyperflow-h3-flash",
+      "detail": "Show HN: We compressed a 31B video+audio diffusion model to 14B, 6 steps, INT8",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_77ea9c2d"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "629 pts",
+      "note": "Hacker News points for Claude Code leak story.",
+      "plain_note": "Score for Claude Code password leak story.",
+      "source_label": "HN · Nov 7",
+      "category": "agents",
+      "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
+      "detail": "Reached 629 points on Hacker News: Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5186d80b"
+        ]
+      }
+    }
+  ]
+}

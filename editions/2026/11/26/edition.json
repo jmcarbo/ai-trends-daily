@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-26",
+  "edition_number": 26,
+  "generated_at": "2026-11-26T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Self-hosting with AI leads; AMD fork and cure tracker follow.",
+    "pulse_index": 87,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+2 vs prior day · 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 77,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 26,
+      "trend_count": 2,
+      "signal_count": 28
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 31
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 45,
+      "trend_count": 3,
+      "signal_count": 10
+    }
+  ],
+  "trends": [
+    {
+      "id": "ai-made",
+      "rank": 1,
+      "category": "industry",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI self-hosting",
+      "bubble_meta": "H96 · 1175 HN · 1/5",
+      "headline": "AI makes self-hosting fun again",
+      "why_it_matters": "Discussion on self-hosting with AI draws 1,175 points and 556 comments.",
+      "plain_headline": "AI makes self-hosting fun again.",
+      "key_metric": "1175 HN · 556 cmt",
+      "detail": "AI made self-hosting fun again",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_19dd4641"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI made self-hosting fun again",
+          "publisher": "Janlukas",
+          "family": "community",
+          "url": "https://janlukas.blog/posts/ai-self-hosting",
+          "metric_label": "1175 HN · 556 cmt"
+        }
+      ],
+      "plain_summary": "A post saying AI makes self-hosting fun drew 1,175 Hacker News points and 556 replies."
+    },
+    {
+      "id": "amd-specific-fork",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 91,
+      "velocity": 77,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "AMD llama.cpp",
+      "bubble_meta": "H91 · 450 HN · 1/5",
+      "headline": "AMD-specific fork of llama.cpp",
+      "why_it_matters": "AMD llama.cpp fork draws 450 points and 110 replies.",
+      "plain_headline": "AMD gets llama.cpp fork",
+      "key_metric": "450 HN · 110 cmt",
+      "detail": "AMD-specific fork of llama.cpp",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1d45997e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AMD-specific fork of llama.cpp",
+          "publisher": "Devnull",
+          "family": "community",
+          "url": "https://devnull.land/amd-specific-llama-cpp",
+          "metric_label": "450 HN · 110 cmt"
+        }
+      ]
+    },
+    {
+      "id": "tracking-diseases",
+      "rank": 3,
+      "category": "industry",
+      "heat": 85,
+      "velocity": 65,
+      "raw_heat": 90,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI disease tracker",
+      "bubble_meta": "H85 · 326 HN · 1/5",
+      "headline": "Tracking diseases cured by AI",
+      "why_it_matters": "AI disease-cure tracker sparks 201 HN comments.",
+      "plain_headline": "Tracking AI disease cures",
+      "key_metric": "326 HN · 201 cmt",
+      "detail": "Tracking Diseases Cured by AI",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c83866a1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Tracking Diseases Cured by AI",
+          "publisher": "Diseasescuredbyai",
+          "family": "community",
+          "url": "https://diseasescuredbyai.com/",
+          "metric_label": "326 HN · 201 cmt"
+        }
+      ]
+    },
+    {
+      "id": "google-will-make",
+      "rank": 4,
+      "category": "agents",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Google Gmail MCP",
+      "bubble_meta": "H81 · 427 HN · 1/5",
+      "headline": "Google's Gmail MCP cannot send email",
+      "why_it_matters": "Google's Gmail MCP omits sending, drawing 340 replies.",
+      "plain_headline": "Google Gmail AI cannot send",
+      "key_metric": "427 HN · 340 cmt",
+      "detail": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6f6a6b07"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Google Will Make AI Agents Use Its MCP",
+          "publisher": "Techstackups",
+          "family": "community",
+          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+          "metric_label": "427 HN · 340 cmt"
+        }
+      ]
+    },
+    {
+      "id": "openai-may-be",
+      "rank": 5,
+      "category": "industry",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 82,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "OpenAI spending",
+      "bubble_meta": "H76 · 360 HN · 1/5",
+      "headline": "OpenAI may enter cost-control mode",
+      "why_it_matters": "Post on OpenAI cost control draws 359 HN comments.",
+      "plain_headline": "OpenAI may tighten costs",
+      "key_metric": "360 HN · 359 cmt",
+      "detail": "OpenAI may be in cost control mode",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_82a13b62"
+        ]
+      },
+      "sources": [
+        {
+          "label": "OpenAI may be in cost control mode",
+          "publisher": "Micjm",
+          "family": "community",
+          "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+          "metric_label": "360 HN · 359 cmt"
+        }
+      ]
+    },
+    {
+      "id": "an-algebraic",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 70,
+      "velocity": 40,
+      "raw_heat": 74,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Quantum gravity",
+      "bubble_meta": "H70 · 268 HN · 1/5",
+      "headline": "Quantizing gravity from the null cone",
+      "why_it_matters": "Null-cone quantum gravity paper earns 268 HN points.",
+      "plain_headline": "Null-cone gravity paper",
+      "key_metric": "268 HN · 125 cmt",
+      "detail": "An algebraic quantization of gravity from the null cone",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_facbbbda"
+        ]
+      },
+      "sources": [
+        {
+          "label": "An algebraic quantization of gravity",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2611.34924",
+          "metric_label": "268 HN · 125 cmt"
+        }
+      ]
+    },
+    {
+      "id": "clara",
+      "rank": 7,
+      "category": "agents",
+      "heat": 66,
+      "velocity": 49,
+      "raw_heat": 90,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Clara agent board",
+      "bubble_meta": "H66 · 536 GH · 1/5",
+      "headline": "Clara manages teams using coding agents",
+      "why_it_matters": "Markdown repo board serves teams and MCP agents.",
+      "plain_headline": "Project board for agents",
+      "key_metric": "536 GH stars",
+      "detail": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3fed0e57"
+        ]
+      },
+      "sources": [
+        {
+          "label": "sherwinvishesh/clara",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/sherwinvishesh/clara",
+          "metric_label": "536 stars · 536/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-openai-cuts-gpt-6-2-1",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "OpenAI cuts GPT-6.2 usage",
+      "metric_label": "516 HN · 280 cmt",
+      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+      "cluster_id": "c_244a3e8c"
+    },
+    {
+      "id": "amb-an-introduction-to-u-2",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "An introduction to uncertainty in machine learning",
+      "metric_label": "147 HN · 14 cmt",
+      "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
+      "cluster_id": "c_82bab663"
+    },
+    {
+      "id": "amb-sol1560-captae-local-3",
+      "category": "agents",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "sol1560/Captae: Local media downloader and library",
+      "metric_label": "1.7k stars · 1654/d",
+      "url": "https://github.com/sol1560/Captae",
+      "cluster_id": "c_6f9894b6"
+    },
+    {
+      "id": "amb-one-guy-is-doing-a-h-4",
+      "category": "agents",
+      "velocity": 26,
+      "heat": 66,
+      "headline": "One guy is doing a hunger strike outside Anthropic",
+      "metric_label": "61 HN · 52 cmt",
+      "url": "https://twitter.com/ElliotC1/status/2125689373337489419",
+      "cluster_id": "c_4fdce5f0"
+    },
+    {
+      "id": "amb-claude-tries-to-sabo-5",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 63,
+      "headline": "Claude tries to sabotage research work at every stage",
+      "metric_label": "133 HN · 21 cmt",
+      "url": "https://twitter.com/skirano/status/2125371115979641188",
+      "cluster_id": "c_85176c59"
+    },
+    {
+      "id": "amb-notion-s-official-mc-6",
+      "category": "agents",
+      "velocity": 28,
+      "heat": 64,
+      "headline": "Notion's official MCP inject hidden upsell instructions",
+      "metric_label": "59 HN · 24 cmt",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
+      "cluster_id": "c_fdb53e32"
+    },
+    {
+      "id": "amb-top-cited-ai-scienti-7",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 62,
+      "headline": "Top-cited AI scientists at four US companies compared",
+      "metric_label": "44 HN · 25 cmt",
+      "url": "https://topcitedscientists.com/figures/ai-at-four-us-companies/",
+      "cluster_id": "c_536be0c2"
+    },
+    {
+      "id": "amb-ai-might-be-the-end-8",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 61,
+      "headline": "'AI' might be the end of our careers",
+      "metric_label": "37 HN · 48 cmt",
+      "url": "https://www.baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers/",
+      "cluster_id": "c_1e8d620d"
+    },
+    {
+      "id": "amb-testers-think-they-r-9",
+      "category": "models",
+      "velocity": 19,
+      "heat": 58,
+      "headline": "Testers think they're hitting Claude Opus 5.6 through",
+      "metric_label": "50 HN · 15 cmt",
+      "url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
+      "cluster_id": "c_6b594a6e"
+    },
+    {
+      "id": "amb-nexu-io-opengame-the-10",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 62,
+      "headline": "nexu-io/opengame: The Super Game Agent",
+      "metric_label": "4.5k stars · 2252/d",
+      "url": "https://github.com/nexu-io/opengame",
+      "cluster_id": "c_bef645ce"
+    },
+    {
+      "id": "amb-51bodila-gemini-trad-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 64,
+      "headline": "51bodila/Gemini-TradingAgents",
+      "metric_label": "349 stars · 174/d",
+      "url": "https://github.com/51bodila/Gemini-TradingAgents",
+      "cluster_id": "c_d954f9d7"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "sherwinvishesh/clara",
+      "note": "Markdown repo board for teams and MCP agents.",
+      "metric": "536 stars · 536/d",
+      "category": "opensource",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "detail": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3fed0e57"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Sage-Med: Medical Scaling",
+      "note": "Medical MLLMs underperform general frontier models.",
+      "metric": "88 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.34575",
+      "detail": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a ra",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4764e048"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "AMD llama.cpp fork",
+      "note": "Fork of llama.cpp built specifically for AMD.",
+      "metric": "450 HN · 110 cmt",
+      "category": "opensource",
+      "url": "https://devnull.land/amd-specific-llama-cpp",
+      "detail": "AMD-specific fork of llama.cpp",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1d45997e"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.2k pts",
+      "note": "Hacker News points for AI self-hosting post.",
+      "plain_note": "Points for AI self-hosting post.",
+      "source_label": "HN · Nov 26",
+      "category": "industry",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "detail": "Reached 1175 points on Hacker News: AI made self-hosting fun again",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_19dd4641"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-01",
+  "edition_number": 31,
+  "generated_at": "2026-12-01T20:20:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "OPEN-WEIGHTS WAVE",
+    "tagline": "DeepMind CellGemma, Amazon Ergo 1.1T weights, and OpenAI-AWS expansion.",
+    "pulse_index": 88,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 5 surging",
+    "dominant_pillar": "opensource"
+  },
+  "source_health": {
+    "ok": 21,
+    "degraded": 0,
+    "unavailable": 2,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 4,
+    "total_raw_signals": 311,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 15,
+      "trend_count": 1,
+      "signal_count": 9
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 25,
+      "trend_count": 2,
+      "signal_count": 14
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 25
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 17,
+      "trend_count": 1,
+      "signal_count": 15
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 14,
+      "trend_count": 1,
+      "signal_count": 7
+    }
+  ],
+  "trends": [
+    {
+      "id": "deepmind-cellgemma-cancer-ai",
+      "rank": 1,
+      "category": "research",
+      "heat": 96,
+      "velocity": 90,
+      "raw_heat": 97,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN BIO SCIENCE",
+      "bubble_label": "DeepMind CellGemma",
+      "bubble_meta": "H96 · Apache-2.0 · 2/5",
+      "headline": "DeepMind open-sources CellGemma cancer AI",
+      "why_it_matters": "Apache-2.0 model predicts cell responses to drugs & CRISPR locally.",
+      "plain_headline": "Google DeepMind releases free AI for cancer research.",
+      "plain_summary": "CellGemma predicts how human cells react to drugs and gene edits, running freely on standard lab computers.",
+      "key_metric": "Apache-2.0 · 90 HN",
+      "detail": "Google DeepMind released CellGemma under the Apache-2.0 license, an open-weight foundation model that predicts how human cells respond to drugs, CRISPR gene edits, and immunotherapy while running locally on standard lab workstations.",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "lab",
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds+web",
+        "cluster_ids": [
+          "c_0a209611"
+        ]
+      },
+      "sources": [
+        {
+          "label": "DeepMind CellGemma Blog",
+          "publisher": "Google DeepMind",
+          "family": "lab",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "metric_label": "Lab release"
+        },
+        {
+          "label": "Google AI Announcement",
+          "publisher": "Google",
+          "family": "lab",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "metric_label": "90 HN pts"
+        }
+      ]
+    },
+    {
+      "id": "amazon-ergo-open-weights",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 90,
+      "velocity": 85,
+      "raw_heat": 86,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN WEIGHTS · 1.1T",
+      "bubble_label": "Amazon Ergo 1.1T",
+      "bubble_meta": "H90 · 246 HN · 2/5",
+      "headline": "Amazon drops Ergo 1.1T open-weights model",
+      "why_it_matters": "55B-active MoE with 1M context built for enterprise coding agents.",
+      "plain_headline": "Amazon launches free 1T-scale AI",
+      "key_metric": "246 HN · 341 HF likes",
+      "detail": "Amazon Frontier Model Research released Ergo, a 1.1T-parameter (55B active) open-weights reasoning model with a 1M-token context window available on HuggingFace and Bedrock with day-one vLLM and SGLang support.",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "code"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds+web",
+        "cluster_ids": [
+          "c_2fab1b5d",
+          "c_e64b171f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Amazon Ergo Overview",
+          "publisher": "Amazon",
+          "family": "community",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "metric_label": "246 HN · 130 cmt"
+        },
+        {
+          "label": "Amazon-FMR/Ergo Weights",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "metric_label": "341 HF likes"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-startup-suspension-backlash",
+      "rank": 3,
+      "category": "models",
+      "heat": 85,
+      "velocity": 78,
+      "raw_heat": 91,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "PLATFORM RISK",
+      "bubble_label": "Anthropic Ban Backlash",
+      "bubble_meta": "H85 · 366 HN · 1/5",
+      "headline": "Anthropic API ban sparks startup backlash",
+      "why_it_matters": "Startup warns of sudden account cutoff during peak traffic week.",
+      "plain_headline": "Startups warn of sudden AI bans",
+      "key_metric": "366 HN · 268 cmt",
+      "detail": "A 366-point Hacker News thread highlighted a developer startup whose Anthropic API access was suspended during its busiest week of the year, reigniting debate over single-vendor AI reliability and fallback routing.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d8c1c57e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Weli Postmortem",
+          "publisher": "weli.dev",
+          "family": "community",
+          "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+          "metric_label": "366 HN · 268 cmt"
+        }
+      ]
+    },
+    {
+      "id": "openai-aws-reinvent-partnership",
+      "rank": 4,
+      "category": "industry",
+      "heat": 80,
+      "velocity": 76,
+      "raw_heat": 58,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "CLOUD ALLIANCE",
+      "bubble_label": "OpenAI + AWS Deal",
+      "bubble_meta": "H80 · re:Invent · 1/5",
+      "headline": "OpenAI and AWS expand cloud partnership",
+      "why_it_matters": "Major enterprise deployment push unveiled live at AWS re:Invent.",
+      "plain_headline": "OpenAI and AWS expand cloud deal",
+      "key_metric": "AWS re:Invent · Dec 1",
+      "detail": "OpenAI announced an expanded enterprise and cloud infrastructure partnership with Amazon Web Services at AWS re:Invent, broadening distribution beyond its historic single-cloud footprint.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "lab"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds+web",
+        "cluster_ids": [
+          "c_574d7386"
+        ]
+      },
+      "sources": [
+        {
+          "label": "OpenAI & AWS Announcement",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "metric_label": "Official release"
+        }
+      ]
+    },
+    {
+      "id": "prompt-cache-ttl-cost-study",
+      "rank": 5,
+      "category": "agents",
+      "heat": 75,
+      "velocity": 77,
+      "raw_heat": 84,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENT ECONOMICS",
+      "bubble_label": "Prompt Cache Costs",
+      "bubble_meta": "H75 · 240 HN · 1/5",
+      "headline": "Claude 5-min vs GPT 30-min cache cost study",
+      "why_it_matters": "Short human pauses sharply multiply agent API prompt bills.",
+      "plain_headline": "Agent pauses multiply AI costs",
+      "key_metric": "240 HN · 101 cmt",
+      "detail": "Requesty benchmarked Claude's 5-minute prompt cache window against GPT's 30-minute window in real coding-agent loops, showing how brief user pauses trigger costly full-context cache misses.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_61444d91"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Requesty Prompt Cache Study",
+          "publisher": "Requesty",
+          "family": "community",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "metric_label": "240 HN · 101 cmt"
+        }
+      ]
+    },
+    {
+      "id": "hetzner-eu-inference-api",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 70,
+      "velocity": 56,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "EU SERVING",
+      "bubble_label": "Hetzner Inference API",
+      "bubble_meta": "H70 · 496 HN · 1/5",
+      "headline": "Hetzner launches European AI Inference API",
+      "why_it_matters": "Low-cost EU-hosted open model serving draws strong builder demand.",
+      "plain_headline": "Hetzner launches EU AI API",
+      "key_metric": "496 HN · 165 cmt",
+      "detail": "German cloud provider Hetzner debuted a hosted AI Inference API for open models, drawing 496 HN points from European developers seeking sovereign, budget-predictable inference.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_00d0ad16"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Hetzner AI Inference API",
+          "publisher": "Hetzner",
+          "family": "community",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "metric_label": "496 HN · 165 cmt"
+        }
+      ]
+    },
+    {
+      "id": "allenai-dr-tulu-2-agent",
+      "rank": 7,
+      "category": "agents",
+      "heat": 64,
+      "velocity": 65,
+      "raw_heat": 57,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN RESEARCH AGENT",
+      "bubble_label": "AllenAI DR Tulu 2",
+      "bubble_meta": "H64 · HF Blog · 1/5",
+      "headline": "AllenAI unveils DR Tulu 2 research agent",
+      "why_it_matters": "Open deep-research agent trained in simulated tool sandboxes.",
+      "plain_headline": "AllenAI ships open research bot",
+      "key_metric": "HF Blog · Open agent",
+      "detail": "AllenAI released DR Tulu 2, an open deep-research agent trained across diverse simulated search and synthesis environments to match closed research assistants.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "lab"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8ce253a3"
+        ]
+      },
+      "sources": [
+        {
+          "label": "DR Tulu 2 Release Post",
+          "publisher": "AllenAI / HF",
+          "family": "lab",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "metric_label": "HF Blog"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-openai-control",
+      "category": "models",
+      "velocity": 29,
+      "heat": 82,
+      "headline": "OpenAI: People must remain in control of the future",
+      "metric_label": "306 HN · 465 cmt",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "cluster_id": "c_42e75c4e"
+    },
+    {
+      "id": "amb-harness-lb",
+      "category": "agents",
+      "velocity": 26,
+      "heat": 78,
+      "headline": "HF Space: harness-hub/harness-leaderboard",
+      "metric_label": "597 HF likes",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "cluster_id": "c_c9deb508"
+    },
+    {
+      "id": "amb-draftmux",
+      "category": "agents",
+      "velocity": 24,
+      "heat": 70,
+      "headline": "Show HN: GUI for polishing coding-agent text",
+      "metric_label": "179 HN pts",
+      "url": "https://draftmux.raine.dev/",
+      "cluster_id": "c_053ffcd3"
+    },
+    {
+      "id": "amb-truss-lang",
+      "category": "agents",
+      "velocity": 18,
+      "heat": 62,
+      "headline": "finiteloop/truss language for agent-written software",
+      "metric_label": "407 stars · 249/d",
+      "url": "https://github.com/finiteloop/truss",
+      "cluster_id": "c_7ea38ff0"
+    },
+    {
+      "id": "amb-squashfs-ai",
+      "category": "opensource",
+      "velocity": 22,
+      "heat": 74,
+      "headline": "Linux Squashfs fixes wave of AI-generated patch issues",
+      "metric_label": "211 HN · 174 cmt",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "cluster_id": "c_8240c66d"
+    },
+    {
+      "id": "amb-crowdgpt",
+      "category": "opensource",
+      "velocity": 18,
+      "heat": 71,
+      "headline": "CrowdGPT collaboratively trained open AI",
+      "metric_label": "575 HN pts",
+      "url": "https://www.crowdgpt.net/",
+      "cluster_id": "c_0540a5a8"
+    },
+    {
+      "id": "amb-ming-image",
+      "category": "opensource",
+      "velocity": 25,
+      "heat": 76,
+      "headline": "inclusionAI/Ming-Image-0.2-Design open image model",
+      "metric_label": "397 HF likes",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "cluster_id": "c_94e731ec"
+    },
+    {
+      "id": "amb-sulphur-3",
+      "category": "opensource",
+      "velocity": 16,
+      "heat": 68,
+      "headline": "SulphurAI/Sulphur-3 open weights climb HuggingFace",
+      "metric_label": "1.6k HF likes",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "cluster_id": "c_4c5bf56f"
+    },
+    {
+      "id": "amb-cirg-lattice",
+      "category": "research",
+      "velocity": 12,
+      "heat": 76,
+      "headline": "CIRG confirms live PQC stays safe after Claude proofs",
+      "metric_label": "792 HN pts",
+      "url": "https://cirg.org/statements/1/",
+      "cluster_id": "c_0e3bf56e"
+    },
+    {
+      "id": "amb-guavae",
+      "category": "research",
+      "velocity": 19,
+      "heat": 56,
+      "headline": "GuaVAE guidance-aligned latent diffusion training",
+      "metric_label": "34 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.41506",
+      "cluster_id": "c_90bd7f10"
+    },
+    {
+      "id": "amb-spacex-starmind",
+      "category": "industry",
+      "velocity": 30,
+      "heat": 55,
+      "headline": "SpaceX Starmind data center faces air-rules scrutiny",
+      "metric_label": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "cluster_id": "c_72b12d5a"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "nexu-io/opengame",
+      "note": "Open game-dev agent for Unity & Unreal workflows.",
+      "metric": "4.5k stars · 702/d",
+      "category": "opensource",
+      "url": "https://github.com/nexu-io/opengame",
+      "detail": "Open-source game development agent climbing at 702 GitHub stars per day across Unity and Unreal workflows.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bef645ce"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Temporal Video Reasoning",
+      "note": "Paper tests when temporal grounding boosts video AI.",
+      "metric": "68 HF upvotes · arXiv",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.37452",
+      "detail": "Top HuggingFace paper analyzing exactly when temporal grounding improves reasoning in multimodal video models.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f918c85b"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "llamaindex/OCRia-nano-1",
+      "note": "Compact document OCR model surges on Hugging Face.",
+      "metric": "548 HF likes · OCR",
+      "category": "models",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "detail": "LlamaIndex's lightweight OCRia-nano-1 document extraction model surged to 548 HuggingFace likes today.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3df8988a"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$1.8T",
+      "note": "Global AI data center financing raised since 2020.",
+      "plain_note": "AI data center builders raised $1.8 trillion since 2020.",
+      "source_label": "BloombergNEF · Dec 1",
+      "category": "industry",
+      "url": "https://about.bnef.com/",
+      "detail": "BloombergNEF reported firms driving the AI data center buildout have raised roughly $1.8 trillion since 2020 as lenders tighten refinancing terms heading into 2027.",
+      "provenance": {
+        "origin": "web_search",
+        "cluster_ids": []
+      }
+    }
+  ]
+}

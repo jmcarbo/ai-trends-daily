@@ -1,0 +1,564 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-25",
+  "edition_number": 25,
+  "generated_at": "2026-11-25T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "OPEN-WEIGHTS WAVE",
+    "tagline": "NYT Photoshop warning, shorter Lean proof, and bare-metal Qwen.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "-1 vs prior day · 3 surging",
+    "dominant_pillar": "opensource"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 77,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 24
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 45,
+      "trend_count": 3,
+      "signal_count": 36
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 43,
+      "trend_count": 3,
+      "signal_count": 9
+    }
+  ],
+  "trends": [
+    {
+      "id": "the-new-york",
+      "rank": 1,
+      "category": "industry",
+      "heat": 94,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "NYT Photoshop AI",
+      "bubble_meta": "H94 · 694 HN · 1/5",
+      "headline": "NYT warns photographers over Photoshop AI updates",
+      "why_it_matters": "New York Times update warning drew 694 points and 554 HN comments.",
+      "plain_headline": "NYT warns against Photoshop AI updates.",
+      "key_metric": "694 HN · 554 cmt",
+      "detail": "The New York Times warns photographers not to update Photoshop over AI features",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_19f2f984"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The New York Times warns photographers not",
+          "publisher": "The Verge",
+          "family": "community",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+          "metric_label": "694 HN · 554 cmt"
+        }
+      ],
+      "plain_summary": "The New York Times told photographers not to update Photoshop, drawing 554 HN comments."
+    },
+    {
+      "id": "much-shorter",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 89,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "GRH Lean Proof",
+      "bubble_meta": "H89 · 571 HN · 1/5",
+      "headline": "Shorter GRH Lean proof from Anthropic",
+      "why_it_matters": "Anthropic shared a far shorter GRH verification.",
+      "plain_headline": "Shorter GRH Lean proof",
+      "key_metric": "571 HN · 370 cmt",
+      "detail": "Much shorter version of GRH Lean verification from Anthropic",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_74cbaa44"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Much shorter version of GRH Lean verification",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/lsernau/grh-lean",
+          "metric_label": "571 HN · 370 cmt"
+        }
+      ]
+    },
+    {
+      "id": "llm-asm",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 83,
+      "velocity": 62,
+      "raw_heat": 100,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Bare Metal Qwen",
+      "bubble_meta": "H83 · 4.5k GH · 2/5",
+      "headline": "Bare Metal Qwen runs in x86-64 assembly",
+      "why_it_matters": "Qwen3-0.6B runs in 12 KB of pure NASM assembly.",
+      "plain_headline": "Qwen runs in pure assembly",
+      "key_metric": "4.5k GH stars",
+      "detail": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "code",
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ae8e5c23"
+        ]
+      },
+      "sources": [
+        {
+          "label": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB)",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "metric_label": "4.5k stars · 4541/d"
+        },
+        {
+          "label": "Bare Metal Qwen",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
+          "metric_label": "239 HN · 61 cmt"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "rank": 4,
+      "category": "industry",
+      "heat": 79,
+      "velocity": 70,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -5,
+        "days_active": 3
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Historical Mystery",
+      "bubble_meta": "H79 · 551 HN · 1/5",
+      "headline": "GPT 6.2 Astra solves historical mystery",
+      "why_it_matters": "Model solved a historical mystery, drawing 347 comments.",
+      "plain_headline": "GPT 6.2 solves old mystery",
+      "key_metric": "551 HN · 347 cmt",
+      "detail": "GPT 6.2 Astra Solves a Historical Mystery",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_01cdd83d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GPT 6.2 Astra Solves a Historical Mystery",
+          "publisher": "Substack",
+          "family": "community",
+          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+          "metric_label": "551 HN · 347 cmt"
+        }
+      ]
+    },
+    {
+      "id": "jev-is-probably",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 74,
+      "velocity": 59,
+      "raw_heat": 93,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Jev Model ID",
+      "bubble_meta": "H74 · 349 HN · 1/5",
+      "headline": "Jev is probably Qwen3.5-35B-A3B",
+      "why_it_matters": "Post linking Jev to Qwen3.5-35B-A3B drew 349 HN points.",
+      "plain_headline": "Jev may be Qwen3.5-35B-A3B",
+      "key_metric": "349 HN · 94 cmt",
+      "detail": "Jev is probably Qwen3.5-35B-A3B",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0452d68d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Jev is probably Qwen3.5-35B-A3B",
+          "publisher": "Modaic",
+          "family": "community",
+          "url": "https://modaic.dev/blog/latency-doesnt-lie",
+          "metric_label": "349 HN · 94 cmt"
+        }
+      ]
+    },
+    {
+      "id": "models-can",
+      "rank": 6,
+      "category": "agents",
+      "heat": 68,
+      "velocity": 40,
+      "raw_heat": 78,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Sandboxed Comms",
+      "bubble_meta": "H68 · 468 HN · 1/5",
+      "headline": "Sandboxed models talk via servers",
+      "why_it_matters": "Inference servers let sandboxed models communicate.",
+      "plain_headline": "Sandboxed models still talk",
+      "key_metric": "468 HN · 218 cmt",
+      "detail": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c89d4bfb"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Models Can Communicate via Inference Servers",
+          "publisher": "Lesswrong",
+          "family": "community",
+          "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+          "metric_label": "468 HN · 218 cmt"
+        }
+      ]
+    },
+    {
+      "id": "pengpt-a",
+      "rank": 7,
+      "category": "industry",
+      "heat": 64,
+      "velocity": 40,
+      "raw_heat": 74,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "PenGPT Sketches",
+      "bubble_meta": "H64 · 409 HN · 1/5",
+      "headline": "PenGPT targets handwriting and sketches",
+      "why_it_matters": "Transformer generates handwriting and sketches.",
+      "plain_headline": "PenGPT draws and writes",
+      "key_metric": "409 HN · 78 cmt",
+      "detail": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a58808d0"
+        ]
+      },
+      "sources": [
+        {
+          "label": "PenGPT: A Generative Transformer for Handwriting",
+          "publisher": "Github",
+          "family": "community",
+          "url": "https://greydanus.github.io/2026/11/12/pengpt/",
+          "metric_label": "409 HN · 78 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-51bodila-gemini-trad-1",
+      "category": "agents",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "51bodila/Gemini-TradingAgents",
+      "metric_label": "349 stars · 349/d",
+      "url": "https://github.com/51bodila/Gemini-TradingAgents",
+      "cluster_id": "c_d954f9d7"
+    },
+    {
+      "id": "amb-gemini-refused-to-gi-2",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 72,
+      "headline": "Gemini refused to give me the lyrics to Twinkle",
+      "metric_label": "226 HN · 176 cmt",
+      "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
+      "cluster_id": "c_5f305d13"
+    },
+    {
+      "id": "amb-marginalia-search-mo-3",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 70,
+      "headline": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+      "metric_label": "228 HN · 85 cmt",
+      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
+      "cluster_id": "c_fa809756"
+    },
+    {
+      "id": "amb-spending-35b-opus-5-4",
+      "category": "models",
+      "velocity": 29,
+      "heat": 70,
+      "headline": "Spending 35B Opus 5.5 Tokens to Write a Symphony",
+      "metric_label": "57 HN · 69 cmt",
+      "url": "https://danprice.ai/blog/opus-symphony",
+      "cluster_id": "c_a958e935"
+    },
+    {
+      "id": "amb-treasury-cio-is-too-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 66,
+      "headline": "Treasury CIO is too busy vibecoding instead of doing",
+      "metric_label": "154 HN · 51 cmt",
+      "url": "https://github.com/samcorcos/legatum/issues/147",
+      "cluster_id": "c_5314c0d2"
+    },
+    {
+      "id": "amb-nexu-io-opengame-the-6",
+      "category": "agents",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "nexu-io/opengame: The Super Game Agent",
+      "metric_label": "4.5k stars · 4505/d",
+      "url": "https://github.com/nexu-io/opengame",
+      "cluster_id": "c_bef645ce"
+    },
+    {
+      "id": "amb-serving-qwen-via-aws-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 62,
+      "headline": "Serving Qwen via AWS Lambdas for fun and 80x",
+      "metric_label": "138 HN · 21 cmt",
+      "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
+      "cluster_id": "c_ebaf1c30"
+    },
+    {
+      "id": "amb-top-open-problems-in-8",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 61,
+      "headline": "Top open problems in mathematics ranked by LLM-assessed",
+      "metric_label": "107 HN · 56 cmt",
+      "url": "https://www.proofatlas.ai/open-problems/",
+      "cluster_id": "c_dc30af1b"
+    },
+    {
+      "id": "amb-ask-hn-where-is-all-9",
+      "category": "industry",
+      "velocity": 22,
+      "heat": 63,
+      "headline": "Where is all the amazing AI-generated software?",
+      "metric_label": "36 HN · 77 cmt",
+      "url": "https://news.ycombinator.com/item?id=50643767",
+      "cluster_id": "c_2a5044bc"
+    },
+    {
+      "id": "amb-new-york-bans-ai-toy-10",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 62,
+      "headline": "New York bans AI toys, including those using internet",
+      "metric_label": "56 HN · 14 cmt",
+      "url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
+      "cluster_id": "c_88aef6d9"
+    },
+    {
+      "id": "amb-ankurmans-caldrin-se-11",
+      "category": "agents",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "ankurmans/caldrin-search-oss",
+      "metric_label": "309 stars · 309/d",
+      "url": "https://github.com/ankurmans/caldrin-search-oss",
+      "cluster_id": "c_f9e13764"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "alesha-pro/llm.asm",
+      "note": "Runs Qwen3-0.6B inference in pure x86-64 assembly.",
+      "metric": "4.5k stars · 4541/d",
+      "category": "opensource",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "detail": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ae8e5c23"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Rewirable Circuits",
+      "note": "Loom attention rewires circuits at every token.",
+      "metric": "99 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.30634",
+      "detail": "We propose loom attention, which allows a Transformer to dynamically rewire its circuits at every token by interweaving a head's vertical attention over the outputs of earlier heads (to obtain its query, key and value) with its horizontal attention over tokens",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9c0fa0d3"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "OpenGame",
+      "note": "AI game agent built for Unity and Unreal.",
+      "metric": "4.5k stars · 4505/d",
+      "category": "agents",
+      "url": "https://github.com/nexu-io/opengame",
+      "detail": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bef645ce"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "4.5k pts",
+      "note": "HN points for Bare Metal Qwen assembly post.",
+      "plain_note": "HN points for Bare Metal Qwen post.",
+      "source_label": "HN · Nov 25",
+      "category": "opensource",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "detail": "Reached 4541 points on Hacker News: Bare Metal Qwen",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ae8e5c23"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-12",
+  "edition_number": 12,
+  "generated_at": "2026-11-12T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Chinese AI GPU traces, Gemini 4 Hydrogen, Anthropic IPO lead.",
+    "pulse_index": 83,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "-1 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 60,
+    "total_clusters": 59
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 31,
+      "trend_count": 2,
+      "signal_count": 2
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 25,
+      "trend_count": 2,
+      "signal_count": 21
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 27
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 44,
+      "trend_count": 3,
+      "signal_count": 9
+    }
+  ],
+  "trends": [
+    {
+      "id": "chinese-frontier-ai",
+      "rank": 1,
+      "category": "industry",
+      "heat": 93,
+      "velocity": 84,
+      "raw_heat": 98,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "GPU fingerprints",
+      "bubble_meta": "H93 · 458 HN · 1/5",
+      "headline": "Chinese AI models show export-controlled GPU traces",
+      "why_it_matters": "Export-controlled GPU claim drew 458 points and 199 HN comments.",
+      "plain_headline": "Chinese AI shows restricted GPU traces.",
+      "key_metric": "458 HN · 199 cmt",
+      "detail": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d096a8a4"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Chinese frontier AI models carry the fingerprint",
+          "publisher": "Unemploymentlabs",
+          "family": "community",
+          "url": "https://unemploymentlabs.com/checkpoint-forensics",
+          "metric_label": "458 HN · 199 cmt"
+        }
+      ],
+      "plain_summary": "A claim that Chinese frontier models bear restricted-GPU fingerprints drew 199 HN comments."
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "rank": 2,
+      "category": "models",
+      "heat": 88,
+      "velocity": 80,
+      "raw_heat": 97,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Gemini 4 tools",
+      "bubble_meta": "H88 · 509 HN · 1/5",
+      "headline": "Gemini 4 Hydrogen, Orchestrator draw HN",
+      "why_it_matters": "Discussion drew 509 points and 165 HN comments.",
+      "plain_headline": "Gemini 4 and Orchestrator",
+      "key_metric": "509 HN · 165 cmt",
+      "detail": "Gemini 4 Hydrogen and Orchestrator",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d40fca9f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Gemini 4 Hydrogen and Orchestrator",
+          "publisher": "Antigravity",
+          "family": "community",
+          "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
+          "metric_label": "509 HN · 165 cmt"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-hydrogen-3",
+      "rank": 3,
+      "category": "models",
+      "heat": 82,
+      "velocity": 67,
+      "raw_heat": 96,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Gemini 4 Hydrogen",
+      "bubble_meta": "H82 · 576 HN · 1/5",
+      "headline": "Gemini 4 Hydrogen draws 576 HN points",
+      "why_it_matters": "Thread reached 576 points and 356 HN comments.",
+      "plain_headline": "Gemini 4 Hydrogen on HN",
+      "key_metric": "576 HN · 356 cmt",
+      "detail": "Gemini 4 Hydrogen",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8fdb0296"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Gemini 4 Hydrogen",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+          "metric_label": "576 HN · 356 cmt"
+        },
+        {
+          "label": "Gemini 4 Hydrogen",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen",
+          "metric_label": "21 HN · 2 cmt"
+        }
+      ]
+    },
+    {
+      "id": "edge0-145b",
+      "rank": 4,
+      "category": "industry",
+      "heat": 78,
+      "velocity": 72,
+      "raw_heat": 94,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Edge0-145B",
+      "bubble_meta": "H78 · 358 HN · 1/5",
+      "headline": "Edge0-145B targets local frontier AI",
+      "why_it_matters": "Pitches frontier AI capabilities on your own PC.",
+      "plain_headline": "Frontier AI on your PC",
+      "key_metric": "358 HN · 106 cmt",
+      "detail": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f980cc1f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Edge0-145B: Frontier AI Capabilities on Your Own",
+          "publisher": "Edge0",
+          "family": "community",
+          "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
+          "metric_label": "358 HN · 106 cmt"
+        }
+      ]
+    },
+    {
+      "id": "i-m-making-llms",
+      "rank": 5,
+      "category": "agents",
+      "heat": 73,
+      "velocity": 59,
+      "raw_heat": 91,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Old-device LLMs",
+      "bubble_meta": "H73 · 487 HN · 1/5",
+      "headline": "Project runs LLMs on small, old devices",
+      "why_it_matters": "Effort adapts language models for aging hardware.",
+      "plain_headline": "AI on small, old devices",
+      "key_metric": "487 HN · 180 cmt",
+      "detail": "I'm making LLMs work on small and old devices",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f4943725"
+        ]
+      },
+      "sources": [
+        {
+          "label": "I'm making LLMs work on small and old",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/hyperionaidev/smolmaxxing/",
+          "metric_label": "487 HN · 180 cmt"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-ipo",
+      "rank": 6,
+      "category": "industry",
+      "heat": 67,
+      "velocity": 50,
+      "raw_heat": 88,
+      "stage": "emerging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -16,
+        "days_active": 2
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Anthropic IPO",
+      "bubble_meta": "H67 · 1009 HN · 1/5",
+      "headline": "Anthropic IPO draws 1,009 HN points",
+      "why_it_matters": "Thread drew 1,009 points and 922 HN comments.",
+      "plain_headline": "Anthropic IPO on HN",
+      "key_metric": "1009 HN · 922 cmt",
+      "detail": "Anthropic IPO",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f101ffad"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic IPO",
+          "publisher": "Anthropic",
+          "family": "community",
+          "url": "https://ipo.anthropic.com/us/",
+          "metric_label": "1009 HN · 922 cmt"
+        }
+      ]
+    },
+    {
+      "id": "claude-code",
+      "rank": 7,
+      "category": "agents",
+      "heat": 63,
+      "velocity": 40,
+      "raw_heat": 81,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Jeep ECU decode",
+      "bubble_meta": "H63 · 458 HN · 1/5",
+      "headline": "Claude Code, Codex decode 1994 Jeep ECU",
+      "why_it_matters": "Agents reverse-engineered a Jeep ECU via $3 Arduino.",
+      "plain_headline": "AI decodes 1994 Jeep ECU",
+      "key_metric": "458 HN · 244 cmt",
+      "detail": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bfe9406d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude Code and Codex reverse engineered my 1994",
+          "publisher": "Youtube",
+          "family": "community",
+          "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
+          "metric_label": "458 HN · 244 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-ai-is-turning-apple-1",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "AI is turning Apple's app review process",
+      "metric_label": "199 HN · 238 cmt",
+      "url": "https://synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html",
+      "cluster_id": "c_10ab3780"
+    },
+    {
+      "id": "amb-humble-bundle-just-k-2",
+      "category": "industry",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "\"Humble Bundle just killed most of their security through",
+      "metric_label": "416 HN · 237 cmt",
+      "url": "https://forums.spacebattles.com/threads/humble-bundle-just-completely-killed-most-of-their-security-through-vibecoding.1346295/",
+      "cluster_id": "c_5a43f428"
+    },
+    {
+      "id": "amb-why-you-should-expec-3",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "Why You Should Expect an AI Crash",
+      "metric_label": "103 HN · 84 cmt",
+      "url": "https://www.economist.com/leaders/2026/11/12/why-you-should-expect-an-ai-crash",
+      "cluster_id": "c_26a6fb34"
+    },
+    {
+      "id": "amb-immortal-protocols-l-4",
+      "category": "agents",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "Immortal-Protocols/lastbook",
+      "metric_label": "3.2k stars · 3167/d",
+      "url": "https://github.com/Immortal-Protocols/lastbook",
+      "cluster_id": "c_8f79f429"
+    },
+    {
+      "id": "amb-berkantay-gpucanvas-5",
+      "category": "agents",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "berkantay/gpucanvas: Put thousands of live DOM nodes",
+      "metric_label": "570 stars · 570/d",
+      "url": "https://github.com/berkantay/gpucanvas",
+      "cluster_id": "c_53f95c20"
+    },
+    {
+      "id": "amb-huggingface-pybot-py-6",
+      "category": "agents",
+      "velocity": 16,
+      "heat": 74,
+      "headline": "huggingface/pybot: PyBot: a chatbot written in pure Python",
+      "metric_label": "1.3k stars · 1280/d",
+      "url": "https://github.com/huggingface/pybot",
+      "cluster_id": "c_c54275d3"
+    },
+    {
+      "id": "amb-show-hn-ai-red-lines-7",
+      "category": "industry",
+      "velocity": 18,
+      "heat": 57,
+      "headline": "AI Red Lines – write down what would make",
+      "metric_label": "39 HN · 34 cmt",
+      "url": "https://yourairedlines.com",
+      "cluster_id": "c_1901635d"
+    },
+    {
+      "id": "amb-ai-models-know-what-8",
+      "category": "industry",
+      "velocity": 26,
+      "heat": 55,
+      "headline": "AI Models Know What Women, Peace and Security",
+      "metric_label": "23 HN · 32 cmt",
+      "url": "https://blog.cip.org/p/ai-models-know-what-women-peace-and",
+      "cluster_id": "c_52709dee"
+    },
+    {
+      "id": "amb-linknimiball1974-ai-9",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 66,
+      "headline": "linknimiball1974/ai-texture-forge",
+      "metric_label": "684 stars · 342/d",
+      "url": "https://github.com/linknimiball1974/ai-texture-forge",
+      "cluster_id": "c_8e6cb7b7"
+    },
+    {
+      "id": "amb-molly554-whiteboard-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 62,
+      "headline": "molly554/whiteboard-ai-tutor",
+      "metric_label": "587 stars · 294/d",
+      "url": "https://github.com/molly554/whiteboard-ai-tutor",
+      "cluster_id": "c_f6756d0c"
+    },
+    {
+      "id": "amb-fendouai-viralforge-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 60,
+      "headline": "fendouai/ViralForge: Agent-native viral video studio",
+      "metric_label": "569 stars · 284/d",
+      "url": "https://github.com/fendouai/ViralForge",
+      "cluster_id": "c_97ef6bcb"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "berkantay/gpucanvas",
+      "note": "GPU-rendered DOM canvas that AI agents can read.",
+      "metric": "570 stars · 570/d",
+      "category": "opensource",
+      "url": "https://github.com/berkantay/gpucanvas",
+      "detail": "Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, moves and resizes them, shaders and transitions run on them, and an AI agent can read them and point at them.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_53f95c20"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Scaling Mathematical Proof",
+      "note": "TOME-Math uses textbook structure for math proofs.",
+      "metric": "48 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2610.40394",
+      "detail": "Mathematical supervision for language models is typically flattened into isolated problem-solution pairs, discarding the curricular organization and evidential structure of the original sources. We introduce TOME-Math (Textbook-Oriented Mathematical Evidence),",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cb119453"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Gemini 4 Hydrogen",
+      "note": "Gemini 4 Hydrogen pairs with Orchestrator.",
+      "metric": "509 HN · 165 cmt",
+      "category": "models",
+      "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
+      "detail": "Gemini 4 Hydrogen and Orchestrator",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d40fca9f"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.0k pts",
+      "note": "Hacker News points for Anthropic IPO thread.",
+      "plain_note": "HN score for Anthropic IPO thread.",
+      "source_label": "HN · Nov 12",
+      "category": "industry",
+      "url": "https://ipo.anthropic.com/us/",
+      "detail": "Reached 1009 points on Hacker News: Anthropic IPO",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f101ffad"
+        ]
+      }
+    }
+  ]
+}

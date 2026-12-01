@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-16",
+  "edition_number": 16,
+  "generated_at": "2026-11-16T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "AGENT TOOLING SURGE",
+    "tagline": "Qwen4-Max draws buzz as developers question AI bug backlogs.",
+    "pulse_index": 84,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "0 vs prior day · 3 surging",
+    "dominant_pillar": "agents"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 70,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 2
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 41,
+      "trend_count": 3,
+      "signal_count": 25
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 31,
+      "trend_count": 2,
+      "signal_count": 39
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 4
+    }
+  ],
+  "trends": [
+    {
+      "id": "qwen4-max",
+      "rank": 1,
+      "category": "opensource",
+      "heat": 95,
+      "velocity": 84,
+      "raw_heat": 78,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Qwen4-Max buzz",
+      "bubble_meta": "H95 · 884 HN · 1/5",
+      "headline": "Qwen4-Max draws major Hacker News interest",
+      "why_it_matters": "The post drew 884 points and 486 comments on Hacker News.",
+      "plain_headline": "Qwen4-Max draws strong online interest.",
+      "key_metric": "884 HN · 486 cmt",
+      "detail": "Qwen4-Max",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8468cd1c"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Qwen4-Max",
+          "publisher": "Qwen",
+          "family": "community",
+          "url": "https://qwen.ai/blog?id=qwen4-max",
+          "metric_label": "884 HN · 486 cmt"
+        }
+      ],
+      "plain_summary": "Qwen4-Max drew strong interest, earning 884 points and 486 comments on Hacker News."
+    },
+    {
+      "id": "if-ai-tools",
+      "rank": 2,
+      "category": "industry",
+      "heat": 90,
+      "velocity": 78,
+      "raw_heat": 77,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI bug backlogs",
+      "bubble_meta": "H90 · 120 HN · 1/5",
+      "headline": "Why AI tools leave bug backlogs intact",
+      "why_it_matters": "Readers debate why AI has not cleared bug backlogs.",
+      "plain_headline": "Why AI leaves bugs behind",
+      "key_metric": "120 HN · 127 cmt",
+      "detail": "If AI tools are so good, why isn't your bug backlog empty?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_27251c42"
+        ]
+      },
+      "sources": [
+        {
+          "label": "If AI tools are so good, why isn't",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=50520076",
+          "metric_label": "120 HN · 127 cmt"
+        }
+      ]
+    },
+    {
+      "id": "pierridotite-mobile",
+      "rank": 3,
+      "category": "agents",
+      "heat": 84,
+      "velocity": 81,
+      "raw_heat": 88,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Mobile AI testers",
+      "bubble_meta": "H84 · 3.0k GH · 1/5",
+      "headline": "AI agents test mobile apps in parallel",
+      "why_it_matters": "Twenty Claude Code agents test iOS and Android apps.",
+      "plain_headline": "AI agents test mobile apps",
+      "key_metric": "3.0k GH stars",
+      "detail": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7774cb2e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "pierridotite/mobile-agent-testers",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/pierridotite/mobile-agent-testers",
+          "metric_label": "3.0k stars · 3001/d"
+        }
+      ]
+    },
+    {
+      "id": "sybil-solutions-inf",
+      "rank": 4,
+      "category": "opensource",
+      "heat": 80,
+      "velocity": 68,
+      "raw_heat": 87,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Local LLM speedup",
+      "bubble_meta": "H80 · 3.0k GH · 1/5",
+      "headline": "Skill optimizes local AI serving speed",
+      "why_it_matters": "Automates tuning for faster local LLM serving.",
+      "plain_headline": "Tool speeds up local AI",
+      "key_metric": "3.0k GH stars",
+      "detail": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ddb209aa"
+        ]
+      },
+      "sources": [
+        {
+          "label": "sybil-solutions/inference-optimisation-skill",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+          "metric_label": "3.0k stars · 3022/d"
+        }
+      ]
+    },
+    {
+      "id": "google-deepmind-rob",
+      "rank": 5,
+      "category": "agents",
+      "heat": 75,
+      "velocity": 59,
+      "raw_heat": 87,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Robotics skills",
+      "bubble_meta": "H75 · 484 GH · 1/5",
+      "headline": "Google DeepMind shares robotics skills",
+      "why_it_matters": "Covers agentic workflows for simulation and real robots.",
+      "plain_headline": "DeepMind robotics AI tools",
+      "key_metric": "484 GH stars",
+      "detail": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ef0d3c10"
+        ]
+      },
+      "sources": [
+        {
+          "label": "google-deepmind/robotics-antigravity-plugin",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
+          "metric_label": "484 stars · 484/d"
+        }
+      ]
+    },
+    {
+      "id": "boringmarketer-bori",
+      "rank": 6,
+      "category": "agents",
+      "heat": 69,
+      "velocity": 65,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Marketing skills",
+      "bubble_meta": "H69 · 942 GH · 1/5",
+      "headline": "32 free marketing skills for AI agents",
+      "why_it_matters": "Covers SEO, ads, email, copy, and local business.",
+      "plain_headline": "32 free AI marketing tools",
+      "key_metric": "942 GH stars",
+      "detail": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0d701f7e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "boringmarketer/boring-marketing-skills",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/boringmarketer/boring-marketing-skills",
+          "metric_label": "942 stars · 942/d"
+        }
+      ]
+    },
+    {
+      "id": "generative-ai-usage",
+      "rank": 7,
+      "category": "industry",
+      "heat": 65,
+      "velocity": 64,
+      "raw_heat": 66,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI in gaming",
+      "bubble_meta": "H65 · 44 HN · 1/5",
+      "headline": "Games industry weighs generative AI use",
+      "why_it_matters": "Thread draws 99 comments on AI in video games.",
+      "plain_headline": "AI use in video games",
+      "key_metric": "44 HN · 99 cmt",
+      "detail": "Generative AI Usage in the Games Industry",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_96efc9ee"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Generative AI Usage in the Games Industry",
+          "publisher": "Co",
+          "family": "community",
+          "url": "https://www.gameworkers.co.uk/ai-manifesto/",
+          "metric_label": "44 HN · 99 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-caltech-professor-no-1",
+      "category": "agents",
+      "velocity": 29,
+      "heat": 68,
+      "headline": "Caltech professor no longer grades homework's because",
+      "metric_label": "49 HN · 61 cmt",
+      "url": "https://www.businessinsider.com/ai-math-class-university-homework-caltech-careers-2026-11",
+      "cluster_id": "c_a2a03b40"
+    },
+    {
+      "id": "amb-chatgpt-wallet-2",
+      "category": "models",
+      "velocity": 21,
+      "heat": 64,
+      "headline": "ChatGPT Wallet",
+      "metric_label": "46 HN · 80 cmt",
+      "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+      "cluster_id": "c_5bf4951a"
+    },
+    {
+      "id": "amb-first-phase-of-embed-3",
+      "category": "models",
+      "velocity": 22,
+      "heat": 62,
+      "headline": "First phase of embedded assessments at OpenAI",
+      "metric_label": "60 HN · 21 cmt",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "cluster_id": "c_ebd9eb94"
+    },
+    {
+      "id": "amb-who-is-hiring-postin-4",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 60,
+      "headline": "\"Who is Hiring?\" postings stuck near 12-year lows",
+      "metric_label": "94 HN · 86 cmt",
+      "url": "https://www.hntrends.com/2026/november.html",
+      "cluster_id": "c_3b862515"
+    },
+    {
+      "id": "amb-fbi-says-artex-ai-op-5",
+      "category": "agents",
+      "velocity": 28,
+      "heat": 61,
+      "headline": "FBI says Artex AI open-source hacking tool used",
+      "metric_label": "52 HN · 15 cmt",
+      "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
+      "cluster_id": "c_030a040e"
+    },
+    {
+      "id": "amb-axelera-titania-brin-6",
+      "category": "opensource",
+      "velocity": 19,
+      "heat": 56,
+      "headline": "Axelera Titania Brings Native FP8 and FP4 to In-Memory",
+      "metric_label": "49 HN · 2 cmt",
+      "url": "https://futurumgroup.com/insights/axelera-titania-brings-native-fp8-and-fp4-to-in-memory-compute/",
+      "cluster_id": "c_2a3eb75d"
+    },
+    {
+      "id": "amb-diego3g-craft-design-7",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 67,
+      "headline": "diego3g/craft: Design skills for AI agents: /craft-setup",
+      "metric_label": "545 stars · 272/d",
+      "url": "https://github.com/diego3g/craft",
+      "cluster_id": "c_8b9a5652"
+    },
+    {
+      "id": "amb-gamer-a-generalist-v-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "Gamer: A Generalist Vision-Language-Action Foundation",
+      "metric_label": "173 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.18397",
+      "cluster_id": "c_e8789b77"
+    },
+    {
+      "id": "amb-envisioning-agentic-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
+      "metric_label": "146 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.18359",
+      "cluster_id": "c_51a89fc6"
+    },
+    {
+      "id": "amb-nvidia-s-days-as-an-10",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 47,
+      "headline": "Nvidia's Days as an Open Checkbook for the AI",
+      "metric_label": "38 HN · 10 cmt",
+      "url": "https://www.wsj.com/tech/ai/nvidias-days-as-an-open-checkbook-for-the-ai-economy-are-numbered-90c7b388",
+      "cluster_id": "c_bf26069c"
+    },
+    {
+      "id": "amb-simplexai-labs-linge-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "simplexai-labs/linger: Linger is An Open-Source Personal",
+      "metric_label": "5.7k stars · 816/d",
+      "url": "https://github.com/simplexai-labs/linger",
+      "cluster_id": "c_80cc1c05"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "mobile-agent-testers",
+      "note": "Runs 20 parallel AI testers on mobile emulators.",
+      "metric": "3.0k stars · 3001/d",
+      "category": "opensource",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "detail": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7774cb2e"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Envisioning Agentic Robotics",
+      "note": "Frontier agents match dedicated robot policies.",
+      "metric": "146 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.18359",
+      "detail": "The release of GPT-6 Astra marks the emergence of a new paradigm in robotics: agentic robotics. Within weeks, frontier models with agentic harnesses matched or exceeded task-specific policies on many embodied benchmarks. Instead of training a dedicated policy",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_51a89fc6"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "inference-optimisation-skill",
+      "note": "Optimizes local LLM serving speed across hardware.",
+      "metric": "3.0k stars · 3022/d",
+      "category": "opensource",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "detail": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ddb209aa"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "884 pts",
+      "note": "Hacker News points earned by Qwen4-Max.",
+      "plain_note": "Hacker News votes for Qwen4-Max.",
+      "source_label": "HN · Nov 16",
+      "category": "opensource",
+      "url": "https://qwen.ai/blog?id=qwen4-max",
+      "detail": "Reached 884 points on Hacker News: Qwen4-Max",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8468cd1c"
+        ]
+      }
+    }
+  ]
+}

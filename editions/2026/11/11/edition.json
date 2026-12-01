@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-11",
+  "edition_number": 11,
+  "generated_at": "2026-11-11T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "AGENT TOOLING SURGE",
+    "tagline": "United bans AI flight agents; Gemini API, Maya site lead.",
+    "pulse_index": 84,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "-1 vs prior day · 2 surging",
+    "dominant_pillar": "agents"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 76,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 44,
+      "trend_count": 3,
+      "signal_count": 26
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 36
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 44,
+      "trend_count": 3,
+      "signal_count": 8
+    }
+  ],
+  "trends": [
+    {
+      "id": "united-airlines",
+      "rank": 1,
+      "category": "agents",
+      "heat": 94,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "United AI ban",
+      "bubble_meta": "H94 · 684 HN · 1/5",
+      "headline": "United Airlines bans AI agents from booking flights",
+      "why_it_matters": "Airline bars AI traveler bookings, sparking 710 HN comments.",
+      "plain_headline": "United bans AI from booking flights.",
+      "key_metric": "684 HN · 710 cmt",
+      "detail": "United Airlines bans AI agents from booking flights on behalf of travelers",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_53bc56e1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "United Airlines bans AI agents from booking",
+          "publisher": "Cbsnews",
+          "family": "community",
+          "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+          "metric_label": "684 HN · 710 cmt"
+        }
+      ],
+      "plain_summary": "United barred AI from booking for travelers, sparking 684 points and 710 HN comments."
+    },
+    {
+      "id": "gemini-decisions",
+      "rank": 2,
+      "category": "industry",
+      "heat": 89,
+      "velocity": 80,
+      "raw_heat": 96,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Gemini Decisions",
+      "bubble_meta": "H89 · 571 HN · 1/5",
+      "headline": "Gemini Decisions API draws HN attention",
+      "why_it_matters": "Drew 571 points and 161 comments on Hacker News.",
+      "plain_headline": "Gemini Decisions API on HN",
+      "key_metric": "571 HN · 161 cmt",
+      "detail": "Gemini Decisions API",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cce71481"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Gemini Decisions API",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+          "metric_label": "571 HN · 161 cmt"
+        }
+      ]
+    },
+    {
+      "id": "my-ai-agents",
+      "rank": 3,
+      "category": "agents",
+      "heat": 83,
+      "velocity": 60,
+      "raw_heat": 88,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Maya site claim",
+      "bubble_meta": "H83 · 1036 HN · 1/5",
+      "headline": "AI agents spot unmapped Maya site?",
+      "why_it_matters": "Maya-site claim drew 1,036 points and 393 comments.",
+      "plain_headline": "Unmapped Maya site claim",
+      "key_metric": "1036 HN · 393 cmt",
+      "detail": "My AI agents found an unmapped Maya site?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8d8bc38f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "My AI agents found an unmapped Maya site?",
+          "publisher": "Pietromiotti",
+          "family": "community",
+          "url": "https://pietromiotti.com/latest/maya-site",
+          "metric_label": "1036 HN · 393 cmt"
+        }
+      ]
+    },
+    {
+      "id": "retirement-savings",
+      "rank": 4,
+      "category": "industry",
+      "heat": 79,
+      "velocity": 69,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI bubble funding",
+      "bubble_meta": "H79 · 165 HN · 1/5",
+      "headline": "Retirement savings fuel the AI bubble",
+      "why_it_matters": "Post linking savings to AI bubble drew 198 comments.",
+      "plain_headline": "Savings fuel the AI bubble",
+      "key_metric": "165 HN · 198 cmt",
+      "detail": "Retirement Savings Are Fueling the AI Bubble",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4443c3f3"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Retirement Savings Are Fueling the AI Bubble",
+          "publisher": "Lpeproject",
+          "family": "community",
+          "url": "https://lpeproject.org/blog/your-retirement-savings-are-fueling-the-ai-bubble/",
+          "metric_label": "165 HN · 198 cmt"
+        }
+      ]
+    },
+    {
+      "id": "faster-retrieval",
+      "rank": 5,
+      "category": "industry",
+      "heat": 74,
+      "velocity": 59,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Faster RAG",
+      "bubble_meta": "H74 · 243 HN · 1/5",
+      "headline": "Faster retrieval boosts RAG efficiency",
+      "why_it_matters": "Faster retrieval yields better, more efficient RAG.",
+      "plain_headline": "Faster retrieval boosts RAG",
+      "key_metric": "243 HN · 40 cmt",
+      "detail": "Faster Retrieval for Better, More Efficient RAG",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7a69c1b8"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Faster Retrieval for Better, More Efficient RAG",
+          "publisher": "Apple",
+          "family": "community",
+          "url": "https://machinelearning.apple.com/research/faster-retrieval",
+          "metric_label": "243 HN · 40 cmt"
+        }
+      ]
+    },
+    {
+      "id": "huawei-releases",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 68,
+      "velocity": 54,
+      "raw_heat": 78,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Huawei MACaQ",
+      "bubble_meta": "H68 · 137 HN · 1/5",
+      "headline": "Huawei releases MACaQ quantizer",
+      "why_it_matters": "Huawei shares its internal local-inference quantizer.",
+      "plain_headline": "Huawei releases MACaQ",
+      "key_metric": "137 HN · 34 cmt",
+      "detail": "Huawei releases MACaQ, its internal quantizer for local inference",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_28916224"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Huawei releases MACaQ, its internal quantizer",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/huawei-csl/MACaQ",
+          "metric_label": "137 HN · 34 cmt"
+        }
+      ]
+    },
+    {
+      "id": "ai-texture-forge",
+      "rank": 7,
+      "category": "agents",
+      "heat": 64,
+      "velocity": 49,
+      "raw_heat": 87,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Blender AI tool",
+      "bubble_meta": "H64 · 684 GH · 1/5",
+      "headline": "AI texture forge lands in Blender",
+      "why_it_matters": "Prompts create PBR materials inside Blender on Windows.",
+      "plain_headline": "AI textures inside Blender",
+      "key_metric": "684 GH stars",
+      "detail": "An AI-powered texture forge for Blender — turn text prompts into seamless PBR materials, concept art and scene-wide projections with local or cloud diffusion models, straight inside the 3D viewport on Windows. · dream textures · dream textures blender · dream",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8e6cb7b7"
+        ]
+      },
+      "sources": [
+        {
+          "label": "linknimiball1974/ai-texture-forge",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/linknimiball1974/ai-texture-forge",
+          "metric_label": "684 stars · 684/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-ai-activity-and-outc-1",
+      "category": "industry",
+      "velocity": 26,
+      "heat": 74,
+      "headline": "AI, activity, and outcomes in software engineering",
+      "metric_label": "132 HN · 112 cmt",
+      "url": "https://cabird.com/talks/shipping-faster/",
+      "cluster_id": "c_e05d76cd"
+    },
+    {
+      "id": "amb-show-hn-klad-a-paint-2",
+      "category": "agents",
+      "velocity": 23,
+      "heat": 67,
+      "headline": "Klad, a paint app your coding agent can drive",
+      "metric_label": "85 HN · 34 cmt",
+      "url": "https://github.com/klad-app/klad",
+      "cluster_id": "c_977879ed"
+    },
+    {
+      "id": "amb-launch-hn-pomerado-y-3",
+      "category": "agents",
+      "velocity": 27,
+      "heat": 67,
+      "headline": "Pomerado (YC F26) – Turn any website",
+      "metric_label": "65 HN · 55 cmt",
+      "url": "https://news.ycombinator.com/item?id=50455811",
+      "cluster_id": "c_71cb7085"
+    },
+    {
+      "id": "amb-molly554-whiteboard-4",
+      "category": "opensource",
+      "velocity": 16,
+      "heat": 74,
+      "headline": "molly554/whiteboard-ai-tutor",
+      "metric_label": "587 stars · 587/d",
+      "url": "https://github.com/molly554/whiteboard-ai-tutor",
+      "cluster_id": "c_f6756d0c"
+    },
+    {
+      "id": "amb-oss-projects-banning-5",
+      "category": "industry",
+      "velocity": 13,
+      "heat": 64,
+      "headline": "OSS projects banning AI-generated contributions",
+      "metric_label": "66 HN · 115 cmt",
+      "url": "https://osssaysno.com",
+      "cluster_id": "c_a4476483"
+    },
+    {
+      "id": "amb-fendouai-viralforge-6",
+      "category": "agents",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "fendouai/ViralForge: Agent-native viral video studio",
+      "metric_label": "569 stars · 569/d",
+      "url": "https://github.com/fendouai/ViralForge",
+      "cluster_id": "c_97ef6bcb"
+    },
+    {
+      "id": "amb-llms-play-zachtronic-7",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "LLMs Play Zachtronics' TIS-100",
+      "metric_label": "97 HN · 23 cmt",
+      "url": "https://tis-100.wincon.dev/",
+      "cluster_id": "c_97c5f109"
+    },
+    {
+      "id": "amb-ai-is-becoming-an-in-8",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 56,
+      "headline": "AI is becoming an information gateway. Audiences still",
+      "metric_label": "59 HN · 88 cmt",
+      "url": "https://www.niemanlab.org/2026/11/ai-is-becoming-an-information-gateway-audiences-still-dont-want-it-making-their-news/",
+      "cluster_id": "c_ee7b3c26"
+    },
+    {
+      "id": "amb-modern-web-guidance-9",
+      "category": "agents",
+      "velocity": 29,
+      "heat": 57,
+      "headline": "Modern Web Guidance 1.0: The web platform expertise",
+      "metric_label": "34 HN · 9 cmt",
+      "url": "https://developer.chrome.com/blog/modern-web-guidance-v1",
+      "cluster_id": "c_4710c984"
+    },
+    {
+      "id": "amb-frigadehq-yogurt-pri-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 67,
+      "headline": "FrigadeHQ/yogurt: Private AI meeting notes that stay",
+      "metric_label": "4.0k stars · 2004/d",
+      "url": "https://github.com/FrigadeHQ/yogurt",
+      "cluster_id": "c_4820e3d1"
+    },
+    {
+      "id": "amb-laser-armed-ai-subma-11",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 56,
+      "headline": "Laser-armed AI submarine robots patrol Norwegian salmon",
+      "metric_label": "34 HN · 12 cmt",
+      "url": "https://www.tomshardware.com/tech-industry/drones/3-500-ai-laser-robots-patrol-norwegian-salmon-farms-killing-sea-lice-parasites-get-zapped-by-high-tech-alternative-to-harsh-chemical-baths",
+      "cluster_id": "c_8c8ec266"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "ai-texture-forge",
+      "note": "Turns prompts into Blender PBR textures.",
+      "metric": "684 stars · 684/d",
+      "category": "opensource",
+      "url": "https://github.com/linknimiball1974/ai-texture-forge",
+      "detail": "An AI-powered texture forge for Blender — turn text prompts into seamless PBR materials, concept art and scene-wide projections with local or cloud diffusion models, straight inside the 3D viewport on Windows. · dream textures · dream textures blender · dream",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8e6cb7b7"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Don't Just Trust Your Memory",
+      "note": "Evidence-linked memory cuts agent degradation.",
+      "metric": "68 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.14320",
+      "detail": "External memory enables LLM agents to improve from experience by distilling trajectories of past tasks into concise lessons for new tasks. However, memory can also lead to memory-induced degradation, where an agent fails on tasks it would solve without memory,",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7a3b1b2f"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "molly554/whiteboard-ai-tutor",
+      "note": "Open-source AI whiteboard tutor with playback.",
+      "metric": "587 stars · 587/d",
+      "category": "opensource",
+      "url": "https://github.com/molly554/whiteboard-ai-tutor",
+      "detail": "Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini & DeepSeek across 288 generation runs and 64 blind-reviewed boards.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f6756d0c"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.0k pts",
+      "note": "Hacker News points for Maya-site AI claim.",
+      "plain_note": "HN score for Maya-site AI claim.",
+      "source_label": "HN · Nov 11",
+      "category": "agents",
+      "url": "https://pietromiotti.com/latest/maya-site",
+      "detail": "Reached 1036 points on Hacker News: My AI agents found an unmapped Maya site?",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8d8bc38f"
+        ]
+      }
+    }
+  ]
+}

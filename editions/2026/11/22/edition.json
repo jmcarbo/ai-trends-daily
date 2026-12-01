@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-22",
+  "edition_number": 22,
+  "generated_at": "2026-11-22T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "FRONTIER RELEASE DAY",
+    "tagline": "Local AI guide, perplexity debate, and GPT-6.2 code golf lead.",
+    "pulse_index": 86,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+9 vs prior day · 2 surging",
+    "dominant_pillar": "models"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 79,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 31,
+      "trend_count": 2,
+      "signal_count": 3
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 13,
+      "trend_count": 1,
+      "signal_count": 23
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 32
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 11
+    }
+  ],
+  "trends": [
+    {
+      "id": "a-beginner-s-guide",
+      "rank": 1,
+      "category": "opensource",
+      "heat": 95,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Local AI Guide",
+      "bubble_meta": "H95 · 785 HN · 1/5",
+      "headline": "Local AI guide pairs Inkling, Qwen, and Unsloth",
+      "why_it_matters": "Introductory local AI walkthrough drew 785 points and 320 HN comments.",
+      "plain_headline": "Beginner guide explains local AI setup.",
+      "key_metric": "785 HN · 320 cmt",
+      "detail": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1ba4d312"
+        ]
+      },
+      "sources": [
+        {
+          "label": "A Beginner's Guide to Local AI with Inkling",
+          "publisher": "Gpupartner",
+          "family": "community",
+          "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+          "metric_label": "785 HN · 320 cmt"
+        }
+      ],
+      "plain_summary": "A starter guide using Inkling, Qwen, and Unsloth sparked 320 comments on Hacker News."
+    },
+    {
+      "id": "perplexity-and",
+      "rank": 2,
+      "category": "models",
+      "heat": 90,
+      "velocity": 77,
+      "raw_heat": 94,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Perplexity Debate",
+      "bubble_meta": "H90 · 724 HN · 1/5",
+      "headline": "Debate over perplexity and intelligence",
+      "why_it_matters": "Post on perplexity and intelligence drew 455 comments.",
+      "plain_headline": "Perplexity and intelligence",
+      "key_metric": "724 HN · 455 cmt",
+      "detail": "Perplexity and Intelligence",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_de5cd1a6"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Perplexity and Intelligence",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/perplexity-and-intelligence/",
+          "metric_label": "724 HN · 455 cmt"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "rank": 3,
+      "category": "models",
+      "heat": 84,
+      "velocity": 64,
+      "raw_heat": 92,
+      "stage": "sustained",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -3,
+        "days_active": 2
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "GPT-6.2 Code Golf",
+      "bubble_meta": "H84 · 471 HN · 1/5",
+      "headline": "GPT-6.2 Astra beats code golf records",
+      "why_it_matters": "First AI model to beat Googlers' code golf marks.",
+      "plain_headline": "GPT-6.2 tops code golf",
+      "key_metric": "471 HN · 138 cmt",
+      "detail": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c0f9b5be"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GPT-6.2 Astra is the first model to beat",
+          "publisher": "Github",
+          "family": "community",
+          "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
+          "metric_label": "471 HN · 138 cmt"
+        }
+      ]
+    },
+    {
+      "id": "87-of",
+      "rank": 4,
+      "category": "industry",
+      "heat": 80,
+      "velocity": 60,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "2028 Power Mix",
+      "bubble_meta": "H80 · 1044 HN · 1/5",
+      "headline": "Anthropic 2028 power: 87% gas, 11% coal",
+      "why_it_matters": "Anthropic 2028 power claim drew 1,013 HN comments.",
+      "plain_headline": "Anthropic 2028 gas and coal",
+      "key_metric": "1044 HN · 1013 cmt",
+      "detail": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_38c61351"
+        ]
+      },
+      "sources": [
+        {
+          "label": "87% of the Anthropic power will come",
+          "publisher": "Betterdatacenterproject",
+          "family": "community",
+          "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+          "metric_label": "1044 HN · 1013 cmt"
+        }
+      ]
+    },
+    {
+      "id": "i-built",
+      "rank": 5,
+      "category": "agents",
+      "heat": 75,
+      "velocity": 59,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Subagent Game",
+      "bubble_meta": "H75 · 363 HN · 1/5",
+      "headline": "Game casts players as an LLM's subagent",
+      "why_it_matters": "Show HN game puts players in a subagent's shoes.",
+      "plain_headline": "Play as an LLM's subagent",
+      "key_metric": "363 HN · 90 cmt",
+      "detail": "I built a game where you are an LLM's subagent",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_02b33873"
+        ]
+      },
+      "sources": [
+        {
+          "label": "I built a game where you",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/gulivan/worker755",
+          "metric_label": "363 HN · 90 cmt"
+        }
+      ]
+    },
+    {
+      "id": "the-mythology",
+      "rank": 6,
+      "category": "industry",
+      "heat": 69,
+      "velocity": 40,
+      "raw_heat": 75,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Conscious AI",
+      "bubble_meta": "H69 · 181 HN · 1/5",
+      "headline": "The mythology of conscious AI",
+      "why_it_matters": "Piece on conscious AI drew 569 Hacker News comments.",
+      "plain_headline": "Mythology of conscious AI",
+      "key_metric": "181 HN · 569 cmt",
+      "detail": "The Mythology of Conscious AI",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_528d6924"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The Mythology of Conscious AI",
+          "publisher": "Noemamag",
+          "family": "community",
+          "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
+          "metric_label": "181 HN · 569 cmt"
+        }
+      ]
+    },
+    {
+      "id": "dashsplat",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 65,
+      "velocity": 49,
+      "raw_heat": 90,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Dashcam 3D",
+      "bubble_meta": "H65 · 406 GH · 1/5",
+      "headline": "Dashsplat turns dashcam video into 3D",
+      "why_it_matters": "Turns car dashcam footage into drivable 3D splats.",
+      "plain_headline": "Dashcam video becomes 3D",
+      "key_metric": "406 GH stars",
+      "detail": "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8268abc7"
+        ]
+      },
+      "sources": [
+        {
+          "label": "R44VC0RP/dashsplat: Turn a car's dashcam footage",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/R44VC0RP/dashsplat",
+          "metric_label": "406 stars · 406/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-open-goat-pequalnp-p-1",
+      "category": "opensource",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "open-goat/pequalnp-proofs",
+      "metric_label": "368 stars · 368/d",
+      "url": "https://github.com/open-goat/pequalnp-proofs",
+      "cluster_id": "c_f12033c8"
+    },
+    {
+      "id": "amb-ai-is-becoming-a-dis-2",
+      "category": "agents",
+      "velocity": 16,
+      "heat": 71,
+      "headline": "AI is becoming a disaster for the climate",
+      "metric_label": "135 HN · 64 cmt",
+      "url": "https://www.bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
+      "cluster_id": "c_315e82c2"
+    },
+    {
+      "id": "amb-clipy-recorder-clipy-3",
+      "category": "agents",
+      "velocity": 26,
+      "heat": 74,
+      "headline": "clipy-recorder/clipy: The AI-native screen recorder.",
+      "metric_label": "1.8k stars · 1824/d",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "cluster_id": "c_77722d6b"
+    },
+    {
+      "id": "amb-localcode-open-sourc-4",
+      "category": "agents",
+      "velocity": 29,
+      "heat": 70,
+      "headline": "Localcode, open source agentic coding on your Mac",
+      "metric_label": "76 HN · 22 cmt",
+      "url": "https://github.com/mjwsolo/localcode",
+      "cluster_id": "c_8b0481ce"
+    },
+    {
+      "id": "amb-erkamyaman-safe-anyt-5",
+      "category": "agents",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "erkamyaman/safe-anything",
+      "metric_label": "954 stars · 954/d",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "cluster_id": "c_45ea8791"
+    },
+    {
+      "id": "amb-0rwx-a-simple-model-6",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 68,
+      "headline": "0rwx – A simple model of AI usage, inspired",
+      "metric_label": "71 HN · 17 cmt",
+      "url": "https://0rwx.com/",
+      "cluster_id": "c_4886ca76"
+    },
+    {
+      "id": "amb-harvard-cs-2881r-ai-7",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 67,
+      "headline": "Harvard CS 2881R AI Safety",
+      "metric_label": "83 HN · 8 cmt",
+      "url": "https://boazbk.github.io/mltheoryseminar/",
+      "cluster_id": "c_770a34dc"
+    },
+    {
+      "id": "amb-harsher-on-male-eval-8",
+      "category": "research",
+      "velocity": 13,
+      "heat": 65,
+      "headline": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric",
+      "metric_label": "95 HN · 78 cmt",
+      "url": "https://arxiv.org/abs/2606.14068",
+      "cluster_id": "c_1005bc8b"
+    },
+    {
+      "id": "amb-ai-supply-chain-secu-9",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 61,
+      "headline": "AI Supply Chain Security: What Canary Tokens Found",
+      "metric_label": "111 HN · 23 cmt",
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+      "cluster_id": "c_ce0bcf29"
+    },
+    {
+      "id": "amb-muru-ai-assisted-rus-10",
+      "category": "industry",
+      "velocity": 13,
+      "heat": 60,
+      "headline": "Muru – AI-assisted Rust server for Python apps",
+      "metric_label": "81 HN · 12 cmt",
+      "url": "https://simonwillison.net/2026/Nov/21/muru/",
+      "cluster_id": "c_21bd1d48"
+    },
+    {
+      "id": "amb-what-happened-in-fal-11",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 56,
+      "headline": "What Happened in Fall 2026",
+      "metric_label": "35 HN · 5 cmt",
+      "url": "https://cacm.acm.org/blogcacm/what-happened-in-fall-2026-ai-and-p-vs-np",
+      "cluster_id": "c_61a9838b"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "R44VC0RP/dashsplat",
+      "note": "Turns dashcam video into a drivable 3D world.",
+      "metric": "406 stars · 406/d",
+      "category": "opensource",
+      "url": "https://github.com/R44VC0RP/dashsplat",
+      "detail": "Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8268abc7"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "WeMM-Video",
+      "note": "Open bilingual models understand video with audio.",
+      "metric": "50 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.26409",
+      "detail": "Video understanding, particularly with accompanying audio, remains a central challenge in multimodal intelligence. In this report, we introduce WeMM-Video, a family of Chinese-English bilingual omni-modal foundation models spanning 2B, 4B, 9B, and 35B-A3B vari",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1e04576e"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "GPT-6.2 Astra",
+      "note": "First model to beat Googlers' code golf records.",
+      "metric": "471 HN · 138 cmt",
+      "category": "models",
+      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
+      "detail": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c0f9b5be"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.0k pts",
+      "note": "HN points on Anthropic 2028 power-mix post.",
+      "plain_note": "HN points on Anthropic 2028 power post.",
+      "source_label": "HN · Nov 22",
+      "category": "industry",
+      "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+      "detail": "Reached 1044 points on Hacker News: 87% of the Anthropic power will come from gas and 11% from coal in 2028",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_38c61351"
+        ]
+      }
+    }
+  ]
+}

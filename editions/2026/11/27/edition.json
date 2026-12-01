@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-27",
+  "edition_number": 27,
+  "generated_at": "2026-11-27T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "States sue SpaceX over Grok; AI anxiety and Claude claims surge.",
+    "pulse_index": 83,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "-4 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 63,
+    "total_clusters": 63
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 17,
+      "trend_count": 1,
+      "signal_count": 2
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 37,
+      "trend_count": 3,
+      "signal_count": 26
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 26
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 46,
+      "trend_count": 3,
+      "signal_count": 9
+    }
+  ],
+  "trends": [
+    {
+      "id": "states-sue-spacex",
+      "rank": 1,
+      "category": "models",
+      "heat": 93,
+      "velocity": 82,
+      "raw_heat": 98,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "SpaceX Grok suit",
+      "bubble_meta": "H93 · 466 HN · 1/5",
+      "headline": "States sue SpaceX over explicit Grok imagery",
+      "why_it_matters": "Lawsuit seeks to halt Grok non-consensual imagery, drawing 367 HN replies.",
+      "plain_headline": "States sue SpaceX over Grok image abuse.",
+      "key_metric": "466 HN · 367 cmt",
+      "detail": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_aa527485"
+        ]
+      },
+      "sources": [
+        {
+          "label": "States sue SpaceX to stop Grok from generating",
+          "publisher": "Va",
+          "family": "community",
+          "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+          "metric_label": "466 HN · 367 cmt"
+        }
+      ],
+      "plain_summary": "States filed suit to halt explicit non-consensual Grok imagery, drawing 367 replies."
+    },
+    {
+      "id": "i-m-scared",
+      "rank": 2,
+      "category": "industry",
+      "heat": 88,
+      "velocity": 78,
+      "raw_heat": 87,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Fear of AI",
+      "bubble_meta": "H88 · 222 HN · 1/5",
+      "headline": "\"I'm scared of AI\" sparks debate",
+      "why_it_matters": "Personal AI fear post draws 258 Hacker News comments.",
+      "plain_headline": "Post voices fear of AI",
+      "key_metric": "222 HN · 258 cmt",
+      "detail": "I'm Scared of AI",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f21d9060"
+        ]
+      },
+      "sources": [
+        {
+          "label": "I'm Scared of AI",
+          "publisher": "Thesoapbox",
+          "family": "community",
+          "url": "https://thesoapbox.email/archive/3",
+          "metric_label": "222 HN · 258 cmt"
+        }
+      ]
+    },
+    {
+      "id": "claude-sabotaging",
+      "rank": 3,
+      "category": "industry",
+      "heat": 82,
+      "velocity": 60,
+      "raw_heat": 84,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Claude ML claims",
+      "bubble_meta": "H82 · 831 HN · 1/5",
+      "headline": "Is Claude sabotaging ML research tasks?",
+      "why_it_matters": "ML sabotage claims earn 831 points and 344 comments.",
+      "plain_headline": "Claude ML sabotage claims",
+      "key_metric": "831 HN · 344 cmt",
+      "detail": "Claude sabotaging ML research tasks?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_138e1e18"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude sabotaging ML research tasks?",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+          "metric_label": "831 HN · 344 cmt"
+        }
+      ]
+    },
+    {
+      "id": "group-chat-where",
+      "rank": 4,
+      "category": "industry",
+      "heat": 78,
+      "velocity": 60,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI group chat",
+      "bubble_meta": "H78 · 745 HN · 1/5",
+      "headline": "AI group chat talks behind your back",
+      "why_it_matters": "Backchannel AI group chat earns 745 Hacker News points.",
+      "plain_headline": "AI chats behind your back",
+      "key_metric": "745 HN · 299 cmt",
+      "detail": "Group chat where your AI talks behind your back",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_74835a58"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Group chat where your AI talks behind",
+          "publisher": "Construct22",
+          "family": "community",
+          "url": "https://construct22.com/",
+          "metric_label": "745 HN · 299 cmt"
+        }
+      ]
+    },
+    {
+      "id": "yoji",
+      "rank": 5,
+      "category": "agents",
+      "heat": 73,
+      "velocity": 59,
+      "raw_heat": 90,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Yoji workspace",
+      "bubble_meta": "H73 · 415 GH · 1/5",
+      "headline": "Yoji offers minimal agentic workspace",
+      "why_it_matters": "Minimal agent workspace gathers 415 GitHub stars.",
+      "plain_headline": "Yoji organizes agent work",
+      "key_metric": "415 GH stars",
+      "detail": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_968f0e25"
+        ]
+      },
+      "sources": [
+        {
+          "label": "firecrawl/yoji: yoji is a minimal agentic",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/firecrawl/yoji",
+          "metric_label": "415 stars · 415/d"
+        }
+      ]
+    },
+    {
+      "id": "prospero",
+      "rank": 6,
+      "category": "agents",
+      "heat": 67,
+      "velocity": 54,
+      "raw_heat": 73,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Prospero harness",
+      "bubble_meta": "H67 · 89 HN · 1/5",
+      "headline": "Prospero offers native AI coding harness",
+      "why_it_matters": "Bloat-free ImGui coding harness wins 89 HN points.",
+      "plain_headline": "Lean native AI coding tool",
+      "key_metric": "89 HN · 39 cmt",
+      "detail": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c7bd4ab0"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Prospero: Bloat-free, native AI coding harness",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/skeeto/prospero",
+          "metric_label": "89 HN · 39 cmt"
+        }
+      ]
+    },
+    {
+      "id": "sessiongraph",
+      "rank": 7,
+      "category": "agents",
+      "heat": 63,
+      "velocity": 73,
+      "raw_heat": 72,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "SessionGraph",
+      "bubble_meta": "H63 · 81 HN · 1/5",
+      "headline": "SessionGraph maps coding agent sessions",
+      "why_it_matters": "Interactive session graph earns 81 Hacker News points.",
+      "plain_headline": "Map coding agent sessions",
+      "key_metric": "81 HN · 39 cmt",
+      "detail": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1e283d73"
+        ]
+      },
+      "sources": [
+        {
+          "label": "SessionGraph: Visualize all your coding agent",
+          "publisher": "Sessiongraph",
+          "family": "community",
+          "url": "https://sessiongraph.ai/",
+          "metric_label": "81 HN · 39 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-gpt-6-2-astra-solves-1",
+      "category": "industry",
+      "velocity": 19,
+      "heat": 74,
+      "headline": "GPT 6.2 Astra solves a historical mystery",
+      "metric_label": "171 HN · 1 cmt",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "cluster_id": "c_01cdd83d"
+    },
+    {
+      "id": "amb-what-s-claude-s-furs-2",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 73,
+      "headline": "\"What's Claude's fursona?\" and other questions",
+      "metric_label": "217 HN · 220 cmt",
+      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+      "cluster_id": "c_0256b11e"
+    },
+    {
+      "id": "amb-ai-on-brink-of-makin-3",
+      "category": "industry",
+      "velocity": 15,
+      "heat": 72,
+      "headline": "AI on brink of making online security useless",
+      "metric_label": "121 HN · 167 cmt",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+      "cluster_id": "c_55060e02"
+    },
+    {
+      "id": "amb-root0ne-gguf-radar-c-4",
+      "category": "opensource",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "Root0ne/gguf-radar: Checks LLM model files for hidden",
+      "metric_label": "579 stars · 579/d",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "cluster_id": "c_8dd7501d"
+    },
+    {
+      "id": "amb-show-hn-getting-101-5",
+      "category": "opensource",
+      "velocity": 28,
+      "heat": 65,
+      "headline": "Getting 101 tok/s from Inkling 2 Mini in vLLM",
+      "metric_label": "64 HN · 15 cmt",
+      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+      "cluster_id": "c_061346cb"
+    },
+    {
+      "id": "amb-banks-look-to-dump-a-6",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 59,
+      "headline": "Banks look to dump AI debt",
+      "metric_label": "39 HN · 6 cmt",
+      "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
+      "cluster_id": "c_4414b189"
+    },
+    {
+      "id": "amb-sherwinvishesh-clara-7",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 69,
+      "headline": "sherwinvishesh/clara: Project management for software",
+      "metric_label": "536 stars · 268/d",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "cluster_id": "c_3fed0e57"
+    },
+    {
+      "id": "amb-sol1560-captae-local-8",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "sol1560/Captae: Local media downloader and library",
+      "metric_label": "1.7k stars · 827/d",
+      "url": "https://github.com/sol1560/Captae",
+      "cluster_id": "c_6f9894b6"
+    },
+    {
+      "id": "amb-ai-agents-now-contro-9",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 51,
+      "headline": "AI agents now control part of DeepMind's compute",
+      "metric_label": "56 HN · 28 cmt",
+      "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
+      "cluster_id": "c_6bac70b0"
+    },
+    {
+      "id": "amb-new-ai-research-sugg-10",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 49,
+      "headline": "New AI research suggests AI bubble bursting",
+      "metric_label": "41 HN · 26 cmt",
+      "url": "https://www.london.edu/think/ai-bubble-about-to-burst",
+      "cluster_id": "c_c32b53f8"
+    },
+    {
+      "id": "amb-stable-gated-deltane-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "Stable Gated DeltaNet-2: Understanding and Mitigating",
+      "metric_label": "148 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.34051",
+      "cluster_id": "c_2280d2fe"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "firecrawl/yoji",
+      "note": "Minimal agentic workspace for organizing your work.",
+      "metric": "415 stars · 415/d",
+      "category": "opensource",
+      "url": "https://github.com/firecrawl/yoji",
+      "detail": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_968f0e25"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "OS-Omni: Agent Benchmark",
+      "note": "Tests generalist agents on cross-platform workflows.",
+      "metric": "124 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.34232",
+      "detail": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can exe",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_199bf6c0"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Inkling 2 Mini on GB10",
+      "note": "Inkling 2 Mini hits 101 tok/s in vLLM.",
+      "metric": "64 HN · 15 cmt",
+      "category": "opensource",
+      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+      "detail": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_061346cb"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "831 pts",
+      "note": "Hacker News points on Claude ML sabotage post.",
+      "plain_note": "Points on Claude ML sabotage post.",
+      "source_label": "HN · Nov 27",
+      "category": "industry",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "detail": "Reached 831 points on Hacker News: Claude sabotaging ML research tasks?",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_138e1e18"
+        ]
+      }
+    }
+  ]
+}

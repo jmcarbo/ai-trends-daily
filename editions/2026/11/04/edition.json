@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-04",
+  "edition_number": 4,
+  "generated_at": "2026-11-04T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "OPEN-WEIGHTS WAVE",
+    "tagline": "Kimi K3.1 Pro weights, agentic setups, and Ripple-65B coding.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 3 surging",
+    "dominant_pillar": "opensource"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 79,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 18
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 44,
+      "trend_count": 3,
+      "signal_count": 42
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 40,
+      "trend_count": 3,
+      "signal_count": 9
+    }
+  ],
+  "trends": [
+    {
+      "id": "kimi-k3-1-pro",
+      "rank": 1,
+      "category": "opensource",
+      "heat": 94,
+      "velocity": 76,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Kimi K3.1 Pro",
+      "bubble_meta": "H94 · 641 HN · 1/5",
+      "headline": "Kimi K3.1 Pro model weights released",
+      "why_it_matters": "Model weight release drew 641 points and 191 comments on Hacker News.",
+      "plain_headline": "Kimi K3.1 Pro weights are out.",
+      "key_metric": "641 HN · 191 cmt",
+      "detail": "Kimi K3.1 Pro model weights are out",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a45ddf66"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro model weights are out",
+          "publisher": "HuggingFace",
+          "family": "community",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+          "metric_label": "641 HN · 191 cmt"
+        }
+      ],
+      "plain_summary": "The release of Kimi K3.1 Pro weights drew 641 points and 191 HN comments."
+    },
+    {
+      "id": "what-s-your-current",
+      "rank": 2,
+      "category": "agents",
+      "heat": 89,
+      "velocity": 80,
+      "raw_heat": 91,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Agentic Setups",
+      "bubble_meta": "H89 · 573 HN · 1/5",
+      "headline": "HN readers share AI agentic setups",
+      "why_it_matters": "Ask HN thread on agentic workflows drew 718 replies.",
+      "plain_headline": "Comparing AI agent setups",
+      "key_metric": "573 HN · 718 cmt",
+      "detail": "What's your current AI agentic setup?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_793baf0e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "What's your current AI agentic setup?",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=50366117",
+          "metric_label": "573 HN · 718 cmt"
+        }
+      ]
+    },
+    {
+      "id": "ripple-65b-preview",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 83,
+      "velocity": 57,
+      "raw_heat": 91,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Ripple-65B Model",
+      "bubble_meta": "H83 · 343 HN · 1/5",
+      "headline": "Ripple-65B: US open agentic coding model",
+      "why_it_matters": "Claims top US open-weight score in agentic coding.",
+      "plain_headline": "Ripple-65B coding model",
+      "key_metric": "343 HN · 127 cmt",
+      "detail": "Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_96eddcc2"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Ripple-65B Preview: U.S. Open-Weight SOTA",
+          "publisher": "Ricursive",
+          "family": "community",
+          "url": "https://www.ricursive.com/ripple",
+          "metric_label": "343 HN · 127 cmt"
+        }
+      ]
+    },
+    {
+      "id": "ai-is-forcing",
+      "rank": 4,
+      "category": "industry",
+      "heat": 79,
+      "velocity": 60,
+      "raw_heat": 88,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "40-Year Tech Debt",
+      "bubble_meta": "H79 · 1310 HN · 1/5",
+      "headline": "AI forces payoff of 40-year tech debt",
+      "why_it_matters": "Essay on clearing 40-year tech debt drew 1,310.",
+      "plain_headline": "AI forces tech debt payoff",
+      "key_metric": "1310 HN · 753 cmt",
+      "detail": "AI is forcing us to pay off 40 years of technical debt",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_68c44263"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI is forcing us to pay off 40",
+          "publisher": "Ieee",
+          "family": "community",
+          "url": "https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
+          "metric_label": "1310 HN · 753 cmt"
+        }
+      ]
+    },
+    {
+      "id": "gemini-trains",
+      "rank": 5,
+      "category": "industry",
+      "heat": 74,
+      "velocity": 44,
+      "raw_heat": 86,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Gemini Chat Data",
+      "bubble_meta": "H74 · 738 HN · 1/5",
+      "headline": "Gemini trains on paid personal chats",
+      "why_it_matters": "Gemini trains on personal chat history, even paid.",
+      "plain_headline": "Gemini trains on paid chats",
+      "key_metric": "738 HN · 202 cmt",
+      "detail": "Gemini trains on chat history, even for subscribers (personal accounts)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_150a39b9"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Gemini trains on chat history, even",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=50363461",
+          "metric_label": "738 HN · 202 cmt"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-rtx-spark",
+      "rank": 6,
+      "category": "industry",
+      "heat": 68,
+      "velocity": 64,
+      "raw_heat": 84,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Linux AI Slowdown",
+      "bubble_meta": "H68 · 617 HN · 1/5",
+      "headline": "RTX Spark cuts Linux speed to 35%",
+      "why_it_matters": "Encrypted firmware slows RTX Spark inference on Linux.",
+      "plain_headline": "RTX Spark slows on Linux",
+      "key_metric": "617 HN · 293 cmt",
+      "detail": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_771d04f9"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Nvidia RTX Spark encrypted firmware slows",
+          "publisher": "Mindstudio",
+          "family": "community",
+          "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop",
+          "metric_label": "617 HN · 293 cmt"
+        }
+      ]
+    },
+    {
+      "id": "a-decent",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 64,
+      "velocity": 73,
+      "raw_heat": 84,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "$20K Image Model",
+      "bubble_meta": "H64 · 287 HN · 1/5",
+      "headline": "Open image model trained for about $20K",
+      "why_it_matters": "Apache 2.0 text-to-image model trained for ~$20K.",
+      "plain_headline": "$20K open image model",
+      "key_metric": "287 HN · 30 cmt",
+      "detail": "A decent text-to-image model trained for ~$20K (Apache 2.0 Weights)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0fc0f6ed"
+        ]
+      },
+      "sources": [
+        {
+          "label": "A decent text-to-image model trained for ~$20K",
+          "publisher": "Linum",
+          "family": "community",
+          "url": "https://www.linum.ai/field-notes/pjit-21k",
+          "metric_label": "287 HN · 30 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-progress-on-provable-1",
+      "category": "models",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "Progress on provable inference for large language models",
+      "metric_label": "241 HN · 122 cmt",
+      "url": "https://www.anthropic.com/research/provable-inference",
+      "cluster_id": "c_7b93706a"
+    },
+    {
+      "id": "amb-geoffrey-hinton-it-m-2",
+      "category": "industry",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "Geoffrey Hinton: it might turn out we were better",
+      "metric_label": "322 HN · 328 cmt",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai",
+      "cluster_id": "c_dc34df39"
+    },
+    {
+      "id": "amb-openai-to-acquire-pi-3",
+      "category": "industry",
+      "velocity": 23,
+      "heat": 74,
+      "headline": "OpenAI to acquire Pierre Computer Company",
+      "metric_label": "266 HN · 94 cmt",
+      "url": "https://openai.com/index/openai-to-acquire-pierre/",
+      "cluster_id": "c_3a06f84c"
+    },
+    {
+      "id": "amb-qualcomm-cloud-ai-10-4",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "Qualcomm Cloud AI 100 Ultra",
+      "metric_label": "170 HN · 64 cmt",
+      "url": "https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra",
+      "cluster_id": "c_5ccdc48d"
+    },
+    {
+      "id": "amb-everything-is-an-ai-5",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "Everything is an AI scam now",
+      "metric_label": "152 HN · 62 cmt",
+      "url": "https://www.davidralphlewis.co.uk/posts/everything-is-an-ai-scam-now/",
+      "cluster_id": "c_ad486aac"
+    },
+    {
+      "id": "amb-yc-s-garry-tan-uses-6",
+      "category": "agents",
+      "velocity": 23,
+      "heat": 74,
+      "headline": "YC's Garry Tan uses AI agents so much, he",
+      "metric_label": "112 HN · 179 cmt",
+      "url": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/",
+      "cluster_id": "c_793a7365"
+    },
+    {
+      "id": "amb-launch-hn-kino-ai-yc-7",
+      "category": "agents",
+      "velocity": 27,
+      "heat": 72,
+      "headline": "Kino AI (YC S23) – AI media manager",
+      "metric_label": "112 HN · 37 cmt",
+      "url": "https://news.ycombinator.com/item?id=50368804",
+      "cluster_id": "c_2b5f926b"
+    },
+    {
+      "id": "amb-tiger-ai-lab-website-8",
+      "category": "opensource",
+      "velocity": 18,
+      "heat": 74,
+      "headline": "TIGER-AI-Lab/WebsiteBench",
+      "metric_label": "879 stars · 879/d",
+      "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+      "cluster_id": "c_7f90c5b5"
+    },
+    {
+      "id": "amb-rtx-5090-street-pric-9",
+      "category": "agents",
+      "velocity": 15,
+      "heat": 65,
+      "headline": "RTX 5090 Street Prices Top $9k as Nvidia GPU",
+      "metric_label": "78 HN · 88 cmt",
+      "url": "https://aroundprague.cz/en/news/us/rtx-5090-street-prices-top-9-000-as-nvidia-gpu-costs-climb",
+      "cluster_id": "c_00f4ce2f"
+    },
+    {
+      "id": "amb-hyperionaidev-smolma-10",
+      "category": "agents",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "hyperionaidev/smolmaxxing",
+      "metric_label": "1.2k stars · 1183/d",
+      "url": "https://github.com/hyperionaidev/smolmaxxing",
+      "cluster_id": "c_f4943725"
+    },
+    {
+      "id": "amb-ai-data-centers-comp-11",
+      "category": "industry",
+      "velocity": 21,
+      "heat": 59,
+      "headline": "AI data centers comprehensively defeated at US midterm",
+      "metric_label": "56 HN · 2 cmt",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-comprehensively-defeated-at-us-midterm-elections-45-measures-put-on-the-ballot-as-americans-overwhelmingly-vote-against-developments",
+      "cluster_id": "c_daa8130c"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "TIGER-AI-Lab/WebsiteBench",
+      "note": "Tests AI agents rebuilding websites via browser.",
+      "metric": "879 stars · 879/d",
+      "category": "opensource",
+      "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+      "detail": "Can AI agents rebuild websites through browser exploration?",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7f90c5b5"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Behind Video Generation",
+      "note": "Kling: video bottleneck shifts to semantic control.",
+      "metric": "87 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.04916",
+      "detail": "Video generation has progressed from isolated clips to coherent short-form audiovisual sequences, and the bottleneck is shifting from rendering to semantic control. This report summarizes the observations and insights on multimodal understanding gained from su",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6dc982f8"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "$20K Open Image Model",
+      "note": "Apache 2.0 text-to-image model trained for $20K.",
+      "metric": "287 HN · 30 cmt",
+      "category": "opensource",
+      "url": "https://www.linum.ai/field-notes/pjit-21k",
+      "detail": "Show HN: A decent text-to-image model trained for ~$20K (Apache 2.0 Weights)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0fc0f6ed"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$200K",
+      "note": "Garry Tan's max annual AI token spend.",
+      "plain_note": "Garry Tan's top yearly AI token spend.",
+      "source_label": "TechCrunch · Nov 4",
+      "category": "agents",
+      "url": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/",
+      "detail": "YC's Garry Tan uses AI agents so much, he spends up to $200K a year on tokens",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_793a7365"
+        ]
+      }
+    }
+  ]
+}

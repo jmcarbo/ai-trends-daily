@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-19",
+  "edition_number": 19,
+  "generated_at": "2026-11-19T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Gemini 4 Neon tops rankings as Anthropic debuts on Nasdaq.",
+    "pulse_index": 86,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "-1 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 85,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 33,
+      "trend_count": 2,
+      "signal_count": 3
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 24,
+      "trend_count": 2,
+      "signal_count": 24
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 26
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 43,
+      "trend_count": 3,
+      "signal_count": 16
+    }
+  ],
+  "trends": [
+    {
+      "id": "gemini-4-neon",
+      "rank": 1,
+      "category": "models",
+      "heat": 93,
+      "velocity": 84,
+      "raw_heat": 97,
+      "stage": "sustained",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -3,
+        "days_active": 2
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Neon ranks #1",
+      "bubble_meta": "H93 · 378 HN · 1/5",
+      "headline": "Gemini 4 Neon tops Models Engineering Index",
+      "why_it_matters": "The model drew 378 points and 249 comments after topping the index.",
+      "plain_headline": "Gemini 4 Neon ranks #1 in engineering.",
+      "key_metric": "378 HN · 249 cmt",
+      "detail": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ed33061e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Gemini 4 Neon is the new #1",
+          "publisher": "Github",
+          "family": "community",
+          "url": "https://git-aarvin.github.io/mei/",
+          "metric_label": "378 HN · 249 cmt"
+        }
+      ],
+      "plain_summary": "Gemini 4 Neon took #1 on the Models Engineering Index, drawing 378 points and 249 comments."
+    },
+    {
+      "id": "claude-solves-two",
+      "rank": 2,
+      "category": "models",
+      "heat": 88,
+      "velocity": 66,
+      "raw_heat": 95,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Black hole physics",
+      "bubble_meta": "H88 · 580 HN · 1/5",
+      "headline": "Claude solves two black hole problems",
+      "why_it_matters": "AI resolves two open problems in black hole physics.",
+      "plain_headline": "AI solves 2 physics puzzles",
+      "key_metric": "580 HN · 274 cmt",
+      "detail": "Claude solves two open problems in the physics of black holes",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_be373132"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude solves two open problems in the physics",
+          "publisher": "Anthropic",
+          "family": "community",
+          "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+          "metric_label": "580 HN · 274 cmt"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-s-nasdaq",
+      "rank": 3,
+      "category": "industry",
+      "heat": 82,
+      "velocity": 77,
+      "raw_heat": 94,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Anthropic Nasdaq",
+      "bubble_meta": "H82 · 1148 HN · 1/5",
+      "headline": "Anthropic makes its debut on Nasdaq",
+      "why_it_matters": "Listing draws 1,148 points and 2,347 comments.",
+      "plain_headline": "Anthropic debuts on Nasdaq",
+      "key_metric": "1148 HN · 2347 cmt",
+      "detail": "Anthropic’s Nasdaq debut",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bab1a902"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic’s Nasdaq debut",
+          "publisher": "Reuters",
+          "family": "community",
+          "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
+          "metric_label": "1148 HN · 2347 cmt"
+        }
+      ]
+    },
+    {
+      "id": "fuck-your-ai",
+      "rank": 4,
+      "category": "industry",
+      "heat": 78,
+      "velocity": 64,
+      "raw_heat": 94,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI safeguard debate",
+      "bubble_meta": "H78 · 619 HN · 1/5",
+      "headline": "Post pushes back against AI safeguards",
+      "why_it_matters": "Critique of AI safeguards draws 619 HN points.",
+      "plain_headline": "Pushback on AI safeguards",
+      "key_metric": "619 HN · 253 cmt",
+      "detail": "Fuck Your AI Safeguards",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_32cca7ee"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Fuck Your AI Safeguards",
+          "publisher": "Ounapuu",
+          "family": "community",
+          "url": "https://ounapuu.ee/posts/2026/11/19/unsafeguards/",
+          "metric_label": "619 HN · 253 cmt"
+        }
+      ]
+    },
+    {
+      "id": "pete-warden",
+      "rank": 5,
+      "category": "industry",
+      "heat": 73,
+      "velocity": 59,
+      "raw_heat": 87,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Local AI hardware",
+      "bubble_meta": "H73 · 274 HN · 1/5",
+      "headline": "Pete Warden on local AI and hardware",
+      "why_it_matters": "Covers open models, voice UI, and future hardware.",
+      "plain_headline": "Future of local AI hardware",
+      "key_metric": "274 HN · 254 cmt",
+      "detail": "Pete Warden on local AI, open models, voice interfaces, the future of hardware",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_849bf67a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Pete Warden on local AI, open models, voice",
+          "publisher": "Thedataexchange",
+          "family": "community",
+          "url": "https://thedataexchange.media/pete-warden-moonshine/",
+          "metric_label": "274 HN · 254 cmt"
+        }
+      ]
+    },
+    {
+      "id": "should-governments",
+      "rank": 6,
+      "category": "agents",
+      "heat": 67,
+      "velocity": 54,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Slowing frontier AI",
+      "bubble_meta": "H67 · 116 HN · 1/5",
+      "headline": "Coxon, Hanson debate slowing frontier AI",
+      "why_it_matters": "Debates whether governments should slow frontier AI.",
+      "plain_headline": "Should states slow down AI?",
+      "key_metric": "116 HN · 266 cmt",
+      "detail": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2b5c9a76"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Should governments slow frontier AI? Jacob Coxon",
+          "publisher": "Youtube",
+          "family": "community",
+          "url": "https://www.youtube.com/watch?v=lwfewYL7X0o",
+          "metric_label": "116 HN · 266 cmt"
+        }
+      ]
+    },
+    {
+      "id": "videoturko",
+      "rank": 7,
+      "category": "agents",
+      "heat": 63,
+      "velocity": 73,
+      "raw_heat": 90,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "MiniMax H3 patch",
+      "bubble_meta": "H63 · 308 GH · 1/5",
+      "headline": "VideoTurko runs MiniMax H3 on 1050 Ti",
+      "why_it_matters": "Patches cut memory to render 209 frames at once.",
+      "plain_headline": "MiniMax H3 on 4GB GPU",
+      "key_metric": "308 GH stars",
+      "detail": "MiniMax H3 on a 4 GB GTX 1050 Ti: stable-diffusion.cpp memory patches, up to 209 frames (8.7 s) in one pass",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0d949d25"
+        ]
+      },
+      "sources": [
+        {
+          "label": "alexturkey/VideoTurko",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/alexturkey/VideoTurko",
+          "metric_label": "308 stars · 308/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-ai-isn-t-replacing-y-1",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "AI isn't replacing your job. It's turning it",
+      "metric_label": "153 HN · 84 cmt",
+      "url": "https://restofworld.org/2026/ai-jobs-skills-gig-work/",
+      "cluster_id": "c_4fbc0224"
+    },
+    {
+      "id": "amb-chrome-ai-features-w-2",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "Chrome AI features wasting much bandwidth",
+      "metric_label": "134 HN · 51 cmt",
+      "url": "https://perishablepress.com/chrome-ai-wasting-much-bandwidth/",
+      "cluster_id": "c_3c558e42"
+    },
+    {
+      "id": "amb-the-ai-superintellig-3",
+      "category": "industry",
+      "velocity": 17,
+      "heat": 73,
+      "headline": "The AI Superintelligence Debate Has Serious Flaws",
+      "metric_label": "109 HN · 165 cmt",
+      "url": "https://spectrum.ieee.org/ai-superintelligence-debate",
+      "cluster_id": "c_97b20df2"
+    },
+    {
+      "id": "amb-gemini-4-neon-looks-4",
+      "category": "models",
+      "velocity": 10,
+      "heat": 69,
+      "headline": "Gemini 4 Neon looks like an Opus 5.5 competitor",
+      "metric_label": "259 HN · 82 cmt",
+      "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
+      "cluster_id": "c_9491587c"
+    },
+    {
+      "id": "amb-ai-came-for-the-code-5",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 70,
+      "headline": "AI came for the coders. Understanding why tells us",
+      "metric_label": "68 HN · 82 cmt",
+      "url": "https://www.robertpeake.com/archives/104254-ai-came-for-the-coders-understanding-why-tells-us-whos-next.html",
+      "cluster_id": "c_c736cb83"
+    },
+    {
+      "id": "amb-deepmind-employees-a-6",
+      "category": "industry",
+      "velocity": 14,
+      "heat": 68,
+      "headline": "DeepMind Employees Are Unionising",
+      "metric_label": "124 HN · 90 cmt",
+      "url": "https://www.gdmunion.co.uk",
+      "cluster_id": "c_48883472"
+    },
+    {
+      "id": "amb-court-4th-amendment-7",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 69,
+      "headline": "Court: 4th Amendment Disallows Use Of AI-Generated",
+      "metric_label": "72 HN · 21 cmt",
+      "url": "https://www.techdirt.com/2026/11/19/court-tells-cops-that-the-4th-amendment-doesnt-cover-ai-generated-probable-cause/",
+      "cluster_id": "c_b16b1f08"
+    },
+    {
+      "id": "amb-openai-still-has-a-w-8",
+      "category": "industry",
+      "velocity": 19,
+      "heat": 68,
+      "headline": "OpenAI still has a WebRTC Problem",
+      "metric_label": "101 HN · 32 cmt",
+      "url": "https://moq.dev/blog/webrtc-is-still-the-problem/",
+      "cluster_id": "c_e8e0a324"
+    },
+    {
+      "id": "amb-cindyzhan1-domain-aw-9",
+      "category": "opensource",
+      "velocity": 25,
+      "heat": 74,
+      "headline": "Cindyzhan1/domain-aware-product-research-skill",
+      "metric_label": "401 stars · 401/d",
+      "url": "https://github.com/Cindyzhan1/domain-aware-product-research-skill",
+      "cluster_id": "c_b4235340"
+    },
+    {
+      "id": "amb-iamajmeena-neonclipp-10",
+      "category": "opensource",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "iamajmeena/neonclipping: Paste a link, get captioned 9:16",
+      "metric_label": "3.2k stars · 3188/d",
+      "url": "https://github.com/iamajmeena/neonclipping",
+      "cluster_id": "c_af9236a4"
+    },
+    {
+      "id": "amb-no-bailout-for-the-a-11",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 64,
+      "headline": "No Bailout for the AI Bubble, Anthropic IPO Protesters",
+      "metric_label": "51 HN · 36 cmt",
+      "url": "https://www.techpolicy.press/no-bailout-for-the-ai-bubble-anthropic-ipo-protesters-say/",
+      "cluster_id": "c_561f788d"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "alexturkey/VideoTurko",
+      "note": "Renders 209 MiniMax H3 frames on 1050 Ti.",
+      "metric": "308 stars · 308/d",
+      "category": "opensource",
+      "url": "https://github.com/alexturkey/VideoTurko",
+      "detail": "MiniMax H3 on a 4 GB GTX 1050 Ti: stable-diffusion.cpp memory patches, up to 209 frames (8.7 s) in one pass",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0d949d25"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Jeveration System One Models",
+      "note": "Generates images in one forward pass using Jev.",
+      "metric": "130 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.24738",
+      "detail": "System One models such as Jev return decisions through fast, parallel prediction. In this paper, we introduce Jeveration, showing that the same decision paradigm can also generate high-quality images in a single forward pass. Jeveration builds on a frozen visi",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_217c28d7"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "iamajmeena/neonclipping",
+      "note": "Local engine turns links into captioned 9:16 clips.",
+      "metric": "3.2k stars · 3188/d",
+      "category": "opensource",
+      "url": "https://github.com/iamajmeena/neonclipping",
+      "detail": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_af9236a4"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.1k pts",
+      "note": "Hacker News points for Anthropic's Nasdaq debut.",
+      "plain_note": "HN votes for Anthropic's Nasdaq debut.",
+      "source_label": "HN · Nov 19",
+      "category": "industry",
+      "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
+      "detail": "Reached 1148 points on Hacker News: Anthropic’s Nasdaq debut",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bab1a902"
+        ]
+      }
+    }
+  ]
+}

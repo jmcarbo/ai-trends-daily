@@ -1,0 +1,564 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-20",
+  "edition_number": 20,
+  "generated_at": "2026-11-20T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Self-modifying LLMs emerge as AI sell-off erases Nasdaq gains.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "-1 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 81,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 37,
+      "trend_count": 3,
+      "signal_count": 23
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 31
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 17,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 46,
+      "trend_count": 3,
+      "signal_count": 15
+    }
+  ],
+  "trends": [
+    {
+      "id": "language-models-can",
+      "rank": 1,
+      "category": "research",
+      "heat": 93,
+      "velocity": 81,
+      "raw_heat": 100,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Self-editing LLMs",
+      "bubble_meta": "H93 · 494 HN · 2/5",
+      "headline": "Language models can rewrite their own weights",
+      "why_it_matters": "Draws 494 Hacker News points and 147 comments on self-modifying LLMs.",
+      "plain_headline": "AI models can rewrite their own weights.",
+      "key_metric": "494 HN · 147 cmt",
+      "detail": "Language Models Can Rewrite Their Own Weights",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "research"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4deaf143"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Language Models Can Rewrite Their Own Weights",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2611.21885",
+          "metric_label": "494 HN · 147 cmt"
+        },
+        {
+          "label": "Language Models Can Rewrite Their Own Weights",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2611.21885",
+          "metric_label": "24 HF upvotes"
+        }
+      ],
+      "plain_summary": "Work showing models can edit their own weights drew 494 points and 147 comments."
+    },
+    {
+      "id": "slopstrap-make",
+      "rank": 2,
+      "category": "industry",
+      "heat": 88,
+      "velocity": 80,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Slopstrap vibecode",
+      "bubble_meta": "H88 · 823 HN · 1/5",
+      "headline": "Slopstrap mimics hastily vibecoded sites",
+      "why_it_matters": "Tool makes sites look hastily vibecoded.",
+      "plain_headline": "Make sites look vibecoded",
+      "key_metric": "823 HN · 153 cmt",
+      "detail": "Slopstrap – Make your site look hastily vibecoded",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5f05718b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Slopstrap – Make your site look hastily",
+          "publisher": "Mikelacher",
+          "family": "community",
+          "url": "https://slopstrap.mikelacher.com/",
+          "metric_label": "823 HN · 153 cmt"
+        }
+      ]
+    },
+    {
+      "id": "nasdaq-erases-all",
+      "rank": 3,
+      "category": "industry",
+      "heat": 82,
+      "velocity": 60,
+      "raw_heat": 90,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Nasdaq AI sell-off",
+      "bubble_meta": "H82 · 533 HN · 1/5",
+      "headline": "AI sell-off erases Nasdaq 2026 gains",
+      "why_it_matters": "Sell-off hits Anthropic's second day of trading.",
+      "plain_headline": "AI sell-off hits Nasdaq",
+      "key_metric": "533 HN · 943 cmt",
+      "detail": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_fda5004e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Nasdaq erases all 2026 gains as AI sell-off",
+          "publisher": "Theguardian",
+          "family": "community",
+          "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+          "metric_label": "533 HN · 943 cmt"
+        }
+      ]
+    },
+    {
+      "id": "google-workers-tell",
+      "rank": 4,
+      "category": "industry",
+      "heat": 78,
+      "velocity": 53,
+      "raw_heat": 88,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "School AI pushback",
+      "bubble_meta": "H78 · 285 HN · 1/5",
+      "headline": "Google workers back schools refusing AI",
+      "why_it_matters": "Staff urge Google not to punish AI-averse schools.",
+      "plain_headline": "Google staff back schools",
+      "key_metric": "285 HN · 231 cmt",
+      "detail": "Google workers tell their employer not to punish schools that don't want AI",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_83f2b5d1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Google workers tell their employer not to punish",
+          "publisher": "Motherjones",
+          "family": "community",
+          "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
+          "metric_label": "285 HN · 231 cmt"
+        }
+      ]
+    },
+    {
+      "id": "restricting-ai",
+      "rank": 5,
+      "category": "agents",
+      "heat": 73,
+      "velocity": 42,
+      "raw_heat": 85,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Mobile data limits",
+      "bubble_meta": "H73 · 585 HN · 1/5",
+      "headline": "Curbing AI agent data capture on mobile",
+      "why_it_matters": "Focuses on curbing mobile OS agent data capture.",
+      "plain_headline": "Limiting mobile AI agents",
+      "key_metric": "585 HN · 350 cmt",
+      "detail": "Restricting AI agents in mobile operating systems platforms from capturing data",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c4ca83ba"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Restricting AI agents in mobile operating",
+          "publisher": "Signal",
+          "family": "community",
+          "url": "https://signal.org/blog/protecting-your-privacy/",
+          "metric_label": "585 HN · 350 cmt"
+        }
+      ]
+    },
+    {
+      "id": "agent-theater",
+      "rank": 6,
+      "category": "agents",
+      "heat": 67,
+      "velocity": 54,
+      "raw_heat": 90,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Agent Theater",
+      "bubble_meta": "H67 · 317 GH · 1/5",
+      "headline": "Agent Theater puts AI on pixel-art stage",
+      "why_it_matters": "Shows Claude Code agents live on a pixel-art stage.",
+      "plain_headline": "Pixel-art stage for AI bots",
+      "key_metric": "317 GH stars",
+      "detail": "Your AI agents, live on a pixel-art stage. Works with Claude Code.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9c9aa209"
+        ]
+      },
+      "sources": [
+        {
+          "label": "tarqmamdouh/agent-theater",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/tarqmamdouh/agent-theater",
+          "metric_label": "317 stars · 317/d"
+        }
+      ]
+    },
+    {
+      "id": "research-sources",
+      "rank": 7,
+      "category": "agents",
+      "heat": 63,
+      "velocity": 73,
+      "raw_heat": 87,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Research sources",
+      "bubble_meta": "H63 · 695 GH · 1/5",
+      "headline": "Tool opens X, Reddit to AI agents",
+      "why_it_matters": "Lets agents read X and Reddit beyond web search.",
+      "plain_headline": "AI reads X and Reddit",
+      "key_metric": "695 GH stars",
+      "detail": "Lets AI agents read what web search misses on X, Reddit and more",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_190e765f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "SamuelZ12/research-sources",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/SamuelZ12/research-sources",
+          "metric_label": "695 stars · 695/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-frostbite-a-new-cpu-1",
+      "category": "industry",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "Frostbite: A new CPU architecture discovered, designed",
+      "metric_label": "689 HN · 372 cmt",
+      "url": "https://architectlabs.com/blog/frostbite",
+      "cluster_id": "c_00002822"
+    },
+    {
+      "id": "amb-vibecoding-an-infere-2",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "Vibecoding an inference chip",
+      "metric_label": "180 HN · 80 cmt",
+      "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
+      "cluster_id": "c_3e30621e"
+    },
+    {
+      "id": "amb-ai-is-giving-everyon-3",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "AI is giving everyone the same advice",
+      "metric_label": "129 HN · 56 cmt",
+      "url": "https://a90.com/experiments/same-advice/",
+      "cluster_id": "c_9d9e2c9f"
+    },
+    {
+      "id": "amb-what-comes-after-agi-4",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 72,
+      "headline": "What Comes After AGI?",
+      "metric_label": "179 HN · 350 cmt",
+      "url": "https://institute.deepmind.com/essays/what-comes-after-agi/",
+      "cluster_id": "c_93201ff2"
+    },
+    {
+      "id": "amb-danielwh2-sprite-sta-5",
+      "category": "agents",
+      "velocity": 21,
+      "heat": 74,
+      "headline": "danielwh2/sprite-stacking",
+      "metric_label": "1.4k stars · 1351/d",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "cluster_id": "c_807dc1c1"
+    },
+    {
+      "id": "amb-leaky-ai-supply-chai-6",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 67,
+      "headline": "Leaky AI supply chain is exposing secret user data",
+      "metric_label": "71 HN · 8 cmt",
+      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+      "cluster_id": "c_6e086317"
+    },
+    {
+      "id": "amb-anthropic-s-ipo-bust-7",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 66,
+      "headline": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall",
+      "metric_label": "67 HN · 5 cmt",
+      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
+      "cluster_id": "c_f65661a3"
+    },
+    {
+      "id": "amb-the-hungry-butler-ef-8",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 65,
+      "headline": "The Hungry Butler Effect",
+      "metric_label": "56 HN · 20 cmt",
+      "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
+      "cluster_id": "c_d3325aea"
+    },
+    {
+      "id": "amb-a-few-hours-ago-goog-9",
+      "category": "opensource",
+      "velocity": 29,
+      "heat": 65,
+      "headline": "A few hours ago Google DeepMind created a math",
+      "metric_label": "47 HN · 32 cmt",
+      "url": "https://github.com/google-deepmind/math-horizon",
+      "cluster_id": "c_5ffe95fe"
+    },
+    {
+      "id": "amb-epic-games-turns-to-10",
+      "category": "industry",
+      "velocity": 16,
+      "heat": 62,
+      "headline": "Epic Games Turns to AI Coding for the Unreal",
+      "metric_label": "58 HN · 62 cmt",
+      "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+      "cluster_id": "c_14b67ddd"
+    },
+    {
+      "id": "amb-chatgpt-for-snes-11",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 60,
+      "headline": "ChatGPT for SNES",
+      "metric_label": "128 HN · 42 cmt",
+      "url": "https://www.bxfoundry.com/chatgpt_snes/",
+      "cluster_id": "c_d6421e34"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "tarqmamdouh/agent-theater",
+      "note": "Displays Claude Code agents on a pixel-art stage.",
+      "metric": "317 stars · 317/d",
+      "category": "opensource",
+      "url": "https://github.com/tarqmamdouh/agent-theater",
+      "detail": "Your AI agents, live on a pixel-art stage. Works with Claude Code.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9c9aa209"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Models Rewrite Own Weights",
+      "note": "Shows frontier models can edit their own weights.",
+      "metric": "24 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.21885",
+      "detail": "Language models are trained once, frozen and deployed: improving one again takes another training run, and a prompt, a scaffold or extra computation at inference is gone once the task ends. A frontier model has been shown to edit the weights of a much smaller",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4deaf143"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "INK-Q/agy-fast",
+      "note": "MCP plugin cuts Antigravity turns and token quota.",
+      "metric": "3.1k stars · 1544/d",
+      "category": "agents",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "detail": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_efdc44ad"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$4T",
+      "note": "Wall Street AI wipeout deepened by Anthropic IPO.",
+      "plain_note": "Wall Street AI market wipeout.",
+      "source_label": "Wsj · Nov 20",
+      "category": "industry",
+      "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
+      "detail": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f65661a3"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+What's cooking in AI today (10 NOV 2026) — Pulse 85/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+Apple plans local AI Mac app; Amazon drops Sonnet 4.6.
+
+Top 7 signals from the last 48 hours:
+#1 Apple plans Mac app to simplify local AI — Upcoming Mac app draws 580 HN points and 572 comments.
+#2 Tracking flaws found by Anthropic — Tracker of Anthropic-found flaws draws 461 HN points.
+#3 Move coding agents to modern JS — Guide pushes modern web primitives over 2019 JS.
+#4 Claude Whiteboards, Sheets, and Data — Whiteboards, Sheets, and Data draw 299 HN points.
+#5 Gemini 4 Carbon is now available — Availability post draws 296 HN points, 165 comments.
+#6 Amazon replaces Sonnet 4.6 with Strands — Switching to Strands Decider saves Amazon millions.
+#7 Yogurt keeps AI meeting notes local — Open-source local meeting notes with no bot; 4.0k stars.
+
+Builder Radar:
+• TOP REPO: FrigadeHQ/yogurt (4.0k stars · 4007/d) — Private, bot-free AI meeting notes on your computer.
+• STANDOUT PAPER: Tactile Robot Manipulation (107 HF upvotes) — Learns tactile features for dexterous manipulation.
+• TRENDING MODEL: Gemini 4 Carbon (296 HN · 165 cmt) — Gemini 4 Carbon availability sparks HN discussion.
+• BY THE NUMBERS: 736 pts — HN points for Amazon Strands Decider story. (HN · Nov 10)
+
+Compiled from 3/3 historical public archives (80 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Apple plans Mac app to simplify local AI: https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/
+#2 Tracking flaws found by Anthropic: https://www.vulncheck.com/blog/anthropic-glasswing-november-update
+#3 Move coding agents to modern JS: https://github.com/GoogleChrome/modern-web-guidance
+#4 Claude Whiteboards, Sheets, and Data: https://claude.com/resources/articles/sheets-whiteboards-data
+#5 Gemini 4 Carbon is now available: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
+#6 Amazon replaces Sonnet 4.6 with Strands: https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/
+#7 Yogurt keeps AI meeting notes local: https://github.com/FrigadeHQ/yogurt
+[TOP REPO] FrigadeHQ/yogurt: https://github.com/FrigadeHQ/yogurt
+[STANDOUT PAPER] Tactile Robot Manipulation: https://huggingface.co/papers/2611.12806
+[TRENDING MODEL] Gemini 4 Carbon: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
+[BY THE NUMBERS] 736 pts (HN · Nov 10): https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/

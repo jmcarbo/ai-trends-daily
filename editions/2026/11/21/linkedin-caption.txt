@@ -1,0 +1,38 @@
+What's cooking in AI today (21 NOV 2026) — Pulse 77/100 (HEATED) · AGENT TOOLING SURGE.
+
+Agents gain EU law via MCP alongside Linux iOS sims.
+
+Top 7 signals from the last 48 hours:
+#1 Pandex serves EU law to agents over MCP — Draws 141 HN points by exposing official European law to AI workflows.
+#2 Agent-Sim runs iOS simulators on Linux — AI agents run iOS simulators on GPU-free Linux VMs.
+#3 ContentSkills equips agents for video — Agents script, edit, and post videos with DM flows.
+#4 Anthropic IPO bank ends stock support — The bank closed its position meant to steady shares.
+#5 Neonclipping cuts captioned 9:16 clips — Free local engine turns links into vertical clips.
+#6 Skill tunes local LLM serving speed — Agent skill hill-climbs local LLM inference speed.
+#7 Toolkit inspects Google AI Pro offers — Terminal tool checks Google AI Pro offers via ADB.
+
+Builder Radar:
+• TOP REPO: Developing-Gamer/agent-sim (671 stars · 671/d) — Runs iOS simulators on GPU-free Linux VMs.
+• STANDOUT PAPER: Mind2Act World (56 HF upvotes) — Tests robot reasoning, action, and composition.
+• TRENDING MODEL: WeVisForensics (54 HF upvotes) — Self-evolving agent detects AI-generated video.
+• BY THE NUMBERS: 5.3k — GitHub stars for EL4CTEO/fast-anything tool. (GitHub · Nov 21)
+
+Compiled from 3/3 historical public archives (63 signals -> 63 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Pandex serves EU law to agents over MCP: https://www.pandex.io
+#2 Agent-Sim runs iOS simulators on Linux: https://github.com/Developing-Gamer/agent-sim
+#3 ContentSkills equips agents for video: https://github.com/blotato/contentskills
+#4 Anthropic IPO bank ends stock support: https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20
+#5 Neonclipping cuts captioned 9:16 clips: https://github.com/iamajmeena/neonclipping
+#6 Skill tunes local LLM serving speed: https://github.com/sybil-solutions/inference-optimisation-skill
+#7 Toolkit inspects Google AI Pro offers: https://github.com/hoangsvit/google-ai
+[TOP REPO] Developing-Gamer/agent-sim: https://github.com/Developing-Gamer/agent-sim
+[STANDOUT PAPER] Mind2Act World: https://huggingface.co/papers/2611.26444
+[TRENDING MODEL] WeVisForensics: https://huggingface.co/papers/2611.21373
+[BY THE NUMBERS] 5.3k (GitHub · Nov 21): https://github.com/EL4CTEO/fast-anything

@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-02",
+  "edition_number": 2,
+  "generated_at": "2026-11-02T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Anthropic IPO debate, Astra editing Qwen weights, and OpenAI Git.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+3 vs prior day · 5 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 82,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 15,
+      "trend_count": 1,
+      "signal_count": 3
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 25,
+      "trend_count": 2,
+      "signal_count": 18
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 37
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 44,
+      "trend_count": 3,
+      "signal_count": 12
+    }
+  ],
+  "trends": [
+    {
+      "id": "the-sec-should",
+      "rank": 1,
+      "category": "industry",
+      "heat": 93,
+      "velocity": 84,
+      "raw_heat": 99,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Anthropic IPO",
+      "bubble_meta": "H93 · 406 HN · 1/5",
+      "headline": "SEC urged to block Anthropic's IPO",
+      "why_it_matters": "Public-protection case against the IPO drew 324 HN comments.",
+      "plain_headline": "Op-ed urges SEC to block Anthropic's IPO.",
+      "key_metric": "406 HN · 324 cmt",
+      "detail": "The SEC Should Block Anthropic's IPO to Protect the Public",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_150a24da"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The SEC Should Block Anthropic's IPO to Protect",
+          "publisher": "Techpolicy",
+          "family": "community",
+          "url": "https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/",
+          "metric_label": "406 HN · 324 cmt"
+        }
+      ],
+      "plain_summary": "An opinion piece argues regulators should block Anthropic's IPO for public protection."
+    },
+    {
+      "id": "astra-can-read",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 88,
+      "velocity": 79,
+      "raw_heat": 96,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Weight Editing",
+      "bubble_meta": "H88 · 2971 HN · 1/5",
+      "headline": "Astra edits model weights to boost Qwen",
+      "why_it_matters": "Weight-editing demo on Qwen drew 2,971 HN points.",
+      "plain_headline": "Astra edits Qwen weights",
+      "key_metric": "2971 HN · 902 cmt",
+      "detail": "Astra can read and write weights to improve Qwen",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_38c41eb0"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Astra can read and write weights to improve",
+          "publisher": "Github",
+          "family": "community",
+          "url": "https://rikiyat.github.io/blog/weight-space-programming/",
+          "metric_label": "2971 HN · 902 cmt"
+        }
+      ]
+    },
+    {
+      "id": "scaling-git",
+      "rank": 3,
+      "category": "models",
+      "heat": 82,
+      "velocity": 84,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "OpenAI Git",
+      "bubble_meta": "H82 · 272 HN · 1/5",
+      "headline": "OpenAI details how it scales Git",
+      "why_it_matters": "OpenAI post on scaling Git sparked 182 HN comments.",
+      "plain_headline": "Scaling Git at OpenAI",
+      "key_metric": "272 HN · 182 cmt",
+      "detail": "Scaling Git at OpenAI",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_de4cf53f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Scaling Git at OpenAI",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/scaling-git-at-openai/",
+          "metric_label": "272 HN · 182 cmt"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-s-growth",
+      "rank": 4,
+      "category": "industry",
+      "heat": 78,
+      "velocity": 72,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Growth Flattened",
+      "bubble_meta": "H78 · 228 HN · 1/5",
+      "headline": "Report claims Anthropic growth flattened",
+      "why_it_matters": "Claims of stalling Anthropic growth drew 280 comments.",
+      "plain_headline": "Anthropic growth flattened",
+      "key_metric": "228 HN · 280 cmt",
+      "detail": "Anthropic's growth just flattened",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3a6efdad"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic's growth just flattened",
+          "publisher": "Regenerator1",
+          "family": "community",
+          "url": "https://www.regenerator1.com/p/anthropics-growth-just-flattened",
+          "metric_label": "228 HN · 280 cmt"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-s",
+      "rank": 5,
+      "category": "agents",
+      "heat": 73,
+      "velocity": 59,
+      "raw_heat": 91,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Internal AI Cost",
+      "bubble_meta": "H73 · 353 HN · 1/5",
+      "headline": "Anthropic AI use tops employee pay",
+      "why_it_matters": "Internal AI use at retail value tops staff pay.",
+      "plain_headline": "Anthropic AI use tops pay",
+      "key_metric": "353 HN · 274 cmt",
+      "detail": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5464a863"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic's internal AI use, at retail prices",
+          "publisher": "Businessinsider",
+          "family": "community",
+          "url": "https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11",
+          "metric_label": "353 HN · 274 cmt"
+        }
+      ]
+    },
+    {
+      "id": "fujifilm-to-boost",
+      "rank": 6,
+      "category": "industry",
+      "heat": 67,
+      "velocity": 61,
+      "raw_heat": 90,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Tape Storage",
+      "bubble_meta": "H67 · 537 HN · 1/5",
+      "headline": "Fujifilm lifts tape output 5x for AI",
+      "why_it_matters": "AI archiving demand pushes Fujifilm to 5x tape output.",
+      "plain_headline": "Fujifilm expands tape 5x",
+      "key_metric": "537 HN · 232 cmt",
+      "detail": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_09484dfe"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Fujifilm to boost tape production 5x as AI",
+          "publisher": "Ars Technica",
+          "family": "community",
+          "url": "https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/",
+          "metric_label": "537 HN · 232 cmt"
+        }
+      ]
+    },
+    {
+      "id": "basically-no-one",
+      "rank": 7,
+      "category": "agents",
+      "heat": 63,
+      "velocity": 73,
+      "raw_heat": 85,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "DoorDash Agents",
+      "bubble_meta": "H63 · 178 HN · 1/5",
+      "headline": "Few use AI agents for DoorDash orders",
+      "why_it_matters": "Low agent use on DoorDash sparked 336 HN comments.",
+      "plain_headline": "AI DoorDash orders rare",
+      "key_metric": "178 HN · 336 cmt",
+      "detail": "Basically no one is using AI agents for their DoorDash orders",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8f65b663"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Basically no one is using AI agents",
+          "publisher": "Ars Technica",
+          "family": "community",
+          "url": "https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far/",
+          "metric_label": "178 HN · 336 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-oracle-files-to-sell-1",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "Oracle files to sell $20B in new stock, bonds",
+      "metric_label": "200 HN · 176 cmt",
+      "url": "https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html",
+      "cluster_id": "c_755eea7f"
+    },
+    {
+      "id": "amb-anthropic-reports-17-2",
+      "category": "industry",
+      "velocity": 22,
+      "heat": 74,
+      "headline": "Anthropic reports $17B in Q3 revenue, commitments of $895B",
+      "metric_label": "239 HN · 286 cmt",
+      "url": "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html",
+      "cluster_id": "c_fb9ff410"
+    },
+    {
+      "id": "amb-egoless-mathematics-3",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "Egoless Mathematics in the AI Era",
+      "metric_label": "186 HN · 166 cmt",
+      "url": "https://terrytao.wordpress.com/2026/11/02/egoless-mathematics-in-the-ai-era/",
+      "cluster_id": "c_c931d5a1"
+    },
+    {
+      "id": "amb-jobless-tech-workers-4",
+      "category": "industry",
+      "velocity": 22,
+      "heat": 74,
+      "headline": "Jobless tech workers are being left out of San",
+      "metric_label": "188 HN · 259 cmt",
+      "url": "https://www.bloomberg.com/news/features/2026-09-17/san-francisco-s-ai-wealth-boom-skirts-engineers-as-openai-anthropic-ipos-near",
+      "cluster_id": "c_9849e6b0"
+    },
+    {
+      "id": "amb-llms-are-not-superhu-5",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "LLMs are not superhuman at reading and writing neural",
+      "metric_label": "152 HN · 23 cmt",
+      "url": "https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/",
+      "cluster_id": "c_ed56c906"
+    },
+    {
+      "id": "amb-last-night-an-ai-age-6",
+      "category": "agents",
+      "velocity": 18,
+      "heat": 74,
+      "headline": "Last night an AI agent performed brain surgery",
+      "metric_label": "144 HN · 118 cmt",
+      "url": "https://twitter.com/OcanaSantero/status/2115442964574908902",
+      "cluster_id": "c_d7eb8c9c"
+    },
+    {
+      "id": "amb-agentic-backdoors-vi-7",
+      "category": "agents",
+      "velocity": 28,
+      "heat": 73,
+      "headline": "Agentic backdoors via pretraining poisoning",
+      "metric_label": "109 HN · 31 cmt",
+      "url": "https://arxiv.org/abs/2610.37741",
+      "cluster_id": "c_66c488ca"
+    },
+    {
+      "id": "amb-claude-opus-5-5-can-8",
+      "category": "models",
+      "velocity": 24,
+      "heat": 71,
+      "headline": "Claude Opus 5.5 Can Draw Permit-Level Architectural",
+      "metric_label": "106 HN · 38 cmt",
+      "url": "https://stephenjgallagher.substack.com/p/ai-can-draw-blueprints-now",
+      "cluster_id": "c_fd613bbb"
+    },
+    {
+      "id": "amb-china-s-first-fronti-9",
+      "category": "industry",
+      "velocity": 12,
+      "heat": 69,
+      "headline": "China's First Frontier AI Export Controls",
+      "metric_label": "159 HN · 90 cmt",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2/",
+      "cluster_id": "c_ca130899"
+    },
+    {
+      "id": "amb-anthropic-reveals-90-10",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 70,
+      "headline": "Anthropic reveals $900B AI spending commitments ahead",
+      "metric_label": "74 HN · 44 cmt",
+      "url": "https://www.ft.com/content/4d91dbab-6fe4-45ab-beee-d77e091cb37f",
+      "cluster_id": "c_2fd89ac1"
+    },
+    {
+      "id": "amb-longcat-2-5-native-m-11",
+      "category": "agents",
+      "velocity": 20,
+      "heat": 66,
+      "headline": "LongCat-2.5: Native Multimodality for Agentic Tasks",
+      "metric_label": "86 HN · 26 cmt",
+      "url": "https://longcat.ai/blog/longcat-2.5/",
+      "cluster_id": "c_16a04cf8"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "N1nEmAn/sapper-v2",
+      "note": "Autonomous AI pentest agent for unattended runs.",
+      "metric": "2.8k stars · 702/d",
+      "category": "opensource",
+      "url": "https://github.com/N1nEmAn/sapper-v2",
+      "detail": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History).",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_15349155"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "System-1, System-2, and AGI",
+      "note": "Asks if AGI scaling depends on System-1 limits.",
+      "metric": "60 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2610.39497",
+      "detail": "Progress toward artificial general intelligence (AGI) has largely relied on scaling a resource-intensive executive, System-2, through larger models, more data and compute, longer reasoning, and more agents. We ask whether the next stage may come instead from c",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1f57a957"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Astra for Qwen Weights",
+      "note": "Astra reads and writes weights to improve Qwen.",
+      "metric": "2971 HN · 902 cmt",
+      "category": "opensource",
+      "url": "https://rikiyat.github.io/blog/weight-space-programming/",
+      "detail": "Astra can read and write weights to improve Qwen",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_38c41eb0"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$20B",
+      "note": "Oracle stock and bond filing for AI buildout.",
+      "plain_note": "Oracle filing to fund AI buildout.",
+      "source_label": "Cnbc · Nov 2",
+      "category": "industry",
+      "url": "https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html",
+      "detail": "Oracle files to sell $20B in new stock, bonds to finance AI buildout",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_755eea7f"
+        ]
+      }
+    }
+  ]
+}

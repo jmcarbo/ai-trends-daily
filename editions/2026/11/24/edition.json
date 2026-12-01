@@ -1,0 +1,563 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-24",
+  "edition_number": 24,
+  "generated_at": "2026-11-24T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Anthropic IPO dip, distillation claim, and GPT-6 proteins lead.",
+    "pulse_index": 86,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+1 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 88,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 2
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 25,
+      "trend_count": 2,
+      "signal_count": 22
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 27
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 3
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 47,
+      "trend_count": 3,
+      "signal_count": 16
+    }
+  ],
+  "trends": [
+    {
+      "id": "anthropic-is",
+      "rank": 1,
+      "category": "industry",
+      "heat": 93,
+      "velocity": 76,
+      "raw_heat": 94,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Distilling Claim",
+      "bubble_meta": "H93 · 487 HN · 1/5",
+      "headline": "Firm seeks proof against Anthropic distillation claim",
+      "why_it_matters": "Hacker News post seeking proof drew 487 points and 365 comments.",
+      "plain_headline": "Firm asks how to rebut Anthropic claim.",
+      "key_metric": "487 HN · 365 cmt",
+      "detail": "Anthropic is accusing my company of distilling. How can I prove I'm not?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bbef1e94"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic is accusing my company of distilling.",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=50630809",
+          "metric_label": "487 HN · 365 cmt"
+        }
+      ],
+      "plain_summary": "Anthropic accused a firm of distilling, sparking 365 Hacker News comments on proof."
+    },
+    {
+      "id": "gpt-6-models",
+      "rank": 2,
+      "category": "models",
+      "heat": 88,
+      "velocity": 84,
+      "raw_heat": 94,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "GPT-6 Proteins",
+      "bubble_meta": "H88 · 358 HN · 1/5",
+      "headline": "GPT-6 shows protein-design capabilities",
+      "why_it_matters": "GPT-6 models demonstrate intrinsic protein design.",
+      "plain_headline": "GPT-6 designs proteins",
+      "key_metric": "358 HN · 97 cmt",
+      "detail": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3c6728c1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GPT-6 models demonstrate intrinsic",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+          "metric_label": "358 HN · 97 cmt"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-breaks",
+      "rank": 3,
+      "category": "industry",
+      "heat": 82,
+      "velocity": 65,
+      "raw_heat": 91,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Below $83 IPO",
+      "bubble_meta": "H82 · 435 HN · 1/5",
+      "headline": "Anthropic breaks below $83 IPO price",
+      "why_it_matters": "Shares fell below $83 IPO price, drawing 808 comments.",
+      "plain_headline": "Anthropic drops below $83",
+      "key_metric": "435 HN · 808 cmt",
+      "detail": "Anthropic breaks below $83 IPO price",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e628c0b2"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic breaks below $83 IPO price",
+          "publisher": "Bloomberg",
+          "family": "community",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
+          "metric_label": "435 HN · 808 cmt"
+        },
+        {
+          "label": "Anthropic is below its IPO price",
+          "publisher": "Msn",
+          "family": "community",
+          "url": "https://www.msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-AA2i7rqa",
+          "metric_label": "130 HN · 3 cmt"
+        }
+      ]
+    },
+    {
+      "id": "tidal-bans",
+      "rank": 4,
+      "category": "industry",
+      "heat": 78,
+      "velocity": 52,
+      "raw_heat": 91,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Tidal AI Ban",
+      "bubble_meta": "H78 · 337 HN · 1/5",
+      "headline": "Tidal bans AI-generated music",
+      "why_it_matters": "Tidal's AI music ban drew 350 Hacker News comments.",
+      "plain_headline": "Tidal bans AI music",
+      "key_metric": "337 HN · 350 cmt",
+      "detail": "Tidal bans AI-generated music",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e213ef04"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Tidal bans AI-generated music",
+          "publisher": "Variety",
+          "family": "community",
+          "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
+          "metric_label": "337 HN · 350 cmt"
+        }
+      ]
+    },
+    {
+      "id": "llm-agents-work",
+      "rank": 5,
+      "category": "agents",
+      "heat": 73,
+      "velocity": 54,
+      "raw_heat": 89,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Agent Loyalty",
+      "bubble_meta": "H73 · 1035 HN · 1/5",
+      "headline": "LLM agents serve parent firms, not you",
+      "why_it_matters": "Post on agent incentives drew 1,035 HN points.",
+      "plain_headline": "Who do AI agents serve?",
+      "key_metric": "1035 HN · 417 cmt",
+      "detail": "LLM agents work for their parent companies, not for you",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ef8096d7"
+        ]
+      },
+      "sources": [
+        {
+          "label": "LLM agents work for their parent companies, not",
+          "publisher": "Michaelharley",
+          "family": "community",
+          "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+          "metric_label": "1035 HN · 417 cmt"
+        }
+      ]
+    },
+    {
+      "id": "a-training-engine",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 67,
+      "velocity": 64,
+      "raw_heat": 81,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Idle Training",
+      "bubble_meta": "H67 · 240 HN · 1/5",
+      "headline": "Local model trainer uses idle compute",
+      "why_it_matters": "Engine trains local models with spare idle compute.",
+      "plain_headline": "Train AI on idle compute",
+      "key_metric": "240 HN · 74 cmt",
+      "detail": "A training engine for your local model, using your idle compute",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2d0f8a4f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "A training engine for your local model",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/sous-labs/songe",
+          "metric_label": "240 HN · 74 cmt"
+        }
+      ]
+    },
+    {
+      "id": "versine-yc-f26",
+      "rank": 7,
+      "category": "agents",
+      "heat": 63,
+      "velocity": 73,
+      "raw_heat": 80,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "MCP Payments",
+      "bubble_meta": "H63 · 112 HN · 1/5",
+      "headline": "Versine launches MCP to transfer money",
+      "why_it_matters": "YC F26 launch enables money transfers via MCP.",
+      "plain_headline": "Send money using MCP",
+      "key_metric": "112 HN · 114 cmt",
+      "detail": "Versine (YC F26) – MCP to send and receive money",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6014a04f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Versine (YC F26) – MCP to send",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=50634426",
+          "metric_label": "112 HN · 114 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-new-york-ban-ai-chat-1",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "New York Ban AI Chatbot Toys for 5 Years",
+      "metric_label": "212 HN · 178 cmt",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "cluster_id": "c_9280724f"
+    },
+    {
+      "id": "amb-anthropic-staff-open-2",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "Anthropic Staff Openly Talk About ‘Taking Over the World’",
+      "metric_label": "229 HN · 148 cmt",
+      "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
+      "cluster_id": "c_002bc4ff"
+    },
+    {
+      "id": "amb-predicting-lora-size-3",
+      "category": "opensource",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "Predicting LoRA size for any dataset",
+      "metric_label": "131 HN · 13 cmt",
+      "url": "https://engram.com/blog/lora-size",
+      "cluster_id": "c_66287db3"
+    },
+    {
+      "id": "amb-porting-rockbox-to-a-4",
+      "category": "industry",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3",
+      "metric_label": "300 HN · 112 cmt",
+      "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
+      "cluster_id": "c_8ee50572"
+    },
+    {
+      "id": "amb-openai-reveals-they-5",
+      "category": "research",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "OpenAI reveals they solved VP ≠ VNP before Anthropic",
+      "metric_label": "100 HN · 98 cmt",
+      "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
+      "cluster_id": "c_1c3e9165"
+    },
+    {
+      "id": "amb-working-with-ai-6",
+      "category": "models",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "Working with AI",
+      "metric_label": "91 HN · 79 cmt",
+      "url": "https://www.anthropic.com/research/working-with-ai",
+      "cluster_id": "c_86a92119"
+    },
+    {
+      "id": "amb-matheusmongarde-gari-7",
+      "category": "agents",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "matheusmongarde/garimpo: Prospecção open source do Google",
+      "metric_label": "364 stars · 364/d",
+      "url": "https://github.com/matheusmongarde/garimpo",
+      "cluster_id": "c_433024cc"
+    },
+    {
+      "id": "amb-the-kl-divergence-is-8",
+      "category": "research",
+      "velocity": 23,
+      "heat": 69,
+      "headline": "The KL Divergence Is Never Negative, Except in PyTorch",
+      "metric_label": "97 HN · 40 cmt",
+      "url": "https://arxiv.org/abs/2611.30835",
+      "cluster_id": "c_0256a20a"
+    },
+    {
+      "id": "amb-from-cuda-and-jax-to-9",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 69,
+      "headline": "From CUDA and Jax to TorchTPU",
+      "metric_label": "89 HN · 2 cmt",
+      "url": "https://andlukyane.com/blog/cayley-graphs-and-torchtpu",
+      "cluster_id": "c_9b60f3c3"
+    },
+    {
+      "id": "amb-declare-is-a-ui-lang-10",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 64,
+      "headline": "Declare is a UI language for you",
+      "metric_label": "127 HN · 98 cmt",
+      "url": "https://davidtemkin.github.io/declarelang/",
+      "cluster_id": "c_1951d3d0"
+    },
+    {
+      "id": "amb-anthropic-ceo-dario-11",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 64,
+      "headline": "Anthropic CEO Dario Amodei and Sister Daniela Sold $561M",
+      "metric_label": "52 HN · 15 cmt",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/11/24/anthropic-ceo-dario-amodei-sold-280-million-in-shares-as-part-of-record-ipo/",
+      "cluster_id": "c_b5ea74ac"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "matheusmongarde/garimpo",
+      "note": "Finds Maps leads, builds previews, bills via Pix.",
+      "metric": "364 stars · 364/d",
+      "category": "opensource",
+      "url": "https://github.com/matheusmongarde/garimpo",
+      "detail": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_433024cc"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Motion Mamba 2.0",
+      "note": "Autoregressive diffusion Mamba for humanoid control.",
+      "metric": "233 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.29897",
+      "detail": "Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive diffusion methods generate motion",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d64073ff"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "GPT-6 Protein Design",
+      "note": "Models show intrinsic protein-design capabilities.",
+      "metric": "358 HN · 97 cmt",
+      "category": "models",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "detail": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3c6728c1"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.0k pts",
+      "note": "HN points on essay about agent parent firms.",
+      "plain_note": "HN points on AI agent loyalty post.",
+      "source_label": "HN · Nov 24",
+      "category": "agents",
+      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "detail": "Reached 1035 points on Hacker News: LLM agents work for their parent companies, not for you",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ef8096d7"
+        ]
+      }
+    }
+  ]
+}

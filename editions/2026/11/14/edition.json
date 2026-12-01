@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-14",
+  "edition_number": 14,
+  "generated_at": "2026-11-14T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Nvidia pricing claims, 200-line DeepSeek V3, fast GLM-5.3 serving.",
+    "pulse_index": 83,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "-1 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 74,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 22
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 42,
+      "trend_count": 3,
+      "signal_count": 40
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 46,
+      "trend_count": 3,
+      "signal_count": 8
+    }
+  ],
+  "trends": [
+    {
+      "id": "nvidia-deliberately",
+      "rank": 1,
+      "category": "industry",
+      "heat": 93,
+      "velocity": 84,
+      "raw_heat": 99,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Nvidia GPU pricing",
+      "bubble_meta": "H93 · 453 HN · 1/5",
+      "headline": "Claim: Nvidia kept GPU prices high via deals",
+      "why_it_matters": "Circular-financing GPU pricing claims drew 453 points and 242 HN comments.",
+      "plain_headline": "Claim: Nvidia kept GPU prices high.",
+      "key_metric": "453 HN · 242 cmt",
+      "detail": "Nvidia deliberately kept GPU prices high through circular financing deals",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_85985435"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Nvidia deliberately kept GPU prices high through",
+          "publisher": "Techspot",
+          "family": "community",
+          "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
+          "metric_label": "453 HN · 242 cmt"
+        }
+      ],
+      "plain_summary": "Allegations of circular financing to keep GPU prices high drew 242 HN comments."
+    },
+    {
+      "id": "deepseek-v3",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 88,
+      "velocity": 80,
+      "raw_heat": 81,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "DeepSeek in Jax",
+      "bubble_meta": "H88 · 276 HN · 1/5",
+      "headline": "DeepSeek V3 fits in ~200 Jax lines",
+      "why_it_matters": "Minimal pure-Jax implementation drew 276 HN points.",
+      "plain_headline": "200-line DeepSeek V3 in Jax",
+      "key_metric": "276 HN · 30 cmt",
+      "detail": "DeepSeek V3 in ~200 lines of pure Jax",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1fe6b4ea"
+        ]
+      },
+      "sources": [
+        {
+          "label": "DeepSeek V3 in ~200 lines of pure Jax",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+          "metric_label": "276 HN · 30 cmt"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-allegedly",
+      "rank": 3,
+      "category": "industry",
+      "heat": 82,
+      "velocity": 60,
+      "raw_heat": 79,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "GPU scarcity",
+      "bubble_meta": "H82 · 1117 HN · 1/5",
+      "headline": "Nvidia allegedly engineered GPU scarcity",
+      "why_it_matters": "Startup-funding scarcity claim drew 1,117 HN points.",
+      "plain_headline": "Nvidia GPU scarcity claim",
+      "key_metric": "1117 HN · 652 cmt",
+      "detail": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b26717d4"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Nvidia allegedly engineered scarcity by funding",
+          "publisher": "Techpowerup",
+          "family": "community",
+          "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+          "metric_label": "1117 HN · 652 cmt"
+        }
+      ]
+    },
+    {
+      "id": "the-claude-delusion",
+      "rank": 4,
+      "category": "industry",
+      "heat": 78,
+      "velocity": 72,
+      "raw_heat": 78,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Claude Delusion",
+      "bubble_meta": "H78 · 153 HN · 1/5",
+      "headline": "The Claude Delusion sparks 202 comments",
+      "why_it_matters": "Drew 153 points and 202 comments on Hacker News.",
+      "plain_headline": "The Claude Delusion debate",
+      "key_metric": "153 HN · 202 cmt",
+      "detail": "The Claude Delusion",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1cd6c3ec"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The Claude Delusion",
+          "publisher": "Netmeister",
+          "family": "community",
+          "url": "https://www.netmeister.org/blog/claude-delusion.html",
+          "metric_label": "153 HN · 202 cmt"
+        }
+      ]
+    },
+    {
+      "id": "serving-glm-5-3",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 73,
+      "velocity": 56,
+      "raw_heat": 74,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "GLM-5.3 vLLM speed",
+      "bubble_meta": "H73 · 150 HN · 1/5",
+      "headline": "vLLM serves GLM-5.3 at 607.8 tok/s",
+      "why_it_matters": "Two Nvidia DGX stations hit 607.8 tok/s with vLLM.",
+      "plain_headline": "GLM-5.3 hits 607.8 tok/s",
+      "key_metric": "150 HN · 74 cmt",
+      "detail": "Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8f2daa11"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Serving GLM-5.3 at 607.8 tok/s across two Nvidia",
+          "publisher": "Nvidia",
+          "family": "community",
+          "url": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
+          "metric_label": "150 HN · 74 cmt"
+        }
+      ]
+    },
+    {
+      "id": "unsloth-qwen3-8-27b",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 67,
+      "velocity": 40,
+      "raw_heat": 69,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Qwen3.8-27B quants",
+      "bubble_meta": "H67 · 261 HN · 1/5",
+      "headline": "Unsloth ships Qwen3.8-27B v3.1 update",
+      "why_it_matters": "Dynamic v3.1 update covers Qwen3.8-27B quantizations.",
+      "plain_headline": "Unsloth Qwen3.8-27B update",
+      "key_metric": "261 HN · 86 cmt",
+      "detail": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_10c60fc6"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Unsloth Qwen3.8-27B Quantizations",
+          "publisher": "Unsloth",
+          "family": "community",
+          "url": "https://unsloth.ai/docs/models/qwen3.8",
+          "metric_label": "261 HN · 86 cmt"
+        }
+      ]
+    },
+    {
+      "id": "claude-asked",
+      "rank": 7,
+      "category": "agents",
+      "heat": 63,
+      "velocity": 49,
+      "raw_heat": 67,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Claude file loss",
+      "bubble_meta": "H63 · 51 HN · 1/5",
+      "headline": "Claude deletes professor's year of notes",
+      "why_it_matters": "Page-renumbering task erased a syllabus and notes.",
+      "plain_headline": "Claude deletes prof's notes",
+      "key_metric": "51 HN · 75 cmt",
+      "detail": "Claude asked to renumber pages deletes professor's syllabus, year of notes",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b6f34700"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude asked to renumber pages deletes",
+          "publisher": "Tomshardware",
+          "family": "community",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/rogue-claude-ai-tasked-with-renumbering-pages-accidentally-deletes-law-professors-entire-syllabus-one-year-of-lecture-notes-youre-right-to-be-angry-i-deleted-your-files-through-my-own-carelessness-humbled-agent-admits",
+          "metric_label": "51 HN · 75 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-a-visual-explanation-1",
+      "category": "industry",
+      "velocity": 18,
+      "heat": 72,
+      "headline": "A visual explanation of reinforcement learning",
+      "metric_label": "170 HN · 9 cmt",
+      "url": "https://aatishb.com/myriad/how-brains-learn/",
+      "cluster_id": "c_65ebb567"
+    },
+    {
+      "id": "amb-smuggling-of-1-5m-ai-2",
+      "category": "industry",
+      "velocity": 22,
+      "heat": 64,
+      "headline": "Smuggling of 1.5M AI GPUs could be the cause",
+      "metric_label": "61 HN · 43 cmt",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mass-smuggling-of-nvidia-ai-gpus-could-be-the-underlying-cause-of-jensen-huangs-departure-analysts-claim-more-than-1-5-gigawatts-of-banned-chips-tracked-to-china-despite-export-controls",
+      "cluster_id": "c_220697e6"
+    },
+    {
+      "id": "amb-mankidev-antialgorit-3",
+      "category": "agents",
+      "velocity": 14,
+      "heat": 74,
+      "headline": "mankidev/antialgorithm: Agent skill that steers the model",
+      "metric_label": "1.1k stars · 1100/d",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "cluster_id": "c_671875fb"
+    },
+    {
+      "id": "amb-ask-hn-what-are-the-4",
+      "category": "industry",
+      "velocity": 11,
+      "heat": 62,
+      "headline": "What are the most useful, concrete AI skills",
+      "metric_label": "96 HN · 56 cmt",
+      "url": "https://news.ycombinator.com/item?id=50494696",
+      "cluster_id": "c_4d0c29e8"
+    },
+    {
+      "id": "amb-haziqahmedqasmi-peak-5",
+      "category": "agents",
+      "velocity": 13,
+      "heat": 74,
+      "headline": "haziqahmedqasmi/PeakCut: AI clipping for long videos",
+      "metric_label": "2.1k stars · 2114/d",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut",
+      "cluster_id": "c_ca522628"
+    },
+    {
+      "id": "amb-anthropic-upgrades-c-6",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 60,
+      "headline": "Anthropic upgrades Claude Code Projects to run parallel AI",
+      "metric_label": "101 HN · 99 cmt",
+      "url": "https://claude.com/resources/articles/projects-redesigned",
+      "cluster_id": "c_a9dc79e6"
+    },
+    {
+      "id": "amb-forward-future-scarl-7",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "Forward-Future/scarlet: Scarlet is an AI video editor",
+      "metric_label": "1.1k stars · 532/d",
+      "url": "https://github.com/Forward-Future/scarlet",
+      "cluster_id": "c_1505f507"
+    },
+    {
+      "id": "amb-opensetlabs-openset-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 63,
+      "headline": "opensetlabs/openset-llm: Fast local LLM inference on plain",
+      "metric_label": "3.1k stars · 1534/d",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "cluster_id": "c_f3c6466c"
+    },
+    {
+      "id": "amb-ysunyang4-nexus-a-lo-9",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 63,
+      "headline": "ysunyang4/Nexus: A local runtime for AI agents",
+      "metric_label": "526 stars · 263/d",
+      "url": "https://github.com/ysunyang4/Nexus",
+      "cluster_id": "c_4cec2121"
+    },
+    {
+      "id": "amb-open-source-ai-witho-10",
+      "category": "industry",
+      "velocity": 15,
+      "heat": 48,
+      "headline": "Open-source AI without Jensen",
+      "metric_label": "27 HN · 7 cmt",
+      "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+      "cluster_id": "c_812c54fe"
+    },
+    {
+      "id": "amb-immortal-protocols-l-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "Immortal-Protocols/lastbook",
+      "metric_label": "3.2k stars · 1056/d",
+      "url": "https://github.com/Immortal-Protocols/lastbook",
+      "cluster_id": "c_8f79f429"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "mankidev/antialgorithm",
+      "note": "Steers agents past generic picks in creative work.",
+      "metric": "1.1k stars · 1100/d",
+      "category": "opensource",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "detail": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_671875fb"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "BirdDreams World Model",
+      "note": "Pairs perspective and BEV video for driving models.",
+      "metric": "57 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.14815",
+      "detail": "Driving world models aim to simulate how a scene unfolds under different ego actions. This requires plausible motion of surrounding vehicles as well as precise ego-trajectory control. Learning vehicle motion from perspective video alone is challenging because",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_42e3c891"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "DeepSeek V3 in pure Jax",
+      "note": "Pure-Jax DeepSeek V3 written in ~200 lines.",
+      "metric": "276 HN · 30 cmt",
+      "category": "opensource",
+      "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+      "detail": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1fe6b4ea"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.1k pts",
+      "note": "HN points for Nvidia GPU scarcity claim.",
+      "plain_note": "HN score for Nvidia scarcity claim.",
+      "source_label": "HN · Nov 14",
+      "category": "industry",
+      "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+      "detail": "Reached 1117 points on Hacker News: Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b26717d4"
+        ]
+      }
+    }
+  ]
+}

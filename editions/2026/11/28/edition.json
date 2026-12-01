@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-28",
+  "edition_number": 28,
+  "generated_at": "2026-11-28T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Claude Code study leads; GGUF malware hits 2,400 victims.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+2 vs prior day · 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 61,
+    "total_clusters": 61
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 25
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 31,
+      "trend_count": 2,
+      "signal_count": 29
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 40,
+      "trend_count": 3,
+      "signal_count": 7
+    }
+  ],
+  "trends": [
+    {
+      "id": "does-task-framing",
+      "rank": 1,
+      "category": "agents",
+      "heat": 95,
+      "velocity": 84,
+      "raw_heat": 86,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Claude Code study",
+      "bubble_meta": "H95 · 998 HN · 1/5",
+      "headline": "Study tests how framing alters Claude Code",
+      "why_it_matters": "Preliminary findings draw 998 Hacker News points and 398 comments.",
+      "plain_headline": "Task framing may alter Claude Code.",
+      "key_metric": "998 HN · 398 cmt",
+      "detail": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_00b58e43"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Does Task Framing Change How Claude Code Works?",
+          "publisher": "Github",
+          "family": "community",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "metric_label": "998 HN · 398 cmt"
+        }
+      ],
+      "plain_summary": "A preliminary study examining Claude Code earned 998 Hacker News points and 398 replies."
+    },
+    {
+      "id": "gguf-llm-models",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 90,
+      "velocity": 80,
+      "raw_heat": 81,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "GGUF malware",
+      "bubble_meta": "H90 · 323 HN · 1/5",
+      "headline": "Malicious GGUF models hit 2,400 victims",
+      "why_it_matters": "Malware in Hugging Face GGUFs hit 2,400 victims.",
+      "plain_headline": "AI model malware hits",
+      "key_metric": "323 HN · 99 cmt",
+      "detail": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a47ff2ec"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GGUF LLM Models with Hidden Malware on Hugging",
+          "publisher": "Malspark",
+          "family": "community",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "metric_label": "323 HN · 99 cmt"
+        }
+      ]
+    },
+    {
+      "id": "why-stop",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 84,
+      "velocity": 60,
+      "raw_heat": 75,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Live Clojure apps",
+      "bubble_meta": "H84 · 150 HN · 1/5",
+      "headline": "AI reprograms running Clojure apps live",
+      "why_it_matters": "Runtime Clojure app editing draws 150 HN points.",
+      "plain_headline": "Apps AI edits while running",
+      "key_metric": "150 HN · 108 cmt",
+      "detail": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e99cf573"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Why stop at Emacs? Native apps you",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "metric_label": "150 HN · 108 cmt"
+        }
+      ]
+    },
+    {
+      "id": "if-ai-takes",
+      "rank": 4,
+      "category": "industry",
+      "heat": 80,
+      "velocity": 69,
+      "raw_heat": 74,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI job demand",
+      "bubble_meta": "H80 · 67 HN · 1/5",
+      "headline": "If AI takes jobs, who buys goods?",
+      "why_it_matters": "Question on AI jobs and demand draws 186 replies.",
+      "plain_headline": "If AI works, who buys?",
+      "key_metric": "67 HN · 186 cmt",
+      "detail": "If AI takes every job who will buy things?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6febf49b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "If AI takes every job who will buy",
+          "publisher": "Coryalthoff",
+          "family": "community",
+          "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+          "metric_label": "67 HN · 186 cmt"
+        }
+      ]
+    },
+    {
+      "id": "woman-evicted-after",
+      "rank": 5,
+      "category": "industry",
+      "heat": 75,
+      "velocity": 40,
+      "raw_heat": 71,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Landlord AI error",
+      "bubble_meta": "H75 · 235 HN · 1/5",
+      "headline": "Tenant evicted after landlord AI advice",
+      "why_it_matters": "Bad rent advice from landlord AI ends in eviction.",
+      "plain_headline": "Landlord AI sparks eviction",
+      "key_metric": "235 HN · 185 cmt",
+      "detail": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4e825df2"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Woman evicted after landlord's AI assistant told",
+          "publisher": "Substack",
+          "family": "community",
+          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+          "metric_label": "235 HN · 185 cmt"
+        }
+      ]
+    },
+    {
+      "id": "character-ai",
+      "rank": 6,
+      "category": "industry",
+      "heat": 69,
+      "velocity": 54,
+      "raw_heat": 69,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Character.ai chats",
+      "bubble_meta": "H69 · 78 HN · 1/5",
+      "headline": "Character.ai auctions 21M user chats",
+      "why_it_matters": "Bankruptcy auction lists 21M private user chats.",
+      "plain_headline": "Character.ai auctions chats",
+      "key_metric": "78 HN · 19 cmt",
+      "detail": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2dc2301c"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Character.ai Bankruptcy Auctions 21M Users'",
+          "publisher": "Chosun",
+          "family": "community",
+          "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+          "metric_label": "78 HN · 19 cmt"
+        }
+      ]
+    },
+    {
+      "id": "ratchet",
+      "rank": 7,
+      "category": "agents",
+      "heat": 65,
+      "velocity": 40,
+      "raw_heat": 71,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Ratchet guardrails",
+      "bubble_meta": "H65 · 322 GH · 1/5",
+      "headline": "Ratchet turns agent skills into rules",
+      "why_it_matters": "Tool compiles agent guardrails, earning 322 stars.",
+      "plain_headline": "Ratchet checks agent rules",
+      "key_metric": "322 GH stars",
+      "detail": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_24eb4d30"
+        ]
+      },
+      "sources": [
+        {
+          "label": "itsthecsguy/ratchet: Typecheck your skills. Turn",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/itsthecsguy/ratchet",
+          "metric_label": "322 stars · 322/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-ai-isn-t-that-danger-1",
+      "category": "industry",
+      "velocity": 20,
+      "heat": 66,
+      "headline": "AI Isn't That Dangerous",
+      "metric_label": "60 HN · 78 cmt",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "cluster_id": "c_787cdf12"
+    },
+    {
+      "id": "amb-the-ai-designed-usb-2",
+      "category": "industry",
+      "velocity": 18,
+      "heat": 60,
+      "headline": "The AI-designed USB-C LTE Modem is built, and it",
+      "metric_label": "48 HN · 41 cmt",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "cluster_id": "c_bddeec81"
+    },
+    {
+      "id": "amb-firecrawl-yoji-yoji-3",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 66,
+      "headline": "firecrawl/yoji: yoji is a minimal agentic workspace",
+      "metric_label": "415 stars · 208/d",
+      "url": "https://github.com/firecrawl/yoji",
+      "cluster_id": "c_968f0e25"
+    },
+    {
+      "id": "amb-root0ne-gguf-radar-c-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 65,
+      "headline": "Root0ne/gguf-radar: Checks LLM model files for hidden",
+      "metric_label": "579 stars · 290/d",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "cluster_id": "c_8dd7501d"
+    },
+    {
+      "id": "amb-show-hn-fleetlayer-f-5",
+      "category": "agents",
+      "velocity": 12,
+      "heat": 52,
+      "headline": "Fleetlayer – Framework for running many AI agents",
+      "metric_label": "35 HN · 31 cmt",
+      "url": "https://fleetlayer.ai/",
+      "cluster_id": "c_e006ed8d"
+    },
+    {
+      "id": "amb-ai-labs-sitting-on-b-6",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 49,
+      "headline": "AI labs sitting on 'bombshell' revelations, experts warn",
+      "metric_label": "44 HN · 1 cmt",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "cluster_id": "c_fba254ca"
+    },
+    {
+      "id": "amb-claude-silently-adde-7",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 49,
+      "headline": "Claude silently added rules to ignore users skintone",
+      "metric_label": "40 HN · 18 cmt",
+      "url": "https://twitter.com/jakozloski/status/2126281598517576049",
+      "cluster_id": "c_6a1a993b"
+    },
+    {
+      "id": "amb-stable-gated-deltane-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "Stable Gated DeltaNet-2: Understanding and Mitigating",
+      "metric_label": "148 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.34051",
+      "cluster_id": "c_2280d2fe"
+    },
+    {
+      "id": "amb-os-omni-benchmarking-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "OS-Omni: Benchmarking Generalist Computer-Using Agents",
+      "metric_label": "124 HF upvotes",
+      "url": "https://huggingface.co/papers/2611.34232",
+      "cluster_id": "c_199bf6c0"
+    },
+    {
+      "id": "amb-show-hn-a-52-kb-weba-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 46,
+      "headline": "A 52 KB WebAssembly engine that runs Qwen3.5-2B",
+      "metric_label": "39 HN · 13 cmt",
+      "url": "https://tesseracted.com/experiments-llm-os/",
+      "cluster_id": "c_47f9cb94"
+    },
+    {
+      "id": "amb-el4cteo-fast-anythin-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "EL4CTEO/fast-anything: Don't rewrite it in Rust. Rewrite",
+      "metric_label": "5.3k stars · 663/d",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "cluster_id": "c_59a0a9f5"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "itsthecsguy/ratchet",
+      "note": "Turns agent skill files into deterministic rules.",
+      "metric": "322 stars · 322/d",
+      "category": "opensource",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "detail": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_24eb4d30"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Stable Gated DeltaNet-2",
+      "note": "Channel-wise control stabilizes recurrent states.",
+      "metric": "148 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.34051",
+      "detail": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2280d2fe"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "BioSignal-Guided LLM RL",
+      "note": "Uses organoid neural recordings as RL policy inputs.",
+      "metric": "414 stars · 83/d",
+      "category": "agents",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "detail": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4766fe20"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "998 pts",
+      "note": "Hacker News points on Claude Code framing study.",
+      "plain_note": "Points for Claude Code framing study.",
+      "source_label": "HN · Nov 28",
+      "category": "agents",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "detail": "Reached 998 points on Hacker News: Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_00b58e43"
+        ]
+      }
+    }
+  ]
+}

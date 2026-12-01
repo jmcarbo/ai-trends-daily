@@ -1,0 +1,38 @@
+What's cooking in AI today (12 NOV 2026) — Pulse 83/100 (HEATED) · POLICY & INFRA SHIFT.
+
+Chinese AI GPU traces, Gemini 4 Hydrogen, Anthropic IPO lead.
+
+Top 7 signals from the last 48 hours:
+#1 Chinese AI models show export-controlled GPU traces — Export-controlled GPU claim drew 458 points and 199 HN comments.
+#2 Gemini 4 Hydrogen, Orchestrator draw HN — Discussion drew 509 points and 165 HN comments.
+#3 Gemini 4 Hydrogen draws 576 HN points — Thread reached 576 points and 356 HN comments.
+#4 Edge0-145B targets local frontier AI — Pitches frontier AI capabilities on your own PC.
+#5 Project runs LLMs on small, old devices — Effort adapts language models for aging hardware.
+#6 Anthropic IPO draws 1,009 HN points — Thread drew 1,009 points and 922 HN comments.
+#7 Claude Code, Codex decode 1994 Jeep ECU — Agents reverse-engineered a Jeep ECU via $3 Arduino.
+
+Builder Radar:
+• TOP REPO: berkantay/gpucanvas (570 stars · 570/d) — GPU-rendered DOM canvas that AI agents can read.
+• STANDOUT PAPER: Scaling Mathematical Proof (48 HF upvotes) — TOME-Math uses textbook structure for math proofs.
+• TRENDING MODEL: Gemini 4 Hydrogen (509 HN · 165 cmt) — Gemini 4 Hydrogen pairs with Orchestrator.
+• BY THE NUMBERS: 1.0k pts — Hacker News points for Anthropic IPO thread. (HN · Nov 12)
+
+Compiled from 3/3 historical public archives (60 signals -> 59 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Chinese AI models show export-controlled GPU traces: https://unemploymentlabs.com/checkpoint-forensics
+#2 Gemini 4 Hydrogen, Orchestrator draw HN: https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/
+#3 Gemini 4 Hydrogen draws 576 HN points: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
+#4 Edge0-145B targets local frontier AI: https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer
+#5 Project runs LLMs on small, old devices: https://github.com/hyperionaidev/smolmaxxing/
+#6 Anthropic IPO draws 1,009 HN points: https://ipo.anthropic.com/us/
+#7 Claude Code, Codex decode 1994 Jeep ECU: https://www.youtube.com/watch?v=WPj3aQ-xxpI
+[TOP REPO] berkantay/gpucanvas: https://github.com/berkantay/gpucanvas
+[STANDOUT PAPER] Scaling Mathematical Proof: https://huggingface.co/papers/2610.40394
+[TRENDING MODEL] Gemini 4 Hydrogen: https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/
+[BY THE NUMBERS] 1.0k pts (HN · Nov 12): https://ipo.anthropic.com/us/

@@ -1,0 +1,38 @@
+What's cooking in AI today (20 NOV 2026) — Pulse 85/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+Self-modifying LLMs emerge as AI sell-off erases Nasdaq gains.
+
+Top 7 signals from the last 48 hours:
+#1 Language models can rewrite their own weights — Draws 494 Hacker News points and 147 comments on self-modifying LLMs.
+#2 Slopstrap mimics hastily vibecoded sites — Tool makes sites look hastily vibecoded.
+#3 AI sell-off erases Nasdaq 2026 gains — Sell-off hits Anthropic's second day of trading.
+#4 Google workers back schools refusing AI — Staff urge Google not to punish AI-averse schools.
+#5 Curbing AI agent data capture on mobile — Focuses on curbing mobile OS agent data capture.
+#6 Agent Theater puts AI on pixel-art stage — Shows Claude Code agents live on a pixel-art stage.
+#7 Tool opens X, Reddit to AI agents — Lets agents read X and Reddit beyond web search.
+
+Builder Radar:
+• TOP REPO: tarqmamdouh/agent-theater (317 stars · 317/d) — Displays Claude Code agents on a pixel-art stage.
+• STANDOUT PAPER: Models Rewrite Own Weights (24 HF upvotes) — Shows frontier models can edit their own weights.
+• TRENDING MODEL: INK-Q/agy-fast (3.1k stars · 1544/d) — MCP plugin cuts Antigravity turns and token quota.
+• BY THE NUMBERS: $4T — Wall Street AI wipeout deepened by Anthropic IPO. (Wsj · Nov 20)
+
+Compiled from 3/3 historical public archives (81 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Language models can rewrite their own weights: https://arxiv.org/abs/2611.21885
+#2 Slopstrap mimics hastily vibecoded sites: https://slopstrap.mikelacher.com/
+#3 AI sell-off erases Nasdaq 2026 gains: https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off
+#4 Google workers back schools refusing AI: https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/
+#5 Curbing AI agent data capture on mobile: https://signal.org/blog/protecting-your-privacy/
+#6 Agent Theater puts AI on pixel-art stage: https://github.com/tarqmamdouh/agent-theater
+#7 Tool opens X, Reddit to AI agents: https://github.com/SamuelZ12/research-sources
+[TOP REPO] tarqmamdouh/agent-theater: https://github.com/tarqmamdouh/agent-theater
+[STANDOUT PAPER] Models Rewrite Own Weights: https://huggingface.co/papers/2611.21885
+[TRENDING MODEL] INK-Q/agy-fast: https://github.com/INK-Q/agy-fast
+[BY THE NUMBERS] $4T (Wsj · Nov 20): https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90

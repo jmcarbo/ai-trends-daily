@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-06",
+  "edition_number": 6,
+  "generated_at": "2026-11-06T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Jev cuts Opus cost 4x; Anthropic IPO buyers see $1.1T.",
+    "pulse_index": 86,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 79,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 13,
+      "trend_count": 1,
+      "signal_count": 2
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 17,
+      "trend_count": 1,
+      "signal_count": 17
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 34
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 46,
+      "trend_count": 3,
+      "signal_count": 16
+    }
+  ],
+  "trends": [
+    {
+      "id": "a-jev",
+      "rank": 1,
+      "category": "agents",
+      "heat": 94,
+      "velocity": 82,
+      "raw_heat": 98,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "4x cheaper Opus",
+      "bubble_meta": "H94 · 603 HN · 1/5",
+      "headline": "Jev matches Opus accuracy at 4x lower cost",
+      "why_it_matters": "Letting Jev ask Opus for help earns 603 HN points, 156 comments.",
+      "plain_headline": "Jev cuts Opus-level AI costs by 4x.",
+      "key_metric": "603 HN · 156 cmt",
+      "detail": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ef2a83f7"
+        ]
+      },
+      "sources": [
+        {
+          "label": "A Jev that can ask Opus for help",
+          "publisher": "Hightouch",
+          "family": "community",
+          "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
+          "metric_label": "603 HN · 156 cmt"
+        }
+      ],
+      "plain_summary": "Letting Jev ask Opus for help keeps Opus accuracy and drew 603 Hacker News points."
+    },
+    {
+      "id": "ai-is-dramatically",
+      "rank": 2,
+      "category": "industry",
+      "heat": 89,
+      "velocity": 84,
+      "raw_heat": 98,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Faster AI research",
+      "bubble_meta": "H89 · 385 HN · 1/5",
+      "headline": "AI accelerates AI research",
+      "why_it_matters": "Debate over faster AI research draws 362 HN comments.",
+      "plain_headline": "AI speeds up AI research",
+      "key_metric": "385 HN · 362 cmt",
+      "detail": "AI is dramatically accelerating AI research",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3b972eca"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI is dramatically accelerating AI research",
+          "publisher": "Planned-obsolescence",
+          "family": "community",
+          "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
+          "metric_label": "385 HN · 362 cmt"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-ipo",
+      "rank": 3,
+      "category": "industry",
+      "heat": 83,
+      "velocity": 65,
+      "raw_heat": 94,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "$1.1T IPO floor",
+      "bubble_meta": "H83 · 322 HN · 1/5",
+      "headline": "Anthropic IPO seen as low as $1.1T",
+      "why_it_matters": "Buyer $1.1T IPO valuation view draws 633 HN comments.",
+      "plain_headline": "Anthropic IPO at $1.1T",
+      "key_metric": "322 HN · 633 cmt",
+      "detail": "Anthropic IPO buyers see valuation as low as $1.1T",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a16bf7a4"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic IPO buyers see valuation as low",
+          "publisher": "Bloomberg",
+          "family": "community",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
+          "metric_label": "322 HN · 633 cmt"
+        }
+      ]
+    },
+    {
+      "id": "gemini-omni-1-2",
+      "rank": 4,
+      "category": "industry",
+      "heat": 79,
+      "velocity": 60,
+      "raw_heat": 87,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Gemini Omni 1.2",
+      "bubble_meta": "H79 · 369 HN · 1/5",
+      "headline": "Gemini Omni 1.2 Flash trends on HN",
+      "why_it_matters": "Gemini Omni 1.2 Flash sparks 257 HN comments.",
+      "plain_headline": "Gemini Omni 1.2 Flash",
+      "key_metric": "369 HN · 257 cmt",
+      "detail": "Gemini Omni 1.2 Flash",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d7e9e3e8"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Gemini Omni 1.2 Flash",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+          "metric_label": "369 HN · 257 cmt"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-silently",
+      "rank": 5,
+      "category": "models",
+      "heat": 74,
+      "velocity": 59,
+      "raw_heat": 74,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "ChatGPT data bug",
+      "bubble_meta": "H74 · 94 HN · 1/5",
+      "headline": "ChatGPT passes data across connectors",
+      "why_it_matters": "Silent connector data sharing meets ID bounty rule.",
+      "plain_headline": "ChatGPT connector data flaw",
+      "key_metric": "94 HN · 39 cmt",
+      "detail": "ChatGPT silently passes data between connectors and the bounty wants an ID card",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_54d4f685"
+        ]
+      },
+      "sources": [
+        {
+          "label": "ChatGPT silently passes data between connectors",
+          "publisher": "Openai",
+          "family": "community",
+          "url": "https://community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053",
+          "metric_label": "94 HN · 39 cmt"
+        }
+      ]
+    },
+    {
+      "id": "memorilla-latent",
+      "rank": 6,
+      "category": "research",
+      "heat": 68,
+      "velocity": 54,
+      "raw_heat": 73,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Memorilla LLM",
+      "bubble_meta": "H68 · 125 HN · 1/5",
+      "headline": "Memorilla adds latent memory for LLMs",
+      "why_it_matters": "Latent semantic memory approach draws 125 HN points.",
+      "plain_headline": "Latent memory for LLMs",
+      "key_metric": "125 HN · 14 cmt",
+      "detail": "Memorilla: Latent Semantic Memory for LLMs",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6ab14526"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Memorilla: Latent Semantic Memory for LLMs",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2610.21375",
+          "metric_label": "125 HN · 14 cmt"
+        }
+      ]
+    },
+    {
+      "id": "opendashboards",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 64,
+      "velocity": 49,
+      "raw_heat": 87,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Claude dashboards",
+      "bubble_meta": "H64 · 537 GH · 1/5",
+      "headline": "Open-source Claude dashboards on GitHub",
+      "why_it_matters": "Open-source Claude dashboards reach 537 GitHub stars.",
+      "plain_headline": "Open Claude dashboards",
+      "key_metric": "537 GH stars",
+      "detail": "Open Source Claude Dashboards",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_12c3f837"
+        ]
+      },
+      "sources": [
+        {
+          "label": "thesysdev/opendashboards",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/thesysdev/opendashboards",
+          "metric_label": "537 stars · 537/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-i-struggle-to-believ-1",
+      "category": "industry",
+      "velocity": 11,
+      "heat": 74,
+      "headline": "I struggle to believe that AI R&D",
+      "metric_label": "221 HN · 225 cmt",
+      "url": "https://www.lesswrong.com/posts/DALNiKBjMGMF8grme/arjun-panickssery-s-shortform?commentId=fJtaHHHfx45tD7BSL",
+      "cluster_id": "c_cc84fd5c"
+    },
+    {
+      "id": "amb-university-libraries-2",
+      "category": "industry",
+      "velocity": 20,
+      "heat": 73,
+      "headline": "University libraries are being swarmed by AI bots, putting",
+      "metric_label": "138 HN · 61 cmt",
+      "url": "https://www.cbc.ca/news/world/university-libraries-ai-data-scraping-bots-9.7408287",
+      "cluster_id": "c_5046827b"
+    },
+    {
+      "id": "amb-microsoft-is-winding-3",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 72,
+      "headline": "Microsoft is winding down Oracle deal to rent AI",
+      "metric_label": "109 HN · 20 cmt",
+      "url": "https://www.reuters.com/business/microsoft-is-winding-down-oracle-deal-rent-ai-cloud-capacity-bloomberg-news-2026-11-06/",
+      "cluster_id": "c_16642f6c"
+    },
+    {
+      "id": "amb-diygod-pinky-let-ai-4",
+      "category": "agents",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "DIYgod/pinky: Let AI use your iPhone or Android phone",
+      "metric_label": "2.9k stars · 2945/d",
+      "url": "https://github.com/DIYgod/pinky",
+      "cluster_id": "c_4e249eb5"
+    },
+    {
+      "id": "amb-ai-timon-timon-timon-5",
+      "category": "agents",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "ai-timon/timon: Timon is an Agentic Workstation who let",
+      "metric_label": "846 stars · 846/d",
+      "url": "https://github.com/ai-timon/timon",
+      "cluster_id": "c_4b76164e"
+    },
+    {
+      "id": "amb-perplexity-launches-6",
+      "category": "agents",
+      "velocity": 28,
+      "heat": 68,
+      "headline": "Perplexity launches AI agents for work",
+      "metric_label": "64 HN · 54 cmt",
+      "url": "https://www.perplexity.ai/en-GB/hub/blog/teammates-are-agents-for-complex-ongoing-work",
+      "cluster_id": "c_5510ddeb"
+    },
+    {
+      "id": "amb-anthropic-ipo-valuat-7",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 67,
+      "headline": "Anthropic IPO valuation talks drop to $1.3T",
+      "metric_label": "93 HN · 2 cmt",
+      "url": "https://epyhia.com/anthropic-ipo-valuation-talks-drop-to-1-3-trillion-as-major-investors",
+      "cluster_id": "c_60a18250"
+    },
+    {
+      "id": "amb-ai-for-scientific-di-8",
+      "category": "models",
+      "velocity": 13,
+      "heat": 64,
+      "headline": "AI for scientific discovery: How researchers use Claude",
+      "metric_label": "103 HN · 39 cmt",
+      "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+      "cluster_id": "c_13f49105"
+    },
+    {
+      "id": "amb-gogoymh-auto-ontolog-9",
+      "category": "agents",
+      "velocity": 17,
+      "heat": 74,
+      "headline": "gogoymh/auto-ontology-mcp",
+      "metric_label": "571 stars · 571/d",
+      "url": "https://github.com/gogoymh/auto-ontology-mcp",
+      "cluster_id": "c_6218f420"
+    },
+    {
+      "id": "amb-major-investors-are-10",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 60,
+      "headline": "Major Investors Are Skeptical Anthropic IPO Can Achieve",
+      "metric_label": "91 HN · 108 cmt",
+      "url": "https://www.wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b’",
+      "cluster_id": "c_781708c5"
+    },
+    {
+      "id": "amb-devvmhq-devvm-one-vm-11",
+      "category": "agents",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "devvmhq/devvm: One VM for every project. An isolated",
+      "metric_label": "843 stars · 843/d",
+      "url": "https://github.com/devvmhq/devvm",
+      "cluster_id": "c_1519ee83"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "thesysdev/opendashboards",
+      "note": "Open-source dashboards built for Claude.",
+      "metric": "537 stars · 537/d",
+      "category": "opensource",
+      "url": "https://github.com/thesysdev/opendashboards",
+      "detail": "Open Source Claude Dashboards",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_12c3f837"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Open-HumanWAM Robot Recipe",
+      "note": "Open recipe uses human video for robot policies.",
+      "metric": "36 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.06817",
+      "detail": "Egocentric human video offers a scalable source of manipulation priors for robot learning, yet translating raw data scale into generalizable robot policies demands rigorous data curation and training recipes. We introduce Open-HumanWAM, the first fully open re",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b8df4857"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Gemini Omni 1.2 Flash",
+      "note": "Gemini Omni 1.2 Flash sparks Hacker News debate.",
+      "metric": "369 HN · 257 cmt",
+      "category": "industry",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "detail": "Gemini Omni 1.2 Flash",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d7e9e3e8"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$1.1T",
+      "note": "Lowest Anthropic IPO valuation seen by buyers.",
+      "plain_note": "Low-end Anthropic IPO buyer valuation.",
+      "source_label": "Bloomberg · Nov 6",
+      "category": "industry",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
+      "detail": "Anthropic IPO buyers see valuation as low as $1.1T",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a16bf7a4"
+        ]
+      }
+    }
+  ]
+}

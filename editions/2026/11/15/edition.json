@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-15",
+  "edition_number": 15,
+  "generated_at": "2026-11-15T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Open-source AI code debate, LLM embeddings, and Craft agent design.",
+    "pulse_index": 84,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "+1 vs prior day · 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 66,
+    "total_clusters": 66
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 41,
+      "trend_count": 3,
+      "signal_count": 24
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 37
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 47,
+      "trend_count": 3,
+      "signal_count": 4
+    }
+  ],
+  "trends": [
+    {
+      "id": "all-ai-generated",
+      "rank": 1,
+      "category": "industry",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 91,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Open AI code",
+      "bubble_meta": "H96 · 1293 HN · 1/5",
+      "headline": "Call to open-source all AI-generated code tops HN",
+      "why_it_matters": "Open-source mandate argument drew 1,293 points and 674 HN comments.",
+      "plain_headline": "Call to open-source all AI-written code.",
+      "key_metric": "1293 HN · 674 cmt",
+      "detail": "All AI-generated code should be Open Source",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_de1b04ae"
+        ]
+      },
+      "sources": [
+        {
+          "label": "All AI-generated code should be Open Source",
+          "publisher": "Jankiewicz",
+          "family": "community",
+          "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+          "metric_label": "1293 HN · 674 cmt"
+        }
+      ],
+      "plain_summary": "A post arguing AI-generated code should be open source drew 1,293 points and 674 HN comments."
+    },
+    {
+      "id": "understanding",
+      "rank": 2,
+      "category": "industry",
+      "heat": 91,
+      "velocity": 68,
+      "raw_heat": 77,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "LLM embeddings",
+      "bubble_meta": "H91 · 248 HN · 1/5",
+      "headline": "Guide explains LLM positional embeddings",
+      "why_it_matters": "Primer on modern LLM embeddings drew 248 HN points.",
+      "plain_headline": "LLM positional embeddings",
+      "key_metric": "248 HN · 27 cmt",
+      "detail": "Understanding Positional Embeddings in Modern LLMs",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_950ac38f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Understanding Positional Embeddings in Modern",
+          "publisher": "Sebastianraschka",
+          "family": "community",
+          "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+          "metric_label": "248 HN · 27 cmt"
+        }
+      ]
+    },
+    {
+      "id": "craft",
+      "rank": 3,
+      "category": "agents",
+      "heat": 85,
+      "velocity": 83,
+      "raw_heat": 89,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Craft agent design",
+      "bubble_meta": "H85 · 545 GH · 1/5",
+      "headline": "Craft brings design skills to AI agents",
+      "why_it_matters": "Agents design and review screens for Figma or HTML.",
+      "plain_headline": "Design skills for agents",
+      "key_metric": "545 GH stars",
+      "detail": "Design skills for AI agents: /craft-setup writes your design brief, /craft designs screens with every state from your design system and reviews them. Works with Paper, pen.dev, Figma or HTML.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8b9a5652"
+        ]
+      },
+      "sources": [
+        {
+          "label": "diego3g/craft: Design skills for AI agents",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/diego3g/craft",
+          "metric_label": "545 stars · 545/d"
+        }
+      ]
+    },
+    {
+      "id": "parents-pay-75k",
+      "rank": 4,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 58,
+      "raw_heat": 71,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Alpha AI school",
+      "bubble_meta": "H81 · 69 HN · 1/5",
+      "headline": "Half miss math at $75k Alpha school",
+      "why_it_matters": "Half missed math target at Alpha's $75k AI school.",
+      "plain_headline": "$75k AI school misses math",
+      "key_metric": "69 HN · 68 cmt",
+      "detail": "Parents pay $75k for Alpha's AI school. Half of its students missed math target",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_da5a45ac"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Parents pay $75k for Alpha's AI school. Half",
+          "publisher": "Fortune",
+          "family": "community",
+          "url": "https://fortune.com/2026/11/14/alpha-school-ai-students-tuition-learning-goals/",
+          "metric_label": "69 HN · 68 cmt"
+        }
+      ]
+    },
+    {
+      "id": "db-branch",
+      "rank": 5,
+      "category": "agents",
+      "heat": 76,
+      "velocity": 49,
+      "raw_heat": 57,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "db-branch ZFS",
+      "bubble_meta": "H76 · 46 HN · 1/5",
+      "headline": "db-branch makes ZFS DB branches for AI",
+      "why_it_matters": "ZFS tool creates database branches for agents and CI.",
+      "plain_headline": "Fast DB branches via ZFS",
+      "key_metric": "46 HN · 17 cmt",
+      "detail": "db-branch – database branches in seconds for AI agents and CI, via ZFS",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_dbcfe6c3"
+        ]
+      },
+      "sources": [
+        {
+          "label": "db-branch – database branches in seconds for AI",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/db-branch/db-branch",
+          "metric_label": "46 HN · 17 cmt"
+        }
+      ]
+    },
+    {
+      "id": "turbo-browser-mcp",
+      "rank": 6,
+      "category": "agents",
+      "heat": 70,
+      "velocity": 64,
+      "raw_heat": 50,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Turbo-Browser-MCP",
+      "bubble_meta": "H70 · 49 HN · 1/5",
+      "headline": "Turbo-Browser-MCP adds MCP form guards",
+      "why_it_matters": "MCP tool adds batch forms, DOM deltas, submit guards.",
+      "plain_headline": "MCP batch forms and guards",
+      "key_metric": "49 HN · 9 cmt",
+      "detail": "Turbo-Browser-MCP – Batch forms, DOM deltas and submit guards for MCP",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c2f37f89"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Turbo-Browser-MCP – Batch forms, DOM deltas",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/Tthanh2k6/turbo-browser-mcp",
+          "metric_label": "49 HN · 9 cmt"
+        }
+      ]
+    },
+    {
+      "id": "yogurt",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 57,
+      "stage": "sustained",
+      "delta": {
+        "direction": "flat",
+        "heat_delta": 2,
+        "days_active": 2
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Yogurt AI notes",
+      "bubble_meta": "H66 · 4.0k GH · 1/5",
+      "headline": "Yogurt keeps AI meeting notes local",
+      "why_it_matters": "Open-source app runs locally with no meeting bot.",
+      "plain_headline": "Local AI meeting notes app",
+      "key_metric": "4.0k GH stars",
+      "detail": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4820e3d1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "FrigadeHQ/yogurt: Private AI meeting notes",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/FrigadeHQ/yogurt",
+          "metric_label": "4.0k stars · 668/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-haziqahmedqasmi-peak-1",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 61,
+      "headline": "haziqahmedqasmi/PeakCut: AI clipping for long videos",
+      "metric_label": "2.1k stars · 1057/d",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut",
+      "cluster_id": "c_ca522628"
+    },
+    {
+      "id": "amb-mankidev-antialgorit-2",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 61,
+      "headline": "mankidev/antialgorithm: Agent skill that steers the model",
+      "metric_label": "1.1k stars · 550/d",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "cluster_id": "c_671875fb"
+    },
+    {
+      "id": "amb-hikaku-io-hikaku-ext-3",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 61,
+      "headline": "hikaku-io/hikaku-extension",
+      "metric_label": "406 stars · 203/d",
+      "url": "https://github.com/hikaku-io/hikaku-extension",
+      "cluster_id": "c_39f471a8"
+    },
+    {
+      "id": "amb-a-human-reads-the-an-4",
+      "category": "industry",
+      "velocity": 19,
+      "heat": 48,
+      "headline": "A Human Reads the Anthropic IPO Filing",
+      "metric_label": "23 HN · 10 cmt",
+      "url": "https://www.nytimes.com/2026/11/15/business/anthropic-ipo-filing-prospectus.html",
+      "cluster_id": "c_2ea12ce1"
+    },
+    {
+      "id": "amb-simplexai-labs-linge-5",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "simplexai-labs/linger: Linger is An Open-Source Personal",
+      "metric_label": "5.7k stars · 952/d",
+      "url": "https://github.com/simplexai-labs/linger",
+      "cluster_id": "c_80cc1c05"
+    },
+    {
+      "id": "amb-xinatian-mroffice-mr-6",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "XinaTian/MROffice: MR Office",
+      "metric_label": "4.9k stars · 813/d",
+      "url": "https://github.com/XinaTian/MROffice",
+      "cluster_id": "c_3aaf8732"
+    },
+    {
+      "id": "amb-immortal-protocols-l-7",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "Immortal-Protocols/lastbook",
+      "metric_label": "3.2k stars · 792/d",
+      "url": "https://github.com/Immortal-Protocols/lastbook",
+      "cluster_id": "c_8f79f429"
+    },
+    {
+      "id": "amb-opensetlabs-openset-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "opensetlabs/openset-llm: Fast local LLM inference on plain",
+      "metric_label": "3.1k stars · 1022/d",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "cluster_id": "c_f3c6466c"
+    },
+    {
+      "id": "amb-agentes-chat-agentes-9",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "agentes-chat/agentes-chat",
+      "metric_label": "2.1k stars · 307/d",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "cluster_id": "c_587c3848"
+    },
+    {
+      "id": "amb-erkamyaman-unslop-an-10",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "erkamyaman/unslop-anything",
+      "metric_label": "1.8k stars · 253/d",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "cluster_id": "c_bdceff0c"
+    },
+    {
+      "id": "amb-huggingface-pybot-py-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "huggingface/pybot: PyBot: a chatbot written in pure Python",
+      "metric_label": "1.3k stars · 320/d",
+      "url": "https://github.com/huggingface/pybot",
+      "cluster_id": "c_c54275d3"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "diego3g/craft",
+      "note": "Design skills for agents using Figma or HTML.",
+      "metric": "545 stars · 545/d",
+      "category": "opensource",
+      "url": "https://github.com/diego3g/craft",
+      "detail": "Design skills for AI agents: /craft-setup writes your design brief, /craft designs screens with every state from your design system and reviews them. Works with Paper, pen.dev, Figma or HTML.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8b9a5652"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Duo: Reciprocal World Model",
+      "note": "Full-duplex world model for real-time interaction.",
+      "metric": "47 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.15131",
+      "detail": "In this report, we introduce the Reciprocal World Model (RWM) and present Duo v1, a full-duplex world model that continuously perceives audiovisual inputs while responding to users in real time. The RWM treats intelligence and physical reality as equally funda",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_59a3d999"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "huggingface/pybot",
+      "note": "Pure Python rule-based chatbot built by agents.",
+      "metric": "1.3k stars · 320/d",
+      "category": "agents",
+      "url": "https://github.com/huggingface/pybot",
+      "detail": "PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c54275d3"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.3k pts",
+      "note": "HN points for open-source AI code debate.",
+      "plain_note": "HN score for open-source AI code debate.",
+      "source_label": "HN · Nov 15",
+      "category": "industry",
+      "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+      "detail": "Reached 1293 points on Hacker News: All AI-generated code should be Open Source",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_de1b04ae"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+What's cooking in AI today (1 DEC 2026) — Pulse 88/100 (SEISMIC) · OPEN-WEIGHTS WAVE.
+
+DeepMind CellGemma, Amazon Ergo 1.1T weights, and OpenAI-AWS expansion.
+
+Top 7 signals from the last 48 hours:
+#1 DeepMind open-sources CellGemma cancer AI — Apache-2.0 model predicts cell responses to drugs & CRISPR locally.
+#2 Amazon drops Ergo 1.1T open-weights model — 55B-active MoE with 1M context built for enterprise coding agents.
+#3 Anthropic API ban sparks startup backlash — Startup warns of sudden account cutoff during peak traffic week.
+#4 OpenAI and AWS expand cloud partnership — Major enterprise deployment push unveiled live at AWS re:Invent.
+#5 Claude 5-min vs GPT 30-min cache cost study — Short human pauses sharply multiply agent API prompt bills.
+#6 Hetzner launches European AI Inference API — Low-cost EU-hosted open model serving draws strong builder demand.
+#7 AllenAI unveils DR Tulu 2 research agent — Open deep-research agent trained in simulated tool sandboxes.
+
+Builder Radar:
+• TOP REPO: nexu-io/opengame (4.5k stars · 702/d) — Open game-dev agent for Unity & Unreal workflows.
+• STANDOUT PAPER: Temporal Video Reasoning (68 HF upvotes · arXiv) — Paper tests when temporal grounding boosts video AI.
+• TRENDING MODEL: llamaindex/OCRia-nano-1 (548 HF likes · OCR) — Compact document OCR model surges on Hugging Face.
+• BY THE NUMBERS: $1.8T — Global AI data center financing raised since 2020. (BloombergNEF · Dec 1)
+
+Compiled from 21/23 live public feeds (311 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 DeepMind open-sources CellGemma cancer AI: https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
+#2 Amazon drops Ergo 1.1T open-weights model: https://www.aboutamazon.com/amazon-ergo
+#3 Anthropic API ban sparks startup backlash: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/
+#4 OpenAI and AWS expand cloud partnership: https://openai.com/index/openai-aws-reinvent-2026
+#5 Claude 5-min vs GPT 30-min cache cost study: https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+#6 Hetzner launches European AI Inference API: https://www.hetzner.com/ai/inference-api/
+#7 AllenAI unveils DR Tulu 2 research agent: https://huggingface.co/blog/allenai/dr-tulu2
+[TOP REPO] nexu-io/opengame: https://github.com/nexu-io/opengame
+[STANDOUT PAPER] Temporal Video Reasoning: https://huggingface.co/papers/2611.37452
+[TRENDING MODEL] llamaindex/OCRia-nano-1: https://huggingface.co/llamaindex/OCRia-nano-1
+[BY THE NUMBERS] $1.8T (BloombergNEF · Dec 1): https://about.bnef.com/

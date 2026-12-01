@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-18",
+  "edition_number": 18,
+  "generated_at": "2026-11-18T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "FRONTIER RELEASE DAY",
+    "tagline": "Gemini 4 Neon sparks buzz as Anthropic prices its IPO.",
+    "pulse_index": 87,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+5 vs prior day · 4 surging",
+    "dominant_pillar": "models"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 80,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 45,
+      "trend_count": 3,
+      "signal_count": 5
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 15,
+      "trend_count": 1,
+      "signal_count": 24
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 30
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 40,
+      "trend_count": 3,
+      "signal_count": 11
+    }
+  ],
+  "trends": [
+    {
+      "id": "gemini-4-neon",
+      "rank": 1,
+      "category": "models",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Gemini 4 Neon",
+      "bubble_meta": "H96 · 1072 HN · 1/5",
+      "headline": "Gemini 4 Neon sparks huge Hacker News thread",
+      "why_it_matters": "The entry earned 1,072 points and 781 comments on Hacker News.",
+      "plain_headline": "Gemini 4 Neon sparks big online debate.",
+      "key_metric": "1072 HN · 781 cmt",
+      "detail": "Gemini 4 Neon",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b2c084a4"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Gemini 4 Neon",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "metric_label": "1072 HN · 781 cmt"
+        }
+      ],
+      "plain_summary": "Gemini 4 Neon drew 1,072 points and 781 comments on Hacker News."
+    },
+    {
+      "id": "anthropic-prices",
+      "rank": 2,
+      "category": "models",
+      "heat": 91,
+      "velocity": 72,
+      "raw_heat": 100,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Anthropic IPO price",
+      "bubble_meta": "H91 · 423 HN · 1/5",
+      "headline": "Anthropic prices initial public offering",
+      "why_it_matters": "IPO pricing news draws 809 Hacker News comments.",
+      "plain_headline": "Anthropic prices its IPO",
+      "key_metric": "423 HN · 809 cmt",
+      "detail": "Anthropic prices initial public offering",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_25c96fa5"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic prices initial public offering",
+          "publisher": "Anthropic",
+          "family": "community",
+          "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+          "metric_label": "423 HN · 809 cmt"
+        }
+      ]
+    },
+    {
+      "id": "ai-agents-ask",
+      "rank": 3,
+      "category": "agents",
+      "heat": 85,
+      "velocity": 75,
+      "raw_heat": 93,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "KPMG audit trial",
+      "bubble_meta": "H85 · 503 HN · 1/5",
+      "headline": "AI agents top KPMG in audit trial",
+      "why_it_matters": "Agents asked better questions than KPMG accountants.",
+      "plain_headline": "AI tops KPMG in audit",
+      "key_metric": "503 HN · 268 cmt",
+      "detail": "AI agents ask better questions than KPMG accountants in audit trial",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_dbf72330"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI agents ask better questions than KPMG",
+          "publisher": "Europeanbusinessmagazine",
+          "family": "community",
+          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
+          "metric_label": "503 HN · 268 cmt"
+        }
+      ]
+    },
+    {
+      "id": "llm-assisted",
+      "rank": 4,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 84,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Reverse engineering",
+      "bubble_meta": "H81 · 318 HN · 1/5",
+      "headline": "LLMs assist in reverse engineering",
+      "why_it_matters": "Explores using language models for reverse engineering.",
+      "plain_headline": "AI aids reverse engineering",
+      "key_metric": "318 HN · 83 cmt",
+      "detail": "LLM assisted reverse engineering",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ba05f6db"
+        ]
+      },
+      "sources": [
+        {
+          "label": "LLM assisted reverse engineering",
+          "publisher": "Slowchronicle",
+          "family": "community",
+          "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+          "metric_label": "318 HN · 83 cmt"
+        }
+      ]
+    },
+    {
+      "id": "llms-can-read",
+      "rank": 5,
+      "category": "industry",
+      "heat": 76,
+      "velocity": 60,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Hex dump coding",
+      "bubble_meta": "H76 · 317 HN · 1/5",
+      "headline": "LLMs handle executables from hex dumps",
+      "why_it_matters": "Models read and write binaries from hex dumps.",
+      "plain_headline": "AI edits binaries via hex",
+      "key_metric": "317 HN · 186 cmt",
+      "detail": "LLMs can read and write executables byte by byte from a hex dump",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3e6ca39e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "LLMs can read and write executables byte",
+          "publisher": "Github",
+          "family": "community",
+          "url": "https://sgiannopoulos.github.io/blog/machine-code-programming/",
+          "metric_label": "317 HN · 186 cmt"
+        }
+      ]
+    },
+    {
+      "id": "ai-is-killing",
+      "rank": 6,
+      "category": "industry",
+      "heat": 70,
+      "velocity": 40,
+      "raw_heat": 83,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "All About Berlin",
+      "bubble_meta": "H70 · 823 HN · 1/5",
+      "headline": "AI takes toll on All About Berlin",
+      "why_it_matters": "Warning on AI's toll draws 823 HN points.",
+      "plain_headline": "AI hurts All About Berlin",
+      "key_metric": "823 HN · 715 cmt",
+      "detail": "AI is killing All About Berlin",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f1feb2e4"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI is killing All About Berlin",
+          "publisher": "Nicolasbouliane",
+          "family": "community",
+          "url": "https://nicolasbouliane.com/blog/death-by-ai",
+          "metric_label": "823 HN · 715 cmt"
+        }
+      ]
+    },
+    {
+      "id": "advancing-chip",
+      "rank": 7,
+      "category": "models",
+      "heat": 66,
+      "velocity": 49,
+      "raw_heat": 85,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "AI chip design",
+      "bubble_meta": "H66 · 225 HN · 1/5",
+      "headline": "OpenAI models assist with chip design",
+      "why_it_matters": "Applies OpenAI models to advance chip design.",
+      "plain_headline": "OpenAI helps design chips",
+      "key_metric": "225 HN · 171 cmt",
+      "detail": "Advancing chip design with OpenAI models",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c7d3ecb0"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Advancing chip design with OpenAI models",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
+          "metric_label": "225 HN · 171 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-google-s-ai-answers-1",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "Google's AI answers reducing search traffic by 40%",
+      "metric_label": "715 HN · 565 cmt",
+      "url": "https://revscope.co/blog/search-seo-geo-2026/",
+      "cluster_id": "c_695d1f9a"
+    },
+    {
+      "id": "amb-anthropic-is-not-a-s-2",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "\"Anthropic Is Not a Safe AI Company\"",
+      "metric_label": "149 HN · 80 cmt",
+      "url": "https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
+      "cluster_id": "c_0bd7a283"
+    },
+    {
+      "id": "amb-why-is-gemini-4-carb-3",
+      "category": "models",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "Why is Gemini 4 Carbon taking so long?",
+      "metric_label": "288 HN · 140 cmt",
+      "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/",
+      "cluster_id": "c_3ede266c"
+    },
+    {
+      "id": "amb-google-gemini-s-task-4",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 71,
+      "headline": "Google Gemini's \"Tasks\" Personal Assistant Is Now Free",
+      "metric_label": "57 HN · 76 cmt",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "cluster_id": "c_cb1d8f8b"
+    },
+    {
+      "id": "amb-claude-was-trained-o-5",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 67,
+      "headline": "Claude was trained on protein sequences at scale",
+      "metric_label": "181 HN · 78 cmt",
+      "url": "https://news.ycombinator.com/item?id=50541619",
+      "cluster_id": "c_b11012f5"
+    },
+    {
+      "id": "amb-hoangsvit-google-ai-6",
+      "category": "opensource",
+      "velocity": 23,
+      "heat": 74,
+      "headline": "hoangsvit/google-ai: A terminal toolkit for Windows",
+      "metric_label": "666 stars · 666/d",
+      "url": "https://github.com/hoangsvit/google-ai",
+      "cluster_id": "c_bc330d64"
+    },
+    {
+      "id": "amb-launch-hn-maritime-y-7",
+      "category": "agents",
+      "velocity": 27,
+      "heat": 68,
+      "headline": "Maritime (YC F26) – A managed cloud for production",
+      "metric_label": "60 HN · 71 cmt",
+      "url": "https://news.ycombinator.com/item?id=50549188",
+      "cluster_id": "c_724823e0"
+    },
+    {
+      "id": "amb-can-peer-review-surv-8",
+      "category": "industry",
+      "velocity": 18,
+      "heat": 66,
+      "headline": "Can Peer Review Survive AI-Generated Text?",
+      "metric_label": "67 HN · 85 cmt",
+      "url": "https://www.sas.upenn.edu/~jesusfv/Peer_Review.pdf",
+      "cluster_id": "c_a48dbad7"
+    },
+    {
+      "id": "amb-fahniazz-claude-shor-9",
+      "category": "agents",
+      "velocity": 13,
+      "heat": 74,
+      "headline": "fahniazz/claude-shorts-skills",
+      "metric_label": "482 stars · 482/d",
+      "url": "https://github.com/fahniazz/claude-shorts-skills",
+      "cluster_id": "c_3e51ecac"
+    },
+    {
+      "id": "amb-bank-ceos-nsa-tell-c-10",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 59,
+      "headline": "Bank CEOs, NSA Tell Congress That AI-Driven Patches",
+      "metric_label": "98 HN · 58 cmt",
+      "url": "https://www.washingtonsun.com/technology/bank-ceos-nsa-tell-congress-ai-driven-patches-behind-outages",
+      "cluster_id": "c_d4aa84ca"
+    },
+    {
+      "id": "amb-jensen-huang-s-fall-11",
+      "category": "industry",
+      "velocity": 20,
+      "heat": 59,
+      "headline": "Jensen Huang's fall hits 'open' models in boost",
+      "metric_label": "47 HN · 25 cmt",
+      "url": "https://www.ft.com/content/418ca885-fbcf-4b9f-a8b9-2bd60b543fc5",
+      "cluster_id": "c_b6dace6c"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "hoangsvit/google-ai",
+      "note": "Terminal toolkit inspects Google AI Pro offers.",
+      "metric": "666 stars · 666/d",
+      "category": "opensource",
+      "url": "https://github.com/hoangsvit/google-ai",
+      "detail": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bc330d64"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "TeleChat to Xing4",
+      "note": "Trains Xing 4 agentic models on Ascend chips.",
+      "metric": "161 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.22115",
+      "detail": "We present Xing 4, a series of large language models that extends the TeleChat lineage through coordinated advances in model architecture and training infrastructure on Ascend. This report describes the design principles and systems engineering behind the seri",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_42b8e181"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "LLM Reverse Engineering",
+      "note": "Uses language models to aid reverse engineering.",
+      "metric": "318 HN · 83 cmt",
+      "category": "industry",
+      "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+      "detail": "LLM assisted reverse engineering",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ba05f6db"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.1k pts",
+      "note": "Hacker News points earned by Gemini 4 Neon.",
+      "plain_note": "Hacker News votes for Gemini 4 Neon.",
+      "source_label": "HN · Nov 18",
+      "category": "models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "detail": "Reached 1072 points on Hacker News: Gemini 4 Neon",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b2c084a4"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+What's cooking in AI today (16 NOV 2026) — Pulse 84/100 (HEATED) · AGENT TOOLING SURGE.
+
+Qwen4-Max draws buzz as developers question AI bug backlogs.
+
+Top 7 signals from the last 48 hours:
+#1 Qwen4-Max draws major Hacker News interest — The post drew 884 points and 486 comments on Hacker News.
+#2 Why AI tools leave bug backlogs intact — Readers debate why AI has not cleared bug backlogs.
+#3 AI agents test mobile apps in parallel — Twenty Claude Code agents test iOS and Android apps.
+#4 Skill optimizes local AI serving speed — Automates tuning for faster local LLM serving.
+#5 Google DeepMind shares robotics skills — Covers agentic workflows for simulation and real robots.
+#6 32 free marketing skills for AI agents — Covers SEO, ads, email, copy, and local business.
+#7 Games industry weighs generative AI use — Thread draws 99 comments on AI in video games.
+
+Builder Radar:
+• TOP REPO: mobile-agent-testers (3.0k stars · 3001/d) — Runs 20 parallel AI testers on mobile emulators.
+• STANDOUT PAPER: Envisioning Agentic Robotics (146 HF upvotes) — Frontier agents match dedicated robot policies.
+• TRENDING MODEL: inference-optimisation-skill (3.0k stars · 3022/d) — Optimizes local LLM serving speed across hardware.
+• BY THE NUMBERS: 884 pts — Hacker News points earned by Qwen4-Max. (HN · Nov 16)
+
+Compiled from 3/3 historical public archives (70 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Qwen4-Max draws major Hacker News interest: https://qwen.ai/blog?id=qwen4-max
+#2 Why AI tools leave bug backlogs intact: https://news.ycombinator.com/item?id=50520076
+#3 AI agents test mobile apps in parallel: https://github.com/pierridotite/mobile-agent-testers
+#4 Skill optimizes local AI serving speed: https://github.com/sybil-solutions/inference-optimisation-skill
+#5 Google DeepMind shares robotics skills: https://github.com/google-deepmind/robotics-antigravity-plugin
+#6 32 free marketing skills for AI agents: https://github.com/boringmarketer/boring-marketing-skills
+#7 Games industry weighs generative AI use: https://www.gameworkers.co.uk/ai-manifesto/
+[TOP REPO] mobile-agent-testers: https://github.com/pierridotite/mobile-agent-testers
+[STANDOUT PAPER] Envisioning Agentic Robotics: https://huggingface.co/papers/2611.18359
+[TRENDING MODEL] inference-optimisation-skill: https://github.com/sybil-solutions/inference-optimisation-skill
+[BY THE NUMBERS] 884 pts (HN · Nov 16): https://qwen.ai/blog?id=qwen4-max

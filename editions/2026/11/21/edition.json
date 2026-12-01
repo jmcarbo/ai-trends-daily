@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-21",
+  "edition_number": 21,
+  "generated_at": "2026-11-21T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "AGENT TOOLING SURGE",
+    "tagline": "Agents gain EU law via MCP alongside Linux iOS sims.",
+    "pulse_index": 77,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "-8 vs prior day · 2 surging",
+    "dominant_pillar": "agents"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 63,
+    "total_clusters": 63
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 49,
+      "trend_count": 3,
+      "signal_count": 24
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 37,
+      "trend_count": 3,
+      "signal_count": 38
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 14,
+      "trend_count": 1,
+      "signal_count": 1
+    }
+  ],
+  "trends": [
+    {
+      "id": "pandex-official",
+      "rank": 1,
+      "category": "agents",
+      "heat": 90,
+      "velocity": 84,
+      "raw_heat": 79,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "EU Law MCP",
+      "bubble_meta": "H90 · 141 HN · 1/5",
+      "headline": "Pandex serves EU law to agents over MCP",
+      "why_it_matters": "Draws 141 HN points by exposing official European law to AI workflows.",
+      "plain_headline": "New tool links AI agents to EU law.",
+      "key_metric": "141 HN · 37 cmt",
+      "detail": "Pandex – Official European Law for AI Agents, over MCP",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b77be255"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Pandex – Official European Law for AI Agents",
+          "publisher": "Pandex",
+          "family": "community",
+          "url": "https://www.pandex.io",
+          "metric_label": "141 HN · 37 cmt"
+        }
+      ],
+      "plain_summary": "Pandex exposes official European law to AI tools over MCP, drawing 141 points on Hacker News."
+    },
+    {
+      "id": "agent-sim",
+      "rank": 2,
+      "category": "agents",
+      "heat": 85,
+      "velocity": 72,
+      "raw_heat": 89,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Linux iOS Sim",
+      "bubble_meta": "H85 · 671 GH · 1/5",
+      "headline": "Agent-Sim runs iOS simulators on Linux",
+      "why_it_matters": "AI agents run iOS simulators on GPU-free Linux VMs.",
+      "plain_headline": "Agents run iOS on Linux",
+      "key_metric": "671 GH stars",
+      "detail": "iOS simulators for AI agents, on Linux VMs (No GPU).",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d1c32a40"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Developing-Gamer/agent-sim",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/Developing-Gamer/agent-sim",
+          "metric_label": "671 stars · 671/d"
+        }
+      ]
+    },
+    {
+      "id": "contentskills",
+      "rank": 3,
+      "category": "agents",
+      "heat": 79,
+      "velocity": 53,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Video Agent Skills",
+      "bubble_meta": "H79 · 408 GH · 1/5",
+      "headline": "ContentSkills equips agents for video",
+      "why_it_matters": "Agents script, edit, and post videos with DM flows.",
+      "plain_headline": "Agents automate video posts",
+      "key_metric": "408 GH stars",
+      "detail": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c77dcbab"
+        ]
+      },
+      "sources": [
+        {
+          "label": "blotato/contentskills",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/blotato/contentskills",
+          "metric_label": "408 stars · 408/d"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-s-ipo",
+      "rank": 4,
+      "category": "industry",
+      "heat": 75,
+      "velocity": 60,
+      "raw_heat": 50,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Anthropic IPO",
+      "bubble_meta": "H75 · 35 HN · 1/5",
+      "headline": "Anthropic IPO bank ends stock support",
+      "why_it_matters": "The bank closed its position meant to steady shares.",
+      "plain_headline": "Anthropic IPO support ends",
+      "key_metric": "35 HN · 1 cmt",
+      "detail": "Anthropic's IPO bank closed position meant to stabilize stock",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b879cea2"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic's IPO bank closed position meant",
+          "publisher": "Reuters",
+          "family": "community",
+          "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20",
+          "metric_label": "35 HN · 1 cmt"
+        }
+      ]
+    },
+    {
+      "id": "neonclipping",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 70,
+      "velocity": 40,
+      "raw_heat": 57,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Local Video Clips",
+      "bubble_meta": "H70 · 3.2k GH · 1/5",
+      "headline": "Neonclipping cuts captioned 9:16 clips",
+      "why_it_matters": "Free local engine turns links into vertical clips.",
+      "plain_headline": "Local AI makes short clips",
+      "key_metric": "3.2k GH stars",
+      "detail": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_af9236a4"
+        ]
+      },
+      "sources": [
+        {
+          "label": "iamajmeena/neonclipping",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/iamajmeena/neonclipping",
+          "metric_label": "3.2k stars · 1063/d"
+        }
+      ]
+    },
+    {
+      "id": "sybil-solutions-inf",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 64,
+      "velocity": 52,
+      "raw_heat": 57,
+      "stage": "heating",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -16,
+        "days_active": 2
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "LLM Speed Skill",
+      "bubble_meta": "H64 · 3.0k GH · 1/5",
+      "headline": "Skill tunes local LLM serving speed",
+      "why_it_matters": "Agent skill hill-climbs local LLM inference speed.",
+      "plain_headline": "Tool speeds up local LLMs",
+      "key_metric": "3.0k GH stars",
+      "detail": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ddb209aa"
+        ]
+      },
+      "sources": [
+        {
+          "label": "sybil-solutions/inference-optimisation-skill",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+          "metric_label": "3.0k stars · 504/d"
+        }
+      ]
+    },
+    {
+      "id": "google-ai",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 60,
+      "velocity": 64,
+      "raw_heat": 53,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Google Offer CLI",
+      "bubble_meta": "H60 · 666 GH · 1/5",
+      "headline": "Toolkit inspects Google AI Pro offers",
+      "why_it_matters": "Terminal tool checks Google AI Pro offers via ADB.",
+      "plain_headline": "CLI checks Google AI offers",
+      "key_metric": "666 GH stars",
+      "detail": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bc330d64"
+        ]
+      },
+      "sources": [
+        {
+          "label": "hoangsvit/google-ai: A terminal toolkit",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/hoangsvit/google-ai",
+          "metric_label": "666 stars · 166/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-clawdos-an-ai-coding-1",
+      "category": "agents",
+      "velocity": 11,
+      "heat": 68,
+      "headline": "ClawDOS – An AI coding agent for DOS",
+      "metric_label": "176 HN · 53 cmt",
+      "url": "https://news.ycombinator.com/item?id=50586292",
+      "cluster_id": "c_77106be8"
+    },
+    {
+      "id": "amb-el4cteo-fast-anythin-2",
+      "category": "agents",
+      "velocity": 22,
+      "heat": 74,
+      "headline": "EL4CTEO/fast-anything: Don't rewrite it in Rust. Rewrite",
+      "metric_label": "5.3k stars · 5304/d",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "cluster_id": "c_59a0a9f5"
+    },
+    {
+      "id": "amb-w01fb0ss-pibot-open-3",
+      "category": "agents",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "w01fb0ss/PiBot: Open-source, local-first AI agent team",
+      "metric_label": "780 stars · 780/d",
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "cluster_id": "c_5d2a3ee1"
+    },
+    {
+      "id": "amb-samuelz12-research-s-4",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 66,
+      "headline": "SamuelZ12/research-sources",
+      "metric_label": "695 stars · 348/d",
+      "url": "https://github.com/SamuelZ12/research-sources",
+      "cluster_id": "c_190e765f"
+    },
+    {
+      "id": "amb-danielwh2-sprite-sta-5",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 64,
+      "headline": "danielwh2/sprite-stacking",
+      "metric_label": "1.4k stars · 676/d",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "cluster_id": "c_807dc1c1"
+    },
+    {
+      "id": "amb-tarqmamdouh-agent-th-6",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 62,
+      "headline": "tarqmamdouh/agent-theater",
+      "metric_label": "317 stars · 158/d",
+      "url": "https://github.com/tarqmamdouh/agent-theater",
+      "cluster_id": "c_9c9aa209"
+    },
+    {
+      "id": "amb-ink-q-agy-fast-non-i-7",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "INK-Q/agy-fast: Non-invasive MCP accelerator plugin",
+      "metric_label": "3.1k stars · 1030/d",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "cluster_id": "c_efdc44ad"
+    },
+    {
+      "id": "amb-pierridotite-mobile-8",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "pierridotite/mobile-agent-testers",
+      "metric_label": "3.0k stars · 500/d",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "cluster_id": "c_7774cb2e"
+    },
+    {
+      "id": "amb-threatdefence-agenti-9",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "ThreatDefence/agentic-attack-detections",
+      "metric_label": "1.0k stars · 510/d",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "cluster_id": "c_87971643"
+    },
+    {
+      "id": "amb-haziqahmedqasmi-peak-10",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "haziqahmedqasmi/PeakCut: AI clipping for long videos",
+      "metric_label": "2.1k stars · 264/d",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut",
+      "cluster_id": "c_ca522628"
+    },
+    {
+      "id": "amb-jimliu-open-artifact-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 53,
+      "headline": "JimLiu/open-artifact: Open, agent- and model-agnostic",
+      "metric_label": "865 stars · 173/d",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "cluster_id": "c_ef350e39"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "Developing-Gamer/agent-sim",
+      "note": "Runs iOS simulators on GPU-free Linux VMs.",
+      "metric": "671 stars · 671/d",
+      "category": "opensource",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "detail": "iOS simulators for AI agents, on Linux VMs (No GPU).",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d1c32a40"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Mind2Act World",
+      "note": "Tests robot reasoning, action, and composition.",
+      "metric": "56 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.26444",
+      "detail": "Embodied intelligence aims to let robots perform complex physical tasks with human-like adaptability and reliability, which requires three complementary capabilities: history-based cognitive reasoning, precise and timely physical execution, and the composition",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_67616706"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "WeVisForensics",
+      "note": "Self-evolving agent detects AI-generated video.",
+      "metric": "54 HF upvotes",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2611.21373",
+      "detail": "Recent advances in video generation call for reliable detection grounded in explicit forensic evidence. However, current methods primarily depend on single-pass chain-of-thought reasoning that overlooks brief or localized artifacts, or on predefined multi-agen",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_044cbece"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "5.3k",
+      "note": "GitHub stars for EL4CTEO/fast-anything tool.",
+      "plain_note": "GitHub stars for fast-anything tool.",
+      "source_label": "GitHub · Nov 21",
+      "category": "opensource",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "detail": "EL4CTEO/fast-anything climbed to 5,304 GitHub stars.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_59a0a9f5"
+        ]
+      }
+    }
+  ]
+}

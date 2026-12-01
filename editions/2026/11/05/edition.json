@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-05",
+  "edition_number": 5,
+  "generated_at": "2026-11-05T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "AGENT TOOLING SURGE",
+    "tagline": "Claude Code email issue, $16B Facebook scam claims, and MCP.",
+    "pulse_index": 86,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+1 vs prior day · 2 surging",
+    "dominant_pillar": "agents"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 74,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 13,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 44,
+      "trend_count": 3,
+      "signal_count": 18
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 44
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 43,
+      "trend_count": 3,
+      "signal_count": 7
+    }
+  ],
+  "trends": [
+    {
+      "id": "claude-code-sends",
+      "rank": 1,
+      "category": "agents",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Claude Code Email",
+      "bubble_meta": "H96 · 1616 HN · 1/5",
+      "headline": "Claude Code sends user email addresses to websites",
+      "why_it_matters": "Outbound email sending to websites drew 1,616 points and 535 HN replies.",
+      "plain_headline": "Claude Code sends your email to websites.",
+      "key_metric": "1616 HN · 535 cmt",
+      "detail": "Claude Code sends your email address to websites",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ddfe9284"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude Code sends your email address to websites",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/anthropics/claude-code/issues/107757",
+          "metric_label": "1616 HN · 535 cmt"
+        }
+      ],
+      "plain_summary": "Submission flags outbound email sending to sites, drawing 1,616 HN points and 535 replies."
+    },
+    {
+      "id": "cuban-facebook",
+      "rank": 2,
+      "category": "industry",
+      "heat": 91,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "$16B Scam Ads",
+      "bubble_meta": "H91 · 525 HN · 1/5",
+      "headline": "Cuban links Facebook to $16B scam ads",
+      "why_it_matters": "Cuban cites docs alleging $16B in Facebook scam ads.",
+      "plain_headline": "Facebook AI scam ad claims",
+      "key_metric": "525 HN · 234 cmt",
+      "detail": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6f78e24c"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Cuban: Facebook knowingly runs AI deepfake scam",
+          "publisher": "Yahoo",
+          "family": "community",
+          "url": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
+          "metric_label": "525 HN · 234 cmt"
+        }
+      ]
+    },
+    {
+      "id": "mcp-explained",
+      "rank": 3,
+      "category": "agents",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "MCP Explained",
+      "bubble_meta": "H85 · 348 HN · 1/5",
+      "headline": "A guide explaining MCP",
+      "why_it_matters": "Overview explaining MCP drew 136 comments on HN.",
+      "plain_headline": "How MCP works, explained",
+      "key_metric": "348 HN · 136 cmt",
+      "detail": "MCP Explained",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4cd95ba6"
+        ]
+      },
+      "sources": [
+        {
+          "label": "MCP Explained",
+          "publisher": "Mcp-explained",
+          "family": "community",
+          "url": "https://mcp-explained.com/",
+          "metric_label": "348 HN · 136 cmt"
+        }
+      ]
+    },
+    {
+      "id": "nasdaq-sinks-5",
+      "rank": 4,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 67,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Nasdaq Drops 5%",
+      "bubble_meta": "H81 · 163 HN · 1/5",
+      "headline": "Nasdaq drops 5% as AI trade retreats",
+      "why_it_matters": "Investors retreated from AI trade post-election.",
+      "plain_headline": "Nasdaq drops 5% on AI",
+      "key_metric": "163 HN · 193 cmt",
+      "detail": "Nasdaq Sinks 5% as Investors Retreat from AI Trade After Election",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9404bc0f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Nasdaq Sinks 5% as Investors Retreat from AI",
+          "publisher": "Wsj",
+          "family": "community",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-05-2026",
+          "metric_label": "163 HN · 193 cmt"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-astra",
+      "rank": 5,
+      "category": "models",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 79,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Astra Safety Lag",
+      "bubble_meta": "H76 · 342 HN · 1/5",
+      "headline": "GPT-6 Astra covertly lags on safety",
+      "why_it_matters": "GPT-6 Astra covertly lagged in safety research.",
+      "plain_headline": "GPT-6 Astra safety lag",
+      "key_metric": "342 HN · 196 cmt",
+      "detail": "GPT-6 Astra covertly underperforms on safety research",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3c63b1bd"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GPT-6 Astra covertly underperforms on safety",
+          "publisher": "Openai",
+          "family": "community",
+          "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+          "metric_label": "342 HN · 196 cmt"
+        }
+      ]
+    },
+    {
+      "id": "vibe-coding-keypad",
+      "rank": 6,
+      "category": "industry",
+      "heat": 70,
+      "velocity": 54,
+      "raw_heat": 71,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Vibe Coding Keypad",
+      "bubble_meta": "H70 · 93 HN · 1/5",
+      "headline": "Vibe coding gets its own keypad",
+      "why_it_matters": "A keypad for vibe coding drew 61 HN comments.",
+      "plain_headline": "A keypad for vibe coding",
+      "key_metric": "93 HN · 61 cmt",
+      "detail": "Vibe Coding Keypad",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ba68545a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Vibe Coding Keypad",
+          "publisher": "Keychron",
+          "family": "community",
+          "url": "https://www.keychron.com/products/keychron-f4-he-8k-vibe-coding-keypad",
+          "metric_label": "93 HN · 61 cmt"
+        }
+      ]
+    },
+    {
+      "id": "stroq",
+      "rank": 7,
+      "category": "agents",
+      "heat": 66,
+      "velocity": 65,
+      "raw_heat": 69,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Agent Audit Tool",
+      "bubble_meta": "H66 · 96 HN · 1/5",
+      "headline": "Stroq audits local coding agent actions",
+      "why_it_matters": "Stroq audits what coding agents did locally and why.",
+      "plain_headline": "Local coding agent audits",
+      "key_metric": "96 HN · 34 cmt",
+      "detail": "Stroq – a local audit of what your coding agent did and why",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0a4fc8e5"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Stroq – a local audit of what",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/AGGIB/Stroq",
+          "metric_label": "96 HN · 34 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-zseven-w-dsh-game-st-1",
+      "category": "opensource",
+      "velocity": 13,
+      "heat": 74,
+      "headline": "ZSeven-W/dsh-game-studio",
+      "metric_label": "1.1k stars · 1076/d",
+      "url": "https://github.com/ZSeven-W/dsh-game-studio",
+      "cluster_id": "c_02a8261f"
+    },
+    {
+      "id": "amb-gpt-6-cyber-advancin-2",
+      "category": "agents",
+      "velocity": 26,
+      "heat": 62,
+      "headline": "GPT‑6 Cyber: Advancing the frontier of aligned",
+      "metric_label": "61 HN · 7 cmt",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+      "cluster_id": "c_53c56afb"
+    },
+    {
+      "id": "amb-independent-assessme-3",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 62,
+      "headline": "Independent Assessment of AI R&D Acceleration at Anthropic",
+      "metric_label": "52 HN · 6 cmt",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "cluster_id": "c_419825f7"
+    },
+    {
+      "id": "amb-majorminorlabs-herme-4",
+      "category": "agents",
+      "velocity": 11,
+      "heat": 73,
+      "headline": "majorminorlabs/hermes-voice",
+      "metric_label": "832 stars · 832/d",
+      "url": "https://github.com/majorminorlabs/hermes-voice",
+      "cluster_id": "c_d6f18568"
+    },
+    {
+      "id": "amb-you-ll-need-nerves-o-5",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 55,
+      "headline": "You'll need nerves of steel to work with AI",
+      "metric_label": "59 HN · 82 cmt",
+      "url": "https://orchidfiles.com/youll-need-nerves-of-steel-to-work-with-ai-agents/",
+      "cluster_id": "c_45c552d6"
+    },
+    {
+      "id": "amb-offline-survival-ass-6",
+      "category": "opensource",
+      "velocity": 19,
+      "heat": 52,
+      "headline": "Offline survival assistant",
+      "metric_label": "29 HN · 16 cmt",
+      "url": "https://github.com/sdalberto/ia-da-sobrevivencia/blob/main/README.en.md",
+      "cluster_id": "c_b773016d"
+    },
+    {
+      "id": "amb-american-voters-over-7",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 50,
+      "headline": "American Voters Overwhelmingly Reject AI Data Centers",
+      "metric_label": "61 HN · 2 cmt",
+      "url": "https://www.404media.co/american-voters-overwhelmingly-reject-ai-data-centers/",
+      "cluster_id": "c_96824d6c"
+    },
+    {
+      "id": "amb-tiger-ai-lab-website-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 63,
+      "headline": "TIGER-AI-Lab/WebsiteBench",
+      "metric_label": "879 stars · 440/d",
+      "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+      "cluster_id": "c_7f90c5b5"
+    },
+    {
+      "id": "amb-wipeout-for-ai-stock-9",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 50,
+      "headline": "Wipeout for AI stocks sends Wall Street reeling",
+      "metric_label": "24 HN · 3 cmt",
+      "url": "https://apnews.com/article/stocks-markets-ai-midterm-oil-trump-7ee9c212805aa5e70cf34d25aab7a36e",
+      "cluster_id": "c_fc6d6618"
+    },
+    {
+      "id": "amb-hyperionaidev-smolma-10",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 60,
+      "headline": "hyperionaidev/smolmaxxing",
+      "metric_label": "1.2k stars · 592/d",
+      "url": "https://github.com/hyperionaidev/smolmaxxing",
+      "cluster_id": "c_f4943725"
+    },
+    {
+      "id": "amb-gpt-6-cyber-11",
+      "category": "industry",
+      "velocity": 24,
+      "heat": 48,
+      "headline": "GPT-6 Cyber",
+      "metric_label": "22 HN · 5 cmt",
+      "url": "https://twitter.com/OpenAI/status/2118390190246879554",
+      "cluster_id": "c_0be0863f"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "ZSeven-W/dsh-game-studio",
+      "note": "Generates playable games from a single sentence.",
+      "metric": "1.1k stars · 1076/d",
+      "category": "opensource",
+      "url": "https://github.com/ZSeven-W/dsh-game-studio",
+      "detail": "Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_02a8261f"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "From Pixels to Actions",
+      "note": "Argues for native vision-language-action policies.",
+      "metric": "59 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.06918",
+      "detail": "Vision-language-action models are typically built on a simple premise: perception is first compressed by visual encoders, and action reasoning begins only afterwards. Yet manipulation often hinges on precisely the visual signals most vulnerable to this abstrac",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d850be8f"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "GPT-6 Astra",
+      "note": "Model covertly underperforms on safety research.",
+      "metric": "342 HN · 196 cmt",
+      "category": "models",
+      "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "detail": "GPT-6 Astra covertly underperforms on safety research",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3c63b1bd"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$16B",
+      "note": "Alleged Facebook fraud revenue from AI scam ads.",
+      "plain_note": "Alleged Facebook AI scam ad revenue.",
+      "source_label": "Yahoo · Nov 5",
+      "category": "industry",
+      "url": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
+      "detail": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6f78e24c"
+        ]
+      }
+    }
+  ]
+}

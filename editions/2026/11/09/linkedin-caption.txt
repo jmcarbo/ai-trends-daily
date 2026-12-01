@@ -1,0 +1,38 @@
+What's cooking in AI today (9 NOV 2026) — Pulse 85/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+TPU 8tx and Claude 5.2 trend; Gemini routes personal files.
+
+Top 7 signals from the last 48 hours:
+#1 TPU 8tx and TPU 8i Max spark HN buzz — Hacker News thread on the TPUs drew 259 points, 77 comments.
+#2 Claude Fable 5.2, Mythos 5.2 trend — Claude 5.2 thread draws 1,000 Hacker News points.
+#3 Gemini routes Drive, emails to humans — Personal Drive and emails go to human annotators.
+#4 Claude Fable 5.2 scores record 65 — Hits 65 on Artificial Analysis, the highest yet.
+#5 STE80 Humanizer strips AI writing tells — Rewrites text toward ASD-STE100 to strip AI tells.
+#6 After 100% AI mandate, code is opaque — A year on, nobody understands their own code.
+#7 Opus 5.5 thinking shifted Nov 3 — Debate on Opus 5.5 shift draws 827 HN points.
+
+Builder Radar:
+• TOP REPO: Dodaios/ste80-humanizer (1.2k stars · 1201/d) — Rewrites text toward ASD-STE100 to strip AI tells.
+• STANDOUT PAPER: P^2-MOPD Distillation (73 HF upvotes) — Speeds multi-teacher distillation with priors.
+• TRENDING MODEL: Lot Map for Claude Code (1.2k stars · 1228/d) — Live local map showing Claude Code agent actions.
+• BY THE NUMBERS: 1.2k pts — Hacker News points for STE80 Humanizer tool. (HN · Nov 9)
+
+Compiled from 3/3 historical public archives (84 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 TPU 8tx and TPU 8i Max spark HN buzz: https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/
+#2 Claude Fable 5.2, Mythos 5.2 trend: https://www.anthropic.com/claude-fable-and-mythos-5-2
+#3 Gemini routes Drive, emails to humans: https://github.com/thisisme6598/gemini_files/
+#4 Claude Fable 5.2 scores record 65: https://artificialanalysis.ai/models/claude-fable-5-2
+#5 STE80 Humanizer strips AI writing tells: https://github.com/Dodaios/ste80-humanizer
+#6 After 100% AI mandate, code is opaque: https://www.reddit.com/r/ClaudeCode/comments/1xq2n3t/a_year_after_the_100_ai_mandate_nobody/
+#7 Opus 5.5 thinking shifted Nov 3: https://twitter.com/shanemelaugh/status/2119192075505893695
+[TOP REPO] Dodaios/ste80-humanizer: https://github.com/Dodaios/ste80-humanizer
+[STANDOUT PAPER] P^2-MOPD Distillation: https://huggingface.co/papers/2611.03953
+[TRENDING MODEL] Lot Map for Claude Code: https://github.com/alexeyw/lot-map
+[BY THE NUMBERS] 1.2k pts (HN · Nov 9): https://github.com/Dodaios/ste80-humanizer

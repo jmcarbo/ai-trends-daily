@@ -1,0 +1,38 @@
+What's cooking in AI today (2 NOV 2026) — Pulse 85/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+Anthropic IPO debate, Astra editing Qwen weights, and OpenAI Git.
+
+Top 7 signals from the last 48 hours:
+#1 SEC urged to block Anthropic's IPO — Public-protection case against the IPO drew 324 HN comments.
+#2 Astra edits model weights to boost Qwen — Weight-editing demo on Qwen drew 2,971 HN points.
+#3 OpenAI details how it scales Git — OpenAI post on scaling Git sparked 182 HN comments.
+#4 Report claims Anthropic growth flattened — Claims of stalling Anthropic growth drew 280 comments.
+#5 Anthropic AI use tops employee pay — Internal AI use at retail value tops staff pay.
+#6 Fujifilm lifts tape output 5x for AI — AI archiving demand pushes Fujifilm to 5x tape output.
+#7 Few use AI agents for DoorDash orders — Low agent use on DoorDash sparked 336 HN comments.
+
+Builder Radar:
+• TOP REPO: N1nEmAn/sapper-v2 (2.8k stars · 702/d) — Autonomous AI pentest agent for unattended runs.
+• STANDOUT PAPER: System-1, System-2, and AGI (60 HF upvotes) — Asks if AGI scaling depends on System-1 limits.
+• TRENDING MODEL: Astra for Qwen Weights (2971 HN · 902 cmt) — Astra reads and writes weights to improve Qwen.
+• BY THE NUMBERS: $20B — Oracle stock and bond filing for AI buildout. (Cnbc · Nov 2)
+
+Compiled from 3/3 historical public archives (82 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 SEC urged to block Anthropic's IPO: https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/
+#2 Astra edits model weights to boost Qwen: https://rikiyat.github.io/blog/weight-space-programming/
+#3 OpenAI details how it scales Git: https://openai.com/index/scaling-git-at-openai/
+#4 Report claims Anthropic growth flattened: https://www.regenerator1.com/p/anthropics-growth-just-flattened
+#5 Anthropic AI use tops employee pay: https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11
+#6 Fujifilm lifts tape output 5x for AI: https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/
+#7 Few use AI agents for DoorDash orders: https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far/
+[TOP REPO] N1nEmAn/sapper-v2: https://github.com/N1nEmAn/sapper-v2
+[STANDOUT PAPER] System-1, System-2, and AGI: https://huggingface.co/papers/2610.39497
+[TRENDING MODEL] Astra for Qwen Weights: https://rikiyat.github.io/blog/weight-space-programming/
+[BY THE NUMBERS] $20B (Cnbc · Nov 2): https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html

@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-11-10",
+  "edition_number": 10,
+  "generated_at": "2026-11-10T21:00:00Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Apple plans local AI Mac app; Amazon drops Sonnet 4.6.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "mode": "historical_backfill",
+    "source_label": "HN ALGOLIA · HUGGINGFACE · GITHUB ARCHIVES",
+    "ok": 3,
+    "degraded": 0,
+    "unavailable": 0,
+    "unavailable_names": [],
+    "web_search_queries": 0,
+    "total_raw_signals": 80,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 13,
+      "trend_count": 1,
+      "signal_count": 4
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 22
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 32
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 48,
+      "trend_count": 3,
+      "signal_count": 11
+    }
+  ],
+  "trends": [
+    {
+      "id": "apple-has",
+      "rank": 1,
+      "category": "industry",
+      "heat": 94,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Apple local AI",
+      "bubble_meta": "H94 · 580 HN · 1/5",
+      "headline": "Apple plans Mac app to simplify local AI",
+      "why_it_matters": "Upcoming Mac app draws 580 HN points and 572 comments.",
+      "plain_headline": "Apple plans an easy local AI Mac app.",
+      "key_metric": "580 HN · 572 cmt",
+      "detail": "Apple has new Mac app coming to make running local AI models easy",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_77d255b4"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Apple has new Mac app coming to make",
+          "publisher": "9to5mac",
+          "family": "community",
+          "url": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
+          "metric_label": "580 HN · 572 cmt"
+        }
+      ],
+      "plain_summary": "An upcoming Apple Mac app makes local AI easy, drawing 580 HN points, 572 comments."
+    },
+    {
+      "id": "tracking",
+      "rank": 2,
+      "category": "industry",
+      "heat": 89,
+      "velocity": 72,
+      "raw_heat": 99,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Anthropic bugs",
+      "bubble_meta": "H89 · 461 HN · 1/5",
+      "headline": "Tracking flaws found by Anthropic",
+      "why_it_matters": "Tracker of Anthropic-found flaws draws 461 HN points.",
+      "plain_headline": "Anthropic bug tracker",
+      "key_metric": "461 HN · 223 cmt",
+      "detail": "Tracking Anthropic-discovered vulnerabilities",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f7afa1dd"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Tracking Anthropic-discovered vulnerabilities",
+          "publisher": "Vulncheck",
+          "family": "community",
+          "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
+          "metric_label": "461 HN · 223 cmt"
+        }
+      ]
+    },
+    {
+      "id": "get-your-coding",
+      "rank": 3,
+      "category": "agents",
+      "heat": 83,
+      "velocity": 79,
+      "raw_heat": 94,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Modern web guide",
+      "bubble_meta": "H83 · 449 HN · 1/5",
+      "headline": "Move coding agents to modern JS",
+      "why_it_matters": "Guide pushes modern web primitives over 2019 JS.",
+      "plain_headline": "Modern JS for agents",
+      "key_metric": "449 HN · 146 cmt",
+      "detail": "Get your coding agent off ~2019 JavaScript, onto modern web primitives",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ae52002a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Get your coding agent off ~2019 JavaScript, onto",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/GoogleChrome/modern-web-guidance",
+          "metric_label": "449 HN · 146 cmt"
+        }
+      ]
+    },
+    {
+      "id": "claude-whiteboards",
+      "rank": 4,
+      "category": "industry",
+      "heat": 79,
+      "velocity": 55,
+      "raw_heat": 90,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Claude Sheets",
+      "bubble_meta": "H79 · 299 HN · 1/5",
+      "headline": "Claude Whiteboards, Sheets, and Data",
+      "why_it_matters": "Whiteboards, Sheets, and Data draw 299 HN points.",
+      "plain_headline": "Claude Whiteboards, Sheets",
+      "key_metric": "299 HN · 218 cmt",
+      "detail": "Claude Whiteboards, Claude Sheets, and Claude Data",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7737e173"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude Whiteboards, Claude Sheets, and Claude",
+          "publisher": "Claude",
+          "family": "community",
+          "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+          "metric_label": "299 HN · 218 cmt"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-carbon",
+      "rank": 5,
+      "category": "models",
+      "heat": 74,
+      "velocity": 59,
+      "raw_heat": 86,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Gemini 4 Carbon",
+      "bubble_meta": "H74 · 296 HN · 1/5",
+      "headline": "Gemini 4 Carbon is now available",
+      "why_it_matters": "Availability post draws 296 HN points, 165 comments.",
+      "plain_headline": "Gemini 4 Carbon available",
+      "key_metric": "296 HN · 165 cmt",
+      "detail": "Gemini 4 Carbon is now available",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a525fa83"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Gemini 4 Carbon is now available",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "metric_label": "296 HN · 165 cmt"
+        }
+      ]
+    },
+    {
+      "id": "amazon-saves",
+      "rank": 6,
+      "category": "agents",
+      "heat": 68,
+      "velocity": 40,
+      "raw_heat": 82,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Amazon Strands",
+      "bubble_meta": "H68 · 736 HN · 1/5",
+      "headline": "Amazon replaces Sonnet 4.6 with Strands",
+      "why_it_matters": "Switching to Strands Decider saves Amazon millions.",
+      "plain_headline": "Amazon drops Sonnet 4.6",
+      "key_metric": "736 HN · 262 cmt",
+      "detail": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2eaebfdb"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Amazon saves millions by replacing Sonnet 4.6",
+          "publisher": "Strandsagents",
+          "family": "community",
+          "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
+          "metric_label": "736 HN · 262 cmt"
+        }
+      ]
+    },
+    {
+      "id": "yogurt",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 64,
+      "velocity": 49,
+      "raw_heat": 89,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE REPO",
+      "bubble_label": "Yogurt notes",
+      "bubble_meta": "H64 · 4.0k GH · 1/5",
+      "headline": "Yogurt keeps AI meeting notes local",
+      "why_it_matters": "Open-source local meeting notes with no bot; 4.0k stars.",
+      "plain_headline": "Local AI meeting notes",
+      "key_metric": "4.0k GH stars",
+      "detail": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4820e3d1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "FrigadeHQ/yogurt: Private AI meeting notes",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/FrigadeHQ/yogurt",
+          "metric_label": "4.0k stars · 4007/d"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-ai-usage-generates-a-1",
+      "category": "industry",
+      "velocity": 16,
+      "heat": 74,
+      "headline": "AI usage generates a fragile codebase",
+      "metric_label": "648 HN · 626 cmt",
+      "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
+      "cluster_id": "c_534e2332"
+    },
+    {
+      "id": "amb-generative-ai-uses-m-2",
+      "category": "industry",
+      "velocity": 23,
+      "heat": 74,
+      "headline": "Generative AI uses more energy on non-English text",
+      "metric_label": "231 HN · 131 cmt",
+      "url": "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
+      "cluster_id": "c_2a7f14ed"
+    },
+    {
+      "id": "amb-life-on-claude-nine-3",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "Life on Claude Nine",
+      "metric_label": "138 HN · 91 cmt",
+      "url": "https://babuschk.in/posts/2026-01-25-life-on-claude-nine.html",
+      "cluster_id": "c_dfad3e66"
+    },
+    {
+      "id": "amb-xinatian-mroffice-mr-4",
+      "category": "agents",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "XinaTian/MROffice: MR Office",
+      "metric_label": "4.9k stars · 4880/d",
+      "url": "https://github.com/XinaTian/MROffice",
+      "cluster_id": "c_3aaf8732"
+    },
+    {
+      "id": "amb-coreweave-bond-yield-5",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "CoreWeave bond yield tops 16% as AI credit stress",
+      "metric_label": "196 HN · 193 cmt",
+      "url": "https://www.cnbc.com/2026/11/06/coreweave-bond-yield-tops-16percent-as-ai-credit-stress-rises.html",
+      "cluster_id": "c_458bb1a3"
+    },
+    {
+      "id": "amb-fireworks-ai-securit-6",
+      "category": "agents",
+      "velocity": 12,
+      "heat": 69,
+      "headline": "Fireworks AI security breach impacts Notion",
+      "metric_label": "167 HN · 65 cmt",
+      "url": "https://www.notion.com/help/security-incident-involving-a-third-party-ai-vendor",
+      "cluster_id": "c_5427c369"
+    },
+    {
+      "id": "amb-failsafe-security-ar-7",
+      "category": "agents",
+      "velocity": 18,
+      "heat": 74,
+      "headline": "failsafe-security/artex: Autonomous multi-agent AI",
+      "metric_label": "1.1k stars · 1062/d",
+      "url": "https://github.com/failsafe-security/artex",
+      "cluster_id": "c_87837662"
+    },
+    {
+      "id": "amb-anthropic-to-seek-1-8",
+      "category": "industry",
+      "velocity": 17,
+      "heat": 65,
+      "headline": "Anthropic to Seek $1.3T Valuation in IPO",
+      "metric_label": "60 HN · 89 cmt",
+      "url": "https://www.wsj.com/finance/stocks/anthropic-to-seek-1-3-trillion-valuation-in-ipo-8337b669",
+      "cluster_id": "c_a2753263"
+    },
+    {
+      "id": "amb-meet-the-sad-wives-o-9",
+      "category": "industry",
+      "velocity": 14,
+      "heat": 64,
+      "headline": "Meet the Sad Wives of AI",
+      "metric_label": "79 HN · 71 cmt",
+      "url": "https://www.wired.com/story/meet-the-sad-wives-of-ai/",
+      "cluster_id": "c_92c045a2"
+    },
+    {
+      "id": "amb-ai-users-have-workda-10",
+      "category": "industry",
+      "velocity": 16,
+      "heat": 61,
+      "headline": "AI Users have workdays up to 90 min longer",
+      "metric_label": "67 HN · 27 cmt",
+      "url": "https://www.activtrak.com/news/productivity-lab-ai-users-longer-workdays/",
+      "cluster_id": "c_5b1da44a"
+    },
+    {
+      "id": "amb-simplexai-labs-linge-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 72,
+      "headline": "simplexai-labs/linger: Linger is An Open-Source Personal",
+      "metric_label": "5.7k stars · 5713/d",
+      "url": "https://github.com/simplexai-labs/linger",
+      "cluster_id": "c_80cc1c05"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "FrigadeHQ/yogurt",
+      "note": "Private, bot-free AI meeting notes on your computer.",
+      "metric": "4.0k stars · 4007/d",
+      "category": "opensource",
+      "url": "https://github.com/FrigadeHQ/yogurt",
+      "detail": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4820e3d1"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Tactile Robot Manipulation",
+      "note": "Learns tactile features for dexterous manipulation.",
+      "metric": "107 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2611.12806",
+      "detail": "Tactile sensing is an indispensable modality for contact-rich dexterous manipulation, a capability that hints at the ultimate frontiers of embodied intelligence. However, commercially available tactile sensors are still at a relatively early stage of developme",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1d02ca21"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Gemini 4 Carbon",
+      "note": "Gemini 4 Carbon availability sparks HN discussion.",
+      "metric": "296 HN · 165 cmt",
+      "category": "models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "detail": "Gemini 4 Carbon is now available",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a525fa83"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "736 pts",
+      "note": "HN points for Amazon Strands Decider story.",
+      "plain_note": "Points for Amazon Strands savings story.",
+      "source_label": "HN · Nov 10",
+      "category": "agents",
+      "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
+      "detail": "Reached 736 points on Hacker News: Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2eaebfdb"
+        ]
+      }
+    }
+  ]
+}
