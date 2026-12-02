@@ -7,10 +7,10 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-01 (Ed. #031)
+## Latest Edition — 2026-12-02 (Ed. #032)
 
-**DeepMind open-sources CellGemma cancer AI** — Pulse **88/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-DeepMind CellGemma, Amazon Ergo 1.1T weights, and OpenAI-AWS expansion.
+**CellGemma predicts cell responses for cancer research** — Pulse **89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
+DeepMind CellGemma, Amazon Ergo, and Anthropic suspension lead.
 
 <table>
   <thead>
@@ -21,8 +21,8 @@ DeepMind CellGemma, Amazon Ergo 1.1T weights, and OpenAI-AWS expansion.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/01/linkedin.png"><img src="editions/2026/12/01/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-01"></a><br><a href="editions/2026/12/01/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/01/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/01/edition.png"><img src="editions/2026/12/01/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-01"></a><br><a href="editions/2026/12/01/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/01/README.md">Day Briefing</a> · <a href="editions/2026/12/01/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/02/linkedin.png"><img src="editions/2026/12/02/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-02"></a><br><a href="editions/2026/12/02/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/02/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/02/edition.png"><img src="editions/2026/12/02/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-02"></a><br><a href="editions/2026/12/02/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/02/README.md">Day Briefing</a> · <a href="editions/2026/12/02/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -31,10 +31,10 @@ DeepMind CellGemma, Amazon Ergo 1.1T weights, and OpenAI-AWS expansion.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **31 daily editions** from **2026-11-01** to **2026-12-01**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **32 daily editions** from **2026-11-01** to **2026-12-02**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 31 editions (2026-11-01 → 2026-12-01)</summary>
+<summary><strong>2026</strong> — 32 editions (2026-11-01 → 2026-12-02)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -51,8 +51,8 @@ Covering **31 daily editions** from **2026-11-01** to **2026-12-01**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">1</td>
-      <td>2026-12-01</td>
+      <td align="right">2</td>
+      <td>2026-12-01 → 2026-12-02</td>
       <td align="right">88/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -67,7 +67,7 @@ Covering **31 daily editions** from **2026-11-01** to **2026-12-01**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (1 edition)</strong></summary>
+<summary><strong>December 2026 — Day Index (2 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -82,6 +82,13 @@ Covering **31 daily editions** from **2026-11-01** to **2026-12-01**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/02/README.md"><strong>2026-12-02</strong></a></td>
+      <td>Ed. #032</td>
+      <td align="right"><strong>89</strong></td>
+      <td>CellGemma predicts cell responses for cancer research</td>
+      <td><a href="editions/2026/12/02/README.md">Day Briefing</a> · <a href="editions/2026/12/02/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/02/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/01/README.md"><strong>2026-12-01</strong></a></td>
       <td>Ed. #031</td>

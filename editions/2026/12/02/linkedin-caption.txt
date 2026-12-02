@@ -1,0 +1,38 @@
+What's cooking in AI today (2 DEC 2026) — Pulse 89/100 (SEISMIC) · OPEN-WEIGHTS WAVE.
+
+DeepMind CellGemma, Amazon Ergo, and Anthropic suspension lead.
+
+Top 7 signals from the last 48 hours:
+#1 CellGemma predicts cell responses for cancer research — Drew 217 points and 64 comments across Google and Hacker News.
+#2 Amazon Ergo open-weights model surges — Fast, cost-effective model draws 1,256 HN pts.
+#3 Weli flags Anthropic peak-week suspension — 459 HN pts and 340 replies via Weli.
+#4 Claude vs GPT prompt cache pause costs — 368 HN pts comparing 5-min vs 30-min cache pauses.
+#5 fast-anything ports hot code with agents — Profiles apps and ports slow 5% with agents.
+#6 opengame builds Unity and Unreal games — Game-dev agent for Unity, Unreal, and 20+ agents.
+#7 DeepMind Antigravity verifies citations — Turns papers into datasets and verified manuscripts.
+
+Builder Radar:
+• TOP REPO: EL4CTEO/fast-anything (5.3k GH stars) — Profiles apps and ports slow 5% via agents.
+• STANDOUT PAPER: AgentDoG2 Agent Risk Study (73 HF upvotes) — Framework evaluates covert long-horizon agent risks.
+• TRENDING MODEL: HF harness-leaderboard (598 HF likes) — Trending harness-leaderboard space on Hugging Face.
+• BY THE NUMBERS: 1.3k pts — HN points on Amazon Ergo open-weights model. (HN · Dec 2)
+
+Compiled from 20/23 live public feeds (258 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 CellGemma predicts cell responses for cancer research: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+#2 Amazon Ergo open-weights model surges: https://www.aboutamazon.com/amazon-ergo
+#3 Weli flags Anthropic peak-week suspension: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/
+#4 Claude vs GPT prompt cache pause costs: https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+#5 fast-anything ports hot code with agents: https://github.com/EL4CTEO/fast-anything
+#6 opengame builds Unity and Unreal games: https://github.com/nexu-io/opengame
+#7 DeepMind Antigravity verifies citations: https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+[TOP REPO] EL4CTEO/fast-anything: https://github.com/EL4CTEO/fast-anything
+[STANDOUT PAPER] AgentDoG2 Agent Risk Study: https://huggingface.co/papers/2611.41434
+[TRENDING MODEL] HF harness-leaderboard: https://huggingface.co/spaces/harness-hub/harness-leaderboard
+[BY THE NUMBERS] 1.3k pts (HN · Dec 2): https://www.aboutamazon.com/amazon-ergo

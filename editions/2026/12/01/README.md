@@ -1,6 +1,6 @@
 # AI Trends Daily — Tuesday, 1 December 2026
 
-[Home](../../../../README.md) / [2026](../../README.md) / [December 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-30](../../11/30/README.md) &nbsp;·&nbsp; Latest Edition →
+[Home](../../../../README.md) / [2026](../../README.md) / [December 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-30](../../11/30/README.md) &nbsp;·&nbsp; [2026-12-02 →](../02/README.md)
 
 > **Ed. #031** · **Pulse 88/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
 > DeepMind CellGemma, Amazon Ergo 1.1T weights, and OpenAI-AWS expansion.
@@ -96,4 +96,4 @@ Engineered by JM Carbo-Arnau, distilled by Neon.
 
 *Compiled from 21/23 live public feeds (311 signals → 70 clusters). Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-[← 2026-11-30](../../11/30/README.md) &nbsp;·&nbsp; [December 2026](../README.md) &nbsp;·&nbsp; Latest Edition →
+[← 2026-11-30](../../11/30/README.md) &nbsp;·&nbsp; [December 2026](../README.md) &nbsp;·&nbsp; [2026-12-02 →](../02/README.md)

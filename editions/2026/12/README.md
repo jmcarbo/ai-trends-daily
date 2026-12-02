@@ -2,9 +2,9 @@
 
 [Home](../../../README.md) / [2026](../README.md) / **December 2026** &nbsp;|&nbsp; [← November 2026](../11/README.md) &nbsp;·&nbsp; Latest Month →
 
-**1 daily edition** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**2 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 49 (Dec 1) — 1 edition
+## Week 49 (Dec 1 – Dec 2) — 2 editions
 
 *ISO Week 49 continues from [November 2026](../11/README.md).*
 
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="02/README.md"><strong>2026-12-02</strong></a><br>Ed. #032</td>
+      <td align="center"><a href="02/linkedin.png"><img src="02/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-02"></a></td>
+      <td align="center"><a href="02/edition.png"><img src="02/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-02"></a></td>
+      <td><strong>CellGemma predicts cell responses for cancer research</strong><br>Pulse <strong>89</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="02/README.md">Day Briefing</a> · <a href="02/linkedin.png">LinkedIn PNG</a> · <a href="02/edition.png">Broadsheet PNG</a> · <a href="02/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="01/README.md"><strong>2026-12-01</strong></a><br>Ed. #031</td>
       <td align="center"><a href="01/linkedin.png"><img src="01/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-01"></a></td>
