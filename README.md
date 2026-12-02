@@ -9,8 +9,8 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 ## Latest Edition — 2026-12-02 (Ed. #032)
 
-**CellGemma predicts cell responses for cancer research** — Pulse **89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-DeepMind CellGemma, Amazon Ergo, and Anthropic suspension lead.
+**CellGemma: Predicting cell responses to help accelerate** — Pulse **89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
+CellGemma, Amazon Ergo, and Anthropic suspended lead today.
 
 <table>
   <thead>
@@ -86,7 +86,7 @@ Covering **32 daily editions** from **2026-11-01** to **2026-12-02**. Open any *
       <td><a href="editions/2026/12/02/README.md"><strong>2026-12-02</strong></a></td>
       <td>Ed. #032</td>
       <td align="right"><strong>89</strong></td>
-      <td>CellGemma predicts cell responses for cancer research</td>
+      <td>CellGemma: Predicting cell responses to help accelerate</td>
       <td><a href="editions/2026/12/02/README.md">Day Briefing</a> · <a href="editions/2026/12/02/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/02/edition.png">Broadsheet PNG</a></td>
     </tr>
     <tr>

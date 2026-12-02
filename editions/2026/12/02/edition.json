@@ -2,14 +2,14 @@
   "schema_version": "1.0",
   "edition_date": "2026-12-02",
   "edition_number": 32,
-  "generated_at": "2026-12-02T06:13:09Z",
+  "generated_at": "2026-12-02T07:42:11Z",
   "timezone": "Europe/Madrid",
   "window_hours": 48,
   "masthead": {
     "title": "AI TRENDS DAILY",
     "kicker": "DAILY SIGNAL BRIEFING",
     "mood_label": "OPEN-WEIGHTS WAVE",
-    "tagline": "DeepMind CellGemma, Amazon Ergo, and Anthropic suspension lead.",
+    "tagline": "CellGemma, Amazon Ergo, and Anthropic suspended lead today.",
     "pulse_index": 89,
     "pulse_band": "SEISMIC",
     "pulse_delta_label": "+1 vs prior day · 2 surging",
@@ -20,12 +20,12 @@
     "degraded": 0,
     "unavailable": 3,
     "unavailable_names": [
-      "arxiv_rss",
       "reddit_localllama",
-      "reddit_ml"
+      "reddit_ml",
+      "rss_import_ai"
     ],
     "web_search_queries": 0,
-    "total_raw_signals": 258,
+    "total_raw_signals": 307,
     "total_clusters": 70
   },
   "pillars": [
@@ -41,14 +41,14 @@
       "label": "Agents & Dev",
       "share_pct": 26,
       "trend_count": 2,
-      "signal_count": 11
+      "signal_count": 14
     },
     {
       "id": "opensource",
       "label": "Open-Source",
       "share_pct": 33,
       "trend_count": 2,
-      "signal_count": 47
+      "signal_count": 45
     },
     {
       "id": "research",
@@ -62,7 +62,7 @@
       "label": "Industry",
       "share_pct": 29,
       "trend_count": 2,
-      "signal_count": 11
+      "signal_count": 10
     }
   ],
   "trends": [
@@ -72,7 +72,7 @@
       "category": "opensource",
       "heat": 96,
       "velocity": 84,
-      "raw_heat": 98,
+      "raw_heat": 96,
       "stage": "sustained",
       "delta": {
         "direction": "flat",
@@ -80,12 +80,12 @@
         "days_active": 2
       },
       "kicker": "OPEN-SOURCE AI",
-      "bubble_label": "DeepMind CellGemma",
-      "bubble_meta": "H96 · 217 HN · 2/5",
-      "headline": "CellGemma predicts cell responses for cancer research",
-      "why_it_matters": "Drew 217 points and 64 comments across Google and Hacker News.",
-      "plain_headline": "DeepMind CellGemma aids cancer research.",
-      "key_metric": "217 HN · 64 cmt",
+      "bubble_label": "CellGemma",
+      "bubble_meta": "H96 · 231 HN · 2/5",
+      "headline": "CellGemma: Predicting cell responses to help accelerate",
+      "why_it_matters": "Drew 231 points and 69 comments across Google and Hacker News.",
+      "plain_headline": "CellGemma: Predicting cell responses to help.",
+      "key_metric": "231 HN · 69 cmt",
       "detail": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "cross_source": {
         "family_count": 2,
@@ -103,21 +103,21 @@
       },
       "sources": [
         {
-          "label": "Google AI CellGemma Blog",
+          "label": "CellGemma: Predicting cell responses to help",
           "publisher": "Google",
           "family": "community",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-          "metric_label": "217 pts · 64 cmt"
+          "metric_label": "231 pts · 69 cmt"
         },
         {
-          "label": "DeepMind CellGemma Blog",
+          "label": "CellGemma: Predicting cell responses to help",
           "publisher": "DeepMind",
           "family": "lab",
           "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
           "metric_label": "DeepMind"
         }
       ],
-      "plain_summary": "DeepMind's CellGemma predicts cell responses for cancer research, drawing 217 HN points."
+      "plain_summary": "Drew 231 points and 69 comments across Google and Hacker News."
     },
     {
       "id": "amazon-ergo",
@@ -125,7 +125,7 @@
       "category": "opensource",
       "heat": 91,
       "velocity": 68,
-      "raw_heat": 84,
+      "raw_heat": 83,
       "stage": "sustained",
       "delta": {
         "direction": "flat",
@@ -134,11 +134,11 @@
       },
       "kicker": "OPEN-SOURCE AI",
       "bubble_label": "Amazon Ergo",
-      "bubble_meta": "H91 · 1256 HN · 1/5",
-      "headline": "Amazon Ergo open-weights model surges",
-      "why_it_matters": "Fast, cost-effective model draws 1,256 HN pts.",
-      "plain_headline": "Amazon Ergo open-weights AI",
-      "key_metric": "1256 HN · 510 cmt",
+      "bubble_meta": "H91 · 1351 HN · 1/5",
+      "headline": "Amazon Ergo: A fast, cost-effective",
+      "why_it_matters": "1351 HN pts and 546 replies via Amazon.",
+      "plain_headline": "Amazon Ergo: A fast",
+      "key_metric": "1351 HN · 546 cmt",
       "detail": "Amazon Ergo: A fast, cost-effective open-weights model",
       "cross_source": {
         "family_count": 1,
@@ -155,11 +155,11 @@
       },
       "sources": [
         {
-          "label": "Amazon Ergo Announcement",
+          "label": "Amazon Ergo: A fast, cost-effective open-weights",
           "publisher": "Amazon",
           "family": "community",
           "url": "https://www.aboutamazon.com/amazon-ergo",
-          "metric_label": "1256 pts · 510 cmt"
+          "metric_label": "1351 pts · 546 cmt"
         }
       ]
     },
@@ -169,7 +169,7 @@
       "category": "industry",
       "heat": 85,
       "velocity": 60,
-      "raw_heat": 82,
+      "raw_heat": 81,
       "stage": "sustained",
       "delta": {
         "direction": "flat",
@@ -177,12 +177,12 @@
         "days_active": 2
       },
       "kicker": "AI INDUSTRY",
-      "bubble_label": "Anthropic Cutoff",
-      "bubble_meta": "H85 · 459 HN · 1/5",
-      "headline": "Weli flags Anthropic peak-week suspension",
-      "why_it_matters": "459 HN pts and 340 replies via Weli.",
-      "plain_headline": "Anthropic suspends Weli",
-      "key_metric": "459 HN · 340 cmt",
+      "bubble_label": "Anthropic suspended",
+      "bubble_meta": "H85 · 464 HN · 1/5",
+      "headline": "Anthropic suspended us in the busiest week",
+      "why_it_matters": "464 HN pts and 343 replies via Weli.",
+      "plain_headline": "Anthropic suspended us",
+      "key_metric": "464 HN · 343 cmt",
       "detail": "Anthropic suspended us in the busiest week of the year",
       "cross_source": {
         "family_count": 1,
@@ -199,11 +199,11 @@
       },
       "sources": [
         {
-          "label": "Weli: Anthropic Suspension Post",
+          "label": "Anthropic suspended us in the busiest week",
           "publisher": "Weli",
           "family": "community",
           "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-          "metric_label": "459 pts · 340 cmt"
+          "metric_label": "464 pts · 343 cmt"
         }
       ]
     },
@@ -213,7 +213,7 @@
       "category": "industry",
       "heat": 81,
       "velocity": 72,
-      "raw_heat": 79,
+      "raw_heat": 78,
       "stage": "surging",
       "delta": {
         "direction": "up",
@@ -221,12 +221,12 @@
         "days_active": 2
       },
       "kicker": "AI INDUSTRY",
-      "bubble_label": "Prompt Cache Costs",
-      "bubble_meta": "H81 · 368 HN · 1/5",
-      "headline": "Claude vs GPT prompt cache pause costs",
-      "why_it_matters": "368 HN pts comparing 5-min vs 30-min cache pauses.",
-      "plain_headline": "Claude vs GPT cache costs",
-      "key_metric": "368 HN · 166 cmt",
+      "bubble_label": "Claude 5-minute",
+      "bubble_meta": "H81 · 377 HN · 1/5",
+      "headline": "Claude 5-minute prompt cache vs GPT",
+      "why_it_matters": "377 HN pts and 167 replies via Requesty.",
+      "plain_headline": "Claude 5-minute prompt cache",
+      "key_metric": "377 HN · 167 cmt",
       "detail": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
       "cross_source": {
         "family_count": 1,
@@ -243,16 +243,16 @@
       },
       "sources": [
         {
-          "label": "Requesty Prompt Cache Study",
+          "label": "Claude 5-minute prompt cache vs GPT 30-minute",
           "publisher": "Requesty",
           "family": "community",
           "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-          "metric_label": "368 pts · 166 cmt"
+          "metric_label": "377 pts · 167 cmt"
         }
       ]
     },
     {
-      "id": "el4cteo-fast-anythi",
+      "id": "ink-q-agy-fast",
       "rank": 5,
       "category": "agents",
       "heat": 76,
@@ -265,13 +265,13 @@
         "days_active": 1
       },
       "kicker": "AGENTS & DEV",
-      "bubble_label": "fast-anything",
-      "bubble_meta": "H76 · 5.3k GH · 1/5",
-      "headline": "fast-anything ports hot code with agents",
-      "why_it_matters": "Profiles apps and ports slow 5% with agents.",
-      "plain_headline": "Agent tool speeds slow code",
-      "key_metric": "5.3k GH stars",
-      "detail": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "bubble_label": "INK-Q/agy-fast",
+      "bubble_meta": "H76 · 3.2k GH · 1/5",
+      "headline": "agy-fast: Non-invasive MCP accelerator",
+      "why_it_matters": "Non-invasive MCP accelerator plugin for Google Antigravity.",
+      "plain_headline": "agy-fast: Non-invasive MCP",
+      "key_metric": "3.2k GH stars",
+      "detail": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
       "cross_source": {
         "family_count": 1,
         "families": [
@@ -282,16 +282,16 @@
       "provenance": {
         "origin": "feeds",
         "cluster_ids": [
-          "c_59a0a9f5"
+          "c_efdc44ad"
         ]
       },
       "sources": [
         {
-          "label": "EL4CTEO/fast-anything",
+          "label": "INK-Q/agy-fast: Non-invasive MCP accelerator",
           "publisher": "GitHub",
           "family": "code",
-          "url": "https://github.com/EL4CTEO/fast-anything",
-          "metric_label": "5,346 (502/d)"
+          "url": "https://github.com/INK-Q/agy-fast",
+          "metric_label": "3,193 (243/d)"
         }
       ]
     },
@@ -311,11 +311,11 @@
       "kicker": "AGENTS & DEV",
       "bubble_label": "nexu-io/opengame",
       "bubble_meta": "H70 · 4.7k GH · 1/5",
-      "headline": "opengame builds Unity and Unreal games",
-      "why_it_matters": "Game-dev agent for Unity, Unreal, and 20+ agents.",
-      "plain_headline": "opengame builds AI games",
+      "headline": "opengame: The Super Game Agent",
+      "why_it_matters": "The Super Game Agent — ship your first $100K.",
+      "plain_headline": "opengame: The Super Game",
       "key_metric": "4.7k GH stars",
-      "detail": "The Super Game Agent: ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.",
+      "detail": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, T…",
       "cross_source": {
         "family_count": 1,
         "families": [
@@ -335,7 +335,7 @@
           "publisher": "GitHub",
           "family": "code",
           "url": "https://github.com/nexu-io/opengame",
-          "metric_label": "4,673 (685/d)"
+          "metric_label": "4,713 (685/d)"
         }
       ]
     },
@@ -345,7 +345,7 @@
       "category": "models",
       "heat": 66,
       "velocity": 40,
-      "raw_heat": 51,
+      "raw_heat": 50,
       "stage": "emerging",
       "delta": {
         "direction": "new",
@@ -353,11 +353,11 @@
         "days_active": 1
       },
       "kicker": "FRONTIER MODELS",
-      "bubble_label": "Antigravity Science",
+      "bubble_label": "Accurate scientific",
       "bubble_meta": "H66 · DeepMind · 1/5",
-      "headline": "DeepMind Antigravity verifies citations",
-      "why_it_matters": "Turns papers into datasets and verified manuscripts.",
-      "plain_headline": "DeepMind checks citations",
+      "headline": "Accurate scientific data curation",
+      "why_it_matters": "New Scientific Literature customizations to turn papers.",
+      "plain_headline": "Accurate scientific data",
       "key_metric": "DeepMind",
       "detail": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "cross_source": {
@@ -375,7 +375,7 @@
       },
       "sources": [
         {
-          "label": "DeepMind Antigravity Science Blog",
+          "label": "Accurate scientific data curation and citation",
           "publisher": "DeepMind",
           "family": "lab",
           "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
@@ -388,80 +388,80 @@
     {
       "id": "amb-hf-space-harness-hub-1",
       "category": "opensource",
-      "velocity": 27,
+      "velocity": 25,
       "heat": 74,
       "headline": "HF Space: harness-hub/harness-leaderboard",
-      "metric_label": "598 · space",
+      "metric_label": "599 · space",
       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "cluster_id": "c_c9deb508"
     },
     {
       "id": "amb-hetzner-inference-ap-2",
       "category": "industry",
-      "velocity": 12,
+      "velocity": 10,
       "heat": 74,
       "headline": "Hetzner Inference API",
-      "metric_label": "539 pts · 178 cmt",
+      "metric_label": "541 pts · 180 cmt",
       "url": "https://www.hetzner.com/ai/inference-api/",
       "cluster_id": "c_00d0ad16"
     },
     {
-      "id": "amb-hf-dataset-nvidia-ph-3",
-      "category": "opensource",
+      "id": "amb-code-driven-ai-illus-3",
+      "category": "industry",
       "velocity": 22,
       "heat": 74,
+      "headline": "Code-driven AI illustrations are more useful than images",
+      "metric_label": "137 pts · 81 cmt",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "cluster_id": "c_71c7aad5"
+    },
+    {
+      "id": "amb-hf-dataset-nvidia-ph-4",
+      "category": "opensource",
+      "velocity": 19,
+      "heat": 74,
       "headline": "HF Dataset: nvidia/PhysicalAI-Autonomous-Vehicles",
-      "metric_label": "1415 · dataset",
+      "metric_label": "1416 · dataset",
       "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles",
       "cluster_id": "c_5bbfffc4"
     },
     {
-      "id": "amb-hf-space-amisima-qwe-4",
+      "id": "amb-hf-space-amisima-qwe-5",
       "category": "opensource",
       "velocity": 29,
       "heat": 74,
-      "headline": "HF Space: Qwen-2.1-Turbo Image Edit",
+      "headline": "HF Space",
       "metric_label": "199 · space",
       "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
       "cluster_id": "c_158eaa12"
     },
     {
-      "id": "amb-squashfs-fix-a-lot-o-5",
+      "id": "amb-squashfs-fix-a-lot-o-6",
       "category": "industry",
       "velocity": 10,
-      "heat": 71,
-      "headline": "Squashfs: Fix AI and AI style issues",
-      "metric_label": "217 pts · 184 cmt",
+      "heat": 70,
+      "headline": "Squashfs: Fix a lot of AI issues and AI",
+      "metric_label": "218 pts · 184 cmt",
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
       "cluster_id": "c_8240c66d"
     },
     {
-      "id": "amb-initial-assessment-o-6",
+      "id": "amb-initial-assessment-o-7",
       "category": "industry",
       "velocity": 10,
-      "heat": 70,
-      "headline": "Initial Assessment of Anthropic Lattice Findings",
-      "metric_label": "802 pts · 436 cmt",
+      "heat": 69,
+      "headline": "Initial Assessment of Anthropic's Findings on Lattice",
+      "metric_label": "803 pts · 436 cmt",
       "url": "https://cirg.org/statements/1/",
       "cluster_id": "c_0e3bf56e"
-    },
-    {
-      "id": "amb-code-driven-ai-illus-7",
-      "category": "industry",
-      "velocity": 25,
-      "heat": 69,
-      "headline": "Code-driven AI illustrations beat image models",
-      "metric_label": "86 pts · 51 cmt",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "cluster_id": "c_71c7aad5"
     },
     {
       "id": "amb-crowdgpt-a-collabora-8",
       "category": "industry",
       "velocity": 10,
-      "heat": 69,
-      "headline": "CrowdGPT - A Collaboratively Trained AI",
-      "metric_label": "588 pts · 238 cmt",
+      "heat": 68,
+      "headline": "CrowdGPT – A Collaboratively Trained AI",
+      "metric_label": "591 pts · 239 cmt",
       "url": "https://www.crowdgpt.net/",
       "cluster_id": "c_0540a5a8"
     },
@@ -469,9 +469,9 @@
       "id": "amb-hf-model-inclusionai-9",
       "category": "opensource",
       "velocity": 10,
-      "heat": 74,
+      "heat": 73,
       "headline": "HF Model: inclusionAI/Ming-Image-0.2-Design",
-      "metric_label": "409 · model",
+      "metric_label": "410 · model",
       "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
       "cluster_id": "c_94e731ec"
     },
@@ -481,7 +481,7 @@
       "velocity": 10,
       "heat": 71,
       "headline": "HF Model: kandinskylab/Kandinsky-ImageSR-2.0",
-      "metric_label": "618 · trend 467",
+      "metric_label": "620 · trend 469",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "cluster_id": "c_088cef03"
     },
@@ -491,7 +491,7 @@
       "velocity": 10,
       "heat": 71,
       "headline": "HF Model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "metric_label": "1163 · trend 768",
+      "metric_label": "1163 · trend 753",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "cluster_id": "c_0bf85bba"
     }
@@ -500,44 +500,44 @@
     {
       "slot": "repo",
       "kicker": "TOP REPO",
-      "title": "EL4CTEO/fast-anything",
-      "note": "Profiles apps and ports slow 5% via agents.",
-      "metric": "5.3k GH stars",
+      "title": "INK-Q/agy-fast",
+      "note": "Non-invasive MCP accelerator plugin for Google.",
+      "metric": "3.2k GH stars",
       "category": "opensource",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "detail": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "detail": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
       "provenance": {
         "origin": "feeds",
         "cluster_ids": [
-          "c_59a0a9f5"
+          "c_efdc44ad"
         ]
       }
     },
     {
       "slot": "paper",
       "kicker": "STANDOUT PAPER",
-      "title": "AgentDoG2 Agent Risk Study",
-      "note": "Framework evaluates covert long-horizon agent risks.",
-      "metric": "73 HF upvotes",
+      "title": "Video Models as Generative",
+      "note": "Computer graphics separates building a scene.",
+      "metric": "79 HF upvotes",
       "category": "research",
-      "url": "https://huggingface.co/papers/2611.41434",
-      "detail": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks.",
+      "url": "https://huggingface.co/papers/2612.02428",
+      "detail": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through…",
       "provenance": {
         "origin": "feeds",
         "cluster_ids": [
-          "c_3804c282"
+          "c_289fb7ed"
         ]
       }
     },
     {
       "slot": "model",
       "kicker": "TRENDING MODEL",
-      "title": "HF harness-leaderboard",
-      "note": "Trending harness-leaderboard space on Hugging Face.",
-      "metric": "598 HF likes",
+      "title": "HF Space",
+      "note": "Trending HuggingFace space.",
+      "metric": "599 HF likes",
       "category": "opensource",
       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-      "detail": "Trending Hugging Face space harness-hub/harness-leaderboard with 598 likes.",
+      "detail": "Trending HuggingFace space (harness-hub/harness-leaderboard)",
       "provenance": {
         "origin": "feeds",
         "cluster_ids": [
@@ -548,13 +548,13 @@
     {
       "slot": "figure",
       "kicker": "BY THE NUMBERS",
-      "big_figure": "1.3k pts",
-      "note": "HN points on Amazon Ergo open-weights model.",
-      "plain_note": "HN points on Amazon Ergo open-weights AI.",
+      "big_figure": "1.4k pts",
+      "note": "Hacker News points on Amazon Ergo: A fast.",
+      "plain_note": "Top AI discussion: Amazon Ergo: A fast.",
       "source_label": "HN · Dec 2",
       "category": "opensource",
       "url": "https://www.aboutamazon.com/amazon-ergo",
-      "detail": "Reached 1256 points on Hacker News: Amazon Ergo: A fast, cost-effective open-weights model",
+      "detail": "Reached 1351 points on Hacker News: Amazon Ergo: A fast, cost-effective open-weights model",
       "provenance": {
         "origin": "feeds",
         "cluster_ids": [

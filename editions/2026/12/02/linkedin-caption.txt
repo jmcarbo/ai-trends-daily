@@ -1,23 +1,23 @@
 What's cooking in AI today (2 DEC 2026) — Pulse 89/100 (SEISMIC) · OPEN-WEIGHTS WAVE.
 
-DeepMind CellGemma, Amazon Ergo, and Anthropic suspension lead.
+CellGemma, Amazon Ergo, and Anthropic suspended lead today.
 
 Top 7 signals from the last 48 hours:
-#1 CellGemma predicts cell responses for cancer research — Drew 217 points and 64 comments across Google and Hacker News.
-#2 Amazon Ergo open-weights model surges — Fast, cost-effective model draws 1,256 HN pts.
-#3 Weli flags Anthropic peak-week suspension — 459 HN pts and 340 replies via Weli.
-#4 Claude vs GPT prompt cache pause costs — 368 HN pts comparing 5-min vs 30-min cache pauses.
-#5 fast-anything ports hot code with agents — Profiles apps and ports slow 5% with agents.
-#6 opengame builds Unity and Unreal games — Game-dev agent for Unity, Unreal, and 20+ agents.
-#7 DeepMind Antigravity verifies citations — Turns papers into datasets and verified manuscripts.
+#1 CellGemma: Predicting cell responses to help accelerate — Drew 231 points and 69 comments across Google and Hacker News.
+#2 Amazon Ergo: A fast, cost-effective — 1351 HN pts and 546 replies via Amazon.
+#3 Anthropic suspended us in the busiest week — 464 HN pts and 343 replies via Weli.
+#4 Claude 5-minute prompt cache vs GPT — 377 HN pts and 167 replies via Requesty.
+#5 agy-fast: Non-invasive MCP accelerator — Non-invasive MCP accelerator plugin for Google Antigravity.
+#6 opengame: The Super Game Agent — The Super Game Agent — ship your first $100K.
+#7 Accurate scientific data curation — New Scientific Literature customizations to turn papers.
 
 Builder Radar:
-• TOP REPO: EL4CTEO/fast-anything (5.3k GH stars) — Profiles apps and ports slow 5% via agents.
-• STANDOUT PAPER: AgentDoG2 Agent Risk Study (73 HF upvotes) — Framework evaluates covert long-horizon agent risks.
-• TRENDING MODEL: HF harness-leaderboard (598 HF likes) — Trending harness-leaderboard space on Hugging Face.
-• BY THE NUMBERS: 1.3k pts — HN points on Amazon Ergo open-weights model. (HN · Dec 2)
+• TOP REPO: INK-Q/agy-fast (3.2k GH stars) — Non-invasive MCP accelerator plugin for Google.
+• STANDOUT PAPER: Video Models as Generative (79 HF upvotes) — Computer graphics separates building a scene.
+• TRENDING MODEL: HF Space (599 HF likes) — Trending HuggingFace space.
+• BY THE NUMBERS: 1.4k pts — Hacker News points on Amazon Ergo: A fast. (HN · Dec 2)
 
-Compiled from 20/23 live public feeds (258 signals -> 70 clusters).
+Compiled from 20/23 live public feeds (307 signals -> 70 clusters).
 Primary links in the first comment below.
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
@@ -25,14 +25,14 @@ Engineered by JM Carbo-Arnau, distilled by Neon.
 #AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
 
 --- FIRST COMMENT (PRIMARY SOURCES) ---
-#1 CellGemma predicts cell responses for cancer research: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
-#2 Amazon Ergo open-weights model surges: https://www.aboutamazon.com/amazon-ergo
-#3 Weli flags Anthropic peak-week suspension: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/
-#4 Claude vs GPT prompt cache pause costs: https://www.requesty.ai/blog/claude-5-minute-prompt-cache
-#5 fast-anything ports hot code with agents: https://github.com/EL4CTEO/fast-anything
-#6 opengame builds Unity and Unreal games: https://github.com/nexu-io/opengame
-#7 DeepMind Antigravity verifies citations: https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
-[TOP REPO] EL4CTEO/fast-anything: https://github.com/EL4CTEO/fast-anything
-[STANDOUT PAPER] AgentDoG2 Agent Risk Study: https://huggingface.co/papers/2611.41434
-[TRENDING MODEL] HF harness-leaderboard: https://huggingface.co/spaces/harness-hub/harness-leaderboard
-[BY THE NUMBERS] 1.3k pts (HN · Dec 2): https://www.aboutamazon.com/amazon-ergo
+#1 CellGemma: Predicting cell responses to help accelerate: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+#2 Amazon Ergo: A fast, cost-effective: https://www.aboutamazon.com/amazon-ergo
+#3 Anthropic suspended us in the busiest week: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/
+#4 Claude 5-minute prompt cache vs GPT: https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+#5 agy-fast: Non-invasive MCP accelerator: https://github.com/INK-Q/agy-fast
+#6 opengame: The Super Game Agent: https://github.com/nexu-io/opengame
+#7 Accurate scientific data curation: https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
+[TOP REPO] INK-Q/agy-fast: https://github.com/INK-Q/agy-fast
+[STANDOUT PAPER] Video Models as Generative: https://huggingface.co/papers/2612.02428
+[TRENDING MODEL] HF Space: https://huggingface.co/spaces/harness-hub/harness-leaderboard
+[BY THE NUMBERS] 1.4k pts (HN · Dec 2): https://www.aboutamazon.com/amazon-ergo
