@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Validate a daily AI Trends edition and prepare LinkedIn post + first-comment payloads.
+"""Validate a daily AI Trends edition and prepare image-first LinkedIn post + comment payloads.
+
+LinkedIn renders post body text above attached media, so the workflow publishes an
+image-only post (`post_body == ""`) and posts the briefing + primary links as
+ordered comments (`comments`, each <= 1200 chars under LinkedIn's 1250-char cap).
 
 Uses Python 3 stdlib only.
 """
@@ -16,6 +20,7 @@ from typing import Any
 from zoneinfo import ZoneInfo
 
 COMMENT_DELIMITER = "--- FIRST COMMENT (PRIMARY SOURCES) ---"
+MAX_COMMENT_CHARS = 1200
 REQUIRED_FILES = (
     "edition.json",
     "linkedin.png",
@@ -70,8 +75,94 @@ def read_png_dimensions(png_path: Path) -> tuple[int, int] | None:
     return int(w), int(h)
 
 
+def chunk_by_lines(
+    text: str,
+    max_chars: int = MAX_COMMENT_CHARS,
+    cont_header: str | None = None,
+) -> list[str]:
+    """Split text cleanly on newline boundaries so every chunk stays <= max_chars."""
+    clean = text.strip()
+    if not clean:
+        return []
+    if len(clean) <= max_chars:
+        return [clean]
+
+    chunks: list[str] = []
+    cur_lines: list[str] = []
+    prefix = f"{cont_header.strip()}\n\n" if cont_header else ""
+
+    for raw_line in clean.splitlines():
+        line = raw_line.rstrip()
+        if not cur_lines and not line:
+            continue
+        candidate_lines = [*cur_lines, line]
+        candidate = "\n".join(candidate_lines).strip()
+        if len(candidate) <= max_chars:
+            cur_lines = candidate_lines
+            continue
+
+        if cur_lines:
+            chunks.append("\n".join(cur_lines).strip())
+            cur_lines = []
+        if not line:
+            continue
+        start_text = f"{prefix}{line}" if (chunks and prefix) else line
+        if len(start_text) > max_chars:
+            raise ValueError(
+                f"Single line exceeds MAX_COMMENT_CHARS ({len(start_text)} > {max_chars}): {line[:80]!r}"
+            )
+        cur_lines = [f"{prefix.rstrip()}", "", line] if (chunks and prefix) else [line]
+
+    if cur_lines:
+        final = "\n".join(cur_lines).strip()
+        if final:
+            chunks.append(final)
+    return chunks
+
+
+def build_comments(
+    caption_body: str,
+    sources_block: str,
+    short_date: str,
+    edition_number: int,
+    max_chars: int = MAX_COMMENT_CHARS,
+) -> list[str]:
+    """Build ordered LinkedIn comments (briefing + Builder Radar + primary source links)."""
+    normalized_body = caption_body.replace(
+        "Primary links in the first comment below.",
+        "Primary links in the next comment below.",
+    ).strip()
+
+    comments: list[str] = []
+    if len(normalized_body) <= max_chars:
+        comments.append(normalized_body)
+    elif "\n\nBuilder Radar:" in normalized_body:
+        top_part, radar_part = normalized_body.split("\n\nBuilder Radar:", 1)
+        comments.extend(chunk_by_lines(top_part, max_chars=max_chars))
+        comments.extend(chunk_by_lines(f"Builder Radar:{radar_part}", max_chars=max_chars))
+    else:
+        comments.extend(chunk_by_lines(normalized_body, max_chars=max_chars))
+
+    sources_header = f"Primary sources for today's AI Trends Daily ({short_date}, Ed. #{edition_number:03d}):"
+    sources_full = f"{sources_header}\n\n{sources_block.strip()}"
+    comments.extend(
+        chunk_by_lines(
+            sources_full,
+            max_chars=max_chars,
+            cont_header="Primary sources (cont.):",
+        )
+    )
+
+    for idx, c in enumerate(comments, start=1):
+        if not c or len(c) > max_chars:
+            raise ValueError(
+                f"Comment #{idx} length {len(c)} outside allowed range 1..{max_chars}."
+            )
+    return comments
+
+
 def build_payload(repo_root: Path, edition_date: str) -> dict[str, Any]:
-    """Validate daily artifacts and return structured LinkedIn publishing payload."""
+    """Validate daily artifacts and return structured image-first LinkedIn payload."""
     if not re.match(r"^\d{4}-\d{2}-\d{2}$", edition_date):
         raise ValueError(f"Invalid --date format {edition_date!r}; expected YYYY-MM-DD.")
 
@@ -97,9 +188,9 @@ def build_payload(repo_root: Path, edition_date: str) -> dict[str, Any]:
         raise ValueError(f"Missing delimiter {COMMENT_DELIMITER!r} in {caption_path}")
 
     before, after = caption_raw.split(COMMENT_DELIMITER, 1)
-    post_body = before.strip()
+    caption_body = before.strip()
     sources_block = after.strip()
-    if not post_body:
+    if not caption_body:
         raise ValueError(f"Empty LinkedIn post body before delimiter in {caption_path}")
     if not sources_block:
         raise ValueError(f"Empty primary sources block after delimiter in {caption_path}")
@@ -111,9 +202,11 @@ def build_payload(repo_root: Path, edition_date: str) -> dict[str, Any]:
     trends = sorted(edition.get("trends") or [], key=lambda t: int(t.get("rank", 99)))
     lead_headline = str(trends[0].get("headline", "")) if trends else ""
 
-    first_comment = (
-        f"Primary sources for today's AI Trends Daily ({short_date}, Ed. #{edition_number:03d}):\n\n"
-        f"{sources_block}"
+    comments = build_comments(
+        caption_body=caption_body,
+        sources_block=sources_block,
+        short_date=short_date,
+        edition_number=edition_number,
     )
 
     return {
@@ -124,14 +217,17 @@ def build_payload(repo_root: Path, edition_date: str) -> dict[str, Any]:
         "pulse_index": int(mh.get("pulse_index") or 0),
         "pulse_band": str(mh.get("pulse_band") or ""),
         "image_path": str(li_png.resolve()),
-        "post_body": post_body,
-        "first_comment": first_comment,
+        "post_body": "",
+        "comments": comments,
+        "comment_count": len(comments),
+        "max_comment_chars": max(len(c) for c in comments),
+        "first_comment": comments[0],
     }
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Validate daily AI Trends edition and prepare LinkedIn post + first-comment text."
+        description="Validate daily AI Trends edition and prepare image-first LinkedIn post + comment text."
     )
     parser.add_argument(
         "--date",
@@ -144,6 +240,12 @@ def main(argv: list[str] | None = None) -> int:
         help="Output format (default: json)",
     )
     parser.add_argument(
+        "--comment-index",
+        type=int,
+        default=1,
+        help="1-based comment index when --format comment is used (default: 1)",
+    )
+    parser.add_argument(
         "--check",
         action="store_true",
         help="Validate edition artifacts and print a single-line status summary",
@@ -154,6 +256,11 @@ def main(argv: list[str] | None = None) -> int:
         repo_root = find_repo_root()
         target_date = args.date or default_date(repo_root)
         payload = build_payload(repo_root, target_date)
+        comments = payload["comments"]
+        if args.format == "comment" and not (1 <= args.comment_index <= len(comments)):
+            raise ValueError(
+                f"--comment-index {args.comment_index} out of range 1..{len(comments)}"
+            )
     except Exception as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
@@ -162,14 +269,15 @@ def main(argv: list[str] | None = None) -> int:
         print(
             f"OK: {payload['edition_date']} (Ed. #{payload['edition_number']:03d}) | "
             f"Pulse {payload['pulse_index']} {payload['pulse_band']} | "
+            f"comments={payload['comment_count']} (max={payload['max_comment_chars']}c) | "
             f"image={payload['image_path']}"
         )
         return 0
 
     if args.format == "post":
-        print(payload["post_body"])
+        sys.stdout.write(payload["post_body"])
     elif args.format == "comment":
-        print(payload["first_comment"])
+        print(comments[args.comment_index - 1])
     else:
         print(json.dumps(payload, indent=2, ensure_ascii=False))
     return 0
