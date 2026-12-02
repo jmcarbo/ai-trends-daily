@@ -11,8 +11,9 @@ description: >-
 
 End-to-end daily workflow for `/Users/joanmarc/dailywork/jmca/ai-trends-daily`:
 fetch live AI signals, polish deterministic headlines, pass all 14 automated QA gates,
-commit and push the archive, and publish the 4:5 Swiss Monolith graphic + caption +
-primary-source first comment to LinkedIn in the user's open Chrome browser.
+commit and push the archive, and publish the 4:5 Swiss Monolith graphic with a link
+to the day's GitHub briefing page (which hosts the full broadsheet and all links)
+to LinkedIn in the user's open Chrome browser — without posting any comments.
 
 ## Prerequisites
 
@@ -86,13 +87,12 @@ git push
 
 ## Step 5: Publish to LinkedIn via Currently Open Chrome Browser
 
-Use [prepare_linkedin.py](./scripts/prepare_linkedin.py) to validate artifacts and split the briefing + primary sources into ordered comments (`<= 1,200` chars each, safely under LinkedIn's 1,250-char comment cap), then drive the user's running Chrome session via `agent-browser --auto-connect`.
+Use [prepare_linkedin.py](./scripts/prepare_linkedin.py) to validate artifacts and build the one-line GitHub briefing link (`post_body`), then drive the user's running Chrome session via `agent-browser --auto-connect`. **Do not post any comments.**
 
-> **Image-First Layout & LinkedIn SDUI Quirks (Verified):**
-> 1. **Image appears first:** LinkedIn's feed composer always renders post-body text *above* attached media. To guarantee the `linkedin.png` graphic appears **first** and all text appears **after** the image, publish an image-only post (leave the post composer textbox empty) and post all briefing copy, hashtags, and primary source links sequentially in comments.
+> **LinkedIn Composer Quirks (Verified):**
+> 1. **Attach image before inserting the GitHub URL:** Upload `linkedin.png` (`2160×2700`) first so LinkedIn keeps the graphic as the post's visual attachment rather than replacing it with a URL preview card.
 > 2. **Never disturb existing tabs:** Always open a dedicated tab with `agent-browser --auto-connect tab new <url>` and keep actions on that tab.
-> 3. **Buttons inside the composer/comment UI (`covered by <::after>`):** LinkedIn renders an inner `<span::after>` (`content: ""`) inside SDUI buttons (`Media`, `Next`, `Post`, `Comment` submit), which causes `agent-browser click @eN` to reject the click. Scroll the target into view, read its viewport center `(x, y)` with `eval` (`getBoundingClientRect()`), and click via `mouse move <x> <y>`, `mouse down`, `mouse up`.
-> 4. **Multiline ProseMirror text:** Focus the comment `[aria-label="Text editor for creating comment"]` box via mouse coordinates and insert each comment with `keyboard inserttext` (LinkedIn converts newlines into clean `<p>` paragraphs).
+> 3. **Buttons inside the composer (`covered by <::after>`):** LinkedIn renders an inner `<span::after>` (`content: ""`) inside SDUI buttons (`Media`, `Next`, `Post`), which causes `agent-browser click @eN` to reject the click. Scroll the target into view, read its viewport center `(x, y)` with `eval` (`getBoundingClientRect()`), and click via `mouse move <x> <y>`, `mouse down`, `mouse up`.
 
 1. **Validate & inspect payload:**
 
@@ -106,11 +106,11 @@ python3 .agents/skills/ai-trends-daily/scripts/prepare_linkedin.py --date YYYY-M
 ```bash
 agent-browser --auto-connect tab new https://www.linkedin.com/in/me/recent-activity/all/
 agent-browser --auto-connect wait 3000
-agent-browser --auto-connect eval "document.body.innerText.includes('<SHORT_DATE>')"
+agent-browser --auto-connect eval "document.body.innerText.includes('<SHORT_DATE>') || document.body.innerText.includes('editions/YYYY/MM/DD')"
 ```
 
    - **Auth/CAPTCHA safety guard:** If LinkedIn redirects to a login wall, security challenge, or CAPTCHA, **stop immediately** and ask the user to sign in or complete the challenge manually in Chrome. Never attempt to bypass anti-bot or auth gates.
-   - **Duplicate guard:** Replace `<SHORT_DATE>` with `short_date` from Step 5.1 (e.g., `2 DEC 2026`). LinkedIn's "All activity" view includes comments you posted containing `<SHORT_DATE>`, so if `true`, stop and report the existing post instead of double-posting.
+   - **Duplicate guard:** Replace `<SHORT_DATE>` with `short_date` from Step 5.1 (e.g., `2 DEC 2026`) and `YYYY/MM/DD` with the edition date path. If `true`, stop and report the existing post instead of double-posting.
 
 3. **Open the post composer on LinkedIn Feed** in that same new tab (trigger the React `div[role="button"]` directly via `.click()` so hydration never swallows a pointer click):
 
@@ -122,7 +122,7 @@ agent-browser --auto-connect eval "Array.from(document.querySelectorAll('[role=b
 agent-browser --auto-connect wait 1500
 ```
 
-4. **Upload `linkedin.png` (`2160×2700`):**
+4. **Upload `linkedin.png` (`2160×2700`) first:**
    - Click the composer's `Media` button using its viewport center coordinates (due to `<span::after>`):
 
 ```bash
@@ -143,18 +143,25 @@ agent-browser --auto-connect mouse down && agent-browser --auto-connect mouse up
 agent-browser --auto-connect wait 1500
 ```
 
-5. **Confirm empty post body (image-only) and publish:**
-   - Verify `[role=textbox][contenteditable=true]` has zero text (`innerText.trim() === ""`) so the image renders first, verify the attached image preview is present, and click `Post` via mouse coordinates:
+5. **Insert the GitHub briefing link and publish (no comments):**
+   - Focus `[role=textbox][contenteditable=true]` via mouse coordinates, insert `POST_BODY` via `keyboard inserttext`, verify the link is present and the image stays attached, and click `Post` via mouse coordinates:
 
 ```bash
-agent-browser --auto-connect eval "document.querySelector('[role=textbox][contenteditable=true]').innerText.trim() === ''"
+POST_BODY="$(python3 .agents/skills/ai-trends-daily/scripts/prepare_linkedin.py --date YYYY-MM-DD --format post)"
+ED_COORDS="$(agent-browser --auto-connect eval "(() => { const ed = document.querySelector('[role=textbox][contenteditable=true]'); const r = ed.getBoundingClientRect(); return Math.round(r.left + Math.min(100, r.width/2)) + ' ' + Math.round(r.top + r.height/2); })()" | tr -d '\"')"
+agent-browser --auto-connect mouse move ${ED_COORDS%% *} ${ED_COORDS##* }
+agent-browser --auto-connect mouse down && agent-browser --auto-connect mouse up
+agent-browser --auto-connect keyboard inserttext "$POST_BODY"
+agent-browser --auto-connect wait 1000
+agent-browser --auto-connect eval "document.querySelector('[role=textbox][contenteditable=true]').innerText.trim()"
+
 POST_COORDS="$(agent-browser --auto-connect eval "(() => { const b = Array.from(document.querySelectorAll('button')).find(x => x.innerText.trim() === 'Post' && !x.disabled); const r = b.getBoundingClientRect(); return Math.round(r.left + r.width/2) + ' ' + Math.round(r.top + r.height/2); })()" | tr -d '\"')"
 agent-browser --auto-connect mouse move ${POST_COORDS%% *} ${POST_COORDS##* }
 agent-browser --auto-connect mouse down && agent-browser --auto-connect mouse up
 agent-browser --auto-connect wait 4500
 ```
 
-6. **Open the post permalink & post all ordered comments after the image:**
+6. **Verify live post permalink (0 comments):**
    - Extract the `urn:li:activity:...` URL from the `"View post"` toast link (or fall back to `https://www.linkedin.com/in/me/recent-activity/all/`) and open it in the same tab:
 
 ```bash
@@ -163,24 +170,4 @@ agent-browser --auto-connect open "$POST_URL"
 agent-browser --auto-connect wait 3000
 ```
 
-   - Loop `IDX` from `1` to `COMMENT_COUNT` (from `prepare_linkedin.py --format json`) to post the full briefing, Builder Radar + hashtags, and primary source URLs in order under the image. After each submit, verify the comment editor clears before posting the next comment:
-
-```bash
-COMMENT_COUNT="$(python3 -c 'import json,subprocess; print(json.loads(subprocess.check_output(["python3",".agents/skills/ai-trends-daily/scripts/prepare_linkedin.py","--date","YYYY-MM-DD","--format","json"]))["comment_count"])')"
-for IDX in $(seq 1 "$COMMENT_COUNT"); do
-  COMMENT_TEXT="$(python3 .agents/skills/ai-trends-daily/scripts/prepare_linkedin.py --date YYYY-MM-DD --format comment --comment-index "$IDX")"
-  CMT_ED="$(agent-browser --auto-connect eval "(() => { const ed = document.querySelector('[aria-label=\"Text editor for creating comment\"]'); ed.scrollIntoView({block: 'center'}); const r = ed.getBoundingClientRect(); return Math.round(r.left + Math.min(100, r.width/2)) + ' ' + Math.round(r.top + r.height/2); })()" | tr -d '\"')"
-  agent-browser --auto-connect mouse move ${CMT_ED%% *} ${CMT_ED##* }
-  agent-browser --auto-connect mouse down && agent-browser --auto-connect mouse up
-  agent-browser --auto-connect keyboard inserttext "$COMMENT_TEXT"
-  agent-browser --auto-connect wait 1000
-
-  CMT_BTN="$(agent-browser --auto-connect eval "(() => { const b = Array.from(document.querySelectorAll('button')).find(x => x.innerText.trim() === 'Comment' && !x.disabled && !x.querySelector('svg')); b.scrollIntoView({block: 'center'}); const r = b.getBoundingClientRect(); return Math.round(r.left + r.width/2) + ' ' + Math.round(r.top + r.height/2); })()" | tr -d '\"')"
-  agent-browser --auto-connect mouse move ${CMT_BTN%% *} ${CMT_BTN##* }
-  agent-browser --auto-connect mouse down && agent-browser --auto-connect mouse up
-  agent-browser --auto-connect wait 3500
-  agent-browser --auto-connect eval "document.querySelector('[aria-label=\"Text editor for creating comment\"]').innerText.trim().length"
-done
-```
-
-   - Reload `$POST_URL` and confirm via `eval` that the post displays the image first (zero body text above it) and that all `$COMMENT_COUNT` comments appear in chronological order under the image. Leave that tab open on `$POST_URL` and report the permalink URL to the user.
+   - Confirm via `eval` / `snapshot` that the post displays the GitHub link (`github_url`) + `linkedin.png` with zero comments, leave that tab open on `$POST_URL`, and report the permalink URL to the user.
