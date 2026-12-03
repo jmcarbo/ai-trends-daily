@@ -3,7 +3,7 @@
 [Home](../../../../README.md) / [2026](../../README.md) / [December 2026](../README.md) &nbsp;|&nbsp; [← 2026-12-02](../02/README.md) &nbsp;·&nbsp; Latest Edition →
 
 > **Ed. #033** · **Pulse 89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-> Post-quantum standards, Baidu Unlimited-SVG, and WireGuard v2 lead.
+> Joint statement, Baidu's Unlimited, and Post Quantum lead today.
 
 ## Graphics
 
@@ -26,46 +26,46 @@
 
 | Rank | Pillar | Heat | Velocity | Signal | Primary Source |
 |---:|---|---:|---:|---|---|
-| #1 | Frontier Models | **96** | 85 | [Tech and AI labs urge post-quantum transition](https://openai.com/index/joint-statement-post-quantum-cryptography/) — Eight tech leaders back faster NIST post-quantum standards; 214 HN pts. | OpenAI |
-| #2 | Open-Source | **91** | 80 | [Baidu Unlimited-SVG draws SVGs by stroke](https://huggingface.co/baidu/Unlimited-SVG) — Image-to-SVG model hits 5,610 downloads on Hugging Face. | HuggingFace |
-| #3 | Industry | **85** | 60 | [WireGuard v2, post-quantum, and AI notes](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — Zx2c4 post draws 653 HN pts and 148 replies. | Zx2c4 |
-| #4 | Industry | **81** | 72 | [Dwarkesh: release secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) — Anthropic, OpenAI internal-model essay draws 675 HN pts. | Dwarkesh |
-| #5 | Open-Source | **76** | 40 | [DeepMind CellGemma aids cancer discovery](https://deepmind.google/models/gemma/cellgemma/) — Cancer therapy discovery model draws 571 HN pts. | DeepMind |
-| #6 | Agents & Dev | **70** | 40 | [forma rewrites headless Blender in Rust](https://github.com/wrong-nebula/forma) — 1.2 MB Rust 3D engine, CLI, and MCP for agents. | GitHub |
-| #7 | Agents & Dev | **66** | 52 | [opengame builds Unity and Unreal games](https://github.com/nexu-io/opengame) — Game-dev agent for Unity, Unreal, and 20+ coding agents. | GitHub |
+| #1 | Frontier Models | **96** | 89 | [Joint statement on transition to post-quantum](https://openai.com/index/joint-statement-post-quantum-cryptography/) — Drew 251 points and 178 comments across OpenAI and Hacker News. | OpenAI |
+| #2 | Open-Source | **91** | 80 | [Baidu's Unlimited SVG generates SVGs](https://huggingface.co/baidu/Unlimited-SVG) — image-text-to-text · transformers · 5,610 dl. | HuggingFace |
+| #3 | Industry | **85** | 60 | [Post Quantum WireGuard, WireGuard v2](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — 695 HN pts and 154 replies via Zx2c4. | Zx2c4 |
+| #4 | Industry | **81** | 72 | [Anthropic and OpenAI should release](https://www.dwarkesh.com/p/no-internal-external-gap) — 691 HN pts and 438 replies via Dwarkesh. | Dwarkesh |
+| #5 | Open-Source | **76** | 40 | [CellGemma – Model built to help accelerate](https://deepmind.google/models/gemma/cellgemma/) — 574 HN pts and 113 replies via DeepMind. | DeepMind |
+| #6 | Agents & Dev | **70** | 43 | [forma: A 1.2 MB pure-Rust rewrite](https://github.com/wrong-nebula/forma) — A 1.2 MB pure-Rust rewrite of headless Blender built. | GitHub |
+| #7 | Agents & Dev | **66** | 64 | [opengame: The Super Game Agent](https://github.com/nexu-io/opengame) — The Super Game Agent — ship your first $100K. | GitHub |
 
 ## Builder Radar
 
 | Slot | Highlight | Note |
 |---|---|---|
-| TOP REPO | [**wrong-nebula/forma** (1.8k GH stars)](https://github.com/wrong-nebula/forma) | Pure-Rust headless Blender rewrite with MCP server. |
-| STANDOUT PAPER | [**Beers Pixel-Space Generation** (47 HF upvotes)](https://huggingface.co/papers/2612.03216) | Unified VLM shares compute for pixel generation. |
-| TRENDING MODEL | [**baidu/Unlimited-SVG** (1.4k HF likes)](https://huggingface.co/baidu/Unlimited-SVG) | Generates SVGs stroke by stroke; 5,610 downloads. |
-| BY THE NUMBERS | [**675 pts** (HN · Dec 3)](https://www.dwarkesh.com/p/no-internal-external-gap) | HN points on Dwarkesh internal-model release essay. |
+| TOP REPO | [**wrong-nebula/forma** (2.0k GH stars)](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built. |
+| STANDOUT PAPER | [**Beers: Unlocking Pixel-Space** (49 HF upvotes)](https://huggingface.co/papers/2612.03216) | Beers is an end-to-end unified multimodal model. |
+| TRENDING MODEL | [**HF Model** (1.4k HF likes)](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text · transformers · 5,610 dl. |
+| BY THE NUMBERS | [**695 pts** (HN · Dec 3)](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) | Hacker News points on Post Quantum WireGuard. |
 
 ## LinkedIn Post Caption
 
 ```text
 What's cooking in AI today (3 DEC 2026) — Pulse 89/100 (SEISMIC) · OPEN-WEIGHTS WAVE.
 
-Post-quantum standards, Baidu Unlimited-SVG, and WireGuard v2 lead.
+Joint statement, Baidu's Unlimited, and Post Quantum lead today.
 
 Top 7 signals from the last 48 hours:
-#1 Tech and AI labs urge post-quantum transition — Eight tech leaders back faster NIST post-quantum standards; 214 HN pts.
-#2 Baidu Unlimited-SVG draws SVGs by stroke — Image-to-SVG model hits 5,610 downloads on Hugging Face.
-#3 WireGuard v2, post-quantum, and AI notes — Zx2c4 post draws 653 HN pts and 148 replies.
-#4 Dwarkesh: release secret internal models — Anthropic, OpenAI internal-model essay draws 675 HN pts.
-#5 DeepMind CellGemma aids cancer discovery — Cancer therapy discovery model draws 571 HN pts.
-#6 forma rewrites headless Blender in Rust — 1.2 MB Rust 3D engine, CLI, and MCP for agents.
-#7 opengame builds Unity and Unreal games — Game-dev agent for Unity, Unreal, and 20+ coding agents.
+#1 Joint statement on transition to post-quantum — Drew 251 points and 178 comments across OpenAI and Hacker News.
+#2 Baidu's Unlimited SVG generates SVGs — image-text-to-text · transformers · 5,610 dl.
+#3 Post Quantum WireGuard, WireGuard v2 — 695 HN pts and 154 replies via Zx2c4.
+#4 Anthropic and OpenAI should release — 691 HN pts and 438 replies via Dwarkesh.
+#5 CellGemma – Model built to help accelerate — 574 HN pts and 113 replies via DeepMind.
+#6 forma: A 1.2 MB pure-Rust rewrite — A 1.2 MB pure-Rust rewrite of headless Blender built.
+#7 opengame: The Super Game Agent — The Super Game Agent — ship your first $100K.
 
 Builder Radar:
-• TOP REPO: wrong-nebula/forma (1.8k GH stars) — Pure-Rust headless Blender rewrite with MCP server.
-• STANDOUT PAPER: Beers Pixel-Space Generation (47 HF upvotes) — Unified VLM shares compute for pixel generation.
-• TRENDING MODEL: baidu/Unlimited-SVG (1.4k HF likes) — Generates SVGs stroke by stroke; 5,610 downloads.
-• BY THE NUMBERS: 675 pts — HN points on Dwarkesh internal-model release essay. (HN · Dec 3)
+• TOP REPO: wrong-nebula/forma (2.0k GH stars) — A 1.2 MB pure-Rust rewrite of headless Blender built.
+• STANDOUT PAPER: Beers: Unlocking Pixel-Space (49 HF upvotes) — Beers is an end-to-end unified multimodal model.
+• TRENDING MODEL: HF Model (1.4k HF likes) — image-text-to-text · transformers · 5,610 dl.
+• BY THE NUMBERS: 695 pts — Hacker News points on Post Quantum WireGuard. (HN · Dec 3)
 
-Compiled from 21/23 live public feeds (307 signals -> 70 clusters).
+Compiled from 20/23 live public feeds (304 signals -> 70 clusters).
 Primary links in the first comment below.
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
@@ -77,23 +77,23 @@ Engineered by JM Carbo-Arnau, distilled by Neon.
 <summary><strong>First Comment — Primary Source Links</strong></summary>
 
 ```text
-#1 Tech and AI labs urge post-quantum transition: https://openai.com/index/joint-statement-post-quantum-cryptography/
-#2 Baidu Unlimited-SVG draws SVGs by stroke: https://huggingface.co/baidu/Unlimited-SVG
-#3 WireGuard v2, post-quantum, and AI notes: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
-#4 Dwarkesh: release secret internal models: https://www.dwarkesh.com/p/no-internal-external-gap
-#5 DeepMind CellGemma aids cancer discovery: https://deepmind.google/models/gemma/cellgemma/
-#6 forma rewrites headless Blender in Rust: https://github.com/wrong-nebula/forma
-#7 opengame builds Unity and Unreal games: https://github.com/nexu-io/opengame
+#1 Joint statement on transition to post-quantum: https://openai.com/index/joint-statement-post-quantum-cryptography/
+#2 Baidu's Unlimited SVG generates SVGs: https://huggingface.co/baidu/Unlimited-SVG
+#3 Post Quantum WireGuard, WireGuard v2: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+#4 Anthropic and OpenAI should release: https://www.dwarkesh.com/p/no-internal-external-gap
+#5 CellGemma – Model built to help accelerate: https://deepmind.google/models/gemma/cellgemma/
+#6 forma: A 1.2 MB pure-Rust rewrite: https://github.com/wrong-nebula/forma
+#7 opengame: The Super Game Agent: https://github.com/nexu-io/opengame
 [TOP REPO] wrong-nebula/forma: https://github.com/wrong-nebula/forma
-[STANDOUT PAPER] Beers Pixel-Space Generation: https://huggingface.co/papers/2612.03216
-[TRENDING MODEL] baidu/Unlimited-SVG: https://huggingface.co/baidu/Unlimited-SVG
-[BY THE NUMBERS] 675 pts (HN · Dec 3): https://www.dwarkesh.com/p/no-internal-external-gap
+[STANDOUT PAPER] Beers: Unlocking Pixel-Space: https://huggingface.co/papers/2612.03216
+[TRENDING MODEL] HF Model: https://huggingface.co/baidu/Unlimited-SVG
+[BY THE NUMBERS] 695 pts (HN · Dec 3): https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
 ```
 
 </details>
 
 ---
 
-*Compiled from 21/23 live public feeds (307 signals → 70 clusters). Engineered by JM Carbo-Arnau, distilled by Neon.*
+*Compiled from 20/23 live public feeds (304 signals → 70 clusters). Engineered by JM Carbo-Arnau, distilled by Neon.*
 
 [← 2026-12-02](../02/README.md) &nbsp;·&nbsp; [December 2026](../README.md) &nbsp;·&nbsp; Latest Edition →

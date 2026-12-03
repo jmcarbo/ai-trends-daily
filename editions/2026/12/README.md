@@ -22,7 +22,7 @@
       <td><a href="03/README.md"><strong>2026-12-03</strong></a><br>Ed. #033</td>
       <td align="center"><a href="03/linkedin.png"><img src="03/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-03"></a></td>
       <td align="center"><a href="03/edition.png"><img src="03/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-03"></a></td>
-      <td><strong>Tech and AI labs urge post-quantum transition</strong><br>Pulse <strong>89</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="03/README.md">Day Briefing</a> · <a href="03/linkedin.png">LinkedIn PNG</a> · <a href="03/edition.png">Broadsheet PNG</a> · <a href="03/edition.html">HTML Source</a></td>
+      <td><strong>Joint statement on transition to post-quantum</strong><br>Pulse <strong>89</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="03/README.md">Day Briefing</a> · <a href="03/linkedin.png">LinkedIn PNG</a> · <a href="03/edition.png">Broadsheet PNG</a> · <a href="03/edition.html">HTML Source</a></td>
     </tr>
     <tr>
       <td><a href="02/README.md"><strong>2026-12-02</strong></a><br>Ed. #032</td>

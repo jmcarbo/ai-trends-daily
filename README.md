@@ -9,8 +9,8 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 ## Latest Edition — 2026-12-03 (Ed. #033)
 
-**Tech and AI labs urge post-quantum transition** — Pulse **89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-Post-quantum standards, Baidu Unlimited-SVG, and WireGuard v2 lead.
+**Joint statement on transition to post-quantum** — Pulse **89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
+Joint statement, Baidu's Unlimited, and Post Quantum lead today.
 
 <table>
   <thead>
@@ -86,7 +86,7 @@ Covering **33 daily editions** from **2026-11-01** to **2026-12-03**. Open any *
       <td><a href="editions/2026/12/03/README.md"><strong>2026-12-03</strong></a></td>
       <td>Ed. #033</td>
       <td align="right"><strong>89</strong></td>
-      <td>Tech and AI labs urge post-quantum transition</td>
+      <td>Joint statement on transition to post-quantum</td>
       <td><a href="editions/2026/12/03/README.md">Day Briefing</a> · <a href="editions/2026/12/03/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/03/edition.png">Broadsheet PNG</a></td>
     </tr>
     <tr>
