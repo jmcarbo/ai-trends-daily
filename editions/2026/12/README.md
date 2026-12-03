@@ -2,9 +2,9 @@
 
 [Home](../../../README.md) / [2026](../README.md) / **December 2026** &nbsp;|&nbsp; [← November 2026](../11/README.md) &nbsp;·&nbsp; Latest Month →
 
-**2 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**3 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 49 (Dec 1 – Dec 2) — 2 editions
+## Week 49 (Dec 1 – Dec 3) — 3 editions
 
 *ISO Week 49 continues from [November 2026](../11/README.md).*
 
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="03/README.md"><strong>2026-12-03</strong></a><br>Ed. #033</td>
+      <td align="center"><a href="03/linkedin.png"><img src="03/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-03"></a></td>
+      <td align="center"><a href="03/edition.png"><img src="03/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-03"></a></td>
+      <td><strong>Tech and AI labs urge post-quantum transition</strong><br>Pulse <strong>89</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="03/README.md">Day Briefing</a> · <a href="03/linkedin.png">LinkedIn PNG</a> · <a href="03/edition.png">Broadsheet PNG</a> · <a href="03/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="02/README.md"><strong>2026-12-02</strong></a><br>Ed. #032</td>
       <td align="center"><a href="02/linkedin.png"><img src="02/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-02"></a></td>

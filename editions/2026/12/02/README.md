@@ -1,6 +1,6 @@
 # AI Trends Daily — Wednesday, 2 December 2026
 
-[Home](../../../../README.md) / [2026](../../README.md) / [December 2026](../README.md) &nbsp;|&nbsp; [← 2026-12-01](../01/README.md) &nbsp;·&nbsp; Latest Edition →
+[Home](../../../../README.md) / [2026](../../README.md) / [December 2026](../README.md) &nbsp;|&nbsp; [← 2026-12-01](../01/README.md) &nbsp;·&nbsp; [2026-12-03 →](../03/README.md)
 
 > **Ed. #032** · **Pulse 89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
 > CellGemma, Amazon Ergo, and Anthropic suspended lead today.
@@ -96,4 +96,4 @@ Engineered by JM Carbo-Arnau, distilled by Neon.
 
 *Compiled from 20/23 live public feeds (307 signals → 70 clusters). Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-[← 2026-12-01](../01/README.md) &nbsp;·&nbsp; [December 2026](../README.md) &nbsp;·&nbsp; Latest Edition →
+[← 2026-12-01](../01/README.md) &nbsp;·&nbsp; [December 2026](../README.md) &nbsp;·&nbsp; [2026-12-03 →](../03/README.md)
