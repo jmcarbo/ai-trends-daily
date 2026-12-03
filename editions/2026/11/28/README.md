@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-27](../27/README.md) &nbsp;·&nbsp; [2026-11-29 →](../29/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/28/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/28/edition.html)
+
 > **Ed. #028** · **Pulse 85/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
 > Claude Code study leads; GGUF malware hits 2,400 victims.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (61 signals -> 61 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/28/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

@@ -29,6 +29,7 @@ from typing import Any
 sys.path.insert(0, str(Path(__file__).parent))
 from common import (  # noqa: E402
     edition_dir,
+    edition_pages_url,
     load_config,
     make_thumbnail,
     run_dir_for_date,
@@ -481,12 +482,15 @@ def build_linkedin_caption(edition: dict[str, Any]) -> str:
     lemma_txt = str(load_config().get("lemma") or "").strip()
     total_sources = int(sh["ok"]) + int(sh["degraded"]) + int(sh["unavailable"])
     feed_desc = "historical public archives" if sh.get("mode") == "historical_backfill" else "live public feeds"
+    pages_url = edition_pages_url(edition["edition_date"])
     lines.extend(
         [
             "",
             f"Compiled from {sh['ok']}/{total_sources} {feed_desc} "
             f"({sh['total_raw_signals']} signals -> {sh['total_clusters']} clusters).",
             "Primary links in the first comment below.",
+            "",
+            f"Full briefing & broadsheet: {pages_url}",
         ]
     )
     if lemma_txt:

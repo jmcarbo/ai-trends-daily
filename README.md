@@ -1,5 +1,7 @@
 # AI Trends Daily
 
+**Live GitHub Pages Edition Browser:** [https://jmcarbo.github.io/ai-trends-daily/](https://jmcarbo.github.io/ai-trends-daily/) · [Archive & Search](https://jmcarbo.github.io/ai-trends-daily/archive/) · [RSS Feed](https://jmcarbo.github.io/ai-trends-daily/feed.xml)
+
 Automated daily visual intelligence briefings for the AI ecosystem — generating two publication-grade graphics every day:
 
 - **LinkedIn Poster (`4:5`, `2160×2700`)** — *#03 Swiss Monolith* poster engineered for effortless mobile readability (`≥ 28px` typography floor).
@@ -9,8 +11,9 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 ## Latest Edition — 2026-12-03 (Ed. #033)
 
-**Joint statement on transition to post-quantum** — Pulse **89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-Joint statement, Baidu's Unlimited, and Post Quantum lead today.
+**Tech and AI labs urge post-quantum transition** — Pulse **89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
+Post-quantum standards, Baidu Unlimited-SVG, and WireGuard v2 lead.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/03/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/03/edition.html)
 
 <table>
   <thead>
@@ -86,7 +89,7 @@ Covering **33 daily editions** from **2026-11-01** to **2026-12-03**. Open any *
       <td><a href="editions/2026/12/03/README.md"><strong>2026-12-03</strong></a></td>
       <td>Ed. #033</td>
       <td align="right"><strong>89</strong></td>
-      <td>Joint statement on transition to post-quantum</td>
+      <td>Tech and AI labs urge post-quantum transition</td>
       <td><a href="editions/2026/12/03/README.md">Day Briefing</a> · <a href="editions/2026/12/03/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/03/edition.png">Broadsheet PNG</a></td>
     </tr>
     <tr>
@@ -389,50 +392,56 @@ python3 scripts/generate_daily.py --from-run .runs/2026/12/01 --force --no-llm
 | `thumbs/linkedin.jpg`, `thumbs/edition.jpg` | `320×400` / `480×270` JPEG | Fast-loading thumbnails for GitHub README galleries |
 | `README.md` | Markdown | Day briefing page with graphics, source tables, and Prev/Next nav |
 
-### 3. Automated Daily Scheduling (GitHub Actions or Cron)
+### 3. Automated Daily Scheduling & GitHub Pages Deployment
 
-- **GitHub Actions (included):** [`.github/workflows/daily.yml`](.github/workflows/daily.yml) runs automatically every day at **07:30 UTC** (and supports manual triggers via **Actions → Generate Daily AI Trends Graphics → Run workflow**). Optionally add `GEMINI_API_KEY` under *Settings → Secrets and variables → Actions* for AI headline polish; without it, the workflow runs in zero-key deterministic mode.
+- **GitHub Actions (daily generation):** [`.github/workflows/daily.yml`](.github/workflows/daily.yml) runs automatically every day at **07:30 UTC** (and supports manual triggers via **Actions → Generate Daily AI Trends Graphics → Run workflow**). Optionally add `GEMINI_API_KEY` under *Settings → Secrets and variables → Actions* for AI headline polish; without it, the workflow runs in zero-key deterministic mode.
+- **GitHub Pages (automatic deploy):** [`.github/workflows/pages.yml`](.github/workflows/pages.yml) builds `_site/` with `scripts/build_pages.py --clean`, audits every link/SEO/XML file via `scripts/audit_pages.py`, and deploys whenever `editions/**` is pushed to `main` or `Generate Daily AI Trends Graphics` finishes.
 - **Local `cron` (macOS / Linux):**
 
 ```cron
 30 8 * * * cd /path/to/ai-trends-daily && /usr/bin/env python3 scripts/generate_daily.py --force && git add README.md editions/ && git commit -m "archive: daily edition $(date +\%F)" && git push
 ```
 
-### 4. Backfilling Historical Dates & Step-by-Step Commands
+### 4. Backfilling Historical Dates, Static Site Build & Step-by-Step Commands
 
 ```bash
 # Backfill any historical date range from public HN, Hugging Face, and GitHub archives
 python3 scripts/backfill.py --start 2026-12-02 --end 2026-12-02
 
 # Or run each pipeline stage individually:
-python3 scripts/fetch.py                                      # 1. Fetch 23 live feeds -> .runs/YYYY/MM/DD/
-python3 scripts/render.py .runs/YYYY/MM/DD/edition.json --force  # 2. Render PNGs, HTML, thumbs & READMEs
-python3 scripts/verify.py editions/YYYY/MM/DD --variant both  # 3. Verify all 14 QA gates (G1-G7 + L1-L7)
-python3 scripts/build_readmes.py                              # 4. Rebuild hierarchical README tree
-python3 scripts/audit_repo.py && python3 tests/run_tests.py   # 5. Audit links/dimensions & run unit tests
+python3 scripts/fetch.py                                        # 1. Fetch 23 live feeds -> .runs/YYYY/MM/DD/
+python3 scripts/render.py .runs/YYYY/MM/DD/edition.json --force # 2. Render PNGs, HTML, thumbs & READMEs
+python3 scripts/verify.py editions/YYYY/MM/DD --variant both    # 3. Verify all 14 QA gates (G1-G7 + L1-L7)
+python3 scripts/build_readmes.py                                # 4. Rebuild hierarchical README tree
+python3 scripts/build_pages.py --clean                          # 5. Build static GitHub Pages site into _site/
+python3 scripts/audit_pages.py && python3 scripts/audit_repo.py && python3 tests/run_tests.py
 ```
 
 ### 5. Customization
 
-Edit [`config.json`](config.json) to adjust the `timezone`, `window_hours`, public RSS/API `sources`, or the footer colophon `lemma` rendered on both graphics and LinkedIn captions.
+Edit [`config.json`](config.json) to adjust the `timezone`, `window_hours`, `pages_base_url`, public RSS/API `sources`, or the footer colophon `lemma` rendered on both graphics and LinkedIn captions.
 
 ### Repository Structure
 
 ```text
 ai-trends-daily/
-├── .github/workflows/daily.yml # Scheduled + manual daily GitHub Actions runner
+├── .github/workflows/
+│   ├── daily.yml               # Scheduled + manual daily GitHub Actions runner
+│   └── pages.yml               # Static site build & GitHub Pages deployment workflow
 ├── LICENSE                     # MIT License
-├── config.json                 # Public feed definitions, thresholds, and colophon lemma
+├── config.json                 # Public feed definitions, thresholds, Pages URL, and colophon lemma
 ├── requirements.txt            # Minimal runtime dependency (playwright)
 ├── scripts/
 │   ├── generate_daily.py       # One-command live daily generator (fetch -> curate -> render -> verify -> audit)
-│   ├── common.py               # Repo-relative paths, deterministic rolling history, cross-platform thumbnails
+│   ├── common.py               # Repo-relative paths, deterministic rolling history, Pages URL helpers
 │   ├── fetch.py                # Parallel 23-feed live signal collector & 3-layer topic clusterer
 │   ├── render.py               # 16:9 broadsheet HTML/SVG + 3840x2160 PNG renderer
 │   ├── render_linkedin.py      # #03 Swiss Monolith 4:5 LinkedIn 2160x2700 PNG + caption renderer
 │   ├── verify.py               # 14-gate automated QA verifier (G1-G7 desktop + L1-L7 LinkedIn)
 │   ├── backfill.py             # Historical public-archive backfill & batch renderer/verifier
 │   ├── build_readmes.py        # Deterministic hierarchical README generator
+│   ├── build_pages.py          # Zero-CDN static site generator (_site/) for GitHub Pages
+│   ├── audit_pages.py          # Zero-dependency _site/ link, SEO, XML, and asset auditor
 │   └── audit_repo.py           # Zero-dependency link, case-safety, and binary asset auditor
 ├── tests/run_tests.py          # Zero-network unit test suite
 └── editions/YYYY/MM/DD/        # Committed daily graphics, JSON payloads, captions, and READMEs

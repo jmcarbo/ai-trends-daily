@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [December 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-30](../../11/30/README.md) &nbsp;·&nbsp; [2026-12-02 →](../02/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/01/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/01/edition.html)
+
 > **Ed. #031** · **Pulse 88/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
 > DeepMind CellGemma, Amazon Ergo 1.1T weights, and OpenAI-AWS expansion.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 21/23 live public feeds (311 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/01/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

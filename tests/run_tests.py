@@ -2,23 +2,52 @@
 """Zero-network unittest suite for the standalone ai-trends-daily repository."""
 from __future__ import annotations
 
+import importlib.util
+import io
+import json
 import os
+import re
+import struct
 import sys
 import tempfile
 import unittest
+import urllib.error
+from contextlib import redirect_stdout
 from pathlib import Path
+from unittest import mock
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
+import audit_pages  # noqa: E402
 import audit_repo  # noqa: E402
 import backfill  # noqa: E402
+import build_pages  # noqa: E402
 import build_readmes  # noqa: E402
 import common  # noqa: E402
 import generate_daily  # noqa: E402
 import render  # noqa: E402
 import render_linkedin  # noqa: E402
 import verify  # noqa: E402
+
+
+def _load_prepare_linkedin():
+    script_path = REPO_ROOT / ".agents" / "skills" / "ai-trends-daily" / "scripts" / "prepare_linkedin.py"
+    spec = importlib.util.spec_from_file_location("prepare_linkedin", script_path)
+    assert spec is not None and spec.loader is not None
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _dummy_png_bytes(width: int, height: int) -> bytes:
+    return (
+        b"\x89PNG\r\n\x1a\n"
+        + struct.pack(">I", 13)
+        + b"IHDR"
+        + struct.pack(">II", width, height)
+        + b"\x08\x02\x00\x00\x00\x00\x00\x00\x00"
+    )
 
 
 def make_fixture_edition(day: str = "2026-11-15", ed_num: int = 1) -> dict:
@@ -307,6 +336,250 @@ class TestAiTrendsDailyRepo(unittest.TestCase):
                     os.environ.pop("AI_TRENDS_REPO_ROOT", None)
                 else:
                     os.environ["AI_TRENDS_REPO_ROOT"] = old_env
+
+    def test_build_and_audit_pages_isolated_repo(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            old_env = os.environ.get("AI_TRENDS_REPO_ROOT")
+            os.environ["AI_TRENDS_REPO_ROOT"] = td
+            try:
+                for idx, day in enumerate(("2026-11-30", "2026-12-01"), start=1):
+                    ed = make_fixture_edition(day=day, ed_num=idx)
+                    rdir = common.run_dir_for_date(day)
+                    rdir.mkdir(parents=True, exist_ok=True)
+                    render.render_edition_day(ed, force=True, skip_png=True)
+                    render_linkedin.render_linkedin_day(ed, run_dir=rdir, force=True, skip_png=True)
+                    ddir = common.edition_dir(day)
+                    (ddir / "edition.png").write_bytes(_dummy_png_bytes(3840, 2160))
+                    (ddir / "linkedin.png").write_bytes(_dummy_png_bytes(2160, 2700))
+                    (ddir / "thumbs").mkdir(parents=True, exist_ok=True)
+                    (ddir / "thumbs" / "edition.jpg").write_bytes(b"\xff\xd8\xff\xd9")
+                    (ddir / "thumbs" / "linkedin.jpg").write_bytes(b"\xff\xd8\xff\xd9")
+
+                stats = build_pages.build_site(clean=True)
+                self.assertEqual(stats["days"], 2)
+                self.assertEqual(stats["months"], 2)
+                self.assertEqual(stats["years"], 1)
+
+                ok, errors, audit_stats = audit_pages.audit_site()
+                self.assertTrue(ok, errors)
+                self.assertEqual(audit_stats["editions"], 2)
+
+                site = common.site_root()
+                dec01_html = (site / "editions/2026/12/01/index.html").read_text(encoding="utf-8")
+                self.assertIn("2026-11-30", dec01_html)
+                self.assertIn('rel="canonical"', dec01_html)
+
+                inter_html = (site / "editions/2026/12/01/edition.html").read_text(encoding="utf-8")
+                self.assertIn('<a href="index.html">', inter_html)
+                self.assertIn('<a href="../../../../index.html">Home</a>', inter_html)
+                self.assertIn('<a href="../../../../archive/index.html">Archive</a>', inter_html)
+                self.assertIn('class="skip-link" href="#poster"', inter_html)
+                self.assertIn("poster-fit-frame", inter_html)
+                self.assertIn("#drawer-close", inter_html)
+                self.assertIn("MutationObserver", inter_html)
+                self.assertIn('.pillar-chip[role="button"]', inter_html)
+                self.assertNotIn("README.md", inter_html)
+
+                site_css = (site / "assets/site.css").read_text(encoding="utf-8")
+                self.assertIn("min-width: 44px;", site_css)
+
+                # Confirm 404.html renders full nav + footer chrome and escaped subpath config
+                notfound_html = (site / "404.html").read_text(encoding="utf-8")
+                self.assertIn('<nav class="site-nav"', notfound_html)
+                self.assertIn('data-404-target="archive/index.html"', notfound_html)
+                self.assertIn('data-404-target="feed.xml"', notfound_html)
+
+                idx_doc = json.loads((site / "archive/search-index.json").read_text(encoding="utf-8"))
+                self.assertEqual(idx_doc["count"], 2)
+                self.assertIn("<rss version=\"2.0\"", (site / "feed.xml").read_text(encoding="utf-8"))
+                self.assertIn("<urlset", (site / "sitemap.xml").read_text(encoding="utf-8"))
+
+                for hp in site.rglob("*.html"):
+                    raw = hp.read_text(encoding="utf-8")
+                    self.assertIsNone(
+                        re.search(r'(?:href|src)\s*=\s*"/', raw),
+                        f"Found root-relative internal link in {hp}",
+                    )
+            finally:
+                if old_env is None:
+                    os.environ.pop("AI_TRENDS_REPO_ROOT", None)
+                else:
+                    os.environ["AI_TRENDS_REPO_ROOT"] = old_env
+
+    def test_prepare_linkedin_uses_pages_url(self) -> None:
+        prepare_linkedin = _load_prepare_linkedin()
+        with tempfile.TemporaryDirectory() as td:
+            old_env = os.environ.get("AI_TRENDS_REPO_ROOT")
+            os.environ["AI_TRENDS_REPO_ROOT"] = td
+            try:
+                root = Path(td)
+                cfg = json.loads((REPO_ROOT / "config.json").read_text(encoding="utf-8"))
+                (root / "config.json").write_text(json.dumps(cfg), encoding="utf-8")
+
+                day = "2026-12-01"
+                ed = make_fixture_edition(day=day, ed_num=1)
+                rdir = common.run_dir_for_date(day)
+                rdir.mkdir(parents=True, exist_ok=True)
+                render.render_edition_day(ed, force=True, skip_png=True)
+                render_linkedin.render_linkedin_day(ed, run_dir=rdir, force=True, skip_png=True)
+                ddir = common.edition_dir(day)
+                (ddir / "edition.png").write_bytes(_dummy_png_bytes(3840, 2160))
+                (ddir / "linkedin.png").write_bytes(_dummy_png_bytes(2160, 2700))
+                (ddir / "thumbs").mkdir(parents=True, exist_ok=True)
+                (ddir / "thumbs" / "edition.jpg").write_bytes(b"\xff\xd8\xff\xd9")
+                (ddir / "thumbs" / "linkedin.jpg").write_bytes(b"\xff\xd8\xff\xd9")
+                build_readmes.build_all_readmes()
+
+                payload = prepare_linkedin.build_payload(root, day)
+                expected_pages = "https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/01/"
+                self.assertEqual(payload["pages_url"], expected_pages)
+                self.assertEqual(payload["url"], expected_pages)
+                self.assertEqual(payload["post_body"], f"Full briefing & broadsheet (1 DEC 2026): {expected_pages}")
+                self.assertNotIn("github.com/", payload["post_body"])
+                self.assertTrue(payload["github_url"].endswith("/blob/main/editions/2026/12/01/README.md"))
+
+                cap_txt = (ddir / "linkedin-caption.txt").read_text(encoding="utf-8")
+                self.assertIn(expected_pages, cap_txt)
+
+                root_md = (root / "README.md").read_text(encoding="utf-8")
+                day_md = (ddir / "README.md").read_text(encoding="utf-8")
+                self.assertIn(common.pages_base_url(), root_md)
+                self.assertIn(expected_pages, day_md)
+
+                # Verify CLI output formats (--format url, --format post, --check)
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    self.assertEqual(prepare_linkedin.main(["--date", day, "--format", "url"]), 0)
+                self.assertEqual(buf.getvalue().strip(), expected_pages)
+
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    self.assertEqual(prepare_linkedin.main(["--date", day, "--format", "post"]), 0)
+                self.assertEqual(buf.getvalue().strip(), f"Full briefing & broadsheet (1 DEC 2026): {expected_pages}")
+
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    self.assertEqual(prepare_linkedin.main(["--date", day, "--check"]), 0)
+                self.assertIn(f"url={expected_pages}", buf.getvalue())
+            finally:
+                if old_env is None:
+                    os.environ.pop("AI_TRENDS_REPO_ROOT", None)
+                else:
+                    os.environ["AI_TRENDS_REPO_ROOT"] = old_env
+
+    def test_build_pages_security_escaping_and_detail_cleanup(self) -> None:
+        # JSON inline escaping protects against </script> and <!-- injection
+        escaped = build_pages._safe_inline_json({"t": "x </script><!--boom--> & y"})
+        self.assertNotIn("</script>", escaped)
+        self.assertNotIn("<!--", escaped)
+        self.assertEqual(json.loads(escaped)["t"], "x </script><!--boom--> & y")
+
+        # _clean_detail_snippet trims ellipsis-clipped text cleanly
+        clipped = "Beers is an end-to-end unified multimodal model sharing computation across tasks, using a progressive training recipe to achieve strong ge…"
+        cleaned = build_pages._clean_detail_snippet(clipped, "Fallback.")
+        self.assertFalse(cleaned.endswith("…"))
+        self.assertEqual(cleaned, "Beers is an end-to-end unified multimodal model sharing computation across tasks.")
+
+        # Non-HTTPS links are rejected in signal and radar cards
+        bad_trend = dict(make_fixture_edition()["trends"][0])
+        bad_trend["sources"] = [
+            {"label": "Insecure", "publisher": "X", "family": "community", "url": "http://evil.example/a"},
+            {"label": "XSS", "publisher": "Y", "family": "code", "url": "javascript:alert(1)"},
+        ]
+        card_html = build_pages._render_signal_card(bad_trend)
+        self.assertNotIn("http://evil.example", card_html)
+        self.assertNotIn("javascript:alert", card_html)
+
+        bad_radar = {"slot": "repo", "kicker": "TOP REPO", "title": "bad/repo", "note": "Note.", "metric": "10", "category": "opensource", "url": "javascript:alert(1)", "detail": "Detail."}
+        radar_html = build_pages._render_radar_card(bad_radar)
+        self.assertNotIn("javascript:alert", radar_html)
+
+    def test_audit_pages_negative_cases_and_edition_json_readme_tolerance(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            old_env = os.environ.get("AI_TRENDS_REPO_ROOT")
+            os.environ["AI_TRENDS_REPO_ROOT"] = td
+            try:
+                day = "2026-12-01"
+                ed = make_fixture_edition(day=day, ed_num=1)
+                ed["trends"][0]["headline"] = "README.md parser benchmark ships"
+                rdir = common.run_dir_for_date(day)
+                rdir.mkdir(parents=True, exist_ok=True)
+                render.render_edition_day(ed, force=True, skip_png=True)
+                render_linkedin.render_linkedin_day(ed, run_dir=rdir, force=True, skip_png=True)
+                ddir = common.edition_dir(day)
+                (ddir / "edition.png").write_bytes(_dummy_png_bytes(3840, 2160))
+                (ddir / "linkedin.png").write_bytes(_dummy_png_bytes(2160, 2700))
+                (ddir / "thumbs").mkdir(parents=True, exist_ok=True)
+                (ddir / "thumbs" / "edition.jpg").write_bytes(b"\xff\xd8\xff\xd9")
+                (ddir / "thumbs" / "linkedin.jpg").write_bytes(b"\xff\xd8\xff\xd9")
+
+                build_pages.build_site(clean=True)
+                # edition.html embeds "README.md" inside <script id="edition-data">; parsed anchor check must pass
+                ok, errors, _ = audit_pages.audit_site()
+                self.assertTrue(ok, errors)
+
+                # Mutate index.html to introduce a broken link and remove og:title -> audit_site must fail
+                site = common.site_root()
+                idx_path = site / "index.html"
+                broken = idx_path.read_text(encoding="utf-8").replace('property="og:title"', 'property="og:x"')
+                broken = broken.replace('href="archive/index.html"', 'href="archive/missing-page.html"', 1)
+                idx_path.write_text(broken, encoding="utf-8")
+                ok2, errs2, _ = audit_pages.audit_site()
+                self.assertFalse(ok2)
+                joined = "\n".join(errs2)
+                self.assertIn("missing-page.html", joined)
+                self.assertIn("og:title", joined)
+            finally:
+                if old_env is None:
+                    os.environ.pop("AI_TRENDS_REPO_ROOT", None)
+                else:
+                    os.environ["AI_TRENDS_REPO_ROOT"] = old_env
+
+    def test_prepare_linkedin_check_live_behaviors(self) -> None:
+        prepare_linkedin = _load_prepare_linkedin()
+
+        # Non-HTTPS URL is rejected before urlopen
+        ok_bad, _, msg_bad = prepare_linkedin.check_url_live("http://example.com/editions/2026/12/03/")
+        self.assertFalse(ok_bad)
+        self.assertIn("non-HTTPS", msg_bad)
+
+        class _MockResp:
+            def __init__(self, status: int) -> None:
+                self.status = status
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+
+        # 200 on HEAD
+        with mock.patch("urllib.request.urlopen", return_value=_MockResp(200)) as m_open:
+            self.assertEqual(prepare_linkedin.check_url_live("https://jmcarbo.github.io/ai-trends-daily/")[0:2], (True, 200))
+            self.assertEqual(m_open.call_args[0][0].get_method(), "HEAD")
+
+        # 405 and 501 on HEAD fall back to GET -> 200
+        for err_code in (405, 501):
+            calls: list[str] = []
+
+            def _side_effect(req, timeout=10.0):
+                calls.append(req.get_method())
+                if req.get_method() == "HEAD":
+                    raise urllib.error.HTTPError(req.full_url, err_code, "Method Not Allowed", {}, io.BytesIO(b""))
+                return _MockResp(200)
+
+            with mock.patch("urllib.request.urlopen", side_effect=_side_effect):
+                ok, code, _ = prepare_linkedin.check_url_live("https://jmcarbo.github.io/ai-trends-daily/")
+                self.assertTrue(ok)
+                self.assertEqual(code, 200)
+                self.assertEqual(calls, ["HEAD", "GET"])
+
+        # 404 returns False with status 404
+        def _fail_404(req, timeout=10.0):
+            raise urllib.error.HTTPError(req.full_url, 404, "Not Found", {}, io.BytesIO(b""))
+
+        with mock.patch("urllib.request.urlopen", side_effect=_fail_404):
+            ok404, code404, _ = prepare_linkedin.check_url_live("https://jmcarbo.github.io/ai-trends-daily/")
+            self.assertFalse(ok404)
+            self.assertEqual(code404, 404)
 
 
 if __name__ == "__main__":

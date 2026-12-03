@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-07](../07/README.md) &nbsp;·&nbsp; [2026-11-09 →](../09/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/08/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/08/edition.html)
+
 > **Ed. #008** · **Pulse 84/100 (HEATED)** · **POLICY & INFRA SHIFT**  
 > AI bubble questioned as Goldman pulls Claude Code.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (72 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/08/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

@@ -29,10 +29,14 @@ from typing import Any
 sys.path.insert(0, str(Path(__file__).parent))
 from common import (  # noqa: E402
     PILLAR_LABELS,
+    edition_pages_url,
     editions_root,
     list_committed_editions,
     load_config,
+    month_pages_url,
+    pages_base_url,
     repo_root,
+    year_pages_url,
 )
 
 E = html.escape
@@ -170,11 +174,14 @@ def _build_day_readme(
     total_feeds = int(sh["ok"]) + int(sh["degraded"]) + int(sh["unavailable"])
     mode_label = "historical archive sources" if sh.get("mode") == "historical_backfill" else "live public feeds"
     lemma = str(load_config().get("lemma") or "Engineered by JM Carbo-Arnau, distilled by Neon.").strip()
+    pages_url = edition_pages_url(item["date"])
 
     lines = [
         f"# AI Trends Daily — {_fmt_long_date(d)}",
         "",
         f"[Home]({root_link}) / [{d.year}]({year_link}) / [{month_name} {d.year}]({month_link}) &nbsp;|&nbsp; {prev_link} &nbsp;·&nbsp; {next_link}",
+        "",
+        f"**Web Edition (GitHub Pages):** [Read Day Briefing]({pages_url}) · [Open Live Interactive Broadsheet]({pages_url}edition.html)",
         "",
         f"> **Ed. #{ed_num:03d}** · **Pulse {mh['pulse_index']}/100 ({mh['pulse_band']})** · **{mh['mood_label']}**  ",
         f"> {mh['tagline']}",
@@ -267,10 +274,14 @@ def _build_month_readme(
         else "Latest Month →"
     )
 
+    month_pages = month_pages_url(year, month)
+
     lines = [
         f"# AI Trends Daily — {month_name} {year}",
         "",
         f"[Home]({root_link}) / [{year}]({year_link}) / **{month_name} {year}** &nbsp;|&nbsp; {prev_link} &nbsp;·&nbsp; {next_link}",
+        "",
+        f"**Web Gallery (GitHub Pages):** [Open {month_name} {year} Gallery]({month_pages})",
         "",
         f"**{_plural(len(month_items), 'daily edition')}** archived for {month_name} {year}. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.",
         "",
@@ -351,10 +362,14 @@ def _build_year_readme(year: int, year_items: list[dict[str, Any]]) -> str:
     for r in year_items:
         by_month[r["month"]].append(r)
 
+    year_pages = year_pages_url(year)
+
     lines = [
         f"# AI Trends Daily — {year} Archive",
         "",
         f"[Home]({root_link}) / **{year}**",
+        "",
+        f"**Web Archive (GitHub Pages):** [Open {year} Overview]({year_pages})",
         "",
         f"**{_plural(len(year_items), 'daily edition')}** across **{_plural(len(by_month), 'month')}**.",
         "",
@@ -394,6 +409,8 @@ def _build_root_readme(records: list[dict[str, Any]]) -> str:
     lat_rel = f"editions/{latest['year']:04d}/{latest['month']:02d}/{latest['day']:02d}"
     lat_li_thumb = _day_thumb_path(latest, "linkedin", root)
     lat_ed_thumb = _day_thumb_path(latest, "edition", root)
+    base_url = pages_base_url()
+    lat_pages_url = edition_pages_url(latest["date"])
 
     by_year: dict[int, dict[int, list[dict[str, Any]]]] = defaultdict(lambda: defaultdict(list))
     for r in records:
@@ -401,6 +418,9 @@ def _build_root_readme(records: list[dict[str, Any]]) -> str:
 
     lines = [
         "# AI Trends Daily",
+        "",
+        f"**Live GitHub Pages Edition Browser:** [{base_url}/]({base_url}/) · "
+        f"[Archive & Search]({base_url}/archive/) · [RSS Feed]({base_url}/feed.xml)",
         "",
         "Automated daily visual intelligence briefings for the AI ecosystem — generating two publication-grade graphics every day:",
         "",
@@ -412,7 +432,8 @@ def _build_root_readme(records: list[dict[str, Any]]) -> str:
         f"## Latest Edition — {latest['date']} (Ed. #{int(lat_doc.get('edition_number', len(records))):03d})",
         "",
         f"**{lat_hero['headline']}** — Pulse **{lat_mh['pulse_index']}/100 ({lat_mh['pulse_band']})** · **{lat_mh['mood_label']}**  ",
-        f"{lat_mh['tagline']}",
+        f"{lat_mh['tagline']}  ",
+        f"**Read Live on GitHub Pages:** [Day Briefing]({lat_pages_url}) · [Interactive Broadsheet]({lat_pages_url}edition.html)",
         "",
         "<table>",
         "  <thead>",
@@ -577,50 +598,56 @@ def _build_root_readme(records: list[dict[str, Any]]) -> str:
             "| `thumbs/linkedin.jpg`, `thumbs/edition.jpg` | `320×400` / `480×270` JPEG | Fast-loading thumbnails for GitHub README galleries |",
             "| `README.md` | Markdown | Day briefing page with graphics, source tables, and Prev/Next nav |",
             "",
-            "### 3. Automated Daily Scheduling (GitHub Actions or Cron)",
+            "### 3. Automated Daily Scheduling & GitHub Pages Deployment",
             "",
-            "- **GitHub Actions (included):** [`.github/workflows/daily.yml`](.github/workflows/daily.yml) runs automatically every day at **07:30 UTC** (and supports manual triggers via **Actions → Generate Daily AI Trends Graphics → Run workflow**). Optionally add `GEMINI_API_KEY` under *Settings → Secrets and variables → Actions* for AI headline polish; without it, the workflow runs in zero-key deterministic mode.",
+            "- **GitHub Actions (daily generation):** [`.github/workflows/daily.yml`](.github/workflows/daily.yml) runs automatically every day at **07:30 UTC** (and supports manual triggers via **Actions → Generate Daily AI Trends Graphics → Run workflow**). Optionally add `GEMINI_API_KEY` under *Settings → Secrets and variables → Actions* for AI headline polish; without it, the workflow runs in zero-key deterministic mode.",
+            "- **GitHub Pages (automatic deploy):** [`.github/workflows/pages.yml`](.github/workflows/pages.yml) builds `_site/` with `scripts/build_pages.py --clean`, audits every link/SEO/XML file via `scripts/audit_pages.py`, and deploys whenever `editions/**` is pushed to `main` or `Generate Daily AI Trends Graphics` finishes.",
             "- **Local `cron` (macOS / Linux):**",
             "",
             "```cron",
             "30 8 * * * cd /path/to/ai-trends-daily && /usr/bin/env python3 scripts/generate_daily.py --force && git add README.md editions/ && git commit -m \"archive: daily edition $(date +\\%F)\" && git push",
             "```",
             "",
-            "### 4. Backfilling Historical Dates & Step-by-Step Commands",
+            "### 4. Backfilling Historical Dates, Static Site Build & Step-by-Step Commands",
             "",
             "```bash",
             "# Backfill any historical date range from public HN, Hugging Face, and GitHub archives",
             "python3 scripts/backfill.py --start 2026-12-02 --end 2026-12-02",
             "",
             "# Or run each pipeline stage individually:",
-            "python3 scripts/fetch.py                                      # 1. Fetch 23 live feeds -> .runs/YYYY/MM/DD/",
-            "python3 scripts/render.py .runs/YYYY/MM/DD/edition.json --force  # 2. Render PNGs, HTML, thumbs & READMEs",
-            "python3 scripts/verify.py editions/YYYY/MM/DD --variant both  # 3. Verify all 14 QA gates (G1-G7 + L1-L7)",
-            "python3 scripts/build_readmes.py                              # 4. Rebuild hierarchical README tree",
-            "python3 scripts/audit_repo.py && python3 tests/run_tests.py   # 5. Audit links/dimensions & run unit tests",
+            "python3 scripts/fetch.py                                        # 1. Fetch 23 live feeds -> .runs/YYYY/MM/DD/",
+            "python3 scripts/render.py .runs/YYYY/MM/DD/edition.json --force # 2. Render PNGs, HTML, thumbs & READMEs",
+            "python3 scripts/verify.py editions/YYYY/MM/DD --variant both    # 3. Verify all 14 QA gates (G1-G7 + L1-L7)",
+            "python3 scripts/build_readmes.py                                # 4. Rebuild hierarchical README tree",
+            "python3 scripts/build_pages.py --clean                          # 5. Build static GitHub Pages site into _site/",
+            "python3 scripts/audit_pages.py && python3 scripts/audit_repo.py && python3 tests/run_tests.py",
             "```",
             "",
             "### 5. Customization",
             "",
-            "Edit [`config.json`](config.json) to adjust the `timezone`, `window_hours`, public RSS/API `sources`, or the footer colophon `lemma` rendered on both graphics and LinkedIn captions.",
+            "Edit [`config.json`](config.json) to adjust the `timezone`, `window_hours`, `pages_base_url`, public RSS/API `sources`, or the footer colophon `lemma` rendered on both graphics and LinkedIn captions.",
             "",
             "### Repository Structure",
             "",
             "```text",
             "ai-trends-daily/",
-            "├── .github/workflows/daily.yml # Scheduled + manual daily GitHub Actions runner",
+            "├── .github/workflows/",
+            "│   ├── daily.yml               # Scheduled + manual daily GitHub Actions runner",
+            "│   └── pages.yml               # Static site build & GitHub Pages deployment workflow",
             "├── LICENSE                     # MIT License",
-            "├── config.json                 # Public feed definitions, thresholds, and colophon lemma",
+            "├── config.json                 # Public feed definitions, thresholds, Pages URL, and colophon lemma",
             "├── requirements.txt            # Minimal runtime dependency (playwright)",
             "├── scripts/",
             "│   ├── generate_daily.py       # One-command live daily generator (fetch -> curate -> render -> verify -> audit)",
-            "│   ├── common.py               # Repo-relative paths, deterministic rolling history, cross-platform thumbnails",
+            "│   ├── common.py               # Repo-relative paths, deterministic rolling history, Pages URL helpers",
             "│   ├── fetch.py                # Parallel 23-feed live signal collector & 3-layer topic clusterer",
             "│   ├── render.py               # 16:9 broadsheet HTML/SVG + 3840x2160 PNG renderer",
             "│   ├── render_linkedin.py      # #03 Swiss Monolith 4:5 LinkedIn 2160x2700 PNG + caption renderer",
             "│   ├── verify.py               # 14-gate automated QA verifier (G1-G7 desktop + L1-L7 LinkedIn)",
             "│   ├── backfill.py             # Historical public-archive backfill & batch renderer/verifier",
             "│   ├── build_readmes.py        # Deterministic hierarchical README generator",
+            "│   ├── build_pages.py          # Zero-CDN static site generator (_site/) for GitHub Pages",
+            "│   ├── audit_pages.py          # Zero-dependency _site/ link, SEO, XML, and asset auditor",
             "│   └── audit_repo.py           # Zero-dependency link, case-safety, and binary asset auditor",
             "├── tests/run_tests.py          # Zero-network unit test suite",
             "└── editions/YYYY/MM/DD/        # Committed daily graphics, JSON payloads, captions, and READMEs",

@@ -14,6 +14,7 @@ from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_PAGES_BASE_URL = "https://jmcarbo.github.io/ai-trends-daily"
 
 PILLAR_ORDER = ("models", "agents", "opensource", "research", "industry")
 PILLAR_LABELS = {
@@ -65,6 +66,11 @@ def runs_root() -> Path:
     return repo_root() / ".runs"
 
 
+def site_root() -> Path:
+    """Return generated static site output root (_site/)."""
+    return repo_root() / "_site"
+
+
 def edition_dir(edition_date: str) -> Path:
     """Return committed archive path editions/YYYY/MM/DD for an ISO date string."""
     y, m, d = edition_date.split("-")
@@ -75,6 +81,28 @@ def run_dir_for_date(edition_date: str) -> Path:
     """Return ephemeral (gitignored) run directory .runs/YYYY/MM/DD for an ISO date string."""
     y, m, d = edition_date.split("-")
     return runs_root() / y / m / d
+
+
+def pages_base_url() -> str:
+    """Return configured GitHub Pages base URL without a trailing slash."""
+    raw = str(load_config().get("pages_base_url") or DEFAULT_PAGES_BASE_URL).strip()
+    return raw.rstrip("/") or DEFAULT_PAGES_BASE_URL
+
+
+def edition_pages_url(edition_date: str) -> str:
+    """Return canonical GitHub Pages URL for a daily edition (editions/YYYY/MM/DD/)."""
+    y, m, d = edition_date.split("-")
+    return f"{pages_base_url()}/editions/{int(y):04d}/{int(m):02d}/{int(d):02d}/"
+
+
+def month_pages_url(year: int, month: int) -> str:
+    """Return canonical GitHub Pages URL for a monthly archive gallery (editions/YYYY/MM/)."""
+    return f"{pages_base_url()}/editions/{year:04d}/{month:02d}/"
+
+
+def year_pages_url(year: int) -> str:
+    """Return canonical GitHub Pages URL for a yearly archive index (editions/YYYY/)."""
+    return f"{pages_base_url()}/editions/{year:04d}/"
 
 
 def load_config() -> dict[str, Any]:

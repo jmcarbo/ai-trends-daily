@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-01](../01/README.md) &nbsp;·&nbsp; [2026-11-03 →](../03/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/02/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/02/edition.html)
+
 > **Ed. #002** · **Pulse 85/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
 > Anthropic IPO debate, Astra editing Qwen weights, and OpenAI Git.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (82 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/02/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

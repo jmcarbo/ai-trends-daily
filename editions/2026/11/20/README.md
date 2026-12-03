@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-19](../19/README.md) &nbsp;·&nbsp; [2026-11-21 →](../21/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/20/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/20/edition.html)
+
 > **Ed. #020** · **Pulse 85/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
 > Self-modifying LLMs emerge as AI sell-off erases Nasdaq gains.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (81 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/20/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

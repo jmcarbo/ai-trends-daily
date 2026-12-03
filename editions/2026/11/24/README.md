@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-23](../23/README.md) &nbsp;·&nbsp; [2026-11-25 →](../25/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/24/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/24/edition.html)
+
 > **Ed. #024** · **Pulse 86/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
 > Anthropic IPO dip, distillation claim, and GPT-6 proteins lead.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (88 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/24/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

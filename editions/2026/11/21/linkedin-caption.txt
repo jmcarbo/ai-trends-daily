@@ -20,6 +20,8 @@ Builder Radar:
 Compiled from 3/3 historical public archives (63 signals -> 63 clusters).
 Primary links in the first comment below.
 
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/21/
+
 Engineered by JM Carbo-Arnau, distilled by Neon.
 
 #AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership

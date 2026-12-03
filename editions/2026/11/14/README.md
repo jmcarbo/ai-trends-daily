@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-13](../13/README.md) &nbsp;·&nbsp; [2026-11-15 →](../15/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/14/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/14/edition.html)
+
 > **Ed. #014** · **Pulse 83/100 (HEATED)** · **POLICY & INFRA SHIFT**  
 > Nvidia pricing claims, 200-line DeepSeek V3, fast GLM-5.3 serving.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (74 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/14/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

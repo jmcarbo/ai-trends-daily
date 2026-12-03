@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-10](../10/README.md) &nbsp;·&nbsp; [2026-11-12 →](../12/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/11/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/11/edition.html)
+
 > **Ed. #011** · **Pulse 84/100 (HEATED)** · **AGENT TOOLING SURGE**  
 > United bans AI flight agents; Gemini API, Maya site lead.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (76 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/11/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

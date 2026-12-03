@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; ← First Edition &nbsp;·&nbsp; [2026-11-02 →](../02/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/01/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/01/edition.html)
+
 > **Ed. #001** · **Pulse 82/100 (HEATED)** · **POLICY & INFRA SHIFT**  
 > Zero AI payoff, JS framework costs, and Proton charge debate.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (78 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/01/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

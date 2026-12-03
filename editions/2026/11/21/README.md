@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-20](../20/README.md) &nbsp;·&nbsp; [2026-11-22 →](../22/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/21/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/21/edition.html)
+
 > **Ed. #021** · **Pulse 77/100 (HEATED)** · **AGENT TOOLING SURGE**  
 > Agents gain EU law via MCP alongside Linux iOS sims.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (63 signals -> 63 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/21/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-16](../16/README.md) &nbsp;·&nbsp; [2026-11-18 →](../18/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/17/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/17/edition.html)
+
 > **Ed. #017** · **Pulse 82/100 (HEATED)** · **AGENT TOOLING SURGE**  
 > Code review slows AI as GPT-6.2 draws buzz and CEOs warn.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (75 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/17/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

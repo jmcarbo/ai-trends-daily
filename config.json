@@ -8,6 +8,7 @@
   "min_signals": 15,
   "history_days": 14,
   "lemma": "Engineered by JM Carbo-Arnau, distilled by Neon.",
+  "pages_base_url": "https://jmcarbo.github.io/ai-trends-daily",
   "sources": {
     "hn_top": {
       "family": "community",

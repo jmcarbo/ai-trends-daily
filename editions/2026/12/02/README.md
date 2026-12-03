@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [December 2026](../README.md) &nbsp;|&nbsp; [← 2026-12-01](../01/README.md) &nbsp;·&nbsp; [2026-12-03 →](../03/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/02/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/02/edition.html)
+
 > **Ed. #032** · **Pulse 89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
 > CellGemma, Amazon Ergo, and Anthropic suspended lead today.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 20/23 live public feeds (307 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/02/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

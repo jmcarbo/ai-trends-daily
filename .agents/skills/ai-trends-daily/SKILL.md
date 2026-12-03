@@ -11,9 +11,11 @@ description: >-
 
 End-to-end daily workflow for `/Users/joanmarc/dailywork/jmca/ai-trends-daily`:
 fetch live AI signals, polish deterministic headlines, pass all 14 automated QA gates,
-commit and push the archive, and publish the 4:5 Swiss Monolith graphic with a link
-to the day's GitHub briefing page (which hosts the full broadsheet and all links)
-to LinkedIn in the user's open Chrome browser — without posting any comments.
+commit and push the archive (which triggers GitHub Pages deployment), and publish the
+4:5 Swiss Monolith graphic with a link to the day's GitHub Pages briefing page
+(`https://jmcarbo.github.io/ai-trends-daily/editions/YYYY/MM/DD/`, hosting the full
+broadsheet, interactive edition, graphics, and all source links) to LinkedIn in the
+user's open Chrome browser — without posting any comments.
 
 ## Prerequisites
 
@@ -75,7 +77,7 @@ python3 tests/run_tests.py
 All 7 desktop gates (`G1–G7`), all 7 LinkedIn gates (`L1–L7`), `audit_repo.py`, and `tests/run_tests.py` must pass (`VERIFY: PASS`, `AUDIT: PASS`, `OK`).
 Visually inspect `editions/YYYY/MM/DD/linkedin.png` and `editions/YYYY/MM/DD/edition.png` (`read_file`) to confirm clean layout and zero clipping or overlap.
 
-## Step 4: Commit & Push the Daily Archive
+## Step 4: Commit, Push & Deploy GitHub Pages
 
 Unless the user asks not to commit/push, commit and push the generated edition and rebuilt READMEs:
 
@@ -85,19 +87,23 @@ git commit -m "archive: add verified daily edition YYYY-MM-DD"
 git push
 ```
 
+Pushing `editions/**` (or site build scripts/`config.json`) to `main` automatically triggers [`.github/workflows/pages.yml`](../../../.github/workflows/pages.yml) (`Deploy GitHub Pages`), which builds `_site/` with `scripts/build_pages.py --clean`, runs `scripts/audit_pages.py`, and deploys the live edition to `https://jmcarbo.github.io/ai-trends-daily/editions/YYYY/MM/DD/`.
+
 ## Step 5: Publish to LinkedIn via Currently Open Chrome Browser
 
-Use [prepare_linkedin.py](./scripts/prepare_linkedin.py) to validate artifacts and build the one-line GitHub briefing link (`post_body`), then drive the user's running Chrome session via `agent-browser --auto-connect`. **Do not post any comments.**
+Use [prepare_linkedin.py](./scripts/prepare_linkedin.py) to validate artifacts, confirm the live GitHub Pages URL returns HTTP `200`, and build the one-line GitHub Pages briefing link (`post_body`), then drive the user's running Chrome session via `agent-browser --auto-connect`. **Do not post any comments.**
 
 > **LinkedIn Composer Quirks (Verified):**
-> 1. **Attach image before inserting the GitHub URL:** Upload `linkedin.png` (`2160×2700`) first so LinkedIn keeps the graphic as the post's visual attachment rather than replacing it with a URL preview card.
+> 1. **Attach image before inserting the GitHub Pages URL:** Upload `linkedin.png` (`2160×2700`) first so LinkedIn keeps the graphic as the post's visual attachment rather than replacing it with a URL preview card.
 > 2. **Never disturb existing tabs:** Always open a dedicated tab with `agent-browser --auto-connect tab new <url>` and keep actions on that tab.
 > 3. **Buttons inside the composer (`covered by <::after>`):** LinkedIn renders an inner `<span::after>` (`content: ""`) inside SDUI buttons (`Media`, `Next`, `Post`), which causes `agent-browser click @eN` to reject the click. Scroll the target into view, read its viewport center `(x, y)` with `eval` (`getBoundingClientRect()`), and click via `mouse move <x> <y>`, `mouse down`, `mouse up`.
 
-1. **Validate & inspect payload:**
+1. **Validate artifacts & verify GitHub Pages URL is live (`HTTP 200`) before posting:**
+
+   Wait for `.github/workflows/pages.yml` (triggered by Step 4's push to `main`) to finish deploying, then run `--check --check-live` so LinkedIn readers never hit a `404`:
 
 ```bash
-python3 .agents/skills/ai-trends-daily/scripts/prepare_linkedin.py --date YYYY-MM-DD --check
+python3 .agents/skills/ai-trends-daily/scripts/prepare_linkedin.py --date YYYY-MM-DD --check --check-live
 python3 .agents/skills/ai-trends-daily/scripts/prepare_linkedin.py --date YYYY-MM-DD --format json
 ```
 
@@ -110,7 +116,7 @@ agent-browser --auto-connect eval "document.body.innerText.includes('<SHORT_DATE
 ```
 
    - **Auth/CAPTCHA safety guard:** If LinkedIn redirects to a login wall, security challenge, or CAPTCHA, **stop immediately** and ask the user to sign in or complete the challenge manually in Chrome. Never attempt to bypass anti-bot or auth gates.
-   - **Duplicate guard:** Replace `<SHORT_DATE>` with `short_date` from Step 5.1 (e.g., `2 DEC 2026`) and `YYYY/MM/DD` with the edition date path. If `true`, stop and report the existing post instead of double-posting.
+   - **Duplicate guard:** Replace `<SHORT_DATE>` with `short_date` from Step 5.1 (e.g., `3 DEC 2026`) and `YYYY/MM/DD` with the edition date path (matching both `github.io/.../editions/YYYY/MM/DD/` and legacy `github.com/.../editions/YYYY/MM/DD/...` URLs). If `true`, stop and report the existing post instead of double-posting.
 
 3. **Open the post composer on LinkedIn Feed** in that same new tab (trigger the React `div[role="button"]` directly via `.click()` so hydration never swallows a pointer click):
 
@@ -143,7 +149,7 @@ agent-browser --auto-connect mouse down && agent-browser --auto-connect mouse up
 agent-browser --auto-connect wait 1500
 ```
 
-5. **Insert the GitHub briefing link and publish (no comments):**
+5. **Insert the GitHub Pages briefing link and publish (no comments):**
    - Focus `[role=textbox][contenteditable=true]` via mouse coordinates, insert `POST_BODY` via `keyboard inserttext`, verify the link is present and the image stays attached, and click `Post` via mouse coordinates:
 
 ```bash
@@ -170,4 +176,4 @@ agent-browser --auto-connect open "$POST_URL"
 agent-browser --auto-connect wait 3000
 ```
 
-   - Confirm via `eval` / `snapshot` that the post displays the GitHub link (`github_url`) + `linkedin.png` with zero comments, leave that tab open on `$POST_URL`, and report the permalink URL to the user.
+   - Confirm via `eval` / `snapshot` that the post displays the GitHub Pages link (`pages_url`) + `linkedin.png` with zero comments, leave that tab open on `$POST_URL`, and report the permalink URL to the user.

@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-03](../03/README.md) &nbsp;·&nbsp; [2026-11-05 →](../05/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/04/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/04/edition.html)
+
 > **Ed. #004** · **Pulse 85/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
 > Kimi K3.1 Pro weights, agentic setups, and Ripple-65B coding.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (79 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/04/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

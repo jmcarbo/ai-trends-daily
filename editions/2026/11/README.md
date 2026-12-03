@@ -2,6 +2,8 @@
 
 [Home](../../../README.md) / [2026](../README.md) / **November 2026** &nbsp;|&nbsp; ← Earliest Month &nbsp;·&nbsp; [December 2026 →](../12/README.md)
 
+**Web Gallery (GitHub Pages):** [Open November 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/)
+
 **30 daily editions** archived for November 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
 ## Week 49 (Nov 30) — 1 edition

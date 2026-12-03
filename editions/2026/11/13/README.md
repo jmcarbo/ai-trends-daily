@@ -2,6 +2,8 @@
 
 [Home](../../../../README.md) / [2026](../../README.md) / [November 2026](../README.md) &nbsp;|&nbsp; [← 2026-11-12](../12/README.md) &nbsp;·&nbsp; [2026-11-14 →](../14/README.md)
 
+**Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/13/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/13/edition.html)
+
 > **Ed. #013** · **Pulse 84/100 (HEATED)** · **AGENT TOOLING SURGE**  
 > Blow questions AI coding; Godel notes, Claude errors lead.
 
@@ -67,6 +69,8 @@ Builder Radar:
 
 Compiled from 3/3 historical public archives (77 signals -> 70 clusters).
 Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/11/13/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

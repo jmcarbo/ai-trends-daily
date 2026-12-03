@@ -2,6 +2,8 @@
 
 [Home](../../README.md) / **2026**
 
+**Web Archive (GitHub Pages):** [Open 2026 Overview](https://jmcarbo.github.io/ai-trends-daily/editions/2026/)
+
 **33 daily editions** across **2 months**.
 
 | Month | Editions | Date Range | Avg Pulse | Visual Gallery |
