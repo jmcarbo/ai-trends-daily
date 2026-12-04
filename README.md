@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-03 (Ed. #033)
+## Latest Edition — 2026-12-04 (Ed. #034)
 
-**Tech and AI labs urge post-quantum transition** — Pulse **89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-Post-quantum standards, Baidu Unlimited-SVG, and WireGuard v2 lead.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/03/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/03/edition.html)
+**Joint statement on transition to post-quantum** — Pulse **86/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
+Joint statement, Qwen4-35B-A3B, and I quit big lead today.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/04/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/04/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ Post-quantum standards, Baidu Unlimited-SVG, and WireGuard v2 lead.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/03/linkedin.png"><img src="editions/2026/12/03/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-03"></a><br><a href="editions/2026/12/03/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/03/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/03/edition.png"><img src="editions/2026/12/03/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-03"></a><br><a href="editions/2026/12/03/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/03/README.md">Day Briefing</a> · <a href="editions/2026/12/03/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/04/linkedin.png"><img src="editions/2026/12/04/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-04"></a><br><a href="editions/2026/12/04/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/04/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/04/edition.png"><img src="editions/2026/12/04/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-04"></a><br><a href="editions/2026/12/04/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/04/README.md">Day Briefing</a> · <a href="editions/2026/12/04/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ Post-quantum standards, Baidu Unlimited-SVG, and WireGuard v2 lead.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **33 daily editions** from **2026-11-01** to **2026-12-03**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **34 daily editions** from **2026-11-01** to **2026-12-04**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 33 editions (2026-11-01 → 2026-12-03)</summary>
+<summary><strong>2026</strong> — 34 editions (2026-11-01 → 2026-12-04)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,9 +54,9 @@ Covering **33 daily editions** from **2026-11-01** to **2026-12-03**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">3</td>
-      <td>2026-12-01 → 2026-12-03</td>
-      <td align="right">89/100</td>
+      <td align="right">4</td>
+      <td>2026-12-01 → 2026-12-04</td>
+      <td align="right">88/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
     <tr>
@@ -70,7 +70,7 @@ Covering **33 daily editions** from **2026-11-01** to **2026-12-03**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (3 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (4 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **33 daily editions** from **2026-11-01** to **2026-12-03**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/04/README.md"><strong>2026-12-04</strong></a></td>
+      <td>Ed. #034</td>
+      <td align="right"><strong>86</strong></td>
+      <td>Joint statement on transition to post-quantum</td>
+      <td><a href="editions/2026/12/04/README.md">Day Briefing</a> · <a href="editions/2026/12/04/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/04/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/03/README.md"><strong>2026-12-03</strong></a></td>
       <td>Ed. #033</td>

@@ -1,0 +1,40 @@
+What's cooking in AI today (4 DEC 2026) — Pulse 86/100 (SEISMIC) · OPEN-WEIGHTS WAVE.
+
+Joint statement, Qwen4-35B-A3B, and I quit big lead today.
+
+Top 7 signals from the last 48 hours:
+#1 Joint statement on transition to post-quantum — Drew 466 points and 432 comments across OpenAI and Hacker News.
+#2 Qwen4-35B-A3B — 544 HN pts and 123 replies via HuggingFace.
+#3 I quit big tech to build — 452 HN pts and 243 replies via Drawsolve.
+#4 MiniMax-M4, an open-weight, natively — 476 HN pts and 157 replies via GitHub.
+#5 Redmond WA Police secretly implemented AI — 245 HN pts and 227 replies via Eastsidewatch.
+#6 OpenAI Is Struggling to Raise Capital — 136 HN pts and 107 replies via Futurism.
+#7 opengame: The Super Game Agent — The Super Game Agent — ship your first $100K.
+
+Builder Radar:
+• TOP REPO: EL4CTEO/fast-anything (6.1k GH stars) — Don't rewrite it in Rust. Rewrite the 5% that's.
+• STANDOUT PAPER: Time to Ground (61 HF upvotes) — GUI tasks require repeated visual grounding, whose.
+• TRENDING MODEL: HF Model (2.0k HF likes) — 544 HN pts and 123 replies via HuggingFace.
+• BY THE NUMBERS: 544 pts — Hacker News points on Qwen4-35B-A3B. (HN · Dec 4)
+
+Compiled from 20/23 live public feeds (294 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/04/
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Joint statement on transition to post-quantum: https://openai.com/index/joint-statement-post-quantum-cryptography/
+#2 Qwen4-35B-A3B: https://huggingface.co/Qwen/Qwen4-35B-A3B
+#3 I quit big tech to build: https://drawsolve.com/blog/building-with-ai
+#4 MiniMax-M4, an open-weight, natively: https://github.com/MiniMax-AI/MiniMax-M4
+#5 Redmond WA Police secretly implemented AI: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/
+#6 OpenAI Is Struggling to Raise Capital: https://futurism.com/artificial-intelligence/openai-financial-trouble
+#7 opengame: The Super Game Agent: https://github.com/nexu-io/opengame
+[TOP REPO] EL4CTEO/fast-anything: https://github.com/EL4CTEO/fast-anything
+[STANDOUT PAPER] Time to Ground: https://huggingface.co/papers/2611.41659
+[TRENDING MODEL] HF Model: https://huggingface.co/Qwen/Qwen4-35B-A3B
+[BY THE NUMBERS] 544 pts (HN · Dec 4): https://huggingface.co/Qwen/Qwen4-35B-A3B
