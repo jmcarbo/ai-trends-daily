@@ -1,17 +1,22 @@
 import { describe, test, expect } from 'e2e';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
 import { parseCaption, mergeCaption } from '../scripts/linkedin_publish.mjs';
+
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const EDITIONS = path.join(ROOT, 'editions');
 
 function allEditions() {
   const dates = [];
-  for (const year of readdirSync('editions')) {
+  for (const year of readdirSync(EDITIONS)) {
     if (!/^\d{4}$/.test(year)) continue;
-    for (const month of readdirSync(`editions/${year}`)) {
+    for (const month of readdirSync(path.join(EDITIONS, year))) {
       if (!/^\d{2}$/.test(month)) continue;
-      for (const day of readdirSync(`editions/${year}/${month}`)) {
+      for (const day of readdirSync(path.join(EDITIONS, year, month))) {
         if (!/^\d{2}$/.test(day)) continue;
-        const dir = `editions/${year}/${month}/${day}`;
-        if (existsSync(`${dir}/linkedin-caption.txt`)) dates.push(`${year}/${month}/${day}`);
+        const dir = path.join(EDITIONS, year, month, day);
+        if (existsSync(path.join(dir, 'linkedin-caption.txt'))) dates.push(`${year}/${month}/${day}`);
       }
     }
   }
@@ -30,7 +35,7 @@ describe('LinkedIn caption contract', () => {
   test('merges the source block into a commentary that fits the post limit', () => {
     const date = latestEdition();
     expect(date).toBeDefined();
-    const raw = readFileSync(`editions/${date}/linkedin-caption.txt`, 'utf8');
+    const raw = readFileSync(path.join(EDITIONS, date, 'linkedin-caption.txt'), 'utf8');
     const { commentary, firstComment } = parseCaption(raw);
     const dropped: string[] = [];
     const merged = mergeCaption(commentary, firstComment, (line) => dropped.push(line));
@@ -52,7 +57,7 @@ describe('LinkedIn caption contract', () => {
     expect(editions.length).toBeGreaterThan(0);
     for (const date of editions) {
       const { commentary, firstComment } = parseCaption(
-        readFileSync(`editions/${date}/linkedin-caption.txt`, 'utf8'),
+        readFileSync(path.join(EDITIONS, date, 'linkedin-caption.txt'), 'utf8'),
       );
       const dropped: string[] = [];
       const merged = mergeCaption(commentary, firstComment, (line) => dropped.push(line));
