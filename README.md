@@ -437,9 +437,10 @@ ai-trends-daily/
 │   └── pages.yml               # Static site build & GitHub Pages deployment workflow
 ├── LICENSE                     # MIT License
 ├── config.json                 # Public feed definitions, thresholds, Pages URL, and colophon lemma
-├── e2e.config.ts               # e2e runner (engine-less LinkedIn API target)
-├── package.json                # e2e framework + LinkedIn setup/publish scripts
 ├── requirements.txt            # Minimal runtime dependency (playwright)
+├── e2e.config.ts               # e2e runner (API-only LinkedIn target)
+├── package.json                # e2e + LinkedIn setup/publish scripts
+├── docs/LINKEDIN.md            # LinkedIn app, OAuth, publishing, and security notes
 ├── scripts/
 │   ├── generate_daily.py       # One-command live daily generator (fetch -> curate -> render -> verify -> audit)
 │   ├── common.py               # Repo-relative paths, deterministic rolling history, Pages URL helpers
@@ -466,62 +467,17 @@ ai-trends-daily/
 
 ## Publishing to LinkedIn (Official API)
 
-The repo publishes through LinkedIn's official **Share on LinkedIn** (`w_member_social`) and **OpenID Connect** products, not by automating the logged-in browser. One-time setup created:
-
-| Resource | Value |
-|---|---|
-| LinkedIn Page | `AI Trends Daily` — [`/company/145549344`](https://www.linkedin.com/company/145549344/) |
-| Developer app | `AI Trends Daily Publisher` — id `265197295`, client id `779ckaq0qnmuhd` |
-| Redirect URI | `http://localhost:8765/callback` (loopback only) |
-| Scopes | `openid profile w_member_social email` |
-| Token | `.secrets/linkedin-token.json`, valid **60 days**, git-ignored |
-
-### Setup and re-authorization
-
-The setup scripts attach to the Chrome instance already signed in to LinkedIn (`--remote-debugging-port=9222`):
+Editions are published through LinkedIn's official **Share on LinkedIn** (`w_member_social`) and **OpenID Connect** products — no browser automation at publish time. Setup is a one-time, human-in-the-loop portal flow.
 
 ```bash
 npm install
-npm run linkedin:page       # only if no Page exists: pre-fills the Page form
-npm run linkedin:app        # creates the developer app
-npm run linkedin:products   # enables Share on LinkedIn + OIDC
-npm run linkedin:auth       # OAuth consent -> .secrets/linkedin-token.json
+npm run linkedin:auth                            # OAuth consent -> .secrets/linkedin-token.json
+npm run linkedin:publish -- --date 2026-12-04    # PNG + caption via /rest/posts
+npm run test:e2e                                # token + image-upload contract, no model needed
 ```
 
-Run `npm run linkedin:auth` again before the 60-day token expires. It reuses the same Chrome session, so consent is usually one click.
+See [`docs/LINKEDIN.md`](docs/LINKEDIN.md) for the Page/app identifiers, scopes, token lifetime, re-authorization, and security notes.
 
-### Publishing
-
-```bash
-# Publish today's rendered edition (2160x2700 PNG + linkedin-caption.txt)
-node scripts/linkedin_publish.mjs publish --date 2026-12-04
-
-# Text-only post
-node scripts/linkedin_publish.mjs text --text "Hello from the official API." --visibility CONNECTIONS
-
-# Remove a post
-node scripts/linkedin_publish.mjs delete --urn "urn:li:share:..."
-```
-
-`--visibility` accepts `PUBLIC` (default) or `CONNECTIONS`.
-
-### End-to-end tests
-
-The [e2e](https://e2e.com) suite exercises the API without a browser or model:
-
-```bash
-npm run test:e2e                                      # token + image-upload contract
-LINKEDIN_E2E_PUBLISH=1 npx e2e run tests/linkedin-publish.e2e.ts   # publish + delete a real CONNECTIONS post
-```
-
-The publish test is opt-in because it writes to the real profile; it deletes the post in a `finally` block. Reports land in `.e2e/report.json`, screenshots and traces under `.e2e/results/`.
-
-### Security notes
-
-- `.secrets/` is git-ignored; tokens are written with mode `0600`.
-- The OAuth callback is intercepted locally, so no public server is required.
-- The app requests only `w_member_social` for writes; it cannot read connections or messages.
-
-
+## License
 
 Code and templates are released under the [MIT License](LICENSE).

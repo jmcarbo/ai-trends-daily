@@ -1,12 +1,16 @@
 // Creates the LinkedIn developer app tied to the "AI Trends Daily" Page.
 // Usage: node scripts/linkedin_app_setup.mjs
 import { chromium } from 'playwright-core';
+import { mkdirSync, readFileSync } from 'node:fs';
+
+const pagesBaseUrl = JSON.parse(readFileSync('config.json', 'utf8')).pages_base_url;
+mkdirSync('.e2e', { recursive: true });
 
 const CDP = process.env.CDP_URL ?? 'http://127.0.0.1:9222';
 const APP = {
   name: 'AI Trends Daily Publisher',
   page: 'AI Trends Daily',
-  privacy: 'https://jmcarbo.github.io/ai-trends-daily/privacy.html',
+  privacy: `${pagesBaseUrl}/privacy.html`,
   logo: 'assets/linkedin-app-logo.png',
 };
 

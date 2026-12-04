@@ -22,6 +22,7 @@ REQUIRED_ROOT_FILES = (
     ".nojekyll",
     "index.html",
     "404.html",
+    "privacy.html",
     "feed.xml",
     "sitemap.xml",
     "robots.txt",

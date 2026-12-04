@@ -1,47 +1,47 @@
-import { test, expect } from 'e2e';
-import { readFileSync } from 'node:fs';
+import { describe, test as base, expect } from 'e2e';
+import { API, apiHeaders, loadLinkedInAuth } from './linkedin-auth';
 
-const token = (() => {
-  try {
-    return JSON.parse(readFileSync('.secrets/linkedin-token.json', 'utf8'));
-  } catch {
-    return null;
-  }
-})();
-const api = 'https://api.linkedin.com';
-const headers = {
-  Authorization: `Bearer ${token?.accessToken ?? ''}`,
-  'LinkedIn-Version': '202611',
-  'X-Restli-Protocol-Version': '2.0.0',
-};
+const auth = loadLinkedInAuth();
+const enabled = process.env.LINKEDIN_E2E_PUBLISH === '1';
 
-// Off by default: publishing writes to a real profile. Run with
-// LINKEDIN_E2E_PUBLISH=1 to create a connections-only post and delete it.
-test('the token can publish and delete a connections-only post', async ({ request }) => {
-  test.skip(!token, 'missing .secrets/linkedin-token.json — run: npm run linkedin:auth');
-  test.skip(process.env.LINKEDIN_E2E_PUBLISH !== '1', 'set LINKEDIN_E2E_PUBLISH=1 to allow a temporary post');
-  if (!token) return;
+// Creates a connections-only post and deletes it in teardown, even on failure.
+const test = base.extend<{ temporaryPost: string }>({
+  temporaryPost: async ({ request }, use) => {
+    if (!auth) throw new Error('missing LinkedIn credentials — run: npm run linkedin:auth');
+    const headers = apiHeaders(auth);
 
-  const created = await request.post(`${api}/rest/posts`, {
-    headers,
-    json: {
-      author: token.personUrn,
-      commentary: `AI Trends Daily end-to-end check ${Date.now()}. This post is removed by the test.`,
-      visibility: 'CONNECTIONS',
-      distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
-      lifecycleState: 'PUBLISHED',
-      isReshareDisabledByAuthor: true,
-    },
-  });
-  const urn = created.headers['x-restli-id'];
-
-  try {
+    const created = await request.post(`${API}/rest/posts`, {
+      headers,
+      json: {
+        author: auth.personUrn,
+        commentary: `AI Trends Daily end-to-end check ${Date.now()}. This post is removed by the test.`,
+        visibility: 'CONNECTIONS',
+        distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
+        lifecycleState: 'PUBLISHED',
+        isReshareDisabledByAuthor: true,
+      },
+    });
+    const urn = created.headers['x-restli-id'];
     expect(created.status).toBe(201);
     expect(urn).toMatch(/^urn:li:(share|ugcPost):/);
-  } finally {
-    if (urn) {
-      const deleted = await request.delete(`${api}/rest/posts/${encodeURIComponent(urn)}`, { headers });
-      expect(deleted.status).toBe(204);
+
+    try {
+      await use(urn);
+    } finally {
+      const deleted = await request.delete(`${API}/rest/posts/${encodeURIComponent(urn)}`, { headers });
+      expect([204, 404]).toContain(deleted.status);
     }
-  }
+  },
+});
+
+describe('LinkedIn post lifecycle', () => {
+  test('creates a connections-only post', {
+    skip: !enabled
+      ? 'set LINKEDIN_E2E_PUBLISH=1 to allow a temporary post'
+      : !auth
+        ? 'missing LinkedIn credentials — run: npm run linkedin:auth'
+        : false,
+  }, async ({ temporaryPost }) => {
+    expect(temporaryPost).toMatch(/^urn:li:(share|ugcPost):/);
+  });
 });

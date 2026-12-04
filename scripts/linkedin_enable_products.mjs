@@ -1,6 +1,9 @@
 // Requests the two self-serve products needed to publish to a member profile.
 // Usage: node scripts/linkedin_enable_products.mjs
 import { chromium } from 'playwright-core';
+import { mkdirSync } from 'node:fs';
+
+mkdirSync('.e2e', { recursive: true });
 
 const APP_ID = process.env.LINKEDIN_APP_ID ?? '265197295';
 const PRODUCTS = ['Share on LinkedIn', 'Sign In with LinkedIn using OpenID Connect'];

@@ -2,13 +2,17 @@
 // Human completes reCAPTCHA and clicks "Create page".
 // Usage: node scripts/linkedin_page_setup.mjs
 import { chromium } from 'playwright-core';
+import { mkdirSync, readFileSync } from 'node:fs';
+
+const pagesBaseUrl = JSON.parse(readFileSync('config.json', 'utf8')).pages_base_url;
+mkdirSync('.e2e', { recursive: true });
 
 const CDP = process.env.CDP_URL ?? 'http://127.0.0.1:9222';
 
 const page = {
   name: 'AI Trends Daily',
   vanity: 'ai-trends-daily-briefing',
-  website: 'https://jmcarbo.github.io/ai-trends-daily/',
+  website: `${pagesBaseUrl}/`,
   industry: 'Online Audio and Video Media',
   size: '2–10 employees',
   type: 'Self-employed',
@@ -42,7 +46,7 @@ await option.click({ timeout: 15_000 }).catch(async () => {
 });
 await p.locator('select[id*="ORGANIZATION-SIZE"]').selectOption({ label: page.size });
 await p.locator('select[id*="ORGANIZATION-TYPE"]').selectOption({ label: page.type });
-await p.locator('input[type="file"]').setInputFiles(page.logo);
+await p.locator('input[type="file"]').first().setInputFiles(page.logo);
 await tagline.fill(page.tagline);
 // Fill the public URL last: Ember re-renders this field after the typeahead
 // and logo upload, resetting it to the name-derived slug.

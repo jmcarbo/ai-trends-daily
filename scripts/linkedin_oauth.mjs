@@ -3,12 +3,15 @@
 // loopback redirect URI, so this single command is enough after app creation.
 // Usage: node scripts/linkedin_oauth.mjs
 import { chromium } from 'playwright-core';
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { chmodSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { randomBytes } from 'node:crypto';
 
 const APP_FILE = '.secrets/linkedin-app.json';
 const APP_ID = process.env.LINKEDIN_APP_ID ?? '265197295';
 const REDIRECT_URI = process.env.LINKEDIN_REDIRECT_URI ?? 'http://localhost:8765/callback';
+
+mkdirSync('.secrets', { recursive: true, mode: 0o700 });
+chmodSync('.secrets', 0o700);
 
 const browser = await chromium.connectOverCDP(process.env.CDP_URL ?? 'http://127.0.0.1:9222');
 const page = await browser.contexts()[0].newPage();
@@ -42,6 +45,7 @@ async function ensureAppCredentials() {
     scopes: ['openid', 'profile', 'w_member_social', 'email'],
   };
   writeFileSync(APP_FILE, JSON.stringify(app, null, 2), { mode: 0o600 });
+  chmodSync(APP_FILE, 0o600);
   console.log('SAVED', APP_FILE);
   return app;
 }
@@ -74,6 +78,7 @@ try {
 }
 
 const deadline = Date.now() + 120_000;
+console.log('ACTION REQUIRED: approve the LinkedIn consent in the Chrome window.');
 while (Date.now() < deadline) {
   const url = callbackUrl ?? page.url();
   if (url.startsWith(app.redirectUri)) {
@@ -81,13 +86,6 @@ while (Date.now() < deadline) {
     code = u.searchParams.get('code');
     returnedState = u.searchParams.get('state');
     break;
-  }
-  const allow = page.getByRole('button', { name: /^(Allow|Authorize|Agree|Continue|Sign in)$/i }).first();
-  if (await allow.isVisible().catch(() => false)) {
-    console.log('CONSENT: clicking', (await allow.innerText()).trim());
-    await allow.click().catch(() => {});
-    await page.waitForTimeout(2500);
-    continue;
   }
   await page.waitForTimeout(1000);
 }
@@ -135,6 +133,7 @@ writeFileSync('.secrets/linkedin-token.json', JSON.stringify({
   personUrn: `urn:li:person:${me.sub}`,
   name: me.name,
 }, null, 2), { mode: 0o600 });
+chmodSync('.secrets/linkedin-token.json', 0o600);
 
 console.log('TOKEN OK');
 console.log('  person:', me.name, `urn:li:person:${me.sub}`);

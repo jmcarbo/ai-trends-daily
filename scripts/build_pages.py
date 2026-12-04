@@ -8,6 +8,7 @@ Outputs under _site/ (configurable via --output):
   .nojekyll
   index.html                        Front page with latest edition, ledger, Pulse sparkline & archive
   404.html                          Self-contained fallback page resolving /ai-trends-daily/ vs /
+  privacy.html                      Privacy policy for the site and LinkedIn integration
   feed.xml                          RSS 2.0 feed (latest 30 editions newest-first)
   sitemap.xml                       XML sitemap covering all static site pages
   robots.txt                        Robots directive + Sitemap pointer

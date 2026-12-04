@@ -581,6 +581,13 @@ class TestAiTrendsDailyRepo(unittest.TestCase):
             self.assertFalse(ok404)
             self.assertEqual(code404, 404)
 
+    def test_root_readme_documents_linkedin_publishing(self) -> None:
+        text = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("## Publishing to LinkedIn (Official API)", text)
+        self.assertIn("docs/LINKEDIN.md", text)
+        self.assertIn("linkedin_publish.mjs", text)
+        self.assertIn("linkedin_oauth.mjs", text)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
