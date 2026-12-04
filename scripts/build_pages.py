@@ -3889,6 +3889,60 @@ def _copy_edition_assets(item: dict[str, Any], dst_dir: Path) -> None:
         (dst_dir / "edition.html").write_text(rewritten, encoding="utf-8")
 
 
+def _render_privacy_page(latest_item: dict[str, Any], out_dir: Path, base_url: str) -> str:
+    contact = "jmcarbo@gmail.com"
+    body_html = (
+        '<section class="hero-panel" aria-labelledby="privacy-title">\n'
+        '  <div class="kicker">LEGAL · PRIVACY</div>\n'
+        '  <h1 class="page-title" id="privacy-title">Privacy policy</h1>\n'
+        '  <p class="page-deck">Last updated 4 December 2026. This policy covers the '
+        'AI Trends Daily website and the LinkedIn publishing integration that shares '
+        'each edition to the author’s LinkedIn profile.</p>\n'
+        '</section>\n'
+        '<section aria-label="Privacy details">\n'
+        '  <h2>What this site collects</h2>\n'
+        '  <p>The published site is static. It sets no advertising or analytics cookies, '
+        'runs no third-party trackers, and stores nothing in your browser beyond what '
+        'your browser keeps for any web page.</p>\n'
+        '  <h2>LinkedIn publishing integration</h2>\n'
+        '  <p>AI Trends Daily uses LinkedIn’s official OAuth 2.0 and Posts API to publish '
+        'editions to the author’s own profile. The integration requests '
+        '<code>openid</code>, <code>profile</code>, and <code>w_member_social</code>. '
+        'It reads the author’s basic profile (name, picture, and member id) to address '
+        'the post, and it never reads connections, messages, or other members’ data.</p>\n'
+        '  <p>The resulting access token is stored locally on the author’s machine in a '
+        'file excluded from version control. It is not transmitted to this website or to '
+        'any third party, and it is revoked by removing the app’s access in LinkedIn '
+        'settings or by deleting the stored token.</p>\n'
+        '  <h2>Edition content</h2>\n'
+        '  <p>Each edition links to publicly available sources. No reader accounts, email '
+        'addresses, or payment details are collected by this site.</p>\n'
+        '  <h2>Contact</h2>\n'
+        f'  <p>Questions or deletion requests: <a href="mailto:{E(contact)}">{E(contact)}</a>.</p>\n'
+        '</section>\n'
+    )
+    return _render_page_shell(
+        page_dir=out_dir,
+        out_dir=out_dir,
+        base_url=base_url,
+        title="AI Trends Daily — Privacy policy",
+        description="Privacy policy for the AI Trends Daily website and its LinkedIn publishing integration.",
+        canonical_url=f"{base_url}/privacy.html",
+        og_type="website",
+        og_image_url=f"{base_url}/editions/{latest_item['year']:04d}/{latest_item['month']:02d}/{latest_item['day']:02d}/edition.png",
+        og_image_alt="AI Trends Daily privacy policy",
+        json_ld={
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "AI Trends Daily — Privacy policy",
+            "url": f"{base_url}/privacy.html",
+        },
+        latest_item=latest_item,
+        active_nav="",
+        body_html=body_html,
+    )
+
+
 def build_site(
     output_dir: Path | None = None,
     base_url: str | None = None,
@@ -3977,6 +4031,9 @@ def build_site(
     )
     (out_dir / "404.html").write_text(
         _render_404_page(latest_item, out_dir, eff_base), encoding="utf-8"
+    )
+    (out_dir / "privacy.html").write_text(
+        _render_privacy_page(latest_item, out_dir, eff_base), encoding="utf-8"
     )
     (out_dir / "feed.xml").write_text(
         _render_feed_xml(records, eff_base), encoding="utf-8"
