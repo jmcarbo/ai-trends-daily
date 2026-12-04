@@ -34,7 +34,7 @@ jobs:
           # Never expose the production token to pull-request code; the API
           # tests skip there and the caption tests still run.
           LINKEDIN_ACCESS_TOKEN: ${{ github.event_name != 'pull_request' && secrets.LINKEDIN_ACCESS_TOKEN || '' }}
-          LINKEDIN_PERSON_URN: ${{ vars.LINKEDIN_PERSON_URN }}
-          LINKEDIN_TOKEN_EXPIRES_AT: ${{ vars.LINKEDIN_TOKEN_EXPIRES_AT }}
-          LINKEDIN_SCOPE: ${{ vars.LINKEDIN_SCOPE }}
+          LINKEDIN_PERSON_URN: ${{ github.event_name != 'pull_request' && vars.LINKEDIN_PERSON_URN || '' }}
+          LINKEDIN_TOKEN_EXPIRES_AT: ${{ github.event_name != 'pull_request' && vars.LINKEDIN_TOKEN_EXPIRES_AT || '' }}
+          LINKEDIN_SCOPE: ${{ github.event_name != 'pull_request' && vars.LINKEDIN_SCOPE || '' }}
         run: npm run test:e2e

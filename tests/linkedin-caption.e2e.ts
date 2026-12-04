@@ -22,32 +22,73 @@ function latestEdition() {
   return allEditions().at(-1);
 }
 
+function firstSource(firstComment: string) {
+  return firstComment.split('\n').find((line) => line.includes('http'));
+}
+
 describe('LinkedIn caption contract', () => {
   test('merges the source block into a commentary that fits the post limit', () => {
     const date = latestEdition();
     expect(date).toBeDefined();
     const raw = readFileSync(`editions/${date}/linkedin-caption.txt`, 'utf8');
     const { commentary, firstComment } = parseCaption(raw);
-    const merged = mergeCaption(commentary, firstComment);
+    const dropped: string[] = [];
+    const merged = mergeCaption(commentary, firstComment, (line) => dropped.push(line));
 
+    const source = firstSource(firstComment);
+    expect(source).toBeDefined();
     expect(commentary.length).toBeGreaterThan(0);
     expect(firstComment.length).toBeGreaterThan(0);
     expect(merged.length).toBeLessThanOrEqual(3000);
     expect(merged).toContain('Primary links:');
+    expect(merged).toContain(source!);
+    expect(dropped).toHaveLength(0);
     expect(merged).not.toContain('FIRST COMMENT');
     expect(merged).not.toContain('in the first comment below');
   });
 
-  test('every edition merges under the 3,000-character limit', () => {
+  test('every edition keeps its first source and only drops source lines', () => {
     const editions = allEditions();
     expect(editions.length).toBeGreaterThan(0);
     for (const date of editions) {
       const { commentary, firstComment } = parseCaption(
         readFileSync(`editions/${date}/linkedin-caption.txt`, 'utf8'),
       );
-      const merged = mergeCaption(commentary, firstComment);
+      const dropped: string[] = [];
+      const merged = mergeCaption(commentary, firstComment, (line) => dropped.push(line));
+      const source = firstSource(firstComment);
+
       expect(merged.length, `${date} merged caption`).toBeLessThanOrEqual(3000);
+      expect(merged, `${date} first source`).toContain(source!);
       expect(merged).not.toContain('FIRST COMMENT');
+      for (const line of dropped) {
+        expect(line, `${date} dropped line`).toMatch(
+          /^(#\d+|\[(TOP REPO|STANDOUT PAPER|TRENDING MODEL|BY THE NUMBERS)\]|entire Primary links block)/,
+        );
+      }
     }
+  });
+
+  test('drops the source block instead of silently truncating body text', () => {
+    const dropped: string[] = [];
+    const merged = mergeCaption(
+      `Intro\n${'y'.repeat(2950)}\n#AI #ML`,
+      'source https://a.example',
+      (line) => dropped.push(line),
+    );
+    expect(merged.length).toBeLessThanOrEqual(3000);
+    expect(merged).toContain('y'.repeat(100));
+    expect(dropped.length).toBeGreaterThan(0);
+  });
+
+  test('throws when the body alone exceeds the limit', () => {
+    let error: unknown;
+    try {
+      mergeCaption('x'.repeat(3100), 'source https://a.example');
+    } catch (caught) {
+      error = caught;
+    }
+    expect(error).toBeDefined();
+    expect(String((error as Error)?.message)).toContain('commentary body');
   });
 });

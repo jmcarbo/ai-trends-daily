@@ -85,8 +85,20 @@ export function mergeCaption(commentary, firstComment, onDrop = () => {}) {
   }
 
   if (merged.length > MAX_COMMENTARY) {
-    const cut = merged.slice(0, MAX_COMMENTARY - 1);
-    merged = `${cut.slice(0, cut.lastIndexOf('\n')).trimEnd()}…`;
+    if (primaryIndex === -1) {
+      throw new Error(`commentary is ${merged.length} chars; LinkedIn allows ${MAX_COMMENTARY}`);
+    }
+    onDrop(`entire Primary links block (${Math.max(0, lines.length - primaryIndex)} lines)`);
+    const tagIndex = lines.findIndex(
+      (line, index) => index > primaryIndex && /^\s*#[A-Za-z]/.test(line),
+    );
+    lines.splice(primaryIndex, (tagIndex === -1 ? lines.length : tagIndex) - primaryIndex);
+    merged = normalize(lines)
+      .replace(/^Primary links below\.\n?/, '')
+      .replace(/\nPrimary links below\.\n/, '\n');
+  }
+  if (merged.length > MAX_COMMENTARY) {
+    throw new Error(`commentary body is ${merged.length} chars; LinkedIn allows ${MAX_COMMENTARY}`);
   }
   return merged;
 }
@@ -309,8 +321,13 @@ async function main() {
       console.log('DRY RUN: would delete', urn);
       return;
     }
-    await deletePost(urn);
-    console.log('DELETED', urn);
+    try {
+      await deletePost(urn);
+      console.log('DELETED', urn);
+    } catch (error) {
+      if (error.status !== 404) throw error;
+      console.log('ALREADY GONE', urn);
+    }
     for (const file of removeMatchingMarkers(urn)) console.log('REMOVED LEDGER', file);
     return;
   }
@@ -347,7 +364,19 @@ async function main() {
   if (!existsSync(captionPath)) throw new Error(`Missing ${captionPath}`);
 
   const prior = existsSync(markerPath) ? readMarker(markerPath) : null;
-  if (prior && !force && !dryRun) {
+  const priorLive = Boolean(prior && typeof prior.postUrn === 'string' && prior.postUrn);
+  const history = [
+    ...(prior?.previous ?? []),
+    ...(priorLive ? [{ postUrn: prior.postUrn, url: prior.url, replacedAt: new Date().toISOString() }] : []),
+  ];
+
+  if (prior && !priorLive && !force && !dryRun) {
+    throw new Error(
+      `Previous replace for ${date} did not finish (started ${prior.startedAt ?? 'unknown'}); ` +
+      `inspect the profile, then re-run with --force or delete ${markerPath}`,
+    );
+  }
+  if (priorLive && !force && !dryRun) {
     if (ifPublished === 'skip') {
       console.log(`SKIP: ${date} already published (${prior.postUrn})`);
       return;
@@ -375,12 +404,14 @@ async function main() {
   const bytes = readFileSync(imagePath).length;
 
   if (dryRun) {
-    if (prior) {
+    if (priorLive) {
       console.log(
         force
           ? `DRY RUN: would delete ${prior.postUrn} and replace ${date}`
-          : `DRY RUN: ${date} already published (${prior.postUrn}); a real run would need --force`,
+          : `DRY RUN: ${date} already published (${prior.postUrn}); ${ifPublished === 'skip' ? 'a real run would skip' : 'a real run would need --force'}`,
       );
+    } else if (prior) {
+      console.log(`DRY RUN: previous replace for ${date} did not finish; a real run needs --force`);
     }
     console.log(
       `DRY RUN: would publish ${date} — ${postText.length} commentary chars, ` +
@@ -389,7 +420,7 @@ async function main() {
     return;
   }
 
-  if (prior && force) {
+  if (priorLive && force) {
     console.log(`REPLACING ${date}: deleting ${prior.postUrn} first.`);
     try {
       await deletePost(prior.postUrn);
@@ -398,9 +429,13 @@ async function main() {
       // replace before a duplicate is published.
       if (error.status !== 404) throw error;
     }
-    // The old post is gone. If the new publish fails, leaving the old ledger
-    // would make every later run think the edition is still live.
-    unlinkSync(markerPath);
+    // The old post is gone. A tombstone tells a retry (and CI) that the
+    // edition is not live, without claiming a post URN that no longer exists.
+    writeMarker(markerPath, {
+      replacing: true,
+      previous: history,
+      startedAt: new Date().toISOString(),
+    });
   }
 
   const result = await publishPost({
@@ -421,14 +456,7 @@ async function main() {
       ...(result.commentError ? { commentError: true } : {}),
       visibility,
       publishedAt: new Date().toISOString(),
-      ...(prior
-        ? {
-            previous: [
-              ...(prior.previous ?? []),
-              { postUrn: prior.postUrn, url: prior.url, replacedAt: new Date().toISOString() },
-            ],
-          }
-        : {}),
+      ...(history.length > 0 ? { previous: history } : {}),
     });
     console.log('MARKER', markerPath);
   } catch (error) {

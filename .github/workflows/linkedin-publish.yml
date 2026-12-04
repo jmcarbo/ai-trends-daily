@@ -130,6 +130,7 @@ jobs:
           rm -f publish-output.txt
 
       - name: Upload post record
+        if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: linkedin-post-record
@@ -140,7 +141,9 @@ jobs:
 
   record:
     needs: publish
-    if: ${{ needs.publish.result == 'success' && needs.publish.outputs.published == 'true' }}
+    # Runs after success or failure so a failed replace still commits its
+    # tombstone; skipped only when the publish job never started.
+    if: ${{ !cancelled() && needs.publish.result != 'skipped' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -161,11 +164,17 @@ jobs:
         continue-on-error: true
 
       - name: Commit post record
+        env:
+          PUBLISHED: ${{ needs.publish.outputs.published || 'false' }}
         run: |
           set -euo pipefail
           if ! git status --porcelain -- 'editions/**/linkedin-post.json' | grep -q .; then
-            echo "::error::publish reported a new post but no ledger change was restored from the artifact"
-            exit 1
+            if [ "$PUBLISHED" = "true" ]; then
+              echo "::error::publish reported a new post but no ledger change was restored from the artifact"
+              exit 1
+            fi
+            echo "No ledger change to commit."
+            exit 0
           fi
           CHANGED=$(git status --porcelain -- 'editions/**/linkedin-post.json' | awk '{print $2}' | head -1)
           EDITION=$(printf '%s\n' "$CHANGED" | sed -n 's#^editions/\([0-9][0-9]*/[0-9][0-9]*/[0-9][0-9]*\)/linkedin-post.json#\1#p')

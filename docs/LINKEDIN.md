@@ -167,9 +167,9 @@ The [e2e](https://e2e.com) suite runs without a browser or a model:
 
 ```bash
 npm run test:e2e
-# 5 passed: token identity, scope, caption merge, image-upload contract
+# 7 passed: token identity, scope, caption contracts, image-upload contract
 
-LINKEDIN_E2E_PUBLISH=1 npx e2e run tests/linkedin-publish.e2e.ts
+LINKEDIN_E2E_PUBLISH=1 npx e2e run tests/linkedin-publish.e2e.ts --pass-with-no-tests
 # opt-in: creates a CONNECTIONS post and deletes it in fixture teardown
 ```
 

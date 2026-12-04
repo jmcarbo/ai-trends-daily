@@ -201,7 +201,7 @@ function invokedDirectly() {
 
 if (invokedDirectly()) {
   main().catch((error) => {
-    console.error('ERROR', error.message);
+    console.error(process.env.GITHUB_ACTIONS ? `::error::${error.message}` : `ERROR ${error.message}`);
     process.exit(error instanceof UsageError ? 2 : 1);
   });
 }

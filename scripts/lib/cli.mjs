@@ -23,12 +23,13 @@ export function parseOptions(argv, start, spec) {
       continue;
     }
     if (values.has(name)) {
+      const fromNext = inline === undefined;
       let value = inline;
-      if (value === undefined) {
+      if (fromNext) {
         value = argv[i + 1];
         i += 1;
       }
-      if (value === undefined || value === '' || (value.startsWith('-') && !/^-\d+$/.test(value))) {
+      if (value === undefined || value === '' || (fromNext && value.startsWith('-') && !/^-\d+$/.test(value))) {
         throw new UsageError(`--${name} needs a value`);
       }
       options[name] = value;
