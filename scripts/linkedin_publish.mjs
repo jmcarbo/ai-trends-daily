@@ -69,11 +69,13 @@ export function mergeCaption(commentary, firstComment, onDrop = () => {}) {
 
   const normalize = (value) => value.join('\n').replace(/\n{3,}/g, '\n\n').trim();
   let merged = normalize(lines);
+  const primaryIndex = lines.indexOf('Primary links:');
 
   // Drop the least important source lines first so the post stays under the
   // commentary limit instead of failing only when the API is called.
   while (merged.length > MAX_COMMENTARY) {
-    const drop = lines.findLastIndex((line) =>
+    const drop = lines.findLastIndex((line, index) =>
+      index > primaryIndex &&
       /^(#\d+|\[(TOP REPO|STANDOUT PAPER|TRENDING MODEL|BY THE NUMBERS)\])/.test(line.trim()),
     );
     if (drop === -1) break;

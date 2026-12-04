@@ -41,6 +41,11 @@ function loadAuth() {
   return JSON.parse(readFileSync(TOKEN_FILE, 'utf8'));
 }
 
+function fail(message) {
+  console.error(process.env.GITHUB_ACTIONS ? `::error::${message}` : message);
+  process.exit(1);
+}
+
 function daysLeft(expiresAt) {
   if (!expiresAt) return null;
   const time = Date.parse(expiresAt);
@@ -116,8 +121,7 @@ async function main() {
 
   const token = loadAuth();
   if (!token) {
-    console.error('NO TOKEN: run `node scripts/linkedin_oauth.mjs` first, or set LINKEDIN_ACCESS_TOKEN + LINKEDIN_PERSON_URN.');
-    process.exit(1);
+    fail('NO TOKEN: run `node scripts/linkedin_oauth.mjs` first, or set LINKEDIN_ACCESS_TOKEN + LINKEDIN_PERSON_URN.');
   }
 
   const days = daysLeft(token.expiresAt);
@@ -133,19 +137,16 @@ async function main() {
 
   if (checkOnly) {
     if (OPTIONS['require-expiry'] && days === null) {
-      console.error('TOKEN EXPIRY UNKNOWN: set LINKEDIN_TOKEN_EXPIRES_AT or run the renewal script.');
-      process.exit(1);
+      fail('TOKEN EXPIRY UNKNOWN: set LINKEDIN_TOKEN_EXPIRES_AT or run the renewal script.');
     }
     if (OPTIONS.live || days === null) {
       const status = await validateLive(token);
       if (status !== 200) {
-        console.error(`TOKEN INVALID: /v2/userinfo returned ${status}`);
-        process.exit(1);
+        fail(`TOKEN INVALID: /v2/userinfo returned ${status}`);
       }
     }
     if (days !== null && days < minDays) {
-      console.error(`TOKEN RENEWAL DUE: ${days} days left, threshold ${minDays}. Run: node scripts/linkedin_renew.mjs`);
-      process.exit(1);
+      fail(`TOKEN RENEWAL DUE: ${days} days left, threshold ${minDays}. Run: node scripts/linkedin_renew.mjs`);
     }
     console.log(`TOKEN OK: ${days === null ? 'valid (expiry unknown)' : `${days} days left`} (threshold ${minDays})`);
     return;

@@ -137,7 +137,7 @@ node scripts/linkedin_publish.mjs delete --urn "urn:li:share:..."
 ```
 
 `--visibility` is `PUBLIC` (default) or `CONNECTIONS`. The publisher checks
-token expiry before calling the API, uploads the image through
+token expiry (from the token file or `LINKEDIN_TOKEN_EXPIRES_AT`) before calling the API, uploads the image through
 `/rest/images?action=initializeUpload`, then creates the post with
 `/rest/posts`. It uses `LinkedIn-Version: 202611`.
 
