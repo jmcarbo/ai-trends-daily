@@ -11,8 +11,8 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 ## Latest Edition — 2026-12-04 (Ed. #034)
 
-**Joint statement on transition to post-quantum** — Pulse **86/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-Joint statement, Qwen4-35B-A3B, and I quit big lead today.  
+**Joint statement on post-quantum cryptography** — Pulse **86/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
+Joint statement, Qwen4-35B-A3B, and Silicon Valley lead today.  
 **Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/04/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/04/edition.html)
 
 <table>
@@ -89,7 +89,7 @@ Covering **34 daily editions** from **2026-11-01** to **2026-12-04**. Open any *
       <td><a href="editions/2026/12/04/README.md"><strong>2026-12-04</strong></a></td>
       <td>Ed. #034</td>
       <td align="right"><strong>86</strong></td>
-      <td>Joint statement on transition to post-quantum</td>
+      <td>Joint statement on post-quantum cryptography</td>
       <td><a href="editions/2026/12/04/README.md">Day Briefing</a> · <a href="editions/2026/12/04/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/04/edition.png">Broadsheet PNG</a></td>
     </tr>
     <tr>

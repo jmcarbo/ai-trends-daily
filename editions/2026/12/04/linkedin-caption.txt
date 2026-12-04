@@ -1,23 +1,23 @@
 What's cooking in AI today (4 DEC 2026) — Pulse 86/100 (SEISMIC) · OPEN-WEIGHTS WAVE.
 
-Joint statement, Qwen4-35B-A3B, and I quit big lead today.
+Joint statement, Qwen4-35B-A3B, and Silicon Valley lead today.
 
 Top 7 signals from the last 48 hours:
-#1 Joint statement on transition to post-quantum — Drew 466 points and 432 comments across OpenAI and Hacker News.
-#2 Qwen4-35B-A3B — 544 HN pts and 123 replies via HuggingFace.
-#3 I quit big tech to build — 452 HN pts and 243 replies via Drawsolve.
-#4 MiniMax-M4, an open-weight, natively — 476 HN pts and 157 replies via GitHub.
-#5 Redmond WA Police secretly implemented AI — 245 HN pts and 227 replies via Eastsidewatch.
-#6 OpenAI Is Struggling to Raise Capital — 136 HN pts and 107 replies via Futurism.
-#7 opengame: The Super Game Agent — The Super Game Agent — ship your first $100K.
+#1 Joint statement on post-quantum cryptography — Drew 466 points and 431 comments across OpenAI and Hacker News.
+#2 Qwen4-35B-A3B tops Hacker News — 570 Hacker News points and 129 replies.
+#3 Silicon Valley, is this your king? — 26 Hacker News points and 5 replies.
+#4 Quitting big tech to build with AI — 480 Hacker News points and 247 replies.
+#5 Harness leaderboard trends on HF Spaces — 597 likes on a trending HF space.
+#6 Redmond police deployed AI surveillance — 246 Hacker News points and 227 replies.
+#7 opengame: The Super Game Agent — Ship your first $100K game with AI.
 
 Builder Radar:
-• TOP REPO: EL4CTEO/fast-anything (6.1k GH stars) — Don't rewrite it in Rust. Rewrite the 5% that's.
-• STANDOUT PAPER: Time to Ground (61 HF upvotes) — GUI tasks require repeated visual grounding, whose.
-• TRENDING MODEL: HF Model (2.0k HF likes) — 544 HN pts and 123 replies via HuggingFace.
-• BY THE NUMBERS: 544 pts — Hacker News points on Qwen4-35B-A3B. (HN · Dec 4)
+• TOP REPO: EL4CTEO/fast-anything (6.1k GH stars) — Rewrite the 5% that's slow, not the rest.
+• STANDOUT PAPER: Seoul World Model 2 (64 HF upvotes) — Simulating a hypothetical scenario in a real city.
+• TRENDING MODEL: Qwen4-35B-A3B (2.1k HF likes) — 2.1k HF likes and 570 HN points.
+• BY THE NUMBERS: 570 pts — Hacker News points on Qwen4-35B-A3B. (HN · Dec 4)
 
-Compiled from 20/23 live public feeds (294 signals -> 70 clusters).
+Compiled from 20/23 live public feeds (295 signals -> 70 clusters).
 Primary links in the first comment below.
 
 Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/04/
@@ -27,14 +27,14 @@ Engineered by JM Carbo-Arnau, distilled by Neon.
 #AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
 
 --- FIRST COMMENT (PRIMARY SOURCES) ---
-#1 Joint statement on transition to post-quantum: https://openai.com/index/joint-statement-post-quantum-cryptography/
-#2 Qwen4-35B-A3B: https://huggingface.co/Qwen/Qwen4-35B-A3B
-#3 I quit big tech to build: https://drawsolve.com/blog/building-with-ai
-#4 MiniMax-M4, an open-weight, natively: https://github.com/MiniMax-AI/MiniMax-M4
-#5 Redmond WA Police secretly implemented AI: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/
-#6 OpenAI Is Struggling to Raise Capital: https://futurism.com/artificial-intelligence/openai-financial-trouble
+#1 Joint statement on post-quantum cryptography: https://openai.com/index/joint-statement-post-quantum-cryptography/
+#2 Qwen4-35B-A3B tops Hacker News: https://huggingface.co/Qwen/Qwen4-35B-A3B
+#3 Silicon Valley, is this your king?: https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress
+#4 Quitting big tech to build with AI: https://drawsolve.com/blog/building-with-ai
+#5 Harness leaderboard trends on HF Spaces: https://huggingface.co/spaces/harness-hub/harness-leaderboard
+#6 Redmond police deployed AI surveillance: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/
 #7 opengame: The Super Game Agent: https://github.com/nexu-io/opengame
 [TOP REPO] EL4CTEO/fast-anything: https://github.com/EL4CTEO/fast-anything
-[STANDOUT PAPER] Time to Ground: https://huggingface.co/papers/2611.41659
-[TRENDING MODEL] HF Model: https://huggingface.co/Qwen/Qwen4-35B-A3B
-[BY THE NUMBERS] 544 pts (HN · Dec 4): https://huggingface.co/Qwen/Qwen4-35B-A3B
+[STANDOUT PAPER] Seoul World Model 2: https://huggingface.co/papers/2612.05086
+[TRENDING MODEL] Qwen4-35B-A3B: https://huggingface.co/Qwen/Qwen4-35B-A3B
+[BY THE NUMBERS] 570 pts (HN · Dec 4): https://huggingface.co/Qwen/Qwen4-35B-A3B

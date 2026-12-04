@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "edition_date": "2026-12-04",
   "edition_number": 34,
-  "generated_at": "2026-12-04T07:32:29Z",
+  "generated_at": "2026-12-04T07:53:55Z",
   "timezone": "Europe/Madrid",
   "window_hours": 48,
   "masthead": {
     "title": "AI TRENDS DAILY",
     "kicker": "DAILY SIGNAL BRIEFING",
     "mood_label": "OPEN-WEIGHTS WAVE",
-    "tagline": "Joint statement, Qwen4-35B-A3B, and I quit big lead today.",
+    "tagline": "Joint statement, Qwen4-35B-A3B, and Silicon Valley lead today.",
     "pulse_index": 86,
     "pulse_band": "SEISMIC",
-    "pulse_delta_label": "-3 vs prior day · 2 surging",
+    "pulse_delta_label": "-3 vs prior day · 3 surging",
     "dominant_pillar": "opensource"
   },
   "source_health": {
@@ -22,10 +22,10 @@
     "unavailable_names": [
       "reddit_localllama",
       "reddit_ml",
-      "rss_import_ai"
+      "rss_deepmind"
     ],
     "web_search_queries": 0,
-    "total_raw_signals": 294,
+    "total_raw_signals": 295,
     "total_clusters": 70
   },
   "pillars": [
@@ -39,16 +39,16 @@
     {
       "id": "agents",
       "label": "Agents & Dev",
-      "share_pct": 25,
+      "share_pct": 24,
       "trend_count": 2,
       "signal_count": 14
     },
     {
       "id": "opensource",
       "label": "Open-Source",
-      "share_pct": 31,
+      "share_pct": 30,
       "trend_count": 2,
-      "signal_count": 44
+      "signal_count": 43
     },
     {
       "id": "research",
@@ -60,9 +60,9 @@
     {
       "id": "industry",
       "label": "Industry",
-      "share_pct": 27,
+      "share_pct": 29,
       "trend_count": 2,
-      "signal_count": 11
+      "signal_count": 12
     }
   ],
   "trends": [
@@ -82,10 +82,10 @@
       "kicker": "FRONTIER MODELS",
       "bubble_label": "Joint statement",
       "bubble_meta": "H92 · 466 HN · 2/5",
-      "headline": "Joint statement on transition to post-quantum",
-      "why_it_matters": "Drew 466 points and 432 comments across OpenAI and Hacker News.",
-      "plain_headline": "Joint statement on transition to post-quantum.",
-      "key_metric": "466 HN · 432 cmt",
+      "headline": "Joint statement on post-quantum cryptography",
+      "why_it_matters": "Drew 466 points and 431 comments across OpenAI and Hacker News.",
+      "plain_headline": "Joint statement on post-quantum.",
+      "key_metric": "466 HN · 431 cmt",
       "detail": "Joint statement on transition to post-quantum cryptography",
       "cross_source": {
         "family_count": 2,
@@ -107,7 +107,7 @@
           "publisher": "OpenAI",
           "family": "community",
           "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-          "metric_label": "466 pts · 432 cmt"
+          "metric_label": "466 pts · 431 cmt"
         },
         {
           "label": "Joint statement on transition to post-quantum",
@@ -124,14 +124,14 @@
           "metric_label": "OpenAI"
         }
       ],
-      "plain_summary": "Drew 466 points and 432 comments across OpenAI and Hacker News."
+      "plain_summary": "Drew 466 points and 431 comments across OpenAI and Hacker News."
     },
     {
       "id": "qwen4-35b-a3b",
       "rank": 2,
       "category": "opensource",
       "heat": 87,
-      "velocity": 80,
+      "velocity": 94,
       "raw_heat": 100,
       "stage": "surging",
       "delta": {
@@ -141,11 +141,11 @@
       },
       "kicker": "OPEN-SOURCE AI",
       "bubble_label": "Qwen4-35B-A3B",
-      "bubble_meta": "H87 · 544 HN · 2/5",
-      "headline": "Qwen4-35B-A3B",
-      "why_it_matters": "544 HN pts and 123 replies via HuggingFace.",
-      "plain_headline": "Qwen4-35B-A3B",
-      "key_metric": "544 HN · 123 cmt",
+      "bubble_meta": "H87 · 570 HN · 2/5",
+      "headline": "Qwen4-35B-A3B tops Hacker News",
+      "why_it_matters": "570 Hacker News points and 129 replies.",
+      "plain_headline": "Qwen4 tops Hacker News",
+      "key_metric": "570 HN · 129 cmt",
       "detail": "Qwen4-35B-A3B",
       "cross_source": {
         "family_count": 2,
@@ -167,16 +167,61 @@
           "publisher": "HuggingFace",
           "family": "community",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "metric_label": "544 pts · 123 cmt"
+          "metric_label": "570 pts · 129 cmt"
+        }
+      ]
+    },
+    {
+      "id": "silicon-valley",
+      "rank": 3,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 83,
+      "raw_heat": 72,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Silicon Valley",
+      "bubble_meta": "H81 · 26 HN · 2/5",
+      "headline": "Silicon Valley, is this your king?",
+      "why_it_matters": "26 Hacker News points and 5 replies.",
+      "plain_headline": "Silicon Valley",
+      "key_metric": "26 HN · 5 cmt",
+      "detail": "Silicon Valley, is this your king?",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "press"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_81525806"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Silicon Valley, is this your king?",
+          "publisher": "The Verge",
+          "family": "community",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "metric_label": "26 pts · 5 cmt"
         }
       ]
     },
     {
       "id": "i-quit-big",
-      "rank": 3,
+      "rank": 4,
       "category": "industry",
-      "heat": 81,
-      "velocity": 63,
+      "heat": 77,
+      "velocity": 62,
       "raw_heat": 90,
       "stage": "heating",
       "delta": {
@@ -186,11 +231,11 @@
       },
       "kicker": "AI INDUSTRY",
       "bubble_label": "I quit big",
-      "bubble_meta": "H81 · 452 HN · 1/5",
-      "headline": "I quit big tech to build",
-      "why_it_matters": "452 HN pts and 243 replies via Drawsolve.",
-      "plain_headline": "I quit big tech",
-      "key_metric": "452 HN · 243 cmt",
+      "bubble_meta": "H77 · 480 HN · 1/5",
+      "headline": "Quitting big tech to build with AI",
+      "why_it_matters": "480 Hacker News points and 247 replies.",
+      "plain_headline": "Left big tech for AI",
+      "key_metric": "480 HN · 247 cmt",
       "detail": "I quit big tech to build with AI",
       "cross_source": {
         "family_count": 1,
@@ -211,17 +256,17 @@
           "publisher": "Drawsolve",
           "family": "community",
           "url": "https://drawsolve.com/blog/building-with-ai",
-          "metric_label": "452 pts · 243 cmt"
+          "metric_label": "480 pts · 247 cmt"
         }
       ]
     },
     {
-      "id": "minimax-m4-an",
-      "rank": 4,
+      "id": "hf-space",
+      "rank": 5,
       "category": "opensource",
-      "heat": 77,
-      "velocity": 60,
-      "raw_heat": 80,
+      "heat": 72,
+      "velocity": 59,
+      "raw_heat": 92,
       "stage": "heating",
       "delta": {
         "direction": "new",
@@ -229,44 +274,44 @@
         "days_active": 1
       },
       "kicker": "OPEN-SOURCE AI",
-      "bubble_label": "MiniMax-M4, an",
-      "bubble_meta": "H77 · 476 HN · 1/5",
-      "headline": "MiniMax-M4, an open-weight, natively",
-      "why_it_matters": "476 HN pts and 157 replies via GitHub.",
-      "plain_headline": "MiniMax-M4, an open-weight",
-      "key_metric": "476 HN · 157 cmt",
-      "detail": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "bubble_label": "HF Space",
+      "bubble_meta": "H72 · 597 HF · 1/5",
+      "headline": "Harness leaderboard trends on HF Spaces",
+      "why_it_matters": "597 likes on a trending HF space.",
+      "plain_headline": "Harness leaderboard",
+      "key_metric": "597 HF likes",
+      "detail": "Trending HuggingFace space (harness-hub/harness-leaderboard)",
       "cross_source": {
         "family_count": 1,
         "families": [
-          "community"
+          "code"
         ],
         "signal_count": 1
       },
       "provenance": {
         "origin": "feeds",
         "cluster_ids": [
-          "c_0a0d5c05"
+          "c_c9deb508"
         ]
       },
       "sources": [
         {
-          "label": "MiniMax-M4, an open-weight, natively multimodal",
-          "publisher": "GitHub",
-          "family": "community",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-          "metric_label": "476 pts · 157 cmt"
+          "label": "HF Space: harness-hub/harness-leaderboard",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+          "metric_label": "597 · space"
         }
       ]
     },
     {
       "id": "redmond-wa-police",
-      "rank": 5,
+      "rank": 6,
       "category": "agents",
-      "heat": 72,
-      "velocity": 43,
+      "heat": 66,
+      "velocity": 53,
       "raw_heat": 79,
-      "stage": "emerging",
+      "stage": "heating",
       "delta": {
         "direction": "new",
         "heat_delta": null,
@@ -274,11 +319,11 @@
       },
       "kicker": "AGENTS & DEV",
       "bubble_label": "Redmond WA Police",
-      "bubble_meta": "H72 · 245 HN · 1/5",
-      "headline": "Redmond WA Police secretly implemented AI",
-      "why_it_matters": "245 HN pts and 227 replies via Eastsidewatch.",
-      "plain_headline": "Redmond WA Police secretly",
-      "key_metric": "245 HN · 227 cmt",
+      "bubble_meta": "H66 · 246 HN · 1/5",
+      "headline": "Redmond police deployed AI surveillance",
+      "why_it_matters": "246 Hacker News points and 227 replies.",
+      "plain_headline": "AI surveillance in Redmond",
+      "key_metric": "246 HN · 227 cmt",
       "detail": "Redmond WA Police secretly implemented AI mass surveillance",
       "cross_source": {
         "family_count": 1,
@@ -299,51 +344,7 @@
           "publisher": "Eastsidewatch",
           "family": "community",
           "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-          "metric_label": "245 pts · 227 cmt"
-        }
-      ]
-    },
-    {
-      "id": "openai-is",
-      "rank": 6,
-      "category": "industry",
-      "heat": 66,
-      "velocity": 54,
-      "raw_heat": 78,
-      "stage": "heating",
-      "delta": {
-        "direction": "new",
-        "heat_delta": null,
-        "days_active": 1
-      },
-      "kicker": "AI INDUSTRY",
-      "bubble_label": "OpenAI Is",
-      "bubble_meta": "H66 · 136 HN · 1/5",
-      "headline": "OpenAI Is Struggling to Raise Capital",
-      "why_it_matters": "136 HN pts and 107 replies via Futurism.",
-      "plain_headline": "OpenAI Is Struggling to Raise",
-      "key_metric": "136 HN · 107 cmt",
-      "detail": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "cross_source": {
-        "family_count": 1,
-        "families": [
-          "community"
-        ],
-        "signal_count": 1
-      },
-      "provenance": {
-        "origin": "feeds",
-        "cluster_ids": [
-          "c_0f95fa92"
-        ]
-      },
-      "sources": [
-        {
-          "label": "OpenAI Is Struggling to Raise Capital",
-          "publisher": "Futurism",
-          "family": "community",
-          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-          "metric_label": "136 pts · 107 cmt"
+          "metric_label": "246 pts · 227 cmt"
         }
       ]
     },
@@ -352,7 +353,7 @@
       "rank": 7,
       "category": "agents",
       "heat": 62,
-      "velocity": 64,
+      "velocity": 40,
       "raw_heat": 67,
       "stage": "sustained",
       "delta": {
@@ -364,8 +365,8 @@
       "bubble_label": "nexu-io/opengame",
       "bubble_meta": "H62 · 5.3k GH · 1/5",
       "headline": "opengame: The Super Game Agent",
-      "why_it_matters": "The Super Game Agent — ship your first $100K.",
-      "plain_headline": "opengame: The Super Game",
+      "why_it_matters": "Ship your first $100K game with AI.",
+      "plain_headline": "opengame: Super Game Agent",
       "key_metric": "5.3k GH stars",
       "detail": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, T…",
       "cross_source": {
@@ -387,44 +388,54 @@
           "publisher": "GitHub",
           "family": "code",
           "url": "https://github.com/nexu-io/opengame",
-          "metric_label": "5,313 (599/d)"
+          "metric_label": "5,320 (599/d)"
         }
       ]
     }
   ],
   "ambient_signals": [
     {
-      "id": "amb-hf-space-harness-hub-1",
+      "id": "amb-minimax-m4-an-open-w-1",
       "category": "opensource",
-      "velocity": 28,
+      "velocity": 13,
       "heat": 74,
-      "headline": "HF Space: harness-hub/harness-leaderboard",
-      "metric_label": "595 · space",
-      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-      "cluster_id": "c_c9deb508"
+      "headline": "MiniMax-M4, an open-weight, natively multimodal",
+      "metric_label": "481 pts · 159 cmt",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "cluster_id": "c_0a0d5c05"
     },
     {
-      "id": "amb-unmodified-748b-deep-2",
+      "id": "amb-openai-is-struggling-2",
+      "category": "industry",
+      "velocity": 32,
+      "heat": 74,
+      "headline": "OpenAI Is Struggling to Raise Capital",
+      "metric_label": "147 pts · 119 cmt",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "cluster_id": "c_0f95fa92"
+    },
+    {
+      "id": "amb-unmodified-748b-deep-3",
       "category": "opensource",
-      "velocity": 15,
+      "velocity": 14,
       "heat": 74,
       "headline": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "metric_label": "296 pts · 61 cmt",
+      "metric_label": "302 pts · 61 cmt",
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "cluster_id": "c_68bf163b"
     },
     {
-      "id": "amb-personal-finance-in-3",
+      "id": "amb-personal-finance-in-4",
       "category": "industry",
       "velocity": 19,
       "heat": 74,
       "headline": "Personal Finance in Claude",
-      "metric_label": "147 pts · 138 cmt",
+      "metric_label": "151 pts · 144 cmt",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
       "cluster_id": "c_00183b00"
     },
     {
-      "id": "amb-a-fictional-and-simp-4",
+      "id": "amb-a-fictional-and-simp-5",
       "category": "industry",
       "velocity": 10,
       "heat": 74,
@@ -434,22 +445,12 @@
       "cluster_id": "c_dd8a18a0"
     },
     {
-      "id": "amb-transferring-human-t-5",
-      "category": "opensource",
-      "velocity": 10,
-      "heat": 70,
-      "headline": "Transferring Human Thoughts into Qwen",
-      "metric_label": "226 pts · 121 cmt",
-      "url": "https://ruxytrace.com/research/thought-transfer/",
-      "cluster_id": "c_5a4c2b6e"
-    },
-    {
       "id": "amb-hf-dataset-nvidia-si-6",
       "category": "opensource",
       "velocity": 15,
       "heat": 74,
       "headline": "HF Dataset: nvidia/simready-assets",
-      "metric_label": "1876 · dataset",
+      "metric_label": "1877 · dataset",
       "url": "https://huggingface.co/datasets/nvidia/simready-assets",
       "cluster_id": "c_5c927fa8"
     },
@@ -459,7 +460,7 @@
       "velocity": 10,
       "heat": 71,
       "headline": "HF Model: kandinskylab/Kandinsky-ImageSR-2.0",
-      "metric_label": "671 · trend 458",
+      "metric_label": "674 · trend 456",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "cluster_id": "c_088cef03"
     },
@@ -469,7 +470,7 @@
       "velocity": 10,
       "heat": 71,
       "headline": "HF Model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "metric_label": "1183 · trend 533",
+      "metric_label": "1184 · trend 533",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "cluster_id": "c_0bf85bba"
     },
@@ -499,7 +500,7 @@
       "velocity": 10,
       "heat": 71,
       "headline": "HF Model: google/cellgemma-e4b",
-      "metric_label": "439 · trend 330",
+      "metric_label": "441 · trend 332",
       "url": "https://huggingface.co/google/cellgemma-e4b",
       "cluster_id": "c_1f2516f6"
     }
@@ -509,7 +510,7 @@
       "slot": "repo",
       "kicker": "TOP REPO",
       "title": "EL4CTEO/fast-anything",
-      "note": "Don't rewrite it in Rust. Rewrite the 5% that's.",
+      "note": "Rewrite the 5% that's slow, not the rest.",
       "metric": "6.1k GH stars",
       "category": "opensource",
       "url": "https://github.com/EL4CTEO/fast-anything",
@@ -524,25 +525,25 @@
     {
       "slot": "paper",
       "kicker": "STANDOUT PAPER",
-      "title": "Time to Ground",
-      "note": "GUI tasks require repeated visual grounding, whose.",
-      "metric": "61 HF upvotes",
+      "title": "Seoul World Model 2",
+      "note": "Simulating a hypothetical scenario in a real city.",
+      "metric": "64 HF upvotes",
       "category": "research",
-      "url": "https://huggingface.co/papers/2611.41659",
-      "detail": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial…",
+      "url": "https://huggingface.co/papers/2612.05086",
+      "detail": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a stre…",
       "provenance": {
         "origin": "feeds",
         "cluster_ids": [
-          "c_34b0e3d9"
+          "c_b2579b4e"
         ]
       }
     },
     {
       "slot": "model",
       "kicker": "TRENDING MODEL",
-      "title": "HF Model",
-      "note": "544 HN pts and 123 replies via HuggingFace.",
-      "metric": "2.0k HF likes",
+      "title": "Qwen4-35B-A3B",
+      "note": "2.1k HF likes and 570 HN points.",
+      "metric": "2.1k HF likes",
       "category": "opensource",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "detail": "image-text-to-text · transformers · 12 dl",
@@ -556,13 +557,13 @@
     {
       "slot": "figure",
       "kicker": "BY THE NUMBERS",
-      "big_figure": "544 pts",
+      "big_figure": "570 pts",
       "note": "Hacker News points on Qwen4-35B-A3B.",
       "plain_note": "Top AI discussion: Qwen4-35B-A3B.",
       "source_label": "HN · Dec 4",
       "category": "opensource",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "detail": "Reached 544 points on Hacker News: Qwen4-35B-A3B",
+      "detail": "Reached 570 points on Hacker News: Qwen4-35B-A3B",
       "provenance": {
         "origin": "feeds",
         "cluster_ids": [

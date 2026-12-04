@@ -24,7 +24,7 @@
       <td><a href="04/README.md"><strong>2026-12-04</strong></a><br>Ed. #034</td>
       <td align="center"><a href="04/linkedin.png"><img src="04/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-04"></a></td>
       <td align="center"><a href="04/edition.png"><img src="04/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-04"></a></td>
-      <td><strong>Joint statement on transition to post-quantum</strong><br>Pulse <strong>86</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="04/README.md">Day Briefing</a> · <a href="04/linkedin.png">LinkedIn PNG</a> · <a href="04/edition.png">Broadsheet PNG</a> · <a href="04/edition.html">HTML Source</a></td>
+      <td><strong>Joint statement on post-quantum cryptography</strong><br>Pulse <strong>86</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="04/README.md">Day Briefing</a> · <a href="04/linkedin.png">LinkedIn PNG</a> · <a href="04/edition.png">Broadsheet PNG</a> · <a href="04/edition.html">HTML Source</a></td>
     </tr>
     <tr>
       <td><a href="03/README.md"><strong>2026-12-03</strong></a><br>Ed. #033</td>
