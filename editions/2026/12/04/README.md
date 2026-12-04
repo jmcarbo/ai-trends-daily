@@ -30,7 +30,7 @@
 |---:|---|---:|---:|---|---|
 | #1 | Frontier Models | **92** | 84 | [Joint statement on post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) — Drew 466 points and 431 comments across OpenAI and Hacker News. | OpenAI |
 | #2 | Open-Source | **87** | 94 | [Qwen4-35B-A3B tops Hacker News](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 570 Hacker News points and 129 replies. | HuggingFace |
-| #3 | Industry | **81** | 83 | [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress) — 26 Hacker News points and 5 replies. | The Verge |
+| #3 | Industry | **81** | 83 | [Jensen Huang's disastrous Congress appearance](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress) — 26 Hacker News points and 5 replies. | The Verge |
 | #4 | Industry | **77** | 62 | [Quitting big tech to build with AI](https://drawsolve.com/blog/building-with-ai) — 480 Hacker News points and 247 replies. | Drawsolve |
 | #5 | Open-Source | **72** | 59 | [Harness leaderboard trends on HF Spaces](https://huggingface.co/spaces/harness-hub/harness-leaderboard) — 597 likes on a trending HF space. | HuggingFace |
 | #6 | Agents & Dev | **66** | 53 | [Redmond police deployed AI surveillance](https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/) — 246 Hacker News points and 227 replies. | Eastsidewatch |
@@ -55,7 +55,7 @@ Joint statement, Qwen4-35B-A3B, and Silicon Valley lead today.
 Top 7 signals from the last 48 hours:
 #1 Joint statement on post-quantum cryptography — Drew 466 points and 431 comments across OpenAI and Hacker News.
 #2 Qwen4-35B-A3B tops Hacker News — 570 Hacker News points and 129 replies.
-#3 Silicon Valley, is this your king? — 26 Hacker News points and 5 replies.
+#3 Jensen Huang's disastrous Congress appearance — 26 Hacker News points and 5 replies.
 #4 Quitting big tech to build with AI — 480 Hacker News points and 247 replies.
 #5 Harness leaderboard trends on HF Spaces — 597 likes on a trending HF space.
 #6 Redmond police deployed AI surveillance — 246 Hacker News points and 227 replies.
@@ -83,7 +83,7 @@ Engineered by JM Carbo-Arnau, distilled by Neon.
 ```text
 #1 Joint statement on post-quantum cryptography: https://openai.com/index/joint-statement-post-quantum-cryptography/
 #2 Qwen4-35B-A3B tops Hacker News: https://huggingface.co/Qwen/Qwen4-35B-A3B
-#3 Silicon Valley, is this your king?: https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress
+#3 Jensen Huang's disastrous Congress appearance: https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress
 #4 Quitting big tech to build with AI: https://drawsolve.com/blog/building-with-ai
 #5 Harness leaderboard trends on HF Spaces: https://huggingface.co/spaces/harness-hub/harness-leaderboard
 #6 Redmond police deployed AI surveillance: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/

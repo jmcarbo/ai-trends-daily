@@ -124,7 +124,7 @@
           "metric_label": "OpenAI"
         }
       ],
-      "plain_summary": "Drew 466 points and 431 comments across OpenAI and Hacker News."
+      "plain_summary": "OpenAI and Anthropic back a post-quantum crypto migration."
     },
     {
       "id": "qwen4-35b-a3b",
@@ -144,7 +144,7 @@
       "bubble_meta": "H87 · 570 HN · 2/5",
       "headline": "Qwen4-35B-A3B tops Hacker News",
       "why_it_matters": "570 Hacker News points and 129 replies.",
-      "plain_headline": "Qwen4 tops Hacker News",
+      "plain_headline": "Qwen4-35B-A3B tops HN",
       "key_metric": "570 HN · 129 cmt",
       "detail": "Qwen4-35B-A3B",
       "cross_source": {
@@ -187,9 +187,9 @@
       "kicker": "AI INDUSTRY",
       "bubble_label": "Silicon Valley",
       "bubble_meta": "H81 · 26 HN · 2/5",
-      "headline": "Silicon Valley, is this your king?",
+      "headline": "Jensen Huang's disastrous Congress appearance",
       "why_it_matters": "26 Hacker News points and 5 replies.",
-      "plain_headline": "Silicon Valley",
+      "plain_headline": "Jensen Huang's Congress flop",
       "key_metric": "26 HN · 5 cmt",
       "detail": "Silicon Valley, is this your king?",
       "cross_source": {
