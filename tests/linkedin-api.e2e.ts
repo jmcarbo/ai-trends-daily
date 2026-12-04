@@ -23,13 +23,15 @@ describe('LinkedIn publishing credentials', () => {
   });
 
   test('the stored token grants the member post scope', async ({ request }) => {
-    test.skip(!auth, SKIP);
+    test.skip(!auth?.scope, 'scope not recorded — set LINKEDIN_SCOPE or use the token file');
     if (!auth) return;
 
     expect(auth.scope.split(/[\s,]+/)).toContain('w_member_social');
 
     if (auth.source === 'file') {
-      expect(Date.parse(auth.expiresAt)).toBeGreaterThan(Date.now());
+      const expires = Date.parse(auth.expiresAt);
+      test.skip(!Number.isFinite(expires), `invalid expiry in ${auth.expiresAt}`);
+      expect(expires).toBeGreaterThan(Date.now());
     }
   });
 

@@ -7,9 +7,18 @@
 // Credentials: .secrets/linkedin-token.json (from scripts/linkedin_oauth.mjs)
 // or LINKEDIN_ACCESS_TOKEN plus LINKEDIN_PERSON_URN in the environment.
 import { readFile } from 'node:fs/promises';
-import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import {
+  existsSync,
+  readFileSync,
+  readdirSync,
+  realpathSync,
+  renameSync,
+  unlinkSync,
+  writeFileSync,
+} from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
+import { parseCommand, UsageError } from './lib/cli.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const API = 'https://api.linkedin.com';
@@ -18,7 +27,14 @@ const VISIBILITIES = new Set(['PUBLIC', 'CONNECTIONS']);
 const COMMENT_MARKER = /^---\s*FIRST COMMENT.*---\s*$/m;
 const MAX_COMMENTARY = 3000;
 const MAX_COMMENT = 1250;
-const TOKEN_FILE = process.env.LINKEDIN_TOKEN_FILE ?? path.join(ROOT, '.secrets/linkedin-token.json');
+const REQUEST_TIMEOUT_MS = 30_000;
+const TOKEN_FILE = path.isAbsolute(process.env.LINKEDIN_TOKEN_FILE ?? '')
+  ? process.env.LINKEDIN_TOKEN_FILE
+  : path.join(ROOT, process.env.LINKEDIN_TOKEN_FILE ?? '.secrets/linkedin-token.json');
+
+function fetchWithTimeout(url, options) {
+  return fetch(url, { ...options, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
+}
 
 export function parseCaption(raw) {
   const match = raw.match(COMMENT_MARKER);
@@ -29,10 +45,17 @@ export function parseCaption(raw) {
   };
 }
 
+export function truncateComment(text) {
+  if (text.length <= MAX_COMMENT) return text;
+  const cut = text.slice(0, MAX_COMMENT - 1);
+  const line = cut.lastIndexOf('\n');
+  return `${(line > 0 ? cut.slice(0, line) : cut).trimEnd()}…`;
+}
+
 // w_member_social can publish posts but cannot create comments (that needs the
 // partner-level Community Management API), so by default the source block is
 // merged into the commentary, before the hashtags.
-export function mergeCaption(commentary, firstComment) {
+export function mergeCaption(commentary, firstComment, onDrop = () => {}) {
   if (!firstComment) return commentary;
   const body = commentary.replace(
     /Primary links in the first comment below\./i,
@@ -54,6 +77,7 @@ export function mergeCaption(commentary, firstComment) {
       /^(#\d+|\[(TOP REPO|STANDOUT PAPER|TRENDING MODEL|BY THE NUMBERS)\])/.test(line.trim()),
     );
     if (drop === -1) break;
+    onDrop(lines[drop]);
     lines.splice(drop, 1);
     merged = normalize(lines);
   }
@@ -72,11 +96,24 @@ export function validatePost({ text, firstComment = '', visibility = 'PUBLIC' })
 }
 
 async function loadAuth() {
-  if (process.env.LINKEDIN_ACCESS_TOKEN && process.env.LINKEDIN_PERSON_URN) {
-    return { accessToken: process.env.LINKEDIN_ACCESS_TOKEN, personUrn: process.env.LINKEDIN_PERSON_URN };
+  const envToken = process.env.LINKEDIN_ACCESS_TOKEN;
+  const envUrn = process.env.LINKEDIN_PERSON_URN;
+  if (envToken || envUrn) {
+    if (!envToken || !envUrn) {
+      throw new Error('set both LINKEDIN_ACCESS_TOKEN and LINKEDIN_PERSON_URN, or neither');
+    }
+    const expiresAt = process.env.LINKEDIN_TOKEN_EXPIRES_AT;
+    if (expiresAt) {
+      const expires = Date.parse(expiresAt);
+      if (!Number.isFinite(expires) || expires < Date.now()) {
+        throw new Error(`Token expired or invalid (${expiresAt}). Run: node scripts/linkedin_renew.mjs`);
+      }
+    }
+    return { accessToken: envToken, personUrn: envUrn };
   }
+
   if (!existsSync(TOKEN_FILE)) throw new Error(`Missing ${TOKEN_FILE}. Run: node scripts/linkedin_oauth.mjs`);
-  const token = JSON.parse(await readFile(TOKEN_FILE, 'utf8'));
+  const token = JSON.parse(readFileSync(TOKEN_FILE, 'utf8'));
   const expires = Date.parse(token.expiresAt);
   if (!Number.isFinite(expires) || expires < Date.now()) {
     throw new Error(`Token expired or invalid (${token.expiresAt}). Run: node scripts/linkedin_renew.mjs`);
@@ -94,7 +131,7 @@ function headers(auth, json = true) {
 }
 
 async function uploadImage(auth, imagePath) {
-  const init = await fetch(`${API}/rest/images?action=initializeUpload`, {
+  const init = await fetchWithTimeout(`${API}/rest/images?action=initializeUpload`, {
     method: 'POST',
     headers: headers(auth),
     body: JSON.stringify({ initializeUploadRequest: { owner: auth.personUrn } }),
@@ -102,9 +139,12 @@ async function uploadImage(auth, imagePath) {
   const initText = await init.text();
   if (!init.ok) throw new Error(`initializeUpload ${init.status}: ${initText}`);
   const { value } = JSON.parse(initText);
+  if (!value?.uploadUrl || !value?.image) {
+    throw new Error(`initializeUpload returned an unexpected payload: ${initText.slice(0, 200)}`);
+  }
 
   const bytes = await readFile(imagePath);
-  const put = await fetch(value.uploadUrl, {
+  const put = await fetchWithTimeout(value.uploadUrl, {
     method: 'PUT',
     headers: { Authorization: `Bearer ${auth.accessToken}`, 'Content-Type': 'image/png' },
     body: bytes,
@@ -114,7 +154,7 @@ async function uploadImage(auth, imagePath) {
 }
 
 async function addComment(auth, postUrn, text) {
-  const res = await fetch(`${API}/rest/socialActions/${encodeURIComponent(postUrn)}/comments`, {
+  const res = await fetchWithTimeout(`${API}/rest/socialActions/${encodeURIComponent(postUrn)}/comments`, {
     method: 'POST',
     headers: headers(auth),
     body: JSON.stringify({ actor: auth.personUrn, object: postUrn, message: { text } }),
@@ -138,13 +178,14 @@ export async function publishPost({ text, imagePath, visibility = 'PUBLIC', altT
     ...(media ? { content: { media: { id: media, ...(altText ? { altText } : {}) } } } : {}),
   };
 
-  const res = await fetch(`${API}/rest/posts`, {
+  const res = await fetchWithTimeout(`${API}/rest/posts`, {
     method: 'POST',
     headers: headers(auth),
     body: JSON.stringify(body),
   });
   const postUrn = res.headers.get('x-restli-id');
   if (res.status !== 201) throw new Error(`create post ${res.status}: ${await res.text()}`);
+  if (!postUrn) throw new Error('post created but LinkedIn returned no x-restli-id; check the profile before retrying');
 
   let commentUrn = null;
   let commentError = null;
@@ -160,7 +201,7 @@ export async function publishPost({ text, imagePath, visibility = 'PUBLIC', altT
 
   return {
     postUrn,
-    url: postUrn ? `https://www.linkedin.com/feed/update/${postUrn}/` : null,
+    url: `https://www.linkedin.com/feed/update/${postUrn}/`,
     commentUrn,
     commentError,
   };
@@ -168,7 +209,7 @@ export async function publishPost({ text, imagePath, visibility = 'PUBLIC', altT
 
 export async function deletePost(urn) {
   const auth = await loadAuth();
-  const res = await fetch(`${API}/rest/posts/${encodeURIComponent(urn)}`, {
+  const res = await fetchWithTimeout(`${API}/rest/posts/${encodeURIComponent(urn)}`, {
     method: 'DELETE',
     headers: headers(auth, false),
   });
@@ -176,42 +217,83 @@ export async function deletePost(urn) {
   return true;
 }
 
-function arg(name, fallback = undefined) {
-  const inline = process.argv.find((value) => value.startsWith(`--${name}=`));
-  if (inline) return inline.slice(name.length + 3);
-  const i = process.argv.indexOf(`--${name}`);
-  if (i === -1) return fallback;
-  const value = process.argv[i + 1];
-  if (!value || value.startsWith('-')) throw new Error(`--${name} needs a value`);
-  return value;
+function readMarker(file) {
+  try {
+    return JSON.parse(readFileSync(file, 'utf8'));
+  } catch (error) {
+    throw new Error(`invalid ledger ${file}: ${error.message}`);
+  }
+}
+
+function writeMarker(file, data) {
+  const temp = `${file}.tmp`;
+  writeFileSync(temp, JSON.stringify(data, null, 2) + '\n');
+  renameSync(temp, file);
+}
+
+function removeMatchingMarkers(urn) {
+  const base = path.join(ROOT, 'editions');
+  const removed = [];
+  if (!existsSync(base)) return removed;
+  for (const year of readdirSync(base, { withFileTypes: true })) {
+    if (!year.isDirectory() || !/^\d{4}$/.test(year.name)) continue;
+    for (const month of readdirSync(path.join(base, year.name), { withFileTypes: true })) {
+      if (!month.isDirectory() || !/^\d{2}$/.test(month.name)) continue;
+      for (const day of readdirSync(path.join(base, year.name, month.name), { withFileTypes: true })) {
+        if (!day.isDirectory() || !/^\d{2}$/.test(day.name)) continue;
+        const file = path.join(base, year.name, month.name, day.name, 'linkedin-post.json');
+        if (!existsSync(file)) continue;
+        try {
+          if (JSON.parse(readFileSync(file, 'utf8')).postUrn === urn) {
+            unlinkSync(file);
+            removed.push(file);
+          }
+        } catch {
+          // An unreadable ledger is not a post deletion failure.
+        }
+      }
+    }
+  }
+  return removed;
 }
 
 function findLatestEdition() {
   const base = path.join(ROOT, 'editions');
+  if (!existsSync(base)) throw new Error(`Missing ${base}; run the daily generator first`);
   const dates = [];
-  for (const year of readdirSync(base)) {
-    if (!/^\d{4}$/.test(year)) continue;
-    for (const month of readdirSync(path.join(base, year))) {
-      if (!/^\d{2}$/.test(month)) continue;
-      for (const day of readdirSync(path.join(base, year, month))) {
-        if (!/^\d{2}$/.test(day)) continue;
-        if (existsSync(path.join(base, year, month, day, 'linkedin.png'))) dates.push(`${year}-${month}-${day}`);
+  for (const year of readdirSync(base, { withFileTypes: true })) {
+    if (!year.isDirectory() || !/^\d{4}$/.test(year.name)) continue;
+    for (const month of readdirSync(path.join(base, year.name), { withFileTypes: true })) {
+      if (!month.isDirectory() || !/^\d{2}$/.test(month.name)) continue;
+      for (const day of readdirSync(path.join(base, year.name, month.name), { withFileTypes: true })) {
+        if (!day.isDirectory() || !/^\d{2}$/.test(day.name)) continue;
+        const dir = path.join(base, year.name, month.name, day.name);
+        if (existsSync(path.join(dir, 'linkedin.png')) && existsSync(path.join(dir, 'linkedin-caption.txt'))) {
+          dates.push(`${year.name}-${month.name}-${day.name}`);
+        }
       }
     }
   }
   dates.sort();
-  if (dates.length === 0) throw new Error('No rendered editions with linkedin.png found');
+  if (dates.length === 0) throw new Error('No rendered editions with linkedin.png and linkedin-caption.txt found');
   return dates.at(-1);
 }
 
+const SPEC = {
+  publish: {
+    flags: ['dry-run', 'force', 'latest', 'first-comment'],
+    values: ['date', 'visibility', 'if-published'],
+  },
+  text: { flags: ['dry-run'], values: ['text', 'visibility'] },
+  delete: { flags: ['dry-run'], values: ['urn'] },
+};
+
 async function main() {
-  const command = process.argv[2];
-  const dryRun = process.argv.includes('--dry-run');
-  const force = process.argv.includes('--force');
-  const separateComment = process.argv.includes('--first-comment');
+  const { command, options } = parseCommand(process.argv, SPEC);
+  const dryRun = Boolean(options['dry-run']);
 
   if (command === 'delete') {
-    const urn = arg('urn');
+    const urn = options.urn;
     if (!urn) throw new Error('Pass --urn "urn:li:share:..."');
     if (!/^urn:li:(share|ugcPost):\d+$/.test(urn)) throw new Error(`Invalid post URN: ${urn}`);
     if (dryRun) {
@@ -220,13 +302,15 @@ async function main() {
     }
     await deletePost(urn);
     console.log('DELETED', urn);
+    for (const file of removeMatchingMarkers(urn)) console.log('REMOVED LEDGER', file);
     return;
   }
 
   if (command === 'text') {
-    const text = arg('text');
+    const text = options.text;
     if (!text) throw new Error('Pass --text "..."');
-    const visibility = arg('visibility', 'PUBLIC');
+    const visibility = options.visibility ?? 'PUBLIC';
+    validatePost({ text, visibility });
     if (dryRun) {
       console.log(`DRY RUN: would publish ${text.length} chars, visibility ${visibility}`);
       return;
@@ -237,61 +321,87 @@ async function main() {
     return;
   }
 
-  if (command === 'publish') {
-    const date = arg('date') ?? (process.argv.includes('--latest') ? findLatestEdition() : new Date().toISOString().slice(0, 10));
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`--date must be YYYY-MM-DD, got ${date}`);
-    const [y, m, d] = date.split('-');
-    const dir = path.join(ROOT, 'editions', y, m, d);
-    const imagePath = path.join(dir, 'linkedin.png');
-    const captionPath = path.join(dir, 'linkedin-caption.txt');
-    const markerPath = path.join(dir, 'linkedin-post.json');
-    const visibility = arg('visibility', 'PUBLIC');
-    const ifPublished = arg('if-published', 'error');
-    if (!['error', 'skip'].includes(ifPublished)) throw new Error('--if-published must be error or skip');
-    if (!existsSync(imagePath)) throw new Error(`Missing ${imagePath}`);
+  const date = options.date ?? (options.latest ? findLatestEdition() : null);
+  if (!date) throw new Error('Pass --date YYYY-MM-DD or --latest');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`--date must be YYYY-MM-DD, got ${date}`);
+  const [y, m, d] = date.split('-');
+  const dir = path.join(ROOT, 'editions', y, m, d);
+  const imagePath = path.join(dir, 'linkedin.png');
+  const captionPath = path.join(dir, 'linkedin-caption.txt');
+  const markerPath = path.join(dir, 'linkedin-post.json');
+  const visibility = options.visibility ?? 'PUBLIC';
+  const ifPublished = options['if-published'] ?? 'error';
+  const force = Boolean(options.force);
+  if (!['error', 'skip'].includes(ifPublished)) throw new Error('--if-published must be error or skip');
+  if (!existsSync(imagePath)) throw new Error(`Missing ${imagePath}`);
+  if (!existsSync(captionPath)) throw new Error(`Missing ${captionPath}`);
 
-    let prior = null;
-    if (existsSync(markerPath)) {
-      prior = JSON.parse(readFileSync(markerPath, 'utf8'));
-      if (!force) {
-        if (ifPublished === 'skip') {
-          console.log(`SKIP: ${date} already published (${prior.postUrn})`);
-          return;
-        }
-        throw new Error(`Edition ${date} was already published (${prior.postUrn}). Use --force to replace it.`);
-      }
-      console.log(`REPLACING ${date}: deleting ${prior.postUrn} first.`);
-      try {
-        await deletePost(prior.postUrn);
-      } catch (error) {
-        // A post removed by hand is fine; any other failure must stop the
-        // replace before a duplicate is published.
-        if (!/404/.test(error.message)) throw error;
-      }
-    }
-
-    const raw = await readFile(captionPath, 'utf8');
-    const { commentary, firstComment } = parseCaption(raw);
-    const postText = separateComment ? commentary : mergeCaption(commentary, firstComment);
-    const comment = separateComment ? firstComment : '';
-    validatePost({ text: postText, firstComment: comment, visibility });
-    const bytes = readFileSync(imagePath).length;
-    if (dryRun) {
-      console.log(
-        `DRY RUN: would publish ${date} — ${postText.length} commentary chars, ` +
-        `${comment.length} comment chars, ${bytes} image bytes, visibility ${visibility}`,
-      );
+  const prior = existsSync(markerPath) ? readMarker(markerPath) : null;
+  if (prior && !force && !dryRun) {
+    if (ifPublished === 'skip') {
+      console.log(`SKIP: ${date} already published (${prior.postUrn})`);
       return;
     }
+    throw new Error(`Edition ${date} was already published (${prior.postUrn}). Use --force to replace it.`);
+  }
 
-    const result = await publishPost({
-      text: postText,
-      imagePath,
-      visibility,
-      altText: `AI Trends Daily edition ${date}`,
-      firstComment: comment,
-    });
-    writeFileSync(markerPath, JSON.stringify({
+  const raw = await readFile(captionPath, 'utf8');
+  const { commentary, firstComment } = parseCaption(raw);
+  const postText = options['first-comment']
+    ? commentary
+    : mergeCaption(commentary, firstComment, (line) => {
+        console.warn('WARNING: dropping source line to fit the commentary limit:', line.slice(0, 80));
+      });
+  const comment = options['first-comment']
+    ? (() => {
+        if (firstComment.length > MAX_COMMENT) {
+          console.warn(`WARNING: first comment is ${firstComment.length} chars; truncating to ${MAX_COMMENT}`);
+          return truncateComment(firstComment);
+        }
+        return firstComment;
+      })()
+    : '';
+  validatePost({ text: postText, firstComment: comment, visibility });
+  const bytes = readFileSync(imagePath).length;
+
+  if (dryRun) {
+    if (prior) {
+      console.log(
+        force
+          ? `DRY RUN: would delete ${prior.postUrn} and replace ${date}`
+          : `DRY RUN: ${date} already published (${prior.postUrn}); a real run would need --force`,
+      );
+    }
+    console.log(
+      `DRY RUN: would publish ${date} — ${postText.length} commentary chars, ` +
+      `${comment.length} comment chars, ${bytes} image bytes, visibility ${visibility}`,
+    );
+    return;
+  }
+
+  if (prior && force) {
+    console.log(`REPLACING ${date}: deleting ${prior.postUrn} first.`);
+    try {
+      await deletePost(prior.postUrn);
+    } catch (error) {
+      // A post removed by hand is fine; any other failure must stop the
+      // replace before a duplicate is published.
+      if (!/404/.test(error.message)) throw error;
+    }
+  }
+
+  const result = await publishPost({
+    text: postText,
+    imagePath,
+    visibility,
+    altText: `AI Trends Daily edition ${date}`,
+    firstComment: comment,
+  });
+  console.log('PUBLISHED', result.postUrn);
+  console.log(result.url);
+
+  try {
+    writeMarker(markerPath, {
       postUrn: result.postUrn,
       url: result.url,
       commentUrn: result.commentUrn,
@@ -299,22 +409,32 @@ async function main() {
       visibility,
       publishedAt: new Date().toISOString(),
       ...(prior
-        ? { previous: [...(prior.previous ?? []), { postUrn: prior.postUrn, url: prior.url, replacedAt: new Date().toISOString() }] }
+        ? {
+            previous: [
+              ...(prior.previous ?? []),
+              { postUrn: prior.postUrn, url: prior.url, replacedAt: new Date().toISOString() },
+            ],
+          }
         : {}),
-    }, null, 2) + '\n');
-    console.log('PUBLISHED', result.postUrn);
-    console.log(result.url);
+    });
     console.log('MARKER', markerPath);
-    return;
+  } catch (error) {
+    throw new Error(`post is live at ${result.url} but the ledger was not written (${error.message}); do not re-run without --force`);
   }
-
-  console.error('Usage: node scripts/linkedin_publish.mjs <publish|text|delete> [options]');
-  process.exit(2);
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+function invokedDirectly() {
+  if (!process.argv[1]) return false;
+  try {
+    return import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href;
+  } catch {
+    return false;
+  }
+}
+
+if (invokedDirectly()) {
   main().catch((error) => {
     console.error('ERROR', error.message);
-    process.exit(1);
+    process.exit(error instanceof UsageError ? 2 : 1);
   });
 }

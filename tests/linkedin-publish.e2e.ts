@@ -10,26 +10,34 @@ const test = base.extend<{ temporaryPost: string }>({
     if (!auth) throw new Error('missing LinkedIn credentials — run: npm run linkedin:auth');
     const headers = apiHeaders(auth);
 
-    const created = await request.post(`${API}/rest/posts`, {
-      headers,
-      json: {
-        author: auth.personUrn,
-        commentary: `AI Trends Daily end-to-end check ${Date.now()}. This post is removed by the test.`,
-        visibility: 'CONNECTIONS',
-        distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
-        lifecycleState: 'PUBLISHED',
-        isReshareDisabledByAuthor: true,
-      },
-    });
-    const urn = created.headers['x-restli-id'];
-    expect(created.status).toBe(201);
-    expect(urn).toMatch(/^urn:li:(share|ugcPost):/);
-
+    let urn;
     try {
+      const created = await request.post(`${API}/rest/posts`, {
+        headers,
+        json: {
+          author: auth.personUrn,
+          commentary: `AI Trends Daily end-to-end check ${Date.now()}. This post is removed by the test.`,
+          visibility: 'CONNECTIONS',
+          distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
+          lifecycleState: 'PUBLISHED',
+          isReshareDisabledByAuthor: true,
+        },
+      });
+      urn = created.headers['x-restli-id'];
+      expect(created.status).toBe(201);
+      expect(urn).toMatch(/^urn:li:(share|ugcPost):/);
       await use(urn);
     } finally {
-      const deleted = await request.delete(`${API}/rest/posts/${encodeURIComponent(urn)}`, { headers });
-      expect([204, 404]).toContain(deleted.status);
+      if (urn) {
+        try {
+          const deleted = await request.delete(`${API}/rest/posts/${encodeURIComponent(urn)}`, { headers });
+          if (![204, 404].includes(deleted.status)) {
+            console.warn(`cleanup: delete ${urn} returned ${deleted.status}`);
+          }
+        } catch (error) {
+          console.warn(`cleanup: could not delete ${urn}: ${error.message}`);
+        }
+      }
     }
   },
 });

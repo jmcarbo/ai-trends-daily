@@ -1,4 +1,11 @@
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const TOKEN_FILE = path.isAbsolute(process.env.LINKEDIN_TOKEN_FILE ?? '')
+  ? process.env.LINKEDIN_TOKEN_FILE
+  : path.join(ROOT, process.env.LINKEDIN_TOKEN_FILE ?? '.secrets/linkedin-token.json');
 
 export type LinkedInAuth = {
   accessToken: string;
@@ -14,18 +21,21 @@ export const VERSION = '202611';
 export function loadLinkedInAuth(): LinkedInAuth | null {
   const token = process.env.LINKEDIN_ACCESS_TOKEN;
   const personUrn = process.env.LINKEDIN_PERSON_URN;
-  if (token && personUrn) {
+  if (token || personUrn) {
+    if (!token || !personUrn) {
+      throw new Error('set both LINKEDIN_ACCESS_TOKEN and LINKEDIN_PERSON_URN, or neither');
+    }
     return {
       accessToken: token,
       personUrn,
-      scope: process.env.LINKEDIN_SCOPE ?? 'w_member_social',
-      expiresAt: '',
+      scope: process.env.LINKEDIN_SCOPE ?? '',
+      expiresAt: process.env.LINKEDIN_TOKEN_EXPIRES_AT ?? '',
       source: 'env',
     };
   }
 
   try {
-    const stored = JSON.parse(readFileSync('.secrets/linkedin-token.json', 'utf8'));
+    const stored = JSON.parse(readFileSync(TOKEN_FILE, 'utf8'));
     return { ...stored, source: 'file' };
   } catch {
     return null;

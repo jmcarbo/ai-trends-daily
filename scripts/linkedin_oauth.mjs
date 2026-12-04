@@ -5,13 +5,20 @@
 import { chromium } from 'playwright-core';
 import { chmodSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { randomBytes } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
 
-const APP_FILE = '.secrets/linkedin-app.json';
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const resolvePath = (value) => (path.isAbsolute(value) ? value : path.join(ROOT, value));
+const APP_FILE = resolvePath(process.env.LINKEDIN_APP_FILE ?? '.secrets/linkedin-app.json');
+const TOKEN_FILE = resolvePath(process.env.LINKEDIN_TOKEN_FILE ?? '.secrets/linkedin-token.json');
 const APP_ID = process.env.LINKEDIN_APP_ID ?? '265197295';
 const REDIRECT_URI = process.env.LINKEDIN_REDIRECT_URI ?? 'http://localhost:8765/callback';
 
-mkdirSync('.secrets', { recursive: true, mode: 0o700 });
-chmodSync('.secrets', 0o700);
+for (const dir of new Set([path.dirname(APP_FILE), path.dirname(TOKEN_FILE)])) {
+  mkdirSync(dir, { recursive: true, mode: 0o700 });
+  chmodSync(dir, 0o700);
+}
 
 const browser = await chromium.connectOverCDP(process.env.CDP_URL ?? 'http://127.0.0.1:9222');
 const page = await browser.contexts()[0].newPage();
@@ -127,7 +134,7 @@ if (!meRes.ok) {
   process.exit(1);
 }
 
-writeFileSync('.secrets/linkedin-token.json', JSON.stringify({
+writeFileSync(TOKEN_FILE, JSON.stringify({
   accessToken: token.access_token,
   scope: token.scope,
   obtainedAt: new Date().toISOString(),
@@ -135,11 +142,11 @@ writeFileSync('.secrets/linkedin-token.json', JSON.stringify({
   personUrn: `urn:li:person:${me.sub}`,
   name: me.name,
 }, null, 2), { mode: 0o600 });
-chmodSync('.secrets/linkedin-token.json', 0o600);
+chmodSync(TOKEN_FILE, 0o600);
 
 console.log('TOKEN OK');
 console.log('  person:', me.name, `urn:li:person:${me.sub}`);
 console.log('  scopes:', token.scope);
 console.log('  expires:', new Date(Date.now() + token.expires_in * 1000).toISOString());
-console.log('SAVED .secrets/linkedin-token.json');
+console.log('SAVED', TOKEN_FILE);
 await browser.close();

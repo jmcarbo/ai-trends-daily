@@ -72,6 +72,7 @@ npm run linkedin:sync      # push the current token to GitHub without re-consent
 | `LINKEDIN_TOKEN_EXPIRES_AT` | variable | ISO timestamp used for health checks |
 | `LINKEDIN_AUTOPUBLISH` | variable | `false` by default; `true` publishes after the daily run |
 | `LINKEDIN_VISIBILITY` | variable | `PUBLIC` (default) or `CONNECTIONS` |
+| `LINKEDIN_SCOPE` | variable | granted scopes, used by the e2e suite |
 
 Pass `--repo owner/name` to target another repository, or `--no-gh` to only
 refresh the local file. The token is never printed.
@@ -166,7 +167,7 @@ The [e2e](https://e2e.com) suite runs without a browser or a model:
 
 ```bash
 npm run test:e2e
-# 3 passed: token identity, scope, image-upload contract
+# 5 passed: token identity, scope, caption merge, image-upload contract
 
 LINKEDIN_E2E_PUBLISH=1 npx e2e run tests/linkedin-publish.e2e.ts
 # opt-in: creates a CONNECTIONS post and deletes it in fixture teardown
