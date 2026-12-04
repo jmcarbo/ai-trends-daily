@@ -420,7 +420,7 @@ def audit_site(
             if not locs:
                 locs = [(el.text or "").strip() for el in sm_xml.findall(".//loc")]
             sitemap_urls = len(locs)
-            expected_urls = 2 + len(years_seen) + len(months_seen) + len(committed)
+            expected_urls = 3 + len(years_seen) + len(months_seen) + len(committed)
             if sitemap_urls != expected_urls:
                 errors.append(f"sitemap.xml url count={sitemap_urls} != expected {expected_urls}")
             for loc in locs:

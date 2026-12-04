@@ -1,0 +1,21 @@
+{
+  "name": "ai-trends-daily",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "e2e": "^0.26.1",
+    "@e2e-dev/web": "^0.17.2",
+    "@e2e-dev/core": "^0.26.1",
+    "ai": "^7.0.0",
+    "zod": "^4.1.8"
+  },
+  "scripts": {
+    "test:e2e": "e2e run",
+    "linkedin:page": "node scripts/linkedin_page_setup.mjs",
+    "linkedin:app": "node scripts/linkedin_app_setup.mjs",
+    "linkedin:products": "node scripts/linkedin_enable_products.mjs",
+    "linkedin:auth": "node scripts/linkedin_oauth.mjs",
+    "linkedin:publish": "node scripts/linkedin_publish.mjs publish",
+    "linkedin:test-post": "node scripts/linkedin_publish.mjs text --text \"AI Trends Daily API connection check. Removed automatically.\" --visibility CONNECTIONS"
+  }
+}

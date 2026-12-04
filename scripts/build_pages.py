@@ -2305,6 +2305,7 @@ def _render_page_shell(
         f'        <a {shell_link("index.html", home_href)}>Front Page</a>'
         f'        <a {shell_link("archive/index.html", archive_href)}>Archive</a>'
         f'        <a {shell_link("feed.xml", feed_href)}>RSS Feed</a>'
+        f'        <a {shell_link("privacy.html", _rel(page_dir, out_dir / "privacy.html"))}>Privacy</a>'
         f'        <a {shell_link("sitemap.xml", sitemap_href)}>Sitemap</a>'
         f'        <a href="{E(REPO_GITHUB_URL)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>'
         f'      </div>'
@@ -3679,6 +3680,7 @@ def _render_sitemap_xml(
     urls: list[tuple[str, str]] = [
         (f"{base_url}/", latest_date),
         (f"{base_url}/archive/", latest_date),
+        (f"{base_url}/privacy.html", latest_date),
     ]
     for y in sorted(years, reverse=True):
         y_last = max(r["date"] for r in records if r["year"] == y)
