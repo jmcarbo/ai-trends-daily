@@ -34,12 +34,19 @@ export function loadLinkedInAuth(): LinkedInAuth | null {
     };
   }
 
+  let raw;
   try {
-    const stored = JSON.parse(readFileSync(TOKEN_FILE, 'utf8'));
-    return { ...stored, source: 'file' };
-  } catch {
-    return null;
+    raw = readFileSync(TOKEN_FILE, 'utf8');
+  } catch (error) {
+    if (error.code === 'ENOENT') return null;
+    throw error;
   }
+
+  const stored = JSON.parse(raw);
+  if (typeof stored?.accessToken !== 'string' || !stored.accessToken || typeof stored?.personUrn !== 'string' || !stored.personUrn) {
+    throw new Error(`invalid token file ${TOKEN_FILE}: missing accessToken or personUrn`);
+  }
+  return { ...stored, source: 'file' };
 }
 
 export function apiHeaders(auth: LinkedInAuth) {

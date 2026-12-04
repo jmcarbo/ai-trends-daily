@@ -116,6 +116,9 @@ async function loadAuth() {
 
   if (!existsSync(TOKEN_FILE)) throw new Error(`Missing ${TOKEN_FILE}. Run: node scripts/linkedin_oauth.mjs`);
   const token = JSON.parse(readFileSync(TOKEN_FILE, 'utf8'));
+  if (typeof token?.accessToken !== 'string' || !token.accessToken || typeof token?.personUrn !== 'string' || !token.personUrn) {
+    throw new Error(`invalid token file ${TOKEN_FILE}: missing accessToken or personUrn`);
+  }
   const expires = Date.parse(token.expiresAt);
   if (!Number.isFinite(expires) || expires < Date.now()) {
     throw new Error(`Token expired or invalid (${token.expiresAt}). Run: node scripts/linkedin_renew.mjs`);
@@ -215,7 +218,11 @@ export async function deletePost(urn) {
     method: 'DELETE',
     headers: headers(auth, false),
   });
-  if (res.status !== 204) throw new Error(`delete ${res.status}: ${await res.text()}`);
+  if (res.status !== 204) {
+    const error = new Error(`delete ${res.status}: ${await res.text()}`);
+    error.status = res.status;
+    throw error;
+  }
   return true;
 }
 
@@ -323,6 +330,7 @@ async function main() {
     return;
   }
 
+  if (options.date && options.latest) throw new Error('pass --date or --latest, not both');
   const date = options.date ?? (options.latest ? findLatestEdition() : null);
   if (!date) throw new Error('Pass --date YYYY-MM-DD or --latest');
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`--date must be YYYY-MM-DD, got ${date}`);
@@ -388,7 +396,7 @@ async function main() {
     } catch (error) {
       // A post removed by hand is fine; any other failure must stop the
       // replace before a duplicate is published.
-      if (!/404/.test(error.message)) throw error;
+      if (error.status !== 404) throw error;
     }
     // The old post is gone. If the new publish fails, leaving the old ledger
     // would make every later run think the edition is still live.
@@ -424,7 +432,10 @@ async function main() {
     });
     console.log('MARKER', markerPath);
   } catch (error) {
-    throw new Error(`post is live at ${result.url} but the ledger was not written (${error.message}); do not re-run without --force`);
+    throw new Error(
+      `post is live at ${result.url} but the ledger was not written (${error.message}); ` +
+      `create ${markerPath} with {"postUrn":"${result.postUrn}"} before re-running`,
+    );
   }
 }
 

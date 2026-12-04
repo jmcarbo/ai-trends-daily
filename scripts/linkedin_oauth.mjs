@@ -16,8 +16,9 @@ const APP_ID = process.env.LINKEDIN_APP_ID ?? '265197295';
 const REDIRECT_URI = process.env.LINKEDIN_REDIRECT_URI ?? 'http://localhost:8765/callback';
 
 for (const dir of new Set([path.dirname(APP_FILE), path.dirname(TOKEN_FILE)])) {
+  const created = !existsSync(dir);
   mkdirSync(dir, { recursive: true, mode: 0o700 });
-  chmodSync(dir, 0o700);
+  if (created || dir === path.join(ROOT, '.secrets')) chmodSync(dir, 0o700);
 }
 
 const browser = await chromium.connectOverCDP(process.env.CDP_URL ?? 'http://127.0.0.1:9222');
@@ -110,6 +111,7 @@ if (returnedState !== state) throw new Error('OAuth state mismatch');
 
 const tokenRes = await fetch('https://www.linkedin.com/oauth/v2/accessToken', {
   method: 'POST',
+  signal: AbortSignal.timeout(20_000),
   headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
   body: new URLSearchParams({
     grant_type: 'authorization_code',
@@ -127,6 +129,7 @@ if (!tokenRes.ok || !token.access_token) {
 
 const meRes = await fetch('https://api.linkedin.com/v2/userinfo', {
   headers: { Authorization: `Bearer ${token.access_token}` },
+  signal: AbortSignal.timeout(20_000),
 });
 const me = await meRes.json();
 if (!meRes.ok) {

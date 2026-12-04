@@ -7,8 +7,8 @@
 //
 // The token is never printed and is passed to `gh` over stdin, never argv.
 import { spawnSync } from 'node:child_process';
-import { chmodSync, existsSync, readFileSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
+import { chmodSync, existsSync, readFileSync, realpathSync } from 'node:fs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 import { parseOptions, UsageError } from './lib/cli.mjs';
 
@@ -17,16 +17,7 @@ const TOKEN_FILE = path.isAbsolute(process.env.LINKEDIN_TOKEN_FILE ?? '')
   ? process.env.LINKEDIN_TOKEN_FILE
   : path.join(ROOT, process.env.LINKEDIN_TOKEN_FILE ?? '.secrets/linkedin-token.json');
 
-let OPTIONS;
-try {
-  OPTIONS = parseOptions(process.argv, 2, {
-    flags: ['check', 'sync', 'force', 'no-gh', 'live', 'require-expiry'],
-    values: ['min-days', 'repo'],
-  });
-} catch (error) {
-  console.error('ERROR', error.message);
-  process.exit(error instanceof UsageError ? 2 : 1);
-}
+let OPTIONS = {};
 
 function loadAuth() {
   const token = process.env.LINKEDIN_ACCESS_TOKEN;
@@ -38,7 +29,11 @@ function loadAuth() {
     return { accessToken: token, personUrn, expiresAt: process.env.LINKEDIN_TOKEN_EXPIRES_AT ?? '' };
   }
   if (!existsSync(TOKEN_FILE)) return null;
-  return JSON.parse(readFileSync(TOKEN_FILE, 'utf8'));
+  const stored = JSON.parse(readFileSync(TOKEN_FILE, 'utf8'));
+  if (typeof stored?.accessToken !== 'string' || !stored.accessToken || typeof stored?.personUrn !== 'string' || !stored.personUrn) {
+    throw new Error(`invalid token file ${TOKEN_FILE}: missing accessToken or personUrn`);
+  }
+  return stored;
 }
 
 function fail(message) {
@@ -113,6 +108,16 @@ async function validateLive(token) {
 }
 
 async function main() {
+  try {
+    OPTIONS = parseOptions(process.argv, 2, {
+      flags: ['check', 'sync', 'force', 'no-gh', 'live', 'require-expiry'],
+      values: ['min-days', 'repo'],
+    });
+  } catch (error) {
+    console.error('ERROR', error.message);
+    process.exit(error instanceof UsageError ? 2 : 1);
+  }
+
   const checkOnly = Boolean(OPTIONS.check);
   const syncOnly = Boolean(OPTIONS.sync);
   if (checkOnly && syncOnly) throw new Error('--check and --sync are mutually exclusive');
@@ -185,7 +190,18 @@ async function main() {
   console.log('DONE: access token valid until', renewed.expiresAt);
 }
 
-main().catch((error) => {
-  console.error('ERROR', error.message);
-  process.exit(error instanceof UsageError ? 2 : 1);
-});
+function invokedDirectly() {
+  if (!process.argv[1]) return false;
+  try {
+    return import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href;
+  } catch {
+    return false;
+  }
+}
+
+if (invokedDirectly()) {
+  main().catch((error) => {
+    console.error('ERROR', error.message);
+    process.exit(error instanceof UsageError ? 2 : 1);
+  });
+}
