@@ -91,7 +91,9 @@ while (Date.now() < deadline) {
 }
 
 if (!code) {
-  console.log('NO CODE. Current page:', page.url());
+  const safeUrl = new URL(page.url());
+  safeUrl.search = safeUrl.search ? '?<redacted>' : '';
+  console.log('NO CODE. Current page:', safeUrl.toString());
   console.log((await page.evaluate(() => document.body.innerText)).split('\n').filter(Boolean).slice(0, 30).join('\n'));
   console.log('Complete the consent in Chrome, then re-run this script.');
   await browser.close();

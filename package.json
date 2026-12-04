@@ -14,11 +14,15 @@
   },
   "scripts": {
     "test:e2e": "e2e run",
+    "security:scan": "python3 scripts/scan_secrets.py",
     "linkedin:page": "node scripts/linkedin_page_setup.mjs",
     "linkedin:app": "node scripts/linkedin_app_setup.mjs",
     "linkedin:products": "node scripts/linkedin_enable_products.mjs",
     "linkedin:auth": "node scripts/linkedin_oauth.mjs",
+    "linkedin:check": "node scripts/linkedin_renew.mjs --check",
+    "linkedin:renew": "node scripts/linkedin_renew.mjs",
+    "linkedin:sync": "node scripts/linkedin_renew.mjs --sync",
     "linkedin:publish": "node scripts/linkedin_publish.mjs publish",
-    "linkedin:test-post": "node scripts/linkedin_publish.mjs text --text \"AI Trends Daily API connection check. Removed automatically.\" --visibility CONNECTIONS"
+    "linkedin:dry": "node scripts/linkedin_publish.mjs publish --latest --dry-run"
   }
 }

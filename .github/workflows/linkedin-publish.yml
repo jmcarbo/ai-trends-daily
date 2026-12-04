@@ -1,0 +1,188 @@
+name: Publish to LinkedIn
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Edition date (YYYY-MM-DD); blank publishes the latest rendered edition"
+        required: false
+        default: ""
+      visibility:
+        description: "Post visibility"
+        type: choice
+        options: [PUBLIC, CONNECTIONS]
+        default: PUBLIC
+      dry_run:
+        description: "Validate without calling the LinkedIn API"
+        type: boolean
+        default: false
+      force:
+        description: "Replace an already-published edition (deletes the old post first)"
+        type: boolean
+        default: false
+  workflow_run:
+    workflows: ["Generate Daily AI Trends Graphics"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: linkedin-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    # Manual runs always publish. Scheduled runs publish only for a successful
+    # main-branch generation when LINKEDIN_AUTOPUBLISH is "true".
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      vars.LINKEDIN_AUTOPUBLISH == 'true'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: linkedin
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+
+      - name: Check LinkedIn credentials
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ vars.LINKEDIN_PERSON_URN }}
+          VISIBILITY: ${{ github.event.inputs.visibility || vars.LINKEDIN_VISIBILITY || 'PUBLIC' }}
+        run: |
+          if [ -z "$LINKEDIN_ACCESS_TOKEN" ] || [ -z "$LINKEDIN_PERSON_URN" ]; then
+            echo "::error::Missing LINKEDIN_ACCESS_TOKEN secret or LINKEDIN_PERSON_URN variable. Run 'node scripts/linkedin_renew.mjs' locally."
+            exit 1
+          fi
+          case "$VISIBILITY" in
+            PUBLIC|CONNECTIONS) ;;
+            *) echo "::error::LINKEDIN_VISIBILITY must be PUBLIC or CONNECTIONS, got '$VISIBILITY'"; exit 1 ;;
+          esac
+
+      - name: Check token expiry
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ vars.LINKEDIN_PERSON_URN }}
+          LINKEDIN_TOKEN_EXPIRES_AT: ${{ vars.LINKEDIN_TOKEN_EXPIRES_AT }}
+        run: node scripts/linkedin_renew.mjs --check --min-days 1
+
+      - name: Publish edition
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ vars.LINKEDIN_PERSON_URN }}
+          LINKEDIN_TOKEN_EXPIRES_AT: ${{ vars.LINKEDIN_TOKEN_EXPIRES_AT }}
+          INPUT_DATE: ${{ github.event.inputs.date }}
+          VISIBILITY: ${{ github.event.inputs.visibility || vars.LINKEDIN_VISIBILITY || 'PUBLIC' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          ARGS=(publish)
+          if [ -n "${INPUT_DATE:-}" ]; then
+            ARGS+=(--date "$INPUT_DATE")
+          else
+            ARGS+=(--latest)
+          fi
+          ARGS+=(--visibility "$VISIBILITY")
+          if [ "$DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          if [ "$FORCE" = "true" ]; then
+            ARGS+=(--force)
+          fi
+          if [ "$EVENT" = "workflow_run" ]; then
+            ARGS+=(--if-published=skip)
+          fi
+          node scripts/linkedin_publish.mjs "${ARGS[@]}" | tee publish-output.txt
+          {
+            echo "### LinkedIn publish"
+            echo '```'
+            cat publish-output.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          rm -f publish-output.txt
+
+      - name: Upload post record
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: linkedin-post-record
+          path: editions/**/linkedin-post.json
+          if-no-files-found: ignore
+          retention-days: 1
+
+  record:
+    needs: publish
+    if: ${{ needs.publish.result == 'success' && github.event.inputs.dry_run != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Download post record
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: linkedin-post-record
+          path: .
+        continue-on-error: true
+
+      - name: Commit post record
+        run: |
+          set -euo pipefail
+          if ! git status --porcelain -- 'editions/**/linkedin-post.json' | grep -q .; then
+            echo "No post record to commit."
+            exit 0
+          fi
+          EDITION=$(git status --porcelain -- 'editions/**/linkedin-post.json' | sed -n 's#^?? editions/\([0-9][0-9]*/[0-9][0-9]*/[0-9][0-9]*\)/linkedin-post.json#\1#p' | head -1)
+          EDITION=${EDITION:-$(date -u +%Y-%m-%d)}
+          EDITION=${EDITION//\//-}
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- 'editions/**/linkedin-post.json'
+          git commit -m "publish: record LinkedIn post ${EDITION}"
+
+          pushed=0
+          for attempt in 1 2 3; do
+            if git push 2>push.err; then pushed=1; break; fi
+            if grep -qiE 'rejected|fetch first|non-fast-forward' push.err; then
+              git rebase --abort 2>/dev/null || true
+              if ! git pull --rebase --autostash; then
+                git rebase --abort 2>/dev/null || true
+                break
+              fi
+            else
+              break
+            fi
+          done
+          if [ "$pushed" != "1" ]; then
+            echo "::error::Post is live but its ledger entry could not be pushed: $(cat push.err)"
+            {
+              echo "### LinkedIn post needs manual ledger commit"
+              grep -ho '"postUrn": "[^"]*"' editions/*/*/*/linkedin-post.json || true
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi

@@ -434,7 +434,10 @@ Edit [`config.json`](config.json) to adjust the `timezone`, `window_hours`, `pag
 ai-trends-daily/
 ├── .github/workflows/
 │   ├── daily.yml               # Scheduled + manual daily GitHub Actions runner
-│   └── pages.yml               # Static site build & GitHub Pages deployment workflow
+│   ├── pages.yml               # Static site build & GitHub Pages deployment workflow
+│   ├── linkedin-publish.yml    # Manual/scheduled LinkedIn publishing via the official API
+│   ├── linkedin-token-health.yml # Weekly token-expiry reminder
+│   └── security.yml            # Secret scan on push, PR, and weekly
 ├── LICENSE                     # MIT License
 ├── config.json                 # Public feed definitions, thresholds, Pages URL, and colophon lemma
 ├── requirements.txt            # Minimal runtime dependency (playwright)
@@ -453,12 +456,16 @@ ai-trends-daily/
 │   ├── build_pages.py          # Zero-CDN static site generator (_site/) for GitHub Pages
 │   ├── audit_pages.py          # Zero-dependency _site/ link, SEO, XML, and asset auditor
 │   ├── audit_repo.py           # Zero-dependency link, case-safety, and binary asset auditor
+│   ├── scan_secrets.py         # Credential scan over tracked files and full git history
 │   ├── linkedin_page_setup.mjs # Pre-fills LinkedIn Page creation (one-time)
 │   ├── linkedin_app_setup.mjs  # Creates the developer app (one-time)
 │   ├── linkedin_enable_products.mjs # Enables Share on LinkedIn + OIDC
 │   ├── linkedin_oauth.mjs      # OAuth consent -> .secrets/linkedin-token.json
-│   └── linkedin_publish.mjs    # Publishes/deletes posts via /rest/posts and /rest/images
+│   ├── linkedin_renew.mjs      # Expiry check/renewal + GitHub secret sync
+│   ├── linkedin_publish.mjs    # Publishes/deletes posts via /rest/posts and /rest/images
+│   └── render_app_logo.mjs     # Square app logo renderer
 ├── tests/
+│   ├── linkedin-auth.ts        # Shared env-or-file credential loader for e2e
 │   ├── linkedin-api.e2e.ts     # e2e: token identity, scope, image-upload contract
 │   ├── linkedin-publish.e2e.ts # e2e (opt-in): publish + delete a real CONNECTIONS post
 │   └── run_tests.py            # Zero-network unit test suite
@@ -472,11 +479,16 @@ Editions are published through LinkedIn's official **Share on LinkedIn** (`w_mem
 ```bash
 npm install
 npm run linkedin:auth                            # OAuth consent -> .secrets/linkedin-token.json
+npm run linkedin:check                           # days left; exits 1 when renewal is due
+npm run linkedin:renew                           # consent when due, then sync GitHub secrets
 npm run linkedin:publish -- --date 2026-12-04    # PNG + caption via /rest/posts
 npm run test:e2e                                # token + image-upload contract, no model needed
+npm run security:scan                           # tracked files + full git history
 ```
 
-See [`docs/LINKEDIN.md`](docs/LINKEDIN.md) for the Page/app identifiers, scopes, token lifetime, re-authorization, and security notes.
+GitHub Actions: `Publish to LinkedIn` runs manually (date, visibility, dry-run) and after the daily generator when the `LINKEDIN_AUTOPUBLISH` variable is `true`; `LinkedIn token health` reminds you before expiry; `Secret scan` runs on every push and weekly. The publish job records `editions/YYYY/MM/DD/linkedin-post.json` and commits it, so re-runs cannot double-post.
+
+See [`docs/LINKEDIN.md`](docs/LINKEDIN.md) for the Page/app identifiers, scopes, token lifetime, renewal, CI setup, and security notes.
 
 ## License
 

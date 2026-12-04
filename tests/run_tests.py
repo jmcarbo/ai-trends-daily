@@ -8,6 +8,7 @@ import json
 import os
 import re
 import struct
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -587,6 +588,55 @@ class TestAiTrendsDailyRepo(unittest.TestCase):
         self.assertIn("docs/LINKEDIN.md", text)
         self.assertIn("linkedin_publish.mjs", text)
         self.assertIn("linkedin_oauth.mjs", text)
+        self.assertIn("linkedin_renew.mjs", text)
+        self.assertIn("scan_secrets.py", text)
+
+    def test_no_secrets_in_tracked_files(self) -> None:
+        import scan_secrets
+
+        self.assertEqual(scan_secrets.scan_tree(), [])
+
+    def test_secret_scanner_catches_binary_known_and_unreachable(self) -> None:
+        import scan_secrets
+
+        def git(*args: str, cwd: Path) -> None:
+            subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            git("init", "-q", cwd=root)
+            git("config", "user.email", "scanner@example.test", cwd=root)
+            git("config", "user.name", "scanner", cwd=root)
+
+            (root / "canary.bin").write_bytes(b"\x00AQV" + b"A" * 70)
+            (root / ".env").write_text("CLIENT_" + "SECRET=Zx9QwErTyUiOpAsDfGhJkLzXcVbNm\n")
+            git("add", "-A", cwd=root)
+            findings = scan_secrets.scan_tree(root)
+            self.assertTrue(any("canary.bin" in item for item in findings), findings)
+            self.assertTrue(any(".env" in item for item in findings), findings)
+
+            (root / "known.txt").write_text("EXACT-CANARY-VALUE-0123456789\n")
+            (root / ".secrets").mkdir()
+            (root / ".secrets" / "linkedin-token.json").write_text(
+                json.dumps({"accessToken": "EXACT-CANARY-VALUE-0123456789", "clientSecret": "x" * 30})
+            )
+            git("add", "known.txt", cwd=root)
+            findings = scan_secrets.scan_tree(root)
+            self.assertTrue(
+                any("known-secret" in item and "known.txt" in item for item in findings), findings
+            )
+
+            git("commit", "-q", "-m", "canary", cwd=root)
+            git("update-ref", "-d", "HEAD", cwd=root)
+            git("reflog", "expire", "--expire=now", "--all", cwd=root)
+            findings = scan_secrets.scan_history(root)
+            self.assertTrue(any("canary.bin" in item for item in findings), findings)
+
+            (root / "staged.txt").write_text("AQV" + "B" * 70 + "\n")
+            git("add", "staged.txt", cwd=root)
+            git("rm", "--cached", "-q", "staged.txt", cwd=root)
+            findings = scan_secrets.scan_history(root)
+            self.assertTrue(any("dangling blob" in item for item in findings), findings)
 
 
 if __name__ == "__main__":
