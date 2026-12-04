@@ -157,7 +157,8 @@ jobs:
             echo "No post record to commit."
             exit 0
           fi
-          EDITION=$(git status --porcelain -- 'editions/**/linkedin-post.json' | sed -n 's#^?? editions/\([0-9][0-9]*/[0-9][0-9]*/[0-9][0-9]*\)/linkedin-post.json#\1#p' | head -1)
+          CHANGED=$(git status --porcelain -- 'editions/**/linkedin-post.json' | awk '{print $2}' | head -1)
+          EDITION=$(printf '%s\n' "$CHANGED" | sed -n 's#^editions/\([0-9][0-9]*/[0-9][0-9]*/[0-9][0-9]*\)/linkedin-post.json#\1#p')
           EDITION=${EDITION:-$(date -u +%Y-%m-%d)}
           EDITION=${EDITION//\//-}
           git config user.name "github-actions[bot]"

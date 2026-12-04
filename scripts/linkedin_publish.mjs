@@ -390,6 +390,9 @@ async function main() {
       // replace before a duplicate is published.
       if (!/404/.test(error.message)) throw error;
     }
+    // The old post is gone. If the new publish fails, leaving the old ledger
+    // would make every later run think the edition is still live.
+    unlinkSync(markerPath);
   }
 
   const result = await publishPost({
