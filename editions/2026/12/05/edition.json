@@ -1,0 +1,575 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-05",
+  "edition_number": 35,
+  "generated_at": "2026-12-05T07:33:09Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "OPEN-WEIGHTS WAVE",
+    "tagline": "Qwen4-35B-A3B, HF Model, and OpenAI: Smooth lead today.",
+    "pulse_index": 88,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+2 vs prior day · 2 surging",
+    "dominant_pillar": "opensource"
+  },
+  "source_health": {
+    "ok": 19,
+    "degraded": 1,
+    "unavailable": 3,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml",
+      "rss_deepmind"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 297,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 12
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 33,
+      "trend_count": 2,
+      "signal_count": 40
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 2
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 15
+    }
+  ],
+  "trends": [
+    {
+      "id": "qwen4-35b-a3b",
+      "rank": 1,
+      "category": "opensource",
+      "heat": 95,
+      "velocity": 84,
+      "raw_heat": 89,
+      "stage": "breaking",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 8,
+        "days_active": 2
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Qwen4-35B-A3B",
+      "bubble_meta": "H95 · 982 HN · 2/5",
+      "headline": "Qwen4-35B-A3B",
+      "why_it_matters": "Drew 982 points and 240 comments across HuggingFace and Hacker News.",
+      "plain_headline": "Qwen4-35B-A3B.",
+      "key_metric": "982 HN · 240 cmt",
+      "detail": "Qwen4-35B-A3B",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "code",
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_940d18f0"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Qwen4-35B-A3B",
+          "publisher": "HuggingFace",
+          "family": "community",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "metric_label": "982 pts · 240 cmt"
+        }
+      ],
+      "plain_summary": "Drew 982 points and 240 comments across HuggingFace and Hacker News."
+    },
+    {
+      "id": "hf-model",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 90,
+      "velocity": 68,
+      "raw_heat": 89,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "HF Model",
+      "bubble_meta": "H90 · 127 HF · 2/5",
+      "headline": "HF Model: black-forest-labs/flung-8b",
+      "why_it_matters": "text-generation · transformers · 223 dl.",
+      "plain_headline": "HF Model",
+      "key_metric": "127 HF likes",
+      "detail": "text-generation · transformers · 223 dl",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "code",
+          "research"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_77f5988d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model: black-forest-labs/flung-8b",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "metric_label": "127 · trend 95"
+        },
+        {
+          "label": "Towards Training Your Language Flow Model",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2612.06003",
+          "metric_label": "5 ▲ HF Paper"
+        }
+      ]
+    },
+    {
+      "id": "openai-smooth",
+      "rank": 3,
+      "category": "research",
+      "heat": 84,
+      "velocity": 70,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "OpenAI: Smooth",
+      "bubble_meta": "H84 · 169 HN · 1/5",
+      "headline": "OpenAI: Smooth four-dimensional Poincaré",
+      "why_it_matters": "169 HN pts and 90 replies via GitHub.",
+      "plain_headline": "OpenAI: Smooth",
+      "key_metric": "169 HN · 90 cmt",
+      "detail": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1c3e9165"
+        ]
+      },
+      "sources": [
+        {
+          "label": "OpenAI: Smooth four-dimensional Poincaré",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "metric_label": "169 pts · 90 cmt"
+        },
+        {
+          "label": "OpenAI math papers: exotic four-spheres, smooth",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "metric_label": "97 pts · 1 cmt"
+        }
+      ]
+    },
+    {
+      "id": "my-openai-dot",
+      "rank": 4,
+      "category": "industry",
+      "heat": 80,
+      "velocity": 60,
+      "raw_heat": 90,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "My OpenAI Dot",
+      "bubble_meta": "H80 · 481 HN · 1/5",
+      "headline": "My OpenAI Dot made a discovery without",
+      "why_it_matters": "481 HN pts and 203 replies via Echo.",
+      "plain_headline": "My OpenAI Dot made",
+      "key_metric": "481 HN · 203 cmt",
+      "detail": "My OpenAI Dot made a discovery without me asking",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2ced144c"
+        ]
+      },
+      "sources": [
+        {
+          "label": "My OpenAI Dot made a discovery without me",
+          "publisher": "Echo",
+          "family": "community",
+          "url": "https://echo.ls/dots-cwc/",
+          "metric_label": "481 pts · 203 cmt"
+        }
+      ]
+    },
+    {
+      "id": "silicon-valley",
+      "rank": 5,
+      "category": "industry",
+      "heat": 75,
+      "velocity": 40,
+      "raw_heat": 68,
+      "stage": "emerging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -6,
+        "days_active": 2
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Silicon Valley",
+      "bubble_meta": "H75 · 30 HN · 2/5",
+      "headline": "Silicon Valley, is this your king?",
+      "why_it_matters": "30 HN pts and 9 replies via The Verge.",
+      "plain_headline": "Silicon Valley",
+      "key_metric": "30 HN · 9 cmt",
+      "detail": "Silicon Valley, is this your king?",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "press"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_81525806"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Silicon Valley, is this your king?",
+          "publisher": "The Verge",
+          "family": "community",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "metric_label": "30 pts · 9 cmt"
+        }
+      ]
+    },
+    {
+      "id": "openai-s-matrix",
+      "rank": 6,
+      "category": "research",
+      "heat": 69,
+      "velocity": 45,
+      "raw_heat": 71,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "OpenAI's matrix",
+      "bubble_meta": "H69 · 166 HN · 1/5",
+      "headline": "OpenAI's matrix multiplication paper",
+      "why_it_matters": "166 HN pts and 25 replies via Newscientist.",
+      "plain_headline": "OpenAI's matrix",
+      "key_metric": "166 HN · 25 cmt",
+      "detail": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6359d778"
+        ]
+      },
+      "sources": [
+        {
+          "label": "OpenAI's matrix multiplication paper solved",
+          "publisher": "Newscientist",
+          "family": "community",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "metric_label": "166 pts · 25 cmt"
+        }
+      ]
+    },
+    {
+      "id": "measuring-model",
+      "rank": 7,
+      "category": "models",
+      "heat": 65,
+      "velocity": 40,
+      "raw_heat": 71,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Measuring model",
+      "bubble_meta": "H65 · 165 HN · 1/5",
+      "headline": "Measuring model capabilities for pacing",
+      "why_it_matters": "165 HN pts and 81 replies via Anthropic.",
+      "plain_headline": "Measuring model capabilities",
+      "key_metric": "165 HN · 81 cmt",
+      "detail": "Measuring model capabilities for pacing the frontier",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3267369d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Measuring model capabilities for pacing",
+          "publisher": "Anthropic",
+          "family": "community",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "metric_label": "165 pts · 81 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-did-ai-rediscover-a-1",
+      "category": "industry",
+      "velocity": 11,
+      "heat": 74,
+      "headline": "Did AI rediscover a cryptographic attack NSA had known",
+      "metric_label": "858 pts · 596 cmt",
+      "url": "https://an.dywa.ng/ecc.html",
+      "cluster_id": "c_28b623dd"
+    },
+    {
+      "id": "amb-claude-still-falls-f-2",
+      "category": "industry",
+      "velocity": 13,
+      "heat": 74,
+      "headline": "Claude still falls for old jailbreak exploits",
+      "metric_label": "346 pts · 195 cmt",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "cluster_id": "c_977b13d5"
+    },
+    {
+      "id": "amb-google-sent-me-to-co-3",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "Google sent me to collections",
+      "metric_label": "589 pts · 328 cmt",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "cluster_id": "c_fd55e5d2"
+    },
+    {
+      "id": "amb-hf-space-harness-hub-4",
+      "category": "opensource",
+      "velocity": 32,
+      "heat": 74,
+      "headline": "HF Space: harness-hub/harness-leaderboard",
+      "metric_label": "604 · space",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "cluster_id": "c_c9deb508"
+    },
+    {
+      "id": "amb-intellectual-debt-af-5",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "Intellectual Debt After Generative AI",
+      "metric_label": "551 pts · 379 cmt",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "cluster_id": "c_25e8d717"
+    },
+    {
+      "id": "amb-hf-dataset-nvidia-si-6",
+      "category": "opensource",
+      "velocity": 19,
+      "heat": 74,
+      "headline": "HF Dataset: nvidia/simready-assets",
+      "metric_label": "1933 · dataset",
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "cluster_id": "c_5c927fa8"
+    },
+    {
+      "id": "amb-fears-over-openai-mi-7",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 72,
+      "headline": "Fears over OpenAI missing revenue targets prompt tech",
+      "metric_label": "258 pts · 148 cmt",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "cluster_id": "c_f51f5f4d"
+    },
+    {
+      "id": "amb-openai-is-struggling-8",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "OpenAI Is Struggling to Raise Capital",
+      "metric_label": "362 pts · 334 cmt",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "cluster_id": "c_0f95fa92"
+    },
+    {
+      "id": "amb-i-quit-big-tech-to-b-9",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "I quit big tech to build with AI",
+      "metric_label": "849 pts · 466 cmt",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "cluster_id": "c_6adc200f"
+    },
+    {
+      "id": "amb-hf-space-kandinskyla-10",
+      "category": "opensource",
+      "velocity": 13,
+      "heat": 74,
+      "headline": "HF Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "metric_label": "272 · space",
+      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "cluster_id": "c_74e5f774"
+    },
+    {
+      "id": "amb-okimesem1983-blender-11",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 73,
+      "headline": "okimesem1983/blender-ai-mcp-addon",
+      "metric_label": "473 (473/d)",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "cluster_id": "c_2116936d"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "blender-ai-mcp-addon",
+      "note": "AI assistant and MCP server for Blender.",
+      "metric": "473 GH stars",
+      "category": "opensource",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "detail": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2116936d"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Towards Training Your Language",
+      "note": "A scalable training recipe for language flow models.",
+      "metric": "5 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.06003",
+      "detail": "A scalable training recipe for language flow models enables an 8B model to retain quality under parallel decoding and be distilled for speed-ups, showing viability for general-purpose language modeling.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_77f5988d"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "HF Model",
+      "note": "text-generation · transformers · 223 dl.",
+      "metric": "127 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "detail": "text-generation · transformers · 223 dl",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_77f5988d"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$76K",
+      "note": "Google sent me to collections.",
+      "plain_note": "Google sent me to collections.",
+      "source_label": "Reddit · Dec 5",
+      "category": "industry",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "detail": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_fd55e5d2"
+        ]
+      }
+    }
+  ]
+}

@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**4 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**5 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 49 (Dec 1 – Dec 4) — 4 editions
+## Week 49 (Dec 1 – Dec 5) — 5 editions
 
 *ISO Week 49 continues from [November 2026](../11/README.md).*
 
@@ -20,6 +20,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="05/README.md"><strong>2026-12-05</strong></a><br>Ed. #035</td>
+      <td align="center"><a href="05/linkedin.png"><img src="05/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-05"></a></td>
+      <td align="center"><a href="05/edition.png"><img src="05/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-05"></a></td>
+      <td><strong>Qwen4-35B-A3B</strong><br>Pulse <strong>88</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="05/README.md">Day Briefing</a> · <a href="05/linkedin.png">LinkedIn PNG</a> · <a href="05/edition.png">Broadsheet PNG</a> · <a href="05/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="04/README.md"><strong>2026-12-04</strong></a><br>Ed. #034</td>
       <td align="center"><a href="04/linkedin.png"><img src="04/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-04"></a></td>
