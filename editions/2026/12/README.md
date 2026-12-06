@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**5 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**6 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 49 (Dec 1 – Dec 5) — 5 editions
+## Week 49 (Dec 1 – Dec 6) — 6 editions
 
 *ISO Week 49 continues from [November 2026](../11/README.md).*
 
@@ -20,6 +20,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="06/README.md"><strong>2026-12-06</strong></a><br>Ed. #036</td>
+      <td align="center"><a href="06/linkedin.png"><img src="06/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-06"></a></td>
+      <td align="center"><a href="06/edition.png"><img src="06/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-06"></a></td>
+      <td><strong>Joint statement from Anthropic and OpenAI on recent</strong><br>Pulse <strong>89</strong> (SEISMIC) · AGENT TOOLING SURGE<br><a href="06/README.md">Day Briefing</a> · <a href="06/linkedin.png">LinkedIn PNG</a> · <a href="06/edition.png">Broadsheet PNG</a> · <a href="06/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="05/README.md"><strong>2026-12-05</strong></a><br>Ed. #035</td>
       <td align="center"><a href="05/linkedin.png"><img src="05/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-05"></a></td>

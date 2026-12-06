@@ -1,0 +1,588 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-06",
+  "edition_number": 36,
+  "generated_at": "2026-12-06T07:32:52Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "AGENT TOOLING SURGE",
+    "tagline": "Joint statement, HF Model, and Anthropic is not lead today.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+1 vs prior day · 3 surging",
+    "dominant_pillar": "agents"
+  },
+  "source_health": {
+    "ok": 19,
+    "degraded": 1,
+    "unavailable": 3,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml",
+      "rss_import_ai"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 280,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 17,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 11
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 46
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 2
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 10
+    }
+  ],
+  "trends": [
+    {
+      "id": "joint-statement",
+      "rank": 1,
+      "category": "models",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 97,
+      "stage": "sustained",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 4,
+        "days_active": 3
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Joint statement",
+      "bubble_meta": "H96 · 1060 HN · 2/5",
+      "headline": "Joint statement from Anthropic and OpenAI on recent",
+      "why_it_matters": "Drew 1060 points and 719 comments across Anthropic and Hacker News.",
+      "plain_headline": "Joint statement from Anthropic and OpenAI.",
+      "key_metric": "1060 HN · 719 cmt",
+      "detail": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 3
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cf520d8e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Joint statement from Anthropic and OpenAI",
+          "publisher": "Anthropic",
+          "family": "community",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "metric_label": "1060 pts · 719 cmt"
+        },
+        {
+          "label": "Joint statement from OpenAI and Anthropic",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "metric_label": "90 pts · 3 cmt"
+        },
+        {
+          "label": "Joint statement from OpenAI and Anthropic",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "metric_label": "OpenAI"
+        }
+      ],
+      "plain_summary": "Drew 1060 points and 719 comments across Anthropic and Hacker News."
+    },
+    {
+      "id": "hf-model",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 91,
+      "velocity": 80,
+      "raw_heat": 89,
+      "stage": "sustained",
+      "delta": {
+        "direction": "flat",
+        "heat_delta": 1,
+        "days_active": 2
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "HF Model",
+      "bubble_meta": "H91 · 229 HF · 2/5",
+      "headline": "HF Model: black-forest-labs/flung-8b",
+      "why_it_matters": "text-generation · transformers · 621 dl.",
+      "plain_headline": "HF Model",
+      "key_metric": "229 HF likes",
+      "detail": "text-generation · transformers · 621 dl",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "code",
+          "research"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_77f5988d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model: black-forest-labs/flung-8b",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "metric_label": "229 · trend 164"
+        },
+        {
+          "label": "Towards Training Your Language Flow Model",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2612.06003",
+          "metric_label": "7 ▲ HF Paper"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-is-not",
+      "rank": 3,
+      "category": "agents",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Anthropic is not",
+      "bubble_meta": "H85 · 341 HN · 1/5",
+      "headline": "Anthropic is not living up",
+      "why_it_matters": "341 HN pts and 230 replies via Lesswrong.",
+      "plain_headline": "Anthropic is not living up",
+      "key_metric": "341 HN · 230 cmt",
+      "detail": "Anthropic is not living up to its ideals",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3cf354df"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic is not living up to its ideals",
+          "publisher": "Lesswrong",
+          "family": "community",
+          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+          "metric_label": "341 pts · 230 cmt"
+        }
+      ]
+    },
+    {
+      "id": "mai-transcribe-2-5",
+      "rank": 4,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 78,
+      "raw_heat": 77,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "MAI Transcribe 2.5",
+      "bubble_meta": "H81 · 164 HN · 1/5",
+      "headline": "MAI Transcribe 2.5",
+      "why_it_matters": "164 HN pts and 36 replies via Microsoft.",
+      "plain_headline": "MAI Transcribe 2.5",
+      "key_metric": "164 HN · 36 cmt",
+      "detail": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6a7d3656"
+        ]
+      },
+      "sources": [
+        {
+          "label": "MAI Transcribe 2.5: The new frontier of speech",
+          "publisher": "Microsoft",
+          "family": "community",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "metric_label": "164 pts · 36 cmt"
+        }
+      ]
+    },
+    {
+      "id": "mistral-vibe",
+      "rank": 5,
+      "category": "agents",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 77,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Mistral Vibe",
+      "bubble_meta": "H76 · 381 HN · 1/5",
+      "headline": "Mistral Vibe: The coding agent for chonky",
+      "why_it_matters": "381 HN pts and 131 replies via Mistral.",
+      "plain_headline": "Mistral Vibe: The coding",
+      "key_metric": "381 HN · 131 cmt",
+      "detail": "Mistral Vibe: The coding agent for chonky codebases",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5e0b8e73"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Mistral Vibe: The coding agent for chonky",
+          "publisher": "Mistral",
+          "family": "community",
+          "url": "https://mistral.ai/products/vibe/",
+          "metric_label": "381 pts · 131 cmt"
+        }
+      ]
+    },
+    {
+      "id": "brazil-sends-google",
+      "rank": 6,
+      "category": "industry",
+      "heat": 70,
+      "velocity": 43,
+      "raw_heat": 73,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Brazil Sends Google",
+      "bubble_meta": "H70 · 179 HN · 1/5",
+      "headline": "Brazil Sends Google the Bill for YouTube's",
+      "why_it_matters": "179 HN pts and 70 replies via Latinamericanpost.",
+      "plain_headline": "Brazil Sends Google the Bill",
+      "key_metric": "179 HN · 70 cmt",
+      "detail": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_94cee7c0"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Brazil Sends Google the Bill for YouTube's Fake",
+          "publisher": "Latinamericanpost",
+          "family": "community",
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+          "metric_label": "179 pts · 70 cmt"
+        }
+      ]
+    },
+    {
+      "id": "openai-smooth",
+      "rank": 7,
+      "category": "research",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 71,
+      "stage": "emerging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -18,
+        "days_active": 2
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "OpenAI: Smooth",
+      "bubble_meta": "H66 · 253 HN · 1/5",
+      "headline": "OpenAI: Smooth four-dimensional Poincaré",
+      "why_it_matters": "253 HN pts and 159 replies via GitHub.",
+      "plain_headline": "OpenAI: Smooth",
+      "key_metric": "253 HN · 159 cmt",
+      "detail": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1c3e9165"
+        ]
+      },
+      "sources": [
+        {
+          "label": "OpenAI: Smooth four-dimensional Poincaré",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "metric_label": "253 pts · 159 cmt"
+        },
+        {
+          "label": "OpenAI math papers: exotic four-spheres, smooth",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "metric_label": "97 pts · 1 cmt"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-i-gave-claude-a-100-1",
+      "category": "industry",
+      "velocity": 17,
+      "heat": 72,
+      "headline": "I gave Claude a $100 drone and some instructions",
+      "metric_label": "154 pts · 48 cmt",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "cluster_id": "c_4067f4c7"
+    },
+    {
+      "id": "amb-my-openai-dot-made-a-2",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 70,
+      "headline": "My OpenAI Dot made a discovery without me asking",
+      "metric_label": "801 pts · 415 cmt",
+      "url": "https://echo.ls/dots-cwc/",
+      "cluster_id": "c_2ced144c"
+    },
+    {
+      "id": "amb-hf-dataset-inception-3",
+      "category": "opensource",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "HF Dataset: Inception3D/HABI-12K",
+      "metric_label": "148 · dataset",
+      "url": "https://huggingface.co/datasets/Inception3D/HABI-12K",
+      "cluster_id": "c_8757f16e"
+    },
+    {
+      "id": "amb-hf-space-waitinghere-4",
+      "category": "opensource",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "HF Space: waitinghere/Krea2T-Revamped",
+      "metric_label": "276 · space",
+      "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
+      "cluster_id": "c_742982f1"
+    },
+    {
+      "id": "amb-claude-refuses-to-sh-5",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 66,
+      "headline": "Claude refuses to share information on Dario Amodei's wife",
+      "metric_label": "156 pts · 82 cmt",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "cluster_id": "c_dd698acc"
+    },
+    {
+      "id": "amb-hf-space-harness-hub-6",
+      "category": "opensource",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "HF Space: harness-hub/harness-leaderboard",
+      "metric_label": "620 · space",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "cluster_id": "c_c9deb508"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "790 · trend 405",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-kandinskyla-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: kandinskylab/Kandinsky-ImageSR-2.0",
+      "metric_label": "800 · trend 395",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "cluster_id": "c_088cef03"
+    },
+    {
+      "id": "amb-hf-model-prism-ml-te-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "metric_label": "1307 · trend 440",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "cluster_id": "c_0bf85bba"
+    },
+    {
+      "id": "amb-hf-model-google-cell-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: google/cellgemma-e4b",
+      "metric_label": "599 · trend 403",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "cluster_id": "c_1f2516f6"
+    },
+    {
+      "id": "amb-hf-model-orcarouter-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "metric_label": "458 · trend 211",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "cluster_id": "c_2a11b7c2"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "dictator-win",
+      "note": "Dictator for Windows: an AI agent for your PC.",
+      "metric": "759 GH stars",
+      "category": "opensource",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "detail": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0ef7774a"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Divide and Accelerate",
+      "note": "A training-free role-aware acceleration framework.",
+      "metric": "34 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.06310",
+      "detail": "A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trade-offs up to 10x FLOPs reduction.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_85761367"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "HF Dataset",
+      "note": "Trending HuggingFace dataset (Inception3D/HABI-12K).",
+      "metric": "148 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/datasets/Inception3D/HABI-12K",
+      "detail": "Trending HuggingFace dataset (Inception3D/HABI-12K)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8757f16e"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.1k pts",
+      "note": "Hacker News points on Joint statement from Anthropic.",
+      "plain_note": "Top AI discussion: Joint statement.",
+      "source_label": "HN · Dec 6",
+      "category": "models",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "detail": "Reached 1060 points on Hacker News: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cf520d8e"
+        ]
+      }
+    }
+  ]
+}

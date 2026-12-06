@@ -1,0 +1,40 @@
+What's cooking in AI today (6 DEC 2026) — Pulse 89/100 (SEISMIC) · AGENT TOOLING SURGE.
+
+Joint statement, HF Model, and Anthropic is not lead today.
+
+Top 7 signals from the last 48 hours:
+#1 Joint statement from Anthropic and OpenAI on recent — Drew 1060 points and 719 comments across Anthropic and Hacker News.
+#2 HF Model: black-forest-labs/flung-8b — text-generation · transformers · 621 dl.
+#3 Anthropic is not living up — 341 HN pts and 230 replies via Lesswrong.
+#4 MAI Transcribe 2.5 — 164 HN pts and 36 replies via Microsoft.
+#5 Mistral Vibe: The coding agent for chonky — 381 HN pts and 131 replies via Mistral.
+#6 Brazil Sends Google the Bill for YouTube's — 179 HN pts and 70 replies via Latinamericanpost.
+#7 OpenAI: Smooth four-dimensional Poincaré — 253 HN pts and 159 replies via GitHub.
+
+Builder Radar:
+• TOP REPO: dictator-win (759 GH stars) — Dictator for Windows: an AI agent for your PC.
+• STANDOUT PAPER: Divide and Accelerate (34 HF upvotes) — A training-free role-aware acceleration framework.
+• TRENDING MODEL: HF Dataset (148 HF likes) — Trending HuggingFace dataset (Inception3D/HABI-12K).
+• BY THE NUMBERS: 1.1k pts — Hacker News points on Joint statement from Anthropic. (HN · Dec 6)
+
+Compiled from 19/23 live public feeds (280 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/06/
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Joint statement from Anthropic and OpenAI on recent: https://www.anthropic.com/news/joint-statement-cryptography
+#2 HF Model: black-forest-labs/flung-8b: https://huggingface.co/black-forest-labs/flung-8b
+#3 Anthropic is not living up: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals
+#4 MAI Transcribe 2.5: https://microsoft.ai/news/mai-transcribe-2-5/
+#5 Mistral Vibe: The coding agent for chonky: https://mistral.ai/products/vibe/
+#6 Brazil Sends Google the Bill for YouTube's: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/
+#7 OpenAI: Smooth four-dimensional Poincaré: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+[TOP REPO] dictator-win: https://github.com/sarvarbekabdupattoyev/dictator-win
+[STANDOUT PAPER] Divide and Accelerate: https://huggingface.co/papers/2612.06310
+[TRENDING MODEL] HF Dataset: https://huggingface.co/datasets/Inception3D/HABI-12K
+[BY THE NUMBERS] 1.1k pts (HN · Dec 6): https://www.anthropic.com/news/joint-statement-cryptography
