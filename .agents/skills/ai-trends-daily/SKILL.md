@@ -130,7 +130,7 @@ key used; `WARN: … skipped` or no line = deterministic copy, **not an error**.
 | Surface | Fields | Consequence |
 |---|---|---|
 | Broadsheet `edition.png` | tagline; hero kicker/headline/why_it_matters/key_metric; ranks 2–7 bubble_label, bubble_meta, headline, why_it_matters, key_metric; radar title/note/metric; figure big_figure/note | every headline and every `why_it_matters` is public |
-| LinkedIn `linkedin.png` | hero **plain_headline** + **plain_summary**; ranks 2–4 **plain_headline only** (one line, `clamp-1`); figure big_figure + plain_note | each mover row is one line that must carry the whole story; its `why_it_matters` never appears **on this card** |
+| LinkedIn `linkedin.png` | hero **plain_headline** + **plain_summary**; ranks 2–4 **plain_headline** (2 lines) + **plain_summary** (2 lines); figure big_figure + plain_note + source_label | each mover row carries a full sentence plus its one-sentence explanation, so the idea survives instead of collapsing to a label |
 | Web only | ranks 5–7 plain_headline; `detail` in the collapsed provenance panel | low priority |
 
 ### 2.2 Meaning tests — run before any budget check
@@ -228,16 +228,19 @@ the action, and digits inside model names are not metric payloads.
 | hero `plain_summary` | ≤96c/≤16w | M1/M3/M5, ends `.` |
 | secondary `headline` | ≤41c/≤7w (48c/8w) | M2/M4 |
 | secondary `why_it_matters` | ≤56c/≤9w (68c/10w) | M1/M3/M5 |
-| secondary `plain_headline` | ≤28c/≤5w | M2/M4, one unbroken line |
+| secondary `plain_headline` | ≤52c/≤8w | M2/M4, full sentence, ends `.`, may run 2 lines |
+| secondary `plain_summary` | ≤72c/≤11w | M1/M3/M5, the card's mover sub-sentence, ends `.` |
 | `bubble_label` / `bubble_meta` / `key_metric` | ≤19c/≤3w (22c/4w) / ≤22c / ≤24c | M2 label; M3 digits |
 | radar `title` / `note` | ≤28c (36c) / ≤52c/≤8w (60c/10w) | title may be a name; note needs M1 |
 | figure `big_figure` / `note` / `plain_note` | ≤12c / ≤52c/≤8w / ≤42c/≤7w | digits in figure; M1 in notes |
 
 Three hidden traps: G4 counts desktop words (ceiling 270); L5 editorial words
 counts headline/why/key_metric/radar and **ignores `plain_*`** (ceiling 185); L5
-rendered tokens counts what is painted on the card (ceiling 258). A 29-character
-`plain_headline` will ellipsize and fail L1. `verify.py` blocks emoji, not em
-dashes: ASCII is on you.
+rendered tokens counts what is painted on the card (ceiling 258). L1 now counts
+physical line boxes: a mover headline over 2 lines, a mover sub-sentence over 2
+lines, a hero headline over 3, or a hero summary over 4 fails the gate even when
+`-webkit-line-clamp` hides the overflow. `verify.py` blocks emoji, not em dashes:
+ASCII is on you.
 
 ### 2.7 Re-render
 

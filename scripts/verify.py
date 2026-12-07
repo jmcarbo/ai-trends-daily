@@ -552,15 +552,32 @@ def run_linkedin_browser_audit(html_path: Path, png_path: Path | None, browser: 
                 l1Errors.push(`li-poster overflow scroll=${poster.scrollWidth}x${poster.scrollHeight}`);
               }
               // Safe frame check [44, 36, 1036, 1310] on visible text boxes + clip check
-              document.querySelectorAll('.clamp-1').forEach(el => {
-                if (el.scrollWidth > el.clientWidth + 2) {
-                  l1Errors.push(`clamp-1 clipped: ${el.className} -> ${el.textContent.trim().slice(0, 44)}`);
-                }
-              });
               document.querySelectorAll('.clamp-2, .clamp-3, .clamp-4').forEach(el => {
                 if (el.scrollHeight > el.clientHeight + 3) {
                   l1Errors.push(`clamp clipped: ${el.className} -> ${el.textContent.trim().slice(0, 44)}`);
                 }
+              });
+              // Long-idea contract: the text must physically fit its declared line box,
+              // not merely be hidden by -webkit-line-clamp.
+              const lineCount = (el) => {
+                try {
+                  const r = document.createRange();
+                  r.selectNodeContents(el);
+                  return new Set(Array.from(r.getClientRects()).map(x => Math.round(x.top))).size;
+                } catch (e) { return 0; }
+              };
+              poster.querySelectorAll('.li-hero-headline').forEach(el => {
+                if (lineCount(el) > 3) l1Errors.push(`hero headline exceeds 3 lines: ${el.textContent.trim().slice(0, 40)}`);
+              });
+              poster.querySelectorAll('.li-hero-why').forEach(el => {
+                if (lineCount(el) > 4) l1Errors.push(`hero summary exceeds 4 lines: ${el.textContent.trim().slice(0, 40)}`);
+              });
+              poster.querySelectorAll('.li-row-headline').forEach(el => {
+                if (lineCount(el) > 2) l1Errors.push(`mover headline exceeds 2 lines: ${el.textContent.trim().slice(0, 40)}`);
+              });
+              poster.querySelectorAll('.li-row-why').forEach(el => {
+                if (lineCount(el) > 2) l1Errors.push(`mover sub-sentence exceeds 2 lines: ${el.textContent.trim().slice(0, 40)}`);
+                if (el.textContent.trim().length === 0) l1Errors.push(`mover sub-sentence empty on rank ${el.closest('.li-row')?.querySelector('.li-row-num')?.textContent}`);
               });
 
               // L2: Global mobile legibility floor (>= 26.0px on all visible DOM & SVG text for effortless 344px phone clarity)

@@ -528,14 +528,17 @@ def _make_why_it_matters(cluster: dict[str, Any], is_hero: bool) -> str:
 
 
 def _make_plain_headline(title: str, is_hero: bool) -> str:
-    """Plain-English concise headline guaranteed to fit #03 Swiss Monolith cleanly (zero clamp clipping)."""
+    """Plain-English headline guaranteed to fit #03 Swiss Monolith cleanly (zero clamp clipping).
+
+    Hero: one monumental statement (<=48c/8w) with a period. Movers: a full sentence that may
+    run to two lines on the 4:5 card (<=52c/8w), so the idea survives instead of truncating
+    to a place name or product label.
+    """
     clean = strip_hn_chrome(title)
-    if is_hero:
-        out = smart_trim(clean, 48, 8)
-        if out and not out.endswith((".", "!", "?")):
-            out += "."
-        return out
-    return smart_trim(clean, 29, 5)
+    out = smart_trim(clean, 48 if is_hero else 52, 8)
+    if out and not out.endswith((".", "!", "?")):
+        out += "."
+    return out
 
 
 def _make_bubble_label(title: str, sig0: dict[str, Any]) -> str:
@@ -1187,12 +1190,12 @@ def apply_editorial_override(edition: dict[str, Any], override: dict[str, Any]) 
                 w += "."
             t["why_it_matters"] = w
         if ov.get("plain_headline"):
-            ph = smart_trim(ov["plain_headline"], 48 if is_hero else 29, 8 if is_hero else 5)
-            if is_hero and ph and not ph.endswith((".", "!", "?")):
+            ph = smart_trim(ov["plain_headline"], 48 if is_hero else 52, 8)
+            if ph and not ph.endswith((".", "!", "?")):
                 ph += "."
             t["plain_headline"] = ph
-        if is_hero and ov.get("plain_summary"):
-            ps = smart_trim(ov["plain_summary"], 104, 18)
+        if ov.get("plain_summary"):
+            ps = smart_trim(ov["plain_summary"], 104 if is_hero else 72, 18 if is_hero else 11)
             if ps and not ps.endswith((".", "!", "?")):
                 ps += "."
             t["plain_summary"] = ps

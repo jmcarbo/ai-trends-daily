@@ -275,6 +275,41 @@ class TestAiTrendsDailyRepo(unittest.TestCase):
         self.assertNotIn("<script", html_out.lower())
         self.assertIn("Content-Security-Policy", html_out)
 
+    def test_linkedin_card_fits_long_ideas(self) -> None:
+        """The 4:5 card must render full mover sentences without clipping on long copy."""
+        try:
+            import playwright.sync_api  # noqa: F401
+        except Exception:
+            self.skipTest("playwright unavailable")
+        html_basic = render_linkedin.render_linkedin_html(make_fixture_edition())
+        self.assertNotIn('clamp-1"', html_basic)
+        self.assertIn("li-row-why", html_basic)
+
+        ed = make_fixture_edition()
+        long_hl = [
+            "Anthropic rewrites Claude agent runtimes worldwide.",
+            "Open-weight models now match closed frontier labs.",
+            "Claude agents rewrite enterprise workflows silently.",
+        ]
+        long_why = [
+            "Officials say automated tools complicate export-control rules for vendors.",
+            "Benchmarks show parity on coding while inference costs keep falling fast.",
+            "Teams report the assistant quietly edits instructions across most prompts.",
+        ]
+        for t in ed["trends"][1:4]:
+            t["plain_headline"] = long_hl[int(t["rank"]) - 2]
+            t["plain_summary"] = long_why[int(t["rank"]) - 2]
+
+        with tempfile.TemporaryDirectory() as td:
+            html_path = Path(td) / "card.html"
+            png_path = Path(td) / "card.png"
+            html_path.write_text(render_linkedin.render_linkedin_html(ed), encoding="utf-8")
+            render_linkedin.export_linkedin_png(html_path, png_path)
+            audit = verify.run_linkedin_browser_audit(html_path, png_path)
+            self.assertEqual(audit.get("l1Errors"), [])
+            self.assertEqual(audit.get("l2Errors"), [])
+            self.assertGreaterEqual(round(float(audit.get("minFont") or 0)), 26)
+
     def test_generate_daily_curate_live_edition_passes_gates(self) -> None:
         clusters = [
             {

@@ -2,9 +2,10 @@
 """Render edition.json into the #03 Swiss Monolith LinkedIn 4:5 portrait graphic (1080x1350 @ 2x = 2160x2700 PNG).
 
 Design archetype: Asymmetric Swiss editorial poster (#03 Swiss Monolith) — radical negative space,
-one monumental vertical SVG Heat Monolith bar + giant Charter hero headline, three clean plain-English
-momentum bars ("Also Moving"), a high-contrast dark "Stat of the Day" typographic block, and a crisp
-30px bold upright colophon lemma ("Engineered by JM Carbo-Arnau, distilled by Neon.").
+one monumental vertical SVG Heat Monolith bar + giant Charter hero headline, three "Also Moving" rows
+that each carry a full-sentence headline and a full-sentence explanation over a momentum bar, a
+high-contrast dark "Stat of the Day" block, and a crisp 30px colophon lemma ("Engineered by JM
+Carbo-Arnau, distilled by Neon.").
 
 Committed outputs (editions/YYYY/MM/DD/):
   linkedin.png                 2160x2700 2x retina print-pure PNG
@@ -22,6 +23,7 @@ import base64
 import datetime as dt
 import html
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -36,6 +38,12 @@ from common import (  # noqa: E402
 )
 
 E = html.escape
+COMPOUND_RE = re.compile(r"([A-Za-z0-9]+(?:-[A-Za-z0-9]+)+)")
+
+
+def keep_compounds(text: str) -> str:
+    """Escape text and keep hyphenated compounds (AI-assisted, LLM-built) on one line."""
+    return COMPOUND_RE.sub(r'<span class="nb">\1</span>', E(text))
 
 
 def format_short_date(edition_date: str) -> str:
@@ -47,7 +55,7 @@ def format_short_date(edition_date: str) -> str:
 
 
 def big_figure_font_px(text: str) -> int:
-    """Deterministic size step-down inside the 370px dark Stat of the Day card."""
+    """Deterministic size step-down inside the 320px dark Stat of the Day card."""
     n = len((text or "").strip())
     if n <= 4:
         return 110
@@ -59,7 +67,7 @@ def big_figure_font_px(text: str) -> int:
 
 
 def hero_headline_font_px(text: str) -> tuple[int, int]:
-    """Deterministic Swiss headline sizing inside the 706px right stage (generous Charter line-height prevents clamp-3 clipping)."""
+    """Deterministic Swiss headline sizing inside the right stage (generous Charter line-height prevents clamp-3 clipping)."""
     n = len((text or "").strip())
     if n <= 32:
         return 68, 78
@@ -68,32 +76,61 @@ def hero_headline_font_px(text: str) -> tuple[int, int]:
     return 54, 64
 
 
-def render_monolith_bar_svg(heat: int, accent_color: str = "#C62828") -> str:
-    """Monumental Swiss vertical Heat Monolith (210 x 560px) with 25/50/75/100 tick rules."""
+def row_headline_font_px(text: str) -> tuple[int, int]:
+    """Mover headline sizing: two full lines at 34px, stepping down only for the longest ideas."""
+    n = len((text or "").strip())
+    if n <= 42:
+        return 34, 40
+    if n <= 52:
+        return 32, 38
+    if n <= 60:
+        return 30, 36
+    return 28, 34
+
+
+def row_why_font_px(text: str) -> tuple[int, int]:
+    """Mover sub-sentence sizing: two full lines, never below the 26px mobile floor."""
+    n = len((text or "").strip())
+    if n <= 64:
+        return 30, 36
+    if n <= 72:
+        return 28, 34
+    if n <= 84:
+        return 27, 33
+    return 26, 32
+
+
+def render_monolith_bar_svg(heat: int, accent_color: str = "#C62828", height: int = 430) -> str:
+    """Monumental Swiss vertical Heat Monolith (210 x height) with 25/50/75/100 tick rules."""
     h_val = max(0, min(100, int(heat)))
-    track_y = 160
-    track_h = 392
+    scale = height / 560.0
+    track_y = round(160 * scale)
+    track_h = round(392 * scale)
     fill_h = round(track_h * (h_val / 100.0), 1)
     fill_y = round(track_y + (track_h - fill_h), 1)
+    # 0.5px overlap keeps the fill flush with the axis after rasterisation
+    draw_h = round(fill_h + 0.5, 1) if h_val > 0 else 0
     t25 = track_y + round(track_h * 0.75, 1)
     t50 = track_y + round(track_h * 0.50, 1)
     t75 = track_y + round(track_h * 0.25, 1)
     bot_y = track_y + track_h
+    num_y = round(102 * scale)
+    sub_y = round(138 * scale)
+    num_px = max(84, round(112 * scale))
 
     return (
-        f'<svg class="li-monolith-svg" data-heat="{h_val}" width="210" height="560" viewBox="0 0 210 560" '
+        f'<svg class="li-monolith-svg" data-heat="{h_val}" width="210" height="{height}" viewBox="0 0 210 {height}" '
         f'style="display:block;flex-shrink:0" aria-label="Lead story heat {h_val} of 100">'
-        f'<text x="105" y="102" text-anchor="middle" font-family="Avenir Next,Helvetica Neue,sans-serif" '
-        f'font-size="112" font-weight="800" fill="{accent_color}">{h_val}</text>'
-        f'<text x="105" y="138" text-anchor="middle" font-family="Avenir Next,Helvetica Neue,sans-serif" '
-        f'font-size="28" font-weight="800" letter-spacing="0.05em" fill="#141413">HEAT / 100</text>'
-        f'<rect x="48" y="{track_y}" width="114" height="{track_h}" fill="#E5E0D6" shape-rendering="crispEdges"/>'
-        f'<rect x="48" y="{fill_y}" width="114" height="{fill_h}" fill="{accent_color}" shape-rendering="crispEdges"/>'
-        f'<line x1="24" y1="{track_y}" x2="186" y2="{track_y}" stroke="#141413" stroke-width="2.5"/>'
-        f'<line x1="34" y1="{t75}" x2="48" y2="{t75}" stroke="#141413" stroke-width="2.5"/>'
-        f'<line x1="34" y1="{t50}" x2="48" y2="{t50}" stroke="#141413" stroke-width="2.5"/>'
-        f'<line x1="34" y1="{t25}" x2="48" y2="{t25}" stroke="#141413" stroke-width="2.5"/>'
-        f'<line x1="24" y1="{bot_y}" x2="186" y2="{bot_y}" stroke="#141413" stroke-width="3"/>'
+        f'<text x="105" y="{num_y}" text-anchor="middle" font-family="Avenir Next,Helvetica Neue,sans-serif" '
+        f'font-size="{num_px}" font-weight="800" fill="{accent_color}">{h_val}</text>'
+        f'<text x="105" y="{sub_y}" text-anchor="middle" font-family="Avenir Next,Helvetica Neue,sans-serif" '
+        f'font-size="26" font-weight="800" letter-spacing="0.06em" fill="#141413">HEAT / 100</text>'
+        f'<rect x="48" y="{track_y}" width="114" height="{track_h}" fill="#8F8878" shape-rendering="crispEdges"/>'
+        f'<rect x="48" y="{fill_y}" width="114" height="{draw_h}" fill="{accent_color}" shape-rendering="crispEdges"/>'
+        f'<line x1="24" y1="{track_y}" x2="186" y2="{track_y}" stroke="#141413" stroke-width="4.5"/>'
+        f'<line x1="30" y1="{t75}" x2="48" y2="{t75}" stroke="#141413" stroke-width="4.5"/>'
+        f'<line x1="30" y1="{t50}" x2="48" y2="{t50}" stroke="#141413" stroke-width="4.5"/>'
+        f'<line x1="30" y1="{t25}" x2="48" y2="{t25}" stroke="#141413" stroke-width="4.5"/>'
         f"</svg>"
     )
 
@@ -101,7 +138,7 @@ def render_monolith_bar_svg(heat: int, accent_color: str = "#C62828") -> str:
 LI_CSS = """
 :root {
   --bg-paper: #F7F5F0;
-  --bg-track: #E5E0D6;
+  --bg-track: #8F8878;
   --bg-dark: #141413;
 
   --rule-heavy: #141413;
@@ -115,6 +152,7 @@ LI_CSS = """
   --ink-dark-kicker: #F3A89C;
 
   --accent-vermilion: #C62828;
+  --accent-deep: #B02121;
   --accent-oxblood: #9E1B1B;
 
   --font-serif: "Charter", "Iowan Old Style", "Georgia", serif;
@@ -134,7 +172,7 @@ html, body {
 }
 
 /* Exact Vertical Budget inside 1080x1350 (Safe Frame [56, 52, 1024, 1304] inside [44, 36, 1036, 1310]):
-   52 top + 72 masthead + 590 monolith stage + 422 lower split + 62 footer + 46 bottom + flex gaps = 1350px */
+   52 top + 72 masthead + 430 monolith stage + 647 lower split + 62 footer + 46 bottom + flex gaps = 1350px */
 .li-poster {
   width: 1080px;
   height: 1350px;
@@ -148,11 +186,6 @@ html, body {
   font-variant-numeric: tabular-nums lining-nums;
 }
 
-.clamp-1 {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
 .clamp-2 {
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -171,6 +204,7 @@ html, body {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+.nb { white-space: nowrap; }
 
 /* BAND 1: Swiss Top Rule & Masthead */
 .li-masthead {
@@ -195,29 +229,29 @@ html, body {
 .li-pulse-pill {
   background: var(--bg-dark);
   color: var(--ink-inverted);
-  padding: 8px 20px;
+  padding: 8px 18px;
   font-family: var(--font-sans);
-  font-size: 28px;
-  line-height: 32px;
+  font-size: 26px;
+  line-height: 30px;
   font-weight: 800;
   letter-spacing: 0.05em;
   white-space: nowrap;
   flex-shrink: 0;
 }
 
-/* BAND 2: Asymmetric Swiss Monolith Hero Stage (Left 210px Vertical Bar | Right 714px Editorial Copy) */
+/* BAND 2: Asymmetric Swiss Monolith Hero Stage (Left 210px Vertical Bar | Right Editorial Copy) */
 .li-stage {
   display: grid;
   grid-template-columns: 210px 1fr;
-  gap: 44px;
+  gap: 40px;
   align-items: center;
-  min-height: 560px;
+  min-height: 430px;
   flex-shrink: 0;
 }
 .li-hero-copy {
   display: flex;
   flex-direction: column;
-  gap: 26px;
+  gap: 18px;
   min-width: 0;
 }
 .li-hero-kicker {
@@ -240,20 +274,20 @@ html, body {
 .li-hero-why {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 35px;
-  line-height: 45px;
+  font-size: 34px;
+  line-height: 43px;
   font-weight: 600;
   color: var(--ink-secondary);
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 
 /* BAND 3: Lower 2-Zone Editorial Split (Left Also Moving #2-#4 | Right Dark Stat Anchor) */
 .li-lower {
   border-top: 3px solid var(--rule-heavy);
-  padding-top: 28px;
+  padding-top: 24px;
   display: grid;
-  grid-template-columns: 1fr 370px;
-  gap: 44px;
+  grid-template-columns: 1fr 300px;
+  gap: 34px;
   align-items: stretch;
   flex-shrink: 0;
 }
@@ -264,72 +298,118 @@ html, body {
   gap: 18px;
   min-width: 0;
 }
+.li-also-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
 .li-also-kicker {
   font-family: var(--font-sans);
   font-size: 28px;
   line-height: 32px;
   font-weight: 800;
   letter-spacing: 0.08em;
-  color: var(--ink-muted);
+  color: var(--ink-secondary);
+  text-transform: uppercase;
+}
+.li-also-scale {
+  font-family: var(--font-sans);
+  font-size: 26px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-secondary);
   text-transform: uppercase;
 }
 .li-row {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
+  min-width: 0;
+}
+.li-row-head {
+  display: grid;
+  grid-template-columns: 44px 1fr 40px;
+  gap: 10px;
+  align-items: start;
+  min-width: 0;
+}
+.li-row-num {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 800;
+  color: var(--accent-deep);
+  text-align: right;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.li-row-text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
   min-width: 0;
 }
 .li-row-headline {
   font-family: var(--font-sans);
-  font-size: 31px;
-  line-height: 36px;
+  font-size: 34px;
+  line-height: 40px;
   font-weight: 700;
   letter-spacing: -0.015em;
   color: var(--ink-primary);
 }
+.li-row-why {
+  font-family: var(--font-sans);
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  text-wrap: balance;
+}
+.li-row-score {
+  font-family: var(--font-sans);
+  font-size: 30px;
+  line-height: 38px;
+  font-weight: 800;
+  color: var(--ink-primary);
+  text-align: right;
+  font-variant-numeric: tabular-nums lining-nums;
+}
 .li-row-bar-wrap {
   display: flex;
   align-items: center;
-  gap: 14px;
+  padding-right: 5px;
 }
 .li-row-track {
   flex: 1;
-  height: 16px;
+  height: 8px;
   background: var(--bg-track);
 }
 .li-row-fill {
   height: 100%;
   background: var(--ink-primary);
 }
-.li-row-score {
-  font-family: var(--font-sans);
-  font-size: 28px;
-  line-height: 30px;
-  font-weight: 800;
-  color: var(--ink-primary);
-  width: 48px;
-  text-align: right;
-  flex-shrink: 0;
-}
 
 .li-stat-card {
   background: var(--bg-dark);
+  margin: 22px 0;
   color: var(--ink-inverted);
-  padding: 30px 30px;
+  padding: 30px 18px 26px 18px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 16px;
+  justify-content: flex-start;
+  gap: 18px;
   min-width: 0;
 }
 .li-stat-kicker {
   font-family: var(--font-sans);
-  font-size: 28px;
-  line-height: 32px;
+  font-size: 26px;
+  line-height: 30px;
   font-weight: 800;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.035em;
   color: var(--ink-dark-kicker);
   text-transform: uppercase;
+  white-space: nowrap;
 }
 .li-radar-big {
   font-family: var(--font-sans);
@@ -338,19 +418,40 @@ html, body {
   letter-spacing: -0.03em;
   color: var(--ink-inverted);
   white-space: nowrap;
+  margin-left: -9px;
+}
+.li-stat-source {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1.5px solid #3A3833;
+  font-family: var(--font-sans);
+  font-size: 26px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: #C8C2B6;
+  text-transform: uppercase;
 }
 .li-stat-note {
   font-family: var(--font-sans);
-  font-size: 31px;
-  line-height: 39px;
+  font-size: 28px;
+  line-height: 34px;
   font-weight: 600;
   color: var(--ink-dark-sub);
-  text-wrap: pretty;
+  text-wrap: balance;
+}
+.li-stat-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  min-height: 0;
 }
 
 /* BAND 4: Hardened 30px Upright Bold Colophon Lemma */
 .li-footer {
-  border-top: 1.5px solid var(--rule-subtle);
+  border-top: 2.5px solid var(--rule-subtle);
   padding-top: 18px;
   text-align: center;
   font-family: var(--font-sans);
@@ -388,13 +489,22 @@ def render_linkedin_html(edition: dict[str, Any]) -> str:
     for t in secondary:
         heat = max(0, min(100, int(t["heat"])))
         label = str(t.get("plain_headline") or t.get("headline") or "").strip()
+        why = str(t.get("plain_summary") or t.get("why_it_matters") or "").strip()
+        hl_fs, hl_lh = row_headline_font_px(label)
+        why_fs, why_lh = row_why_font_px(why)
         rows_html.append(
             f"""
             <article class="li-row">
-              <div class="li-row-headline clamp-1">{E(label)}</div>
+              <div class="li-row-head">
+                <span class="li-row-num">{int(t['rank']):02d}</span>
+                <div class="li-row-text">
+                  <div class="li-row-headline clamp-2" style="font-size:{hl_fs}px;line-height:{hl_lh}px">{keep_compounds(label)}</div>
+                  <div class="li-row-why clamp-2" style="font-size:{why_fs}px;line-height:{why_lh}px">{keep_compounds(why)}</div>
+                </div>
+                <span class="li-row-score">{heat}</span>
+              </div>
               <div class="li-row-bar-wrap">
                 <div class="li-row-track"><div class="li-row-fill" style="width:{heat}%"></div></div>
-                <span class="li-row-score">{heat}</span>
               </div>
             </article>
             """
@@ -404,10 +514,12 @@ def render_linkedin_html(edition: dict[str, Any]) -> str:
         bf = str(fig.get("big_figure", "")).strip()
         bf_px = big_figure_font_px(bf)
         stat_note = str(fig.get("plain_note") or fig.get("note") or "").strip()
+        stat_source = str(fig.get("source_label", "")).strip()
     else:
         bf = f"{pulse_idx}"
         bf_px = 110
         stat_note = str(mh.get("tagline") or "Daily AI signal intensity index.")
+        stat_source = "AI TRENDS DAILY" 
 
     lemma_txt = str(load_config().get("lemma") or "Engineered by JM Carbo-Arnau, distilled by Neon.").strip()
 
@@ -424,27 +536,33 @@ def render_linkedin_html(edition: dict[str, Any]) -> str:
 <main class="li-poster" id="li-poster">
   <header class="li-masthead">
     <h1 class="li-mast-title">{E(mh['title'])} · {E(short_date)}</h1>
-    <span class="li-pulse-pill">PULSE {pulse_idx} · {E(pulse_band)}</span>
+    <span class="li-pulse-pill">PULSE {pulse_idx}/100 · {E(pulse_band)}</span>
   </header>
 
   <section class="li-stage" aria-label="Lead AI Story">
     {render_monolith_bar_svg(int(hero['heat']), accent_color=accent_col)}
     <div class="li-hero-copy">
       <div class="li-hero-kicker" style="color:{accent_col}">#1 STORY TODAY</div>
-      <h2 class="li-hero-headline clamp-3" style="font-size:{h_fs}px;line-height:{h_lh}px">{E(hero_hl)}</h2>
-      <p class="li-hero-why clamp-4">{E(hero_why)}</p>
+      <h2 class="li-hero-headline clamp-3" style="font-size:{h_fs}px;line-height:{h_lh}px">{keep_compounds(hero_hl)}</h2>
+      <p class="li-hero-why clamp-4">{keep_compounds(hero_why)}</p>
     </div>
   </section>
 
   <section class="li-lower" aria-label="Also Moving and Stat of the Day">
     <div class="li-also">
-      <div class="li-also-kicker">ALSO MOVING</div>
+      <div class="li-also-head">
+        <span class="li-also-kicker">ALSO MOVING</span>
+        <span class="li-also-scale">HEAT / 100</span>
+      </div>
       {"".join(rows_html)}
     </div>
     <aside class="li-stat-card" aria-label="Stat of the Day">
       <div class="li-stat-kicker">STAT OF THE DAY</div>
-      <div class="li-radar-big" style="font-size:{bf_px}px">{E(bf)}</div>
-      <div class="li-stat-note clamp-3">{E(stat_note)}</div>
+      <div class="li-stat-body">
+        <div class="li-radar-big" style="font-size:{bf_px}px">{E(bf)}</div>
+        <div class="li-stat-note clamp-3">{keep_compounds(stat_note)}</div>
+      </div>
+      <div class="li-stat-source">{E(stat_source)}</div>
     </aside>
   </section>
 

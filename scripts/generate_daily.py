@@ -320,7 +320,7 @@ def curate_live_edition(
         hl = backfill.smart_trim(hl_src, 56 if is_hero else 42, 9 if is_hero else 7)
         why = _live_why_it_matters(c, is_hero=is_hero)
         plain_hl = backfill._make_plain_headline(hl_src, is_hero=is_hero)
-        plain_sum = backfill.smart_trim(why, 102, 16) if is_hero else None
+        plain_sum = backfill.smart_trim(why, 96, 15) if is_hero else backfill.smart_trim(why, 72, 11)
         bl = backfill._make_bubble_label(raw_title, sig0)
 
         raw_vel = int(c.get("raw_velocity", 65))
@@ -631,7 +631,8 @@ def polish_with_gemini(edition: dict[str, Any], raw_doc: dict[str, Any], api_key
         "without fabricating any facts or truncating mid-clause. Return ONLY JSON with keys: "
         "`tagline` (<=70 chars, <=11 words, ends with period), "
         "`trends` (array of {rank, headline (hero<=54c/9w, others<=41c/7w), why_it_matters (hero<=78c/12w, others<=56c/9w, ends with period), "
-        "plain_headline (hero<=44c/8w ends with period, others<=28c/5w no period), plain_summary (hero<=96c/16w ends with period, others empty), bubble_label (<=19c/3w)}), "
+        "`plain_headline` (hero<=44c/8w ends with period, others<=52c/8w, a full sentence no trailing period), "
+        "plain_summary (hero<=96c/16w, others<=72c/11w, actor + action + consequence, ends with period), bubble_label (<=19c/3w)}), "
         "and `radar` ({repo:{title<=28c,note<=52c/8w}, paper:{title<=28c,note<=52c/8w}, model:{title<=28c,note<=52c/8w}, figure:{note<=52c/8w,plain_note<=42c/7w}}). "
         "Zero emojis, pure ASCII punctuation.\n\n"
         + json.dumps(packet, ensure_ascii=False)
