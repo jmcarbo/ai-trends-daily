@@ -4,7 +4,28 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**6 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**7 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+
+## Week 50 (Dec 7) — 1 edition
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Date</th>
+      <th align="center">LinkedIn (4:5)</th>
+      <th align="center">Broadsheet (16:9)</th>
+      <th align="left">Lead Signal &amp; Assets</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="07/README.md"><strong>2026-12-07</strong></a><br>Ed. #037</td>
+      <td align="center"><a href="07/linkedin.png"><img src="07/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-07"></a></td>
+      <td align="center"><a href="07/edition.png"><img src="07/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-07"></a></td>
+      <td><strong>LLM UI smells and how to avoid them</strong><br>Pulse <strong>89</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="07/README.md">Day Briefing</a> · <a href="07/linkedin.png">LinkedIn PNG</a> · <a href="07/edition.png">Broadsheet PNG</a> · <a href="07/edition.html">HTML Source</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Week 49 (Dec 1 – Dec 6) — 6 editions
 

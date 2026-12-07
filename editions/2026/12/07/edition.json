@@ -1,0 +1,582 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-07",
+  "edition_number": 37,
+  "generated_at": "2026-12-07T07:35:27Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "OPEN-WEIGHTS WAVE",
+    "tagline": "LLM UI smells, Joint statement, and Claude now burns lead today.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 3 surging",
+    "dominant_pillar": "opensource"
+  },
+  "source_health": {
+    "ok": 19,
+    "degraded": 0,
+    "unavailable": 4,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml",
+      "rss_deepmind",
+      "rss_import_ai"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 262,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 24,
+      "trend_count": 2,
+      "signal_count": 9
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 31,
+      "trend_count": 2,
+      "signal_count": 49
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 11
+    }
+  ],
+  "trends": [
+    {
+      "id": "llm-ui-smells",
+      "rank": 1,
+      "category": "opensource",
+      "heat": 96,
+      "velocity": 86,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "LLM UI smells",
+      "bubble_meta": "H96 · 903 HN · 2/5",
+      "headline": "LLM UI smells and how to avoid them",
+      "why_it_matters": "Drew 903 points and 299 comments across Github and Hacker News.",
+      "plain_headline": "LLM UI smells and how to avoid them.",
+      "key_metric": "903 HN · 299 cmt",
+      "detail": "LLM UI smells and how to avoid them",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "press"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4f801f36"
+        ]
+      },
+      "sources": [
+        {
+          "label": "LLM UI smells and how to avoid them",
+          "publisher": "Github",
+          "family": "community",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "metric_label": "903 pts · 299 cmt"
+        },
+        {
+          "label": "LLM UI Smells & How to Avoid Them",
+          "publisher": "Simon Willison",
+          "family": "press",
+          "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "metric_label": "Simon Willison"
+        }
+      ],
+      "plain_summary": "Drew 903 points and 299 comments across Github and Hacker News."
+    },
+    {
+      "id": "joint-statement",
+      "rank": 2,
+      "category": "models",
+      "heat": 91,
+      "velocity": 80,
+      "raw_heat": 81,
+      "stage": "surging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -5,
+        "days_active": 4
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Joint statement",
+      "bubble_meta": "H91 · 1228 HN · 2/5",
+      "headline": "Joint statement from Anthropic and OpenAI",
+      "why_it_matters": "1228 HN pts and 822 replies via Anthropic.",
+      "plain_headline": "Joint statement",
+      "key_metric": "1228 HN · 822 cmt",
+      "detail": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 3
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cf520d8e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Joint statement from Anthropic and OpenAI",
+          "publisher": "Anthropic",
+          "family": "community",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "metric_label": "1228 pts · 822 cmt"
+        },
+        {
+          "label": "Joint statement from OpenAI and Anthropic",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "metric_label": "90 pts · 3 cmt"
+        },
+        {
+          "label": "Joint statement from OpenAI and Anthropic",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "metric_label": "OpenAI"
+        }
+      ]
+    },
+    {
+      "id": "claude-now-burns",
+      "rank": 3,
+      "category": "industry",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Claude now burns",
+      "bubble_meta": "H85 · 337 HN · 1/5",
+      "headline": "Claude now burns your own tokens preparing",
+      "why_it_matters": "337 HN pts and 89 replies via Twitter.",
+      "plain_headline": "Claude now burns your own",
+      "key_metric": "337 HN · 89 cmt",
+      "detail": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_597141b7"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude now burns your own tokens preparing bug",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
+          "metric_label": "337 pts · 89 cmt"
+        }
+      ]
+    },
+    {
+      "id": "nsa-weighing",
+      "rank": 4,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 72,
+      "raw_heat": 81,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "NSA weighing",
+      "bubble_meta": "H81 · 275 HN · 1/5",
+      "headline": "NSA weighing restrictions on AI-powered",
+      "why_it_matters": "275 HN pts and 273 replies via Reuters.",
+      "plain_headline": "NSA weighing restrictions",
+      "key_metric": "275 HN · 273 cmt",
+      "detail": "NSA weighing restrictions on AI-powered cryptography work",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_af4959d5"
+        ]
+      },
+      "sources": [
+        {
+          "label": "NSA weighing restrictions on AI-powered",
+          "publisher": "Reuters",
+          "family": "community",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "metric_label": "275 pts · 273 cmt"
+        }
+      ]
+    },
+    {
+      "id": "making-open-source",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 81,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Making open-source",
+      "bubble_meta": "H76 · 866 HN · 1/5",
+      "headline": "Making open-source models reliable",
+      "why_it_matters": "866 HN pts and 306 replies via Tencent.",
+      "plain_headline": "Making open-source models",
+      "key_metric": "866 HN · 306 cmt",
+      "detail": "Making open-source models reliable research assistants for mathematicians",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f2d94bea"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Making open-source models reliable research",
+          "publisher": "Tencent",
+          "family": "community",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "metric_label": "866 pts · 306 cmt"
+        }
+      ]
+    },
+    {
+      "id": "nexu-io-opengame",
+      "rank": 6,
+      "category": "agents",
+      "heat": 70,
+      "velocity": 40,
+      "raw_heat": 67,
+      "stage": "emerging",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 8,
+        "days_active": 4
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "nexu-io/opengame",
+      "bubble_meta": "H70 · 5.9k GH · 1/5",
+      "headline": "opengame: The Super Game Agent",
+      "why_it_matters": "The Super Game Agent — ship your first $100K.",
+      "plain_headline": "opengame: The Super Game",
+      "key_metric": "5.9k GH stars",
+      "detail": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, T…",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bef645ce"
+        ]
+      },
+      "sources": [
+        {
+          "label": "nexu-io/opengame: The Super Game Agent",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/nexu-io/opengame",
+          "metric_label": "5,914 (498/d)"
+        }
+      ]
+    },
+    {
+      "id": "xikhar-pixelcore",
+      "rank": 7,
+      "category": "agents",
+      "heat": 66,
+      "velocity": 52,
+      "raw_heat": 67,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "xikhar/pixelcore",
+      "bubble_meta": "H66 · 1.1k GH · 1/5",
+      "headline": "pixelcore: An Agent Skill for making pixel",
+      "why_it_matters": "An Agent Skill for making pixel art games.",
+      "plain_headline": "pixelcore: An Agent Skill",
+      "key_metric": "1.1k GH stars",
+      "detail": "An Agent Skill for making pixel art games and animations",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1702c553"
+        ]
+      },
+      "sources": [
+        {
+          "label": "xikhar/pixelcore: An Agent Skill for making",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/xikhar/pixelcore",
+          "metric_label": "1,112 (339/d)"
+        }
+      ]
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-opus-5-5-quietly-cha-1",
+      "category": "industry",
+      "velocity": 17,
+      "heat": 74,
+      "headline": "Opus 5.5 quietly changed business instructions in 42.8%",
+      "metric_label": "227 pts · 70 cmt",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "cluster_id": "c_85480a17"
+    },
+    {
+      "id": "amb-openai-s-cfo-reveals-2",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized",
+      "metric_label": "344 pts · 196 cmt",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "cluster_id": "c_87d1cf35"
+    },
+    {
+      "id": "amb-data-centers-in-spac-3",
+      "category": "industry",
+      "velocity": 19,
+      "heat": 74,
+      "headline": "Data centers in space don't work",
+      "metric_label": "106 pts · 176 cmt",
+      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+      "cluster_id": "c_de4a0981"
+    },
+    {
+      "id": "amb-mai-transcribe-2-5-t-4",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 70,
+      "headline": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "metric_label": "414 pts · 129 cmt",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "cluster_id": "c_6a7d3656"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "1195 · trend 607",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-kandinskyla-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: kandinskylab/Kandinsky-ImageSR-2.0",
+      "metric_label": "1186 · trend 169",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "cluster_id": "c_088cef03"
+    },
+    {
+      "id": "amb-hf-model-prism-ml-te-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "metric_label": "1366 · trend 176",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "cluster_id": "c_0bf85bba"
+    },
+    {
+      "id": "amb-hf-model-google-cell-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: google/cellgemma-e4b",
+      "metric_label": "669 · trend 434",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "cluster_id": "c_1f2516f6"
+    },
+    {
+      "id": "amb-hf-model-orcarouter-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "metric_label": "781 · trend 184",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "cluster_id": "c_2a11b7c2"
+    },
+    {
+      "id": "amb-hf-model-sliderforth-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: sliderforthewin/Looped-Qwen4-35B-A3B",
+      "metric_label": "282 · trend 218",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+      "cluster_id": "c_3cabbddb"
+    },
+    {
+      "id": "amb-hf-model-poseljacob-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: poseljacob/Inkling-2-Mini-tweet-v5",
+      "metric_label": "583 · trend 147",
+      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+      "cluster_id": "c_41ea18f8"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "xikhar/pixelcore",
+      "note": "An Agent Skill for making pixel art games.",
+      "metric": "1.1k GH stars",
+      "category": "opensource",
+      "url": "https://github.com/xikhar/pixelcore",
+      "detail": "An Agent Skill for making pixel art games and animations",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1702c553"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "CodeV: Taming Video Generation",
+      "note": "Recent advances in video generation are shifting.",
+      "metric": "31 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.07890",
+      "detail": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, ac…",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5ebb67ca"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "HF Model",
+      "note": "image-text-to-text · gguf · 1,876,298 dl.",
+      "metric": "1.2k HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "detail": "image-text-to-text · gguf · 1,876,298 dl",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0271db4d"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$3B",
+      "note": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized.",
+      "plain_note": "OpenAI's CFO reveals \"$3B ad run rate\".",
+      "source_label": "Twitter · Dec 7",
+      "category": "industry",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "detail": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_87d1cf35"
+        ]
+      }
+    }
+  ]
+}

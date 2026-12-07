@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-06 (Ed. #036)
+## Latest Edition — 2026-12-07 (Ed. #037)
 
-**Joint statement from Anthropic and OpenAI on recent** — Pulse **89/100 (SEISMIC)** · **AGENT TOOLING SURGE**  
-Joint statement, HF Model, and Anthropic is not lead today.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/06/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/06/edition.html)
+**LLM UI smells and how to avoid them** — Pulse **89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
+LLM UI smells, Joint statement, and Claude now burns lead today.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/07/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/07/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ Joint statement, HF Model, and Anthropic is not lead today.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/06/linkedin.png"><img src="editions/2026/12/06/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-06"></a><br><a href="editions/2026/12/06/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/06/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/06/edition.png"><img src="editions/2026/12/06/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-06"></a><br><a href="editions/2026/12/06/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/06/README.md">Day Briefing</a> · <a href="editions/2026/12/06/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/07/linkedin.png"><img src="editions/2026/12/07/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-07"></a><br><a href="editions/2026/12/07/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/07/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/07/edition.png"><img src="editions/2026/12/07/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-07"></a><br><a href="editions/2026/12/07/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/07/README.md">Day Briefing</a> · <a href="editions/2026/12/07/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ Joint statement, HF Model, and Anthropic is not lead today.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **36 daily editions** from **2026-11-01** to **2026-12-06**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **37 daily editions** from **2026-11-01** to **2026-12-07**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 36 editions (2026-11-01 → 2026-12-06)</summary>
+<summary><strong>2026</strong> — 37 editions (2026-11-01 → 2026-12-07)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **36 daily editions** from **2026-11-01** to **2026-12-06**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">6</td>
-      <td>2026-12-01 → 2026-12-06</td>
+      <td align="right">7</td>
+      <td>2026-12-01 → 2026-12-07</td>
       <td align="right">88/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **36 daily editions** from **2026-11-01** to **2026-12-06**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (6 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (7 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **36 daily editions** from **2026-11-01** to **2026-12-06**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/07/README.md"><strong>2026-12-07</strong></a></td>
+      <td>Ed. #037</td>
+      <td align="right"><strong>89</strong></td>
+      <td>LLM UI smells and how to avoid them</td>
+      <td><a href="editions/2026/12/07/README.md">Day Briefing</a> · <a href="editions/2026/12/07/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/07/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/06/README.md"><strong>2026-12-06</strong></a></td>
       <td>Ed. #036</td>
