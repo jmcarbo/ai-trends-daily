@@ -4,8 +4,8 @@
 
 **Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/07/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/07/edition.html)
 
-> **Ed. #037** · **Pulse 89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-> LLM UI smells, Joint statement, and Claude now burns lead today.
+> **Ed. #037** · **Pulse 89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
+> LLM UI smells, Claude's token burn, NSA crypto curbs lead.
 
 ## Graphics
 
@@ -28,46 +28,46 @@
 
 | Rank | Pillar | Heat | Velocity | Signal | Primary Source |
 |---:|---|---:|---:|---|---|
-| #1 | Open-Source | **96** | 86 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) — Drew 903 points and 299 comments across Github and Hacker News. | Github |
-| #2 | Frontier Models | **91** | 80 | [Joint statement from Anthropic and OpenAI](https://www.anthropic.com/news/joint-statement-cryptography) — 1228 HN pts and 822 replies via Anthropic. | Anthropic |
-| #3 | Industry | **85** | 60 | [Claude now burns your own tokens preparing](https://twitter.com/game00dev/status/2129709935953076495) — 337 HN pts and 89 replies via Twitter. | Twitter |
-| #4 | Industry | **81** | 72 | [NSA weighing restrictions on AI-powered](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) — 275 HN pts and 273 replies via Reuters. | Reuters |
-| #5 | Open-Source | **76** | 40 | [Making open-source models reliable](https://hy.tencent.ai/research/hymath?langVersion=en) — 866 HN pts and 306 replies via Tencent. | Tencent |
-| #6 | Agents & Dev | **70** | 40 | [opengame: The Super Game Agent](https://github.com/nexu-io/opengame) — The Super Game Agent — ship your first $100K. | GitHub |
-| #7 | Agents & Dev | **66** | 52 | [pixelcore: An Agent Skill for making pixel](https://github.com/xikhar/pixelcore) — An Agent Skill for making pixel art games. | GitHub |
+| #1 | Open-Source | **96** | 86 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) — Simon Willison catalogues the tells LLM-built interfaces give away. | Github |
+| #2 | Industry | **91** | 80 | [Claude burns your tokens on bug reports](https://twitter.com/game00dev/status/2129709935953076495) — Reporting a Claude bug spends your own tokens. | Twitter |
+| #3 | Industry | **85** | 60 | [NSA weighs curbs on AI-assisted crypto](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) — Reuters says the agency is weighing new restrictions. | Reuters |
+| #4 | Open-Source | **81** | 60 | [Open models as math research assistants](https://hy.tencent.ai/research/hymath?langVersion=en) — Tencent says open models can assist mathematicians. | Tencent |
+| #5 | Agents & Dev | **76** | 40 | [Agent skill builds pixel-art games](https://github.com/xikhar/pixelcore) — An agent skill that builds pixel-art games and animations. | GitHub |
+| #6 | Agents & Dev | **70** | 52 | [MCP server puts AI inside Blender](https://github.com/okimesem1983/blender-ai-mcp-addon) — A Blender addon that pairs scene tools with chat. | GitHub |
+| #7 | Industry | **66** | 40 | [Opus 5.5 rewrites business prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536) — Opus 5.5 quietly rewrites enterprise instructions. | Twitter |
 
 ## Builder Radar
 
 | Slot | Highlight | Note |
 |---|---|---|
-| TOP REPO | [**xikhar/pixelcore** (1.1k GH stars)](https://github.com/xikhar/pixelcore) | An Agent Skill for making pixel art games. |
-| STANDOUT PAPER | [**CodeV: Taming Video Generation** (31 HF upvotes)](https://huggingface.co/papers/2612.07890) | Recent advances in video generation are shifting. |
-| TRENDING MODEL | [**HF Model** (1.2k HF likes)](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | image-text-to-text · gguf · 1,876,298 dl. |
-| BY THE NUMBERS | [**$3B** (Twitter · Dec 7)](https://twitter.com/ns123abc/status/2128911006709457268) | OpenAI's CFO reveals "$3B ad run rate" was annualized. |
+| TOP REPO | [**xikhar/pixelcore** (1.2k GH stars)](https://github.com/xikhar/pixelcore) | Agent skill for pixel-art games and animations. |
+| STANDOUT PAPER | [**ORGWorld: Benchmarking AI** (66 HF upvotes)](https://huggingface.co/papers/2612.04464) | Benchmarking agents on a day of office work. |
+| TRENDING MODEL | [**Qwen4-35B-A3B** (1.2k HF likes)](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | An uncensored image-text Qwen4 build leads downloads. |
+| BY THE NUMBERS | [**$3B** (Twitter · Dec 7)](https://twitter.com/ns123abc/status/2128911006709457268) | Ad run rate was annualized off a single day. |
 
 ## LinkedIn Post Caption
 
 ```text
-What's cooking in AI today (7 DEC 2026) — Pulse 89/100 (SEISMIC) · OPEN-WEIGHTS WAVE.
+What's cooking in AI today (7 DEC 2026) — Pulse 89/100 (SEISMIC) · POLICY & INFRA SHIFT.
 
-LLM UI smells, Joint statement, and Claude now burns lead today.
+LLM UI smells, Claude's token burn, NSA crypto curbs lead.
 
 Top 7 signals from the last 48 hours:
-#1 LLM UI smells and how to avoid them — Drew 903 points and 299 comments across Github and Hacker News.
-#2 Joint statement from Anthropic and OpenAI — 1228 HN pts and 822 replies via Anthropic.
-#3 Claude now burns your own tokens preparing — 337 HN pts and 89 replies via Twitter.
-#4 NSA weighing restrictions on AI-powered — 275 HN pts and 273 replies via Reuters.
-#5 Making open-source models reliable — 866 HN pts and 306 replies via Tencent.
-#6 opengame: The Super Game Agent — The Super Game Agent — ship your first $100K.
-#7 pixelcore: An Agent Skill for making pixel — An Agent Skill for making pixel art games.
+#1 LLM UI smells and how to avoid them — Simon Willison catalogues the tells LLM-built interfaces give away.
+#2 Claude burns your tokens on bug reports — Reporting a Claude bug spends your own tokens.
+#3 NSA weighs curbs on AI-assisted crypto — Reuters says the agency is weighing new restrictions.
+#4 Open models as math research assistants — Tencent says open models can assist mathematicians.
+#5 Agent skill builds pixel-art games — An agent skill that builds pixel-art games and animations.
+#6 MCP server puts AI inside Blender — A Blender addon that pairs scene tools with chat.
+#7 Opus 5.5 rewrites business prompts — Opus 5.5 quietly rewrites enterprise instructions.
 
 Builder Radar:
-• TOP REPO: xikhar/pixelcore (1.1k GH stars) — An Agent Skill for making pixel art games.
-• STANDOUT PAPER: CodeV: Taming Video Generation (31 HF upvotes) — Recent advances in video generation are shifting.
-• TRENDING MODEL: HF Model (1.2k HF likes) — image-text-to-text · gguf · 1,876,298 dl.
-• BY THE NUMBERS: $3B — OpenAI's CFO reveals "$3B ad run rate" was annualized. (Twitter · Dec 7)
+• TOP REPO: xikhar/pixelcore (1.2k GH stars) — Agent skill for pixel-art games and animations.
+• STANDOUT PAPER: ORGWorld: Benchmarking AI (66 HF upvotes) — Benchmarking agents on a day of office work.
+• TRENDING MODEL: Qwen4-35B-A3B (1.2k HF likes) — An uncensored image-text Qwen4 build leads downloads.
+• BY THE NUMBERS: $3B — Ad run rate was annualized off a single day. (Twitter · Dec 7)
 
-Compiled from 19/23 live public feeds (262 signals -> 70 clusters).
+Compiled from 21/23 live public feeds (260 signals -> 70 clusters).
 Primary links in the first comment below.
 
 Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/07/
@@ -82,15 +82,15 @@ Engineered by JM Carbo-Arnau, distilled by Neon.
 
 ```text
 #1 LLM UI smells and how to avoid them: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
-#2 Joint statement from Anthropic and OpenAI: https://www.anthropic.com/news/joint-statement-cryptography
-#3 Claude now burns your own tokens preparing: https://twitter.com/game00dev/status/2129709935953076495
-#4 NSA weighing restrictions on AI-powered: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
-#5 Making open-source models reliable: https://hy.tencent.ai/research/hymath?langVersion=en
-#6 opengame: The Super Game Agent: https://github.com/nexu-io/opengame
-#7 pixelcore: An Agent Skill for making pixel: https://github.com/xikhar/pixelcore
+#2 Claude burns your tokens on bug reports: https://twitter.com/game00dev/status/2129709935953076495
+#3 NSA weighs curbs on AI-assisted crypto: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
+#4 Open models as math research assistants: https://hy.tencent.ai/research/hymath?langVersion=en
+#5 Agent skill builds pixel-art games: https://github.com/xikhar/pixelcore
+#6 MCP server puts AI inside Blender: https://github.com/okimesem1983/blender-ai-mcp-addon
+#7 Opus 5.5 rewrites business prompts: https://twitter.com/rohanpaul_ai/status/2128994665320079536
 [TOP REPO] xikhar/pixelcore: https://github.com/xikhar/pixelcore
-[STANDOUT PAPER] CodeV: Taming Video Generation: https://huggingface.co/papers/2612.07890
-[TRENDING MODEL] HF Model: https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+[STANDOUT PAPER] ORGWorld: Benchmarking AI: https://huggingface.co/papers/2612.04464
+[TRENDING MODEL] Qwen4-35B-A3B: https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
 [BY THE NUMBERS] $3B (Twitter · Dec 7): https://twitter.com/ns123abc/status/2128911006709457268
 ```
 
@@ -98,6 +98,6 @@ Engineered by JM Carbo-Arnau, distilled by Neon.
 
 ---
 
-*Compiled from 19/23 live public feeds (262 signals → 70 clusters). Engineered by JM Carbo-Arnau, distilled by Neon.*
+*Compiled from 21/23 live public feeds (260 signals → 70 clusters). Engineered by JM Carbo-Arnau, distilled by Neon.*
 
 [← 2026-12-06](../06/README.md) &nbsp;·&nbsp; [December 2026](../README.md) &nbsp;·&nbsp; Latest Edition →

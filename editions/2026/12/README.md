@@ -22,7 +22,7 @@
       <td><a href="07/README.md"><strong>2026-12-07</strong></a><br>Ed. #037</td>
       <td align="center"><a href="07/linkedin.png"><img src="07/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-07"></a></td>
       <td align="center"><a href="07/edition.png"><img src="07/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-07"></a></td>
-      <td><strong>LLM UI smells and how to avoid them</strong><br>Pulse <strong>89</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="07/README.md">Day Briefing</a> · <a href="07/linkedin.png">LinkedIn PNG</a> · <a href="07/edition.png">Broadsheet PNG</a> · <a href="07/edition.html">HTML Source</a></td>
+      <td><strong>LLM UI smells and how to avoid them</strong><br>Pulse <strong>89</strong> (SEISMIC) · POLICY &amp; INFRA SHIFT<br><a href="07/README.md">Day Briefing</a> · <a href="07/linkedin.png">LinkedIn PNG</a> · <a href="07/edition.png">Broadsheet PNG</a> · <a href="07/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>

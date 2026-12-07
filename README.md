@@ -11,8 +11,8 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 ## Latest Edition — 2026-12-07 (Ed. #037)
 
-**LLM UI smells and how to avoid them** — Pulse **89/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-LLM UI smells, Joint statement, and Claude now burns lead today.  
+**LLM UI smells and how to avoid them** — Pulse **89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
+LLM UI smells, Claude's token burn, NSA crypto curbs lead.  
 **Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/07/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/07/edition.html)
 
 <table>
