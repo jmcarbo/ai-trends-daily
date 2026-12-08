@@ -27,10 +27,6 @@ const VISIBILITIES = new Set(['PUBLIC', 'CONNECTIONS']);
 const COMMENT_MARKER = /^---\s*FIRST COMMENT.*---\s*$/m;
 const MAX_COMMENTARY = 3000;
 const MAX_COMMENT = 1250;
-const MAX_ARTICLE_TITLE = 400;
-const MAX_ARTICLE_DESCRIPTION = 4086;
-const DEFAULT_PAGES_BASE_URL = 'https://jmcarbo.github.io/ai-trends-daily';
-const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 const REQUEST_TIMEOUT_MS = 30_000;
 const TOKEN_FILE = path.isAbsolute(process.env.LINKEDIN_TOKEN_FILE ?? '')
   ? process.env.LINKEDIN_TOKEN_FILE
@@ -38,6 +34,16 @@ const TOKEN_FILE = path.isAbsolute(process.env.LINKEDIN_TOKEN_FILE ?? '')
 
 function fetchWithTimeout(url, options) {
   return fetch(url, { ...options, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
+}
+
+// LinkedIn's /rest/posts commentary field uses Little Text Format, where
+// \ | { } @ [ ] ( ) < > # * _ ~ are markup tokens. Unescaped parentheses or
+// brackets silently truncate the post. Escape every reserved character while
+// preserving real #Hashtags (letter-leading) so hashtags stay clickable.
+export function escapeLittleText(text) {
+  return String(text ?? '')
+    .replace(/([\\|{}@[\]()<>*_~])/g, '\\$1')
+    .replace(/(^|[^A-Za-z0-9_])#(?!([A-Za-z][A-Za-z0-9_]*))/g, '$1\\#');
 }
 
 export function parseCaption(raw) {
@@ -56,12 +62,24 @@ export function truncateComment(text) {
   return `${(line > 0 ? cut.slice(0, line) : cut).trimEnd()}…`;
 }
 
+// Keep the GitHub Pages briefing link right below the opening line so it stays
+// visible above LinkedIn's "...more" fold even for older archived captions.
+export function promotePagesLink(text) {
+  const lines = text.split('\n');
+  const idx = lines.findIndex((line) => /^Full briefing & broadsheet:\s*https:\/\//i.test(line.trim()));
+  if (idx <= 2) return text;
+  const [linkLine] = lines.splice(idx, 1);
+  lines.splice(1, 0, '', linkLine.trim());
+  return lines.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+
 // w_member_social can publish posts but cannot create comments (that needs the
 // partner-level Community Management API), so by default the source block is
 // merged into the commentary, before the hashtags.
 export function mergeCaption(commentary, firstComment, onDrop = () => {}) {
-  if (!firstComment) return commentary;
-  const body = commentary.replace(
+  const promoted = promotePagesLink(commentary);
+  if (!firstComment) return promoted;
+  const body = promoted.replace(
     /Primary links in the first comment below\./i,
     'Primary links below.',
   );
@@ -72,12 +90,13 @@ export function mergeCaption(commentary, firstComment, onDrop = () => {}) {
   else lines.splice(tagIndex, 0, ...block);
 
   const normalize = (value) => value.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+  const fits = (value) => value.length <= MAX_COMMENTARY && escapeLittleText(value).length <= MAX_COMMENTARY;
   let merged = normalize(lines);
   const primaryIndex = lines.indexOf('Primary links:');
 
   // Drop the least important source lines first so the post stays under the
-  // commentary limit instead of failing only when the API is called.
-  while (merged.length > MAX_COMMENTARY) {
+  // commentary limit (including Little Text escapes) instead of failing on API call.
+  while (!fits(merged)) {
     const drop = lines.findLastIndex((line, index) =>
       index > primaryIndex &&
       /^(#\d+|\[(TOP REPO|STANDOUT PAPER|TRENDING MODEL|BY THE NUMBERS)\])/.test(line.trim()),
@@ -88,9 +107,9 @@ export function mergeCaption(commentary, firstComment, onDrop = () => {}) {
     merged = normalize(lines);
   }
 
-  if (merged.length > MAX_COMMENTARY) {
+  if (!fits(merged)) {
     if (primaryIndex === -1) {
-      throw new Error(`commentary is ${merged.length} chars; LinkedIn allows ${MAX_COMMENTARY}`);
+      throw new Error(`commentary is ${escapeLittleText(merged).length} chars; LinkedIn allows ${MAX_COMMENTARY}`);
     }
     onDrop(`entire Primary links block (${Math.max(0, lines.length - primaryIndex)} lines)`);
     const tagIndex = lines.findIndex(
@@ -101,107 +120,28 @@ export function mergeCaption(commentary, firstComment, onDrop = () => {}) {
       .replace(/^Primary links below\.\n?/, '')
       .replace(/\nPrimary links below\.\n/, '\n');
   }
-  if (merged.length > MAX_COMMENTARY) {
-    throw new Error(`commentary body is ${merged.length} chars; LinkedIn allows ${MAX_COMMENTARY}`);
+  if (!fits(merged)) {
+    throw new Error(`commentary body is ${escapeLittleText(merged).length} chars; LinkedIn allows ${MAX_COMMENTARY}`);
   }
   return merged;
 }
 
-export function detectPagesBaseUrl(root = ROOT) {
-  const cfgPath = path.join(root, 'config.json');
-  if (existsSync(cfgPath)) {
-    try {
-      const cfg = JSON.parse(readFileSync(cfgPath, 'utf8'));
-      const raw = typeof cfg?.pages_base_url === 'string' ? cfg.pages_base_url.trim().replace(/\/+$/, '') : '';
-      if (raw) return raw;
-    } catch {
-      // Fall back to default Pages URL if config.json cannot be parsed.
-    }
-  }
-  return DEFAULT_PAGES_BASE_URL;
-}
-
-function formatShortDate(date) {
-  const [y, m, d] = date.split('-').map(Number);
-  return `${d} ${MONTHS[m - 1]} ${y}`;
-}
-
-function clampText(text, max) {
-  const trimmed = String(text ?? '').trim();
-  if (trimmed.length <= max) return trimmed;
-  return `${trimmed.slice(0, max - 1).trimEnd()}…`;
-}
-
-export function buildEditionArticle(date, dir, { pagesBaseUrl = detectPagesBaseUrl() } = {}) {
-  const [y, m, d] = date.split('-');
-  const source = `${pagesBaseUrl.replace(/\/+$/, '')}/editions/${y}/${m}/${d}/`;
-  const shortDate = formatShortDate(date);
-  let leadHeadline = '';
-  let tagline = '';
-  const editionPath = path.join(dir, 'edition.json');
-  if (existsSync(editionPath)) {
-    try {
-      const edition = JSON.parse(readFileSync(editionPath, 'utf8'));
-      const trends = [...(edition?.trends ?? [])].sort((a, b) => Number(a?.rank ?? 99) - Number(b?.rank ?? 99));
-      leadHeadline = typeof trends[0]?.headline === 'string' ? trends[0].headline.trim() : '';
-      tagline = typeof edition?.masthead?.tagline === 'string' ? edition.masthead.tagline.trim() : '';
-    } catch {
-      // Fall back to date-based title/description if edition.json is unreadable.
-    }
-  }
-  const title = clampText(
-    leadHeadline ? `AI Trends Daily (${shortDate}) — ${leadHeadline}` : `AI Trends Daily — ${shortDate}`,
-    MAX_ARTICLE_TITLE,
-  );
-  const description = clampText(
-    tagline || `Full daily AI signal briefing & broadsheet for ${shortDate}.`,
-    MAX_ARTICLE_DESCRIPTION,
-  );
-  return { source, title, description };
-}
-
-export function validatePost({ text, firstComment = '', visibility = 'PUBLIC', article = null }) {
+export function validatePost({ text, firstComment = '', visibility = 'PUBLIC' }) {
   if (!VISIBILITIES.has(visibility)) throw new Error(`visibility must be PUBLIC or CONNECTIONS, got ${visibility}`);
-  if (text.length > MAX_COMMENTARY) throw new Error(`commentary is ${text.length} chars; LinkedIn allows ${MAX_COMMENTARY}`);
+  const escapedLength = escapeLittleText(text).length;
+  if (escapedLength > MAX_COMMENTARY) throw new Error(`commentary is ${escapedLength} chars (escaped); LinkedIn allows ${MAX_COMMENTARY}`);
   if (firstComment.length > MAX_COMMENT) throw new Error(`first comment is ${firstComment.length} chars; LinkedIn allows ${MAX_COMMENT}`);
-  if (article) {
-    if (typeof article.source !== 'string' || !/^https:\/\/[^/\s]+/i.test(article.source)) {
-      throw new Error(`article source must be an HTTPS URL, got ${article.source}`);
-    }
-    if (typeof article.title !== 'string' || !article.title.trim()) {
-      throw new Error('article title must be non-empty');
-    }
-    if (article.title.length > MAX_ARTICLE_TITLE) {
-      throw new Error(`article title is ${article.title.length} chars; LinkedIn allows ${MAX_ARTICLE_TITLE}`);
-    }
-    if (article.description && article.description.length > MAX_ARTICLE_DESCRIPTION) {
-      throw new Error(`article description is ${article.description.length} chars; LinkedIn allows ${MAX_ARTICLE_DESCRIPTION}`);
-    }
-  }
 }
 
-export function buildPostBody({ author, text, visibility = 'PUBLIC', media = null, altText = '', article = null }) {
-  const content = article
-    ? {
-        article: {
-          source: article.source,
-          ...(media ? { thumbnail: media } : {}),
-          title: article.title,
-          ...(article.description ? { description: article.description } : {}),
-        },
-      }
-    : media
-      ? { media: { id: media, ...(altText ? { altText } : {}) } }
-      : null;
-
+export function buildPostBody({ author, text, visibility = 'PUBLIC', media = null, altText = '' }) {
   return {
     author,
-    commentary: text,
+    commentary: escapeLittleText(text),
     visibility,
     distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
     lifecycleState: 'PUBLISHED',
     isReshareDisabledByAuthor: false,
-    ...(content ? { content } : {}),
+    ...(media ? { content: { media: { id: media, ...(altText ? { altText } : {}) } } } : {}),
   };
 }
 
@@ -276,11 +216,11 @@ async function addComment(auth, postUrn, text) {
   return res.headers.get('x-restli-id');
 }
 
-export async function publishPost({ text, imagePath, visibility = 'PUBLIC', altText = '', firstComment = '', article = null }) {
-  validatePost({ text, firstComment, visibility, article });
+export async function publishPost({ text, imagePath, visibility = 'PUBLIC', altText = '', firstComment = '' }) {
+  validatePost({ text, firstComment, visibility });
   const auth = await loadAuth();
   const media = imagePath ? await uploadImage(auth, imagePath) : null;
-  const body = buildPostBody({ author: auth.personUrn, text, visibility, media, altText, article });
+  const body = buildPostBody({ author: auth.personUrn, text, visibility, media, altText });
 
   const res = await fetchWithTimeout(`${API}/rest/posts`, {
     method: 'POST',
@@ -487,9 +427,9 @@ async function main() {
         return firstComment;
       })()
     : '';
-  const article = buildEditionArticle(date, dir);
-  validatePost({ text: postText, firstComment: comment, visibility, article });
+  validatePost({ text: postText, firstComment: comment, visibility });
   const bytes = readFileSync(imagePath).length;
+  const escapedChars = escapeLittleText(postText).length;
 
   if (dryRun) {
     if (priorLive) {
@@ -502,8 +442,8 @@ async function main() {
       console.log(`DRY RUN: previous replace for ${date} did not finish; a real run needs --force`);
     }
     console.log(
-      `DRY RUN: would publish ${date} — ${postText.length} commentary chars, ` +
-      `${comment.length} comment chars, ${bytes} image bytes, visibility ${visibility}, link ${article.source}`,
+      `DRY RUN: would publish ${date} — ${postText.length} commentary chars (${escapedChars} escaped), ` +
+      `${comment.length} comment chars, ${bytes} image bytes, visibility ${visibility}`,
     );
     return;
   }
@@ -532,7 +472,6 @@ async function main() {
     visibility,
     altText: `AI Trends Daily edition ${date}`,
     firstComment: comment,
-    article,
   });
   console.log('PUBLISHED', result.postUrn);
   console.log(result.url);
@@ -541,7 +480,6 @@ async function main() {
     writeMarker(markerPath, {
       postUrn: result.postUrn,
       url: result.url,
-      articleUrl: article.source,
       commentUrn: result.commentUrn,
       ...(result.commentError ? { commentError: true } : {}),
       visibility,

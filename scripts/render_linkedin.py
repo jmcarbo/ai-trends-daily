@@ -581,8 +581,11 @@ def build_linkedin_caption(edition: dict[str, Any]) -> str:
     radar = edition["radar"]
     short_date = format_short_date(edition["edition_date"])
 
+    pages_url = edition_pages_url(edition["edition_date"])
     lines = [
         f"What's cooking in AI today ({short_date}) — Pulse {mh['pulse_index']}/100 ({mh['pulse_band']}) · {mh['mood_label']}.",
+        "",
+        f"Full briefing & broadsheet: {pages_url}",
         "",
         mh["tagline"],
         "",
@@ -600,15 +603,12 @@ def build_linkedin_caption(edition: dict[str, Any]) -> str:
     lemma_txt = str(load_config().get("lemma") or "").strip()
     total_sources = int(sh["ok"]) + int(sh["degraded"]) + int(sh["unavailable"])
     feed_desc = "historical public archives" if sh.get("mode") == "historical_backfill" else "live public feeds"
-    pages_url = edition_pages_url(edition["edition_date"])
     lines.extend(
         [
             "",
             f"Compiled from {sh['ok']}/{total_sources} {feed_desc} "
             f"({sh['total_raw_signals']} signals -> {sh['total_clusters']} clusters).",
             "Primary links in the first comment below.",
-            "",
-            f"Full briefing & broadsheet: {pages_url}",
         ]
     )
     if lemma_txt:

@@ -50,6 +50,8 @@
 ```text
 What's cooking in AI today (8 DEC 2026) — Pulse 85/100 (SEISMIC) · OPEN-WEIGHTS WAVE.
 
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/
+
 Agent exploit tests, Vitalik on AI math, and harness rankings lead.
 
 Top 7 signals from the last 48 hours:
@@ -69,8 +71,6 @@ Builder Radar:
 
 Compiled from 20/23 live public feeds (263 signals -> 70 clusters).
 Primary links in the first comment below.
-
-Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/
 
 Engineered by JM Carbo-Arnau, distilled by Neon.
 

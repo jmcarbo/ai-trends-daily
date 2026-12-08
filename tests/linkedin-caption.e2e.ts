@@ -5,7 +5,8 @@ import path from 'node:path';
 import {
   parseCaption,
   mergeCaption,
-  buildEditionArticle,
+  escapeLittleText,
+  promotePagesLink,
   buildPostBody,
 } from '../scripts/linkedin_publish.mjs';
 
@@ -50,6 +51,7 @@ describe('LinkedIn caption contract', () => {
     expect(commentary.length).toBeGreaterThan(0);
     expect(firstComment.length).toBeGreaterThan(0);
     expect(merged.length).toBeLessThanOrEqual(3000);
+    expect(escapeLittleText(merged).length).toBeLessThanOrEqual(3000);
     expect(merged).toContain('Primary links:');
     expect(merged).toContain(source!);
     expect(dropped).toHaveLength(0);
@@ -69,6 +71,7 @@ describe('LinkedIn caption contract', () => {
       const source = firstSource(firstComment);
 
       expect(merged.length, `${date} merged caption`).toBeLessThanOrEqual(3000);
+      expect(escapeLittleText(merged).length, `${date} escaped caption`).toBeLessThanOrEqual(3000);
       expect(merged, `${date} first source`).toContain(source!);
       expect(merged).not.toContain('FIRST COMMENT');
       for (const line of dropped) {
@@ -102,29 +105,34 @@ describe('LinkedIn caption contract', () => {
     expect(String((error as Error)?.message)).toContain('commentary body');
   });
 
-  test('builds an article post payload linking the image thumbnail to the GitHub Pages edition', () => {
-    const slashDate = latestEdition()!;
-    const isoDate = slashDate.replaceAll('/', '-');
-    const dir = path.join(EDITIONS, slashDate);
+  test('escapes Little Text reserved characters while keeping hashtags and full-size media', () => {
+    const input = [
+      "What's cooking (8 DEC 2026) -> [TOP]",
+      '#1 Lead story',
+      'Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/',
+      '#AI #OpenSourceAI',
+    ].join('\n');
 
-    const article = buildEditionArticle(isoDate, dir);
+    const promoted = promotePagesLink(input);
     const body = buildPostBody({
       author: 'urn:li:person:test',
-      text: 'Test commentary',
+      text: promoted,
       media: 'urn:li:image:test123',
-      article,
+      altText: 'AI Trends Daily edition 2026-12-08',
     });
 
-    expect(article.source).toBe(`https://jmcarbo.github.io/ai-trends-daily/editions/${slashDate}/`);
-    expect(article.title.length).toBeGreaterThan(0);
-    expect(article.title.length).toBeLessThanOrEqual(400);
-    expect(article.description.length).toBeGreaterThan(0);
-    expect(body.content?.article).toEqual({
-      source: `https://jmcarbo.github.io/ai-trends-daily/editions/${slashDate}/`,
-      thumbnail: 'urn:li:image:test123',
-      title: article.title,
-      description: article.description,
+    expect(promoted.split('\n')[2]).toBe(
+      'Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/',
+    );
+    expect(body.commentary).toContain('\\(8 DEC 2026\\)');
+    expect(body.commentary).toContain('-\\> \\[TOP\\]');
+    expect(body.commentary).toContain('\\#1 Lead story');
+    expect(body.commentary).toContain('https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/');
+    expect(body.commentary).toContain('#AI #OpenSourceAI');
+    expect(body.content?.media).toEqual({
+      id: 'urn:li:image:test123',
+      altText: 'AI Trends Daily edition 2026-12-08',
     });
-    expect(body.content?.media).toBeUndefined();
+    expect(body.content?.article).toBeUndefined();
   });
 });

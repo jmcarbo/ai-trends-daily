@@ -30,6 +30,7 @@ ALLOWED_DAY_FILES = {
     "linkedin-caption.txt",
     "thumbs",
 }
+OPTIONAL_DAY_FILES = {"linkedin-post.json"}
 ALLOWED_THUMB_FILES = {"edition.jpg", "linkedin.jpg"}
 
 
@@ -140,7 +141,7 @@ def audit_repository(expect_start: str | None = None, expect_end: str | None = N
         ddir = json_path.parent
         entries = set(os.listdir(ddir))
         missing_files = ALLOWED_DAY_FILES - entries
-        extra_files = entries - ALLOWED_DAY_FILES
+        extra_files = entries - ALLOWED_DAY_FILES - OPTIONAL_DAY_FILES
         if missing_files:
             errors.append(f"{day}: missing files {sorted(missing_files)}")
         if extra_files:
