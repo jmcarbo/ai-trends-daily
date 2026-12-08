@@ -1,9 +1,8 @@
 name: Generate Daily AI Trends Graphics
 
 on:
-  schedule:
-    # Runs daily at 07:30 UTC (08:30 CET / 09:30 CEST)
-    - cron: "30 7 * * *"
+  # Daily automated schedule disabled; daily generation is handled by the
+  # scheduled agent automation, which polishes copy and triggers linkedin-publish.yml.
   workflow_dispatch:
     inputs:
       date:
