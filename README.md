@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-07 (Ed. #037)
+## Latest Edition — 2026-12-08 (Ed. #038)
 
-**LLM UI smells and how to avoid them** — Pulse **89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
-LLM UI smells, Claude's token burn, NSA crypto curbs lead.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/07/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/07/edition.html)
+**VerticalExploit tests if agents exploit system flaws** — Pulse **85/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
+Agent exploit tests, Vitalik on AI math, and harness rankings lead.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ LLM UI smells, Claude's token burn, NSA crypto curbs lead.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/07/linkedin.png"><img src="editions/2026/12/07/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-07"></a><br><a href="editions/2026/12/07/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/07/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/07/edition.png"><img src="editions/2026/12/07/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-07"></a><br><a href="editions/2026/12/07/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/07/README.md">Day Briefing</a> · <a href="editions/2026/12/07/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/08/linkedin.png"><img src="editions/2026/12/08/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-08"></a><br><a href="editions/2026/12/08/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/08/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/08/edition.png"><img src="editions/2026/12/08/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-08"></a><br><a href="editions/2026/12/08/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/08/README.md">Day Briefing</a> · <a href="editions/2026/12/08/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ LLM UI smells, Claude's token burn, NSA crypto curbs lead.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **37 daily editions** from **2026-11-01** to **2026-12-07**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **38 daily editions** from **2026-11-01** to **2026-12-08**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 37 editions (2026-11-01 → 2026-12-07)</summary>
+<summary><strong>2026</strong> — 38 editions (2026-11-01 → 2026-12-08)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **37 daily editions** from **2026-11-01** to **2026-12-07**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">7</td>
-      <td>2026-12-01 → 2026-12-07</td>
+      <td align="right">8</td>
+      <td>2026-12-01 → 2026-12-08</td>
       <td align="right">88/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **37 daily editions** from **2026-11-01** to **2026-12-07**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (7 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (8 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **37 daily editions** from **2026-11-01** to **2026-12-07**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/08/README.md"><strong>2026-12-08</strong></a></td>
+      <td>Ed. #038</td>
+      <td align="right"><strong>85</strong></td>
+      <td>VerticalExploit tests if agents exploit system flaws</td>
+      <td><a href="editions/2026/12/08/README.md">Day Briefing</a> · <a href="editions/2026/12/08/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/08/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/07/README.md"><strong>2026-12-07</strong></a></td>
       <td>Ed. #037</td>
@@ -422,7 +429,7 @@ python3 scripts/generate_daily.py --from-run .runs/2026/12/01 --force --no-llm
 
 ### 3. Automated Daily Scheduling & GitHub Pages Deployment
 
-- **GitHub Actions (daily generation):** [`.github/workflows/daily.yml`](.github/workflows/daily.yml) runs automatically every day at **07:30 UTC** (and supports manual triggers via **Actions → Generate Daily AI Trends Graphics → Run workflow**). Optionally add `GEMINI_API_KEY` under *Settings → Secrets and variables → Actions* for AI headline polish; without it, the workflow runs in zero-key deterministic mode.
+- **GitHub Actions (manual generation):** [`.github/workflows/daily.yml`](.github/workflows/daily.yml) supports manual triggers via **Actions → Generate Daily AI Trends Graphics → Run workflow** (scheduled GitHub Actions generation is disabled in favor of editorial-polished daily automation). Optionally add `GEMINI_API_KEY` under *Settings → Secrets and variables → Actions* for AI headline polish; without it, the workflow runs in zero-key deterministic mode.
 - **GitHub Pages (automatic deploy):** [`.github/workflows/pages.yml`](.github/workflows/pages.yml) builds `_site/` with `scripts/build_pages.py --clean`, audits every link/SEO/XML file via `scripts/audit_pages.py`, and deploys whenever `editions/**` is pushed to `main` or `Generate Daily AI Trends Graphics` finishes.
 - **Local `cron` (macOS / Linux):**
 
@@ -454,7 +461,7 @@ Edit [`config.json`](config.json) to adjust the `timezone`, `window_hours`, `pag
 ```text
 ai-trends-daily/
 ├── .github/workflows/
-│   ├── daily.yml               # Scheduled + manual daily GitHub Actions runner
+│   ├── daily.yml               # Manual-only GitHub Actions generator (schedule disabled)
 │   ├── pages.yml               # Static site build & GitHub Pages deployment workflow
 │   ├── linkedin-publish.yml    # Manual/scheduled LinkedIn publishing via the official API
 │   ├── linkedin-token-health.yml # Weekly token-expiry reminder

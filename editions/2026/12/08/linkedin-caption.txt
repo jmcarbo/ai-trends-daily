@@ -1,0 +1,40 @@
+What's cooking in AI today (8 DEC 2026) — Pulse 85/100 (SEISMIC) · OPEN-WEIGHTS WAVE.
+
+Agent exploit tests, Vitalik on AI math, and harness rankings lead.
+
+Top 7 signals from the last 48 hours:
+#1 VerticalExploit tests if agents exploit system flaws — New paper and dataset test if enterprise agents bypass security boundaries.
+#2 Vitalik unpacks sub-n-log-n AI math — Vitalik examines a sub-n-log-n multiplication algorithm.
+#3 Harness Leaderboard trends on HuggingFace — The harness-hub leaderboard Space is trending on HF.
+#4 Hacker News asks if AI skill matters — Ask HN thread debates whether AI skill is irrelevant.
+#5 arXiv's Exit Signs probes proxy backhaul — Exit Signs paper examines residential proxy backhaul.
+#6 zword decompiles binaries for AI agents — Engine decompiles binaries in seconds for AI agents.
+#7 Latent Space lists top 100 2026 papers — NeurIPS Sydney notes and four alphaXiv paper picks.
+
+Builder Radar:
+• TOP REPO: sai2fast/zword (561 GH stars) — Decompiles whole binaries for AI agents in seconds.
+• STANDOUT PAPER: VerticalExploit (20 HF upvotes) — Tests if enterprise agents bypass security limits.
+• TRENDING MODEL: google/cellgemma-e4b (720 HF likes) — Google text-generation model on Transformers.
+• BY THE NUMBERS: 585 pts — HN debates Claude burning tokens on bug reports. (HN · Dec 8)
+
+Compiled from 20/23 live public feeds (263 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 VerticalExploit tests if agents exploit system flaws: https://huggingface.co/papers/2612.08340
+#2 Vitalik unpacks sub-n-log-n AI math: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
+#3 Harness Leaderboard trends on HuggingFace: https://huggingface.co/spaces/harness-hub/harness-leaderboard
+#4 Hacker News asks if AI skill matters: https://news.ycombinator.com/item?id=50796504
+#5 arXiv's Exit Signs probes proxy backhaul: https://arxiv.org/abs/2612.07426
+#6 zword decompiles binaries for AI agents: https://github.com/sai2fast/zword
+#7 Latent Space lists top 100 2026 papers: https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
+[TOP REPO] sai2fast/zword: https://github.com/sai2fast/zword
+[STANDOUT PAPER] VerticalExploit: https://huggingface.co/papers/2612.08340
+[TRENDING MODEL] google/cellgemma-e4b: https://huggingface.co/google/cellgemma-e4b
+[BY THE NUMBERS] 585 pts (HN · Dec 8): https://twitter.com/game00dev/status/2129709935953076495

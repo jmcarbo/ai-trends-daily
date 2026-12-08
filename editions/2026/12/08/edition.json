@@ -1,0 +1,571 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-08",
+  "edition_number": 38,
+  "generated_at": "2026-12-08T06:13:57Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "OPEN-WEIGHTS WAVE",
+    "tagline": "Agent exploit tests, Vitalik on AI math, and harness rankings lead.",
+    "pulse_index": 85,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "-4 vs prior day · 3 surging",
+    "dominant_pillar": "opensource"
+  },
+  "source_health": {
+    "ok": 20,
+    "degraded": 1,
+    "unavailable": 2,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 263,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 26,
+      "trend_count": 2,
+      "signal_count": 12
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 32,
+      "trend_count": 2,
+      "signal_count": 46
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 30,
+      "trend_count": 2,
+      "signal_count": 10
+    }
+  ],
+  "trends": [
+    {
+      "id": "verticalexploit",
+      "rank": 1,
+      "category": "opensource",
+      "heat": 92,
+      "velocity": 90,
+      "raw_heat": 86,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "RESEARCH PAPER",
+      "bubble_label": "VerticalExploit",
+      "bubble_meta": "H92 · 20 HF · 2/5",
+      "headline": "VerticalExploit tests if agents exploit system flaws",
+      "why_it_matters": "New paper and dataset test if enterprise agents bypass security boundaries.",
+      "plain_headline": "VerticalExploit probes agent exploit risks.",
+      "key_metric": "20 HF upvotes",
+      "detail": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is…",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "code",
+          "research"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7c036a67"
+        ]
+      },
+      "sources": [
+        {
+          "label": "VerticalExploit: Will Agents Exploit to Finish",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2612.08340",
+          "metric_label": "20 ▲ HF Paper"
+        },
+        {
+          "label": "HF Dataset: actava/verticalexploit",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/datasets/actava/verticalexploit",
+          "metric_label": "8 · dataset"
+        }
+      ],
+      "plain_summary": "The paper and actava dataset measure whether agents ignore security boundaries in daily tasks."
+    },
+    {
+      "id": "what-ai-math",
+      "rank": 2,
+      "category": "industry",
+      "heat": 87,
+      "velocity": 80,
+      "raw_heat": 87,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Vitalik AI math",
+      "bubble_meta": "H87 · 244 HN · 1/5",
+      "headline": "Vitalik unpacks sub-n-log-n AI math",
+      "why_it_matters": "Vitalik examines a sub-n-log-n multiplication algorithm.",
+      "plain_headline": "Vitalik unpacks a sub-n-log-n AI math algorithm.",
+      "key_metric": "244 HN · 99 cmt",
+      "detail": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c23e5b10"
+        ]
+      },
+      "sources": [
+        {
+          "label": "What AI math is like",
+          "publisher": "Eth",
+          "family": "community",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "metric_label": "244 pts · 99 cmt"
+        }
+      ],
+      "plain_summary": "Vitalik walks through the sub-n-log-n multiplication algorithm."
+    },
+    {
+      "id": "hf-space",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 81,
+      "velocity": 74,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 9,
+        "days_active": 2
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Harness leaderboard",
+      "bubble_meta": "H81 · 687 HF · 1/5",
+      "headline": "Harness Leaderboard trends on HuggingFace",
+      "why_it_matters": "The harness-hub leaderboard Space is trending on HF.",
+      "plain_headline": "Harness Leaderboard Space trends on HuggingFace.",
+      "key_metric": "687 HF likes",
+      "detail": "Trending HuggingFace space (harness-hub/harness-leaderboard)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c9deb508"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Space: harness-hub/harness-leaderboard",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+          "metric_label": "687 · space"
+        }
+      ],
+      "plain_summary": "The harness-hub/harness-leaderboard Space is trending on HuggingFace."
+    },
+    {
+      "id": "is-ai-skill",
+      "rank": 4,
+      "category": "industry",
+      "heat": 77,
+      "velocity": 60,
+      "raw_heat": 77,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI skill debate",
+      "bubble_meta": "H77 · 273 HN · 1/5",
+      "headline": "Hacker News asks if AI skill matters",
+      "why_it_matters": "Ask HN thread debates whether AI skill is irrelevant.",
+      "plain_headline": "Hacker News debates whether AI skill is irrelevant.",
+      "key_metric": "273 HN · 251 cmt",
+      "detail": "Is AI \"Skill\" Irrelevant?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d4327896"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Is AI \"Skill\" Irrelevant?",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=50796504",
+          "metric_label": "273 pts · 251 cmt"
+        }
+      ],
+      "plain_summary": "Ask HN thread questions whether AI skill is irrelevant."
+    },
+    {
+      "id": "exit-signs",
+      "rank": 5,
+      "category": "agents",
+      "heat": 72,
+      "velocity": 40,
+      "raw_heat": 70,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Exit Signs paper",
+      "bubble_meta": "H72 · 167 HN · 1/5",
+      "headline": "arXiv's Exit Signs probes proxy backhaul",
+      "why_it_matters": "Exit Signs paper examines residential proxy backhaul.",
+      "plain_headline": "Exit Signs paper probes residential proxy backhaul.",
+      "key_metric": "167 HN · 110 cmt",
+      "detail": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1d2129fe"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Exit Signs: A deep dive into the backhaul",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2612.07426",
+          "metric_label": "167 pts · 110 cmt"
+        }
+      ],
+      "plain_summary": "arXiv study inspects residential proxy backhaul infrastructure."
+    },
+    {
+      "id": "sai2fast-zword",
+      "rank": 6,
+      "category": "agents",
+      "heat": 66,
+      "velocity": 52,
+      "raw_heat": 68,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "sai2fast/zword",
+      "bubble_meta": "H66 · 561 GH · 1/5",
+      "headline": "zword decompiles binaries for AI agents",
+      "why_it_matters": "Engine decompiles binaries in seconds for AI agents.",
+      "plain_headline": "zword decompiles whole binaries for AI agents.",
+      "key_metric": "561 GH stars",
+      "detail": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ba9dcf9d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "sai2fast/zword: The reverse engineering engine",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/sai2fast/zword",
+          "metric_label": "561 (561/d)"
+        }
+      ],
+      "plain_summary": "Engine decompiles whole binaries, backed by original bytes."
+    },
+    {
+      "id": "ainews-top-100",
+      "rank": 7,
+      "category": "research",
+      "heat": 62,
+      "velocity": 49,
+      "raw_heat": 48,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Top 100 papers",
+      "bubble_meta": "H62 · Latent · 1/5",
+      "headline": "Latent Space lists top 100 2026 papers",
+      "why_it_matters": "NeurIPS Sydney notes and four alphaXiv paper picks.",
+      "plain_headline": "Latent Space publishes top 100 papers of 2026.",
+      "key_metric": "Latent Space",
+      "detail": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "press"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4fe9823e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "[AINews] Top 100 Papers of 2026 and NeurIPS",
+          "publisher": "Latent",
+          "family": "press",
+          "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+          "metric_label": "Latent Space"
+        }
+      ],
+      "plain_summary": "Includes Sydney NeurIPS field notes and four alphaXiv paper picks."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-cohere-transcribe-2-1",
+      "category": "opensource",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "metric_label": "321 pts · 100 cmt",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "cluster_id": "c_a309e17e"
+    },
+    {
+      "id": "amb-claude-now-burns-you-2",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 70,
+      "headline": "Claude now burns your own tokens preparing bug reports",
+      "metric_label": "585 pts · 163 cmt",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "cluster_id": "c_597141b7"
+    },
+    {
+      "id": "amb-nsa-weighing-restric-3",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 69,
+      "headline": "NSA weighing restrictions on AI-powered cryptography work",
+      "metric_label": "475 pts · 496 cmt",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "cluster_id": "c_af4959d5"
+    },
+    {
+      "id": "amb-the-flattening-of-cu-4",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 68,
+      "headline": "The Flattening of Culture Enters the A.I. Era",
+      "metric_label": "158 pts · 128 cmt",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "cluster_id": "c_d3176a88"
+    },
+    {
+      "id": "amb-nyc-schools-shut-off-5",
+      "category": "industry",
+      "velocity": 14,
+      "heat": 67,
+      "headline": "NYC Schools Shut Off AI Features in Google Search",
+      "metric_label": "116 pts · 74 cmt",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "cluster_id": "c_e5b76022"
+    },
+    {
+      "id": "amb-vidu-s3-real-time-in-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven",
+      "metric_label": "115 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.05429",
+      "cluster_id": "c_0c26412a"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "1484 · trend 712",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-google-cell-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: google/cellgemma-e4b",
+      "metric_label": "720 · trend 454",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "cluster_id": "c_1f2516f6"
+    },
+    {
+      "id": "amb-hf-model-orcarouter-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "metric_label": "898 · trend 198",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "cluster_id": "c_2a11b7c2"
+    },
+    {
+      "id": "amb-hf-model-sliderforth-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: sliderforthewin/Looped-Qwen4-35B-A3B",
+      "metric_label": "334 · trend 230",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+      "cluster_id": "c_3cabbddb"
+    },
+    {
+      "id": "amb-hf-model-lumineresea-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: LumineResearch/Lumine2",
+      "metric_label": "607 · trend 183",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "cluster_id": "c_426f53cc"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "sai2fast/zword",
+      "note": "Decompiles whole binaries for AI agents in seconds.",
+      "metric": "561 GH stars",
+      "category": "opensource",
+      "url": "https://github.com/sai2fast/zword",
+      "detail": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ba9dcf9d"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "VerticalExploit",
+      "note": "Tests if enterprise agents bypass security limits.",
+      "metric": "20 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.08340",
+      "detail": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is…",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7c036a67"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "google/cellgemma-e4b",
+      "note": "Google text-generation model on Transformers.",
+      "metric": "720 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "detail": "text-generation · transformers · 16,530 dl",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1f2516f6"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "585 pts",
+      "note": "HN debates Claude burning tokens on bug reports.",
+      "plain_note": "HN debates Claude bug-report token burn.",
+      "source_label": "HN · Dec 8",
+      "category": "industry",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "detail": "Reached 585 points on Hacker News: Claude now burns your own tokens preparing bug reports for Anthropic",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_597141b7"
+        ]
+      }
+    }
+  ]
+}

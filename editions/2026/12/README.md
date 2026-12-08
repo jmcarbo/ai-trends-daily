@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**7 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**8 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 50 (Dec 7) — 1 edition
+## Week 50 (Dec 7 – Dec 8) — 2 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="08/README.md"><strong>2026-12-08</strong></a><br>Ed. #038</td>
+      <td align="center"><a href="08/linkedin.png"><img src="08/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-08"></a></td>
+      <td align="center"><a href="08/edition.png"><img src="08/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-08"></a></td>
+      <td><strong>VerticalExploit tests if agents exploit system flaws</strong><br>Pulse <strong>85</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="08/README.md">Day Briefing</a> · <a href="08/linkedin.png">LinkedIn PNG</a> · <a href="08/edition.png">Broadsheet PNG</a> · <a href="08/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="07/README.md"><strong>2026-12-07</strong></a><br>Ed. #037</td>
       <td align="center"><a href="07/linkedin.png"><img src="07/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-07"></a></td>
