@@ -1,15 +1,19 @@
 {
-  "postUrn": "urn:li:share:7535953618894503936",
-  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535953618894503936/",
-  "articleUrl": "https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/",
+  "postUrn": "urn:li:share:7535955592855650304",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535955592855650304/",
   "commentUrn": null,
   "visibility": "PUBLIC",
-  "publishedAt": "2026-12-08T06:29:14.302Z",
+  "publishedAt": "2026-12-08T06:37:04.997Z",
   "previous": [
     {
       "postUrn": "urn:li:share:7535950777446514689",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7535950777446514689/",
       "replacedAt": "2026-12-08T06:29:12.501Z"
+    },
+    {
+      "postUrn": "urn:li:share:7535953618894503936",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7535953618894503936/",
+      "replacedAt": "2026-12-08T06:37:03.540Z"
     }
   ]
 }
