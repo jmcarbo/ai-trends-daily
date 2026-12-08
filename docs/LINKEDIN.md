@@ -138,8 +138,8 @@ node scripts/linkedin_publish.mjs delete --urn "urn:li:share:..."
 
 `--visibility` is `PUBLIC` (default) or `CONNECTIONS`. The publisher checks
 token expiry (from the token file or `LINKEDIN_TOKEN_EXPIRES_AT`) before calling the API, uploads the full 4:5 image through
-`/rest/images?action=initializeUpload`, escapes LinkedIn Little Text reserved characters in the commentary (preserving `#hashtags` and keeping the GitHub Pages URL above the fold), then creates the post with
-`/rest/posts` using `content.media`. It uses `LinkedIn-Version: 202611`.
+`/rest/images?action=initializeUpload`, then creates the post with
+`/rest/posts` using `content.media` and concise commentary `Full briefing & broadsheet: <GitHub Pages URL>` (pass `--full-caption` to publish the full `linkedin-caption.txt` with Little Text escaping). It uses `LinkedIn-Version: 202611`.
 
 After a successful edition post it writes `editions/YYYY/MM/DD/linkedin-post.json`
 (`postUrn`, URL, visibility, timestamp) and refuses to publish that edition

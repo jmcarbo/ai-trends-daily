@@ -7,6 +7,7 @@ import {
   mergeCaption,
   escapeLittleText,
   promotePagesLink,
+  buildBriefingCommentary,
   buildPostBody,
 } from '../scripts/linkedin_publish.mjs';
 
@@ -134,5 +135,22 @@ describe('LinkedIn caption contract', () => {
       altText: 'AI Trends Daily edition 2026-12-08',
     });
     expect(body.content?.article).toBeUndefined();
+  });
+
+  test('builds concise single-line briefing commentary with full-size image', () => {
+    const commentary = buildBriefingCommentary('2026-12-08');
+    const body = buildPostBody({
+      author: 'urn:li:person:test',
+      text: commentary,
+      media: 'urn:li:image:test123',
+      altText: 'AI Trends Daily edition 2026-12-08',
+    });
+
+    expect(commentary).toBe('Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/');
+    expect(body.commentary).toBe(commentary);
+    expect(body.content?.media).toEqual({
+      id: 'urn:li:image:test123',
+      altText: 'AI Trends Daily edition 2026-12-08',
+    });
   });
 });

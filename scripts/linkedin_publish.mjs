@@ -27,6 +27,7 @@ const VISIBILITIES = new Set(['PUBLIC', 'CONNECTIONS']);
 const COMMENT_MARKER = /^---\s*FIRST COMMENT.*---\s*$/m;
 const MAX_COMMENTARY = 3000;
 const MAX_COMMENT = 1250;
+const DEFAULT_PAGES_BASE_URL = 'https://jmcarbo.github.io/ai-trends-daily';
 const REQUEST_TIMEOUT_MS = 30_000;
 const TOKEN_FILE = path.isAbsolute(process.env.LINKEDIN_TOKEN_FILE ?? '')
   ? process.env.LINKEDIN_TOKEN_FILE
@@ -34,6 +35,26 @@ const TOKEN_FILE = path.isAbsolute(process.env.LINKEDIN_TOKEN_FILE ?? '')
 
 function fetchWithTimeout(url, options) {
   return fetch(url, { ...options, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
+}
+
+export function detectPagesBaseUrl(root = ROOT) {
+  const cfgPath = path.join(root, 'config.json');
+  if (existsSync(cfgPath)) {
+    try {
+      const cfg = JSON.parse(readFileSync(cfgPath, 'utf8'));
+      const raw = typeof cfg?.pages_base_url === 'string' ? cfg.pages_base_url.trim().replace(/\/+$/, '') : '';
+      if (raw) return raw;
+    } catch {
+      // Fall back to default Pages URL if config.json cannot be parsed.
+    }
+  }
+  return DEFAULT_PAGES_BASE_URL;
+}
+
+export function buildBriefingCommentary(date, { pagesBaseUrl = detectPagesBaseUrl() } = {}) {
+  const [y, m, d] = date.split('-');
+  const pagesUrl = `${pagesBaseUrl.replace(/\/+$/, '')}/editions/${y}/${m}/${d}/`;
+  return `Full briefing & broadsheet: ${pagesUrl}`;
 }
 
 // LinkedIn's /rest/posts commentary field uses Little Text Format, where
@@ -329,7 +350,7 @@ function findLatestEdition() {
 
 const SPEC = {
   publish: {
-    flags: ['dry-run', 'force', 'latest', 'first-comment'],
+    flags: ['dry-run', 'force', 'latest', 'first-comment', 'full-caption'],
     values: ['date', 'visibility', 'if-published'],
   },
   text: { flags: ['dry-run'], values: ['text', 'visibility'] },
@@ -386,9 +407,10 @@ async function main() {
   const visibility = options.visibility ?? 'PUBLIC';
   const ifPublished = options['if-published'] ?? 'error';
   const force = Boolean(options.force);
+  const fullCaption = Boolean(options['full-caption'] || options['first-comment']);
   if (!['error', 'skip'].includes(ifPublished)) throw new Error('--if-published must be error or skip');
   if (!existsSync(imagePath)) throw new Error(`Missing ${imagePath}`);
-  if (!existsSync(captionPath)) throw new Error(`Missing ${captionPath}`);
+  if (fullCaption && !existsSync(captionPath)) throw new Error(`Missing ${captionPath}`);
 
   const prior = existsSync(markerPath) ? readMarker(markerPath) : null;
   const priorLive = Boolean(prior && typeof prior.postUrn === 'string' && prior.postUrn);
@@ -411,22 +433,28 @@ async function main() {
     throw new Error(`Edition ${date} was already published (${prior.postUrn}). Use --force to replace it.`);
   }
 
-  const raw = await readFile(captionPath, 'utf8');
-  const { commentary, firstComment } = parseCaption(raw);
-  const postText = options['first-comment']
-    ? commentary
-    : mergeCaption(commentary, firstComment, (line) => {
-        console.warn('WARNING: dropping source line to fit the commentary limit:', line.slice(0, 80));
-      });
-  const comment = options['first-comment']
-    ? (() => {
-        if (firstComment.length > MAX_COMMENT) {
-          console.warn(`WARNING: first comment is ${firstComment.length} chars; truncating to ${MAX_COMMENT}`);
-          return truncateComment(firstComment);
-        }
-        return firstComment;
-      })()
-    : '';
+  let postText;
+  let comment = '';
+  if (fullCaption) {
+    const raw = await readFile(captionPath, 'utf8');
+    const { commentary, firstComment } = parseCaption(raw);
+    postText = options['first-comment']
+      ? promotePagesLink(commentary)
+      : mergeCaption(commentary, firstComment, (line) => {
+          console.warn('WARNING: dropping source line to fit the commentary limit:', line.slice(0, 80));
+        });
+    comment = options['first-comment']
+      ? (() => {
+          if (firstComment.length > MAX_COMMENT) {
+            console.warn(`WARNING: first comment is ${firstComment.length} chars; truncating to ${MAX_COMMENT}`);
+            return truncateComment(firstComment);
+          }
+          return firstComment;
+        })()
+      : '';
+  } else {
+    postText = buildBriefingCommentary(date);
+  }
   validatePost({ text: postText, firstComment: comment, visibility });
   const bytes = readFileSync(imagePath).length;
   const escapedChars = escapeLittleText(postText).length;
