@@ -27,6 +27,10 @@ const VISIBILITIES = new Set(['PUBLIC', 'CONNECTIONS']);
 const COMMENT_MARKER = /^---\s*FIRST COMMENT.*---\s*$/m;
 const MAX_COMMENTARY = 3000;
 const MAX_COMMENT = 1250;
+const MAX_ARTICLE_TITLE = 400;
+const MAX_ARTICLE_DESCRIPTION = 4086;
+const DEFAULT_PAGES_BASE_URL = 'https://jmcarbo.github.io/ai-trends-daily';
+const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 const REQUEST_TIMEOUT_MS = 30_000;
 const TOKEN_FILE = path.isAbsolute(process.env.LINKEDIN_TOKEN_FILE ?? '')
   ? process.env.LINKEDIN_TOKEN_FILE
@@ -103,10 +107,102 @@ export function mergeCaption(commentary, firstComment, onDrop = () => {}) {
   return merged;
 }
 
-export function validatePost({ text, firstComment = '', visibility = 'PUBLIC' }) {
+export function detectPagesBaseUrl(root = ROOT) {
+  const cfgPath = path.join(root, 'config.json');
+  if (existsSync(cfgPath)) {
+    try {
+      const cfg = JSON.parse(readFileSync(cfgPath, 'utf8'));
+      const raw = typeof cfg?.pages_base_url === 'string' ? cfg.pages_base_url.trim().replace(/\/+$/, '') : '';
+      if (raw) return raw;
+    } catch {
+      // Fall back to default Pages URL if config.json cannot be parsed.
+    }
+  }
+  return DEFAULT_PAGES_BASE_URL;
+}
+
+function formatShortDate(date) {
+  const [y, m, d] = date.split('-').map(Number);
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+}
+
+function clampText(text, max) {
+  const trimmed = String(text ?? '').trim();
+  if (trimmed.length <= max) return trimmed;
+  return `${trimmed.slice(0, max - 1).trimEnd()}…`;
+}
+
+export function buildEditionArticle(date, dir, { pagesBaseUrl = detectPagesBaseUrl() } = {}) {
+  const [y, m, d] = date.split('-');
+  const source = `${pagesBaseUrl.replace(/\/+$/, '')}/editions/${y}/${m}/${d}/`;
+  const shortDate = formatShortDate(date);
+  let leadHeadline = '';
+  let tagline = '';
+  const editionPath = path.join(dir, 'edition.json');
+  if (existsSync(editionPath)) {
+    try {
+      const edition = JSON.parse(readFileSync(editionPath, 'utf8'));
+      const trends = [...(edition?.trends ?? [])].sort((a, b) => Number(a?.rank ?? 99) - Number(b?.rank ?? 99));
+      leadHeadline = typeof trends[0]?.headline === 'string' ? trends[0].headline.trim() : '';
+      tagline = typeof edition?.masthead?.tagline === 'string' ? edition.masthead.tagline.trim() : '';
+    } catch {
+      // Fall back to date-based title/description if edition.json is unreadable.
+    }
+  }
+  const title = clampText(
+    leadHeadline ? `AI Trends Daily (${shortDate}) — ${leadHeadline}` : `AI Trends Daily — ${shortDate}`,
+    MAX_ARTICLE_TITLE,
+  );
+  const description = clampText(
+    tagline || `Full daily AI signal briefing & broadsheet for ${shortDate}.`,
+    MAX_ARTICLE_DESCRIPTION,
+  );
+  return { source, title, description };
+}
+
+export function validatePost({ text, firstComment = '', visibility = 'PUBLIC', article = null }) {
   if (!VISIBILITIES.has(visibility)) throw new Error(`visibility must be PUBLIC or CONNECTIONS, got ${visibility}`);
   if (text.length > MAX_COMMENTARY) throw new Error(`commentary is ${text.length} chars; LinkedIn allows ${MAX_COMMENTARY}`);
   if (firstComment.length > MAX_COMMENT) throw new Error(`first comment is ${firstComment.length} chars; LinkedIn allows ${MAX_COMMENT}`);
+  if (article) {
+    if (typeof article.source !== 'string' || !/^https:\/\/[^/\s]+/i.test(article.source)) {
+      throw new Error(`article source must be an HTTPS URL, got ${article.source}`);
+    }
+    if (typeof article.title !== 'string' || !article.title.trim()) {
+      throw new Error('article title must be non-empty');
+    }
+    if (article.title.length > MAX_ARTICLE_TITLE) {
+      throw new Error(`article title is ${article.title.length} chars; LinkedIn allows ${MAX_ARTICLE_TITLE}`);
+    }
+    if (article.description && article.description.length > MAX_ARTICLE_DESCRIPTION) {
+      throw new Error(`article description is ${article.description.length} chars; LinkedIn allows ${MAX_ARTICLE_DESCRIPTION}`);
+    }
+  }
+}
+
+export function buildPostBody({ author, text, visibility = 'PUBLIC', media = null, altText = '', article = null }) {
+  const content = article
+    ? {
+        article: {
+          source: article.source,
+          ...(media ? { thumbnail: media } : {}),
+          title: article.title,
+          ...(article.description ? { description: article.description } : {}),
+        },
+      }
+    : media
+      ? { media: { id: media, ...(altText ? { altText } : {}) } }
+      : null;
+
+  return {
+    author,
+    commentary: text,
+    visibility,
+    distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
+    lifecycleState: 'PUBLISHED',
+    isReshareDisabledByAuthor: false,
+    ...(content ? { content } : {}),
+  };
 }
 
 async function loadAuth() {
@@ -180,20 +276,11 @@ async function addComment(auth, postUrn, text) {
   return res.headers.get('x-restli-id');
 }
 
-export async function publishPost({ text, imagePath, visibility = 'PUBLIC', altText = '', firstComment = '' }) {
-  validatePost({ text, firstComment, visibility });
+export async function publishPost({ text, imagePath, visibility = 'PUBLIC', altText = '', firstComment = '', article = null }) {
+  validatePost({ text, firstComment, visibility, article });
   const auth = await loadAuth();
   const media = imagePath ? await uploadImage(auth, imagePath) : null;
-
-  const body = {
-    author: auth.personUrn,
-    commentary: text,
-    visibility,
-    distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
-    lifecycleState: 'PUBLISHED',
-    isReshareDisabledByAuthor: false,
-    ...(media ? { content: { media: { id: media, ...(altText ? { altText } : {}) } } } : {}),
-  };
+  const body = buildPostBody({ author: auth.personUrn, text, visibility, media, altText, article });
 
   const res = await fetchWithTimeout(`${API}/rest/posts`, {
     method: 'POST',
@@ -400,7 +487,8 @@ async function main() {
         return firstComment;
       })()
     : '';
-  validatePost({ text: postText, firstComment: comment, visibility });
+  const article = buildEditionArticle(date, dir);
+  validatePost({ text: postText, firstComment: comment, visibility, article });
   const bytes = readFileSync(imagePath).length;
 
   if (dryRun) {
@@ -415,7 +503,7 @@ async function main() {
     }
     console.log(
       `DRY RUN: would publish ${date} — ${postText.length} commentary chars, ` +
-      `${comment.length} comment chars, ${bytes} image bytes, visibility ${visibility}`,
+      `${comment.length} comment chars, ${bytes} image bytes, visibility ${visibility}, link ${article.source}`,
     );
     return;
   }
@@ -444,6 +532,7 @@ async function main() {
     visibility,
     altText: `AI Trends Daily edition ${date}`,
     firstComment: comment,
+    article,
   });
   console.log('PUBLISHED', result.postUrn);
   console.log(result.url);
@@ -452,6 +541,7 @@ async function main() {
     writeMarker(markerPath, {
       postUrn: result.postUrn,
       url: result.url,
+      articleUrl: article.source,
       commentUrn: result.commentUrn,
       ...(result.commentError ? { commentError: true } : {}),
       visibility,

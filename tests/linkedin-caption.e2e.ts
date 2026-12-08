@@ -2,7 +2,12 @@ import { describe, test, expect } from 'e2e';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { parseCaption, mergeCaption } from '../scripts/linkedin_publish.mjs';
+import {
+  parseCaption,
+  mergeCaption,
+  buildEditionArticle,
+  buildPostBody,
+} from '../scripts/linkedin_publish.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const EDITIONS = path.join(ROOT, 'editions');
@@ -95,5 +100,31 @@ describe('LinkedIn caption contract', () => {
     }
     expect(error).toBeDefined();
     expect(String((error as Error)?.message)).toContain('commentary body');
+  });
+
+  test('builds an article post payload linking the image thumbnail to the GitHub Pages edition', () => {
+    const slashDate = latestEdition()!;
+    const isoDate = slashDate.replaceAll('/', '-');
+    const dir = path.join(EDITIONS, slashDate);
+
+    const article = buildEditionArticle(isoDate, dir);
+    const body = buildPostBody({
+      author: 'urn:li:person:test',
+      text: 'Test commentary',
+      media: 'urn:li:image:test123',
+      article,
+    });
+
+    expect(article.source).toBe(`https://jmcarbo.github.io/ai-trends-daily/editions/${slashDate}/`);
+    expect(article.title.length).toBeGreaterThan(0);
+    expect(article.title.length).toBeLessThanOrEqual(400);
+    expect(article.description.length).toBeGreaterThan(0);
+    expect(body.content?.article).toEqual({
+      source: `https://jmcarbo.github.io/ai-trends-daily/editions/${slashDate}/`,
+      thumbnail: 'urn:li:image:test123',
+      title: article.title,
+      description: article.description,
+    });
+    expect(body.content?.media).toBeUndefined();
   });
 });

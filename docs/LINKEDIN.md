@@ -139,7 +139,7 @@ node scripts/linkedin_publish.mjs delete --urn "urn:li:share:..."
 `--visibility` is `PUBLIC` (default) or `CONNECTIONS`. The publisher checks
 token expiry (from the token file or `LINKEDIN_TOKEN_EXPIRES_AT`) before calling the API, uploads the image through
 `/rest/images?action=initializeUpload`, then creates the post with
-`/rest/posts`. It uses `LinkedIn-Version: 202611`.
+`/rest/posts` using `content.article` (with the uploaded image as `thumbnail` and the edition's GitHub Pages URL as `source`, so clicking the image opens the briefing). It uses `LinkedIn-Version: 202611`.
 
 After a successful edition post it writes `editions/YYYY/MM/DD/linkedin-post.json`
 (`postUrn`, URL, visibility, timestamp) and refuses to publish that edition
