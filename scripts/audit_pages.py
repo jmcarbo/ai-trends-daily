@@ -28,6 +28,9 @@ REQUIRED_ROOT_FILES = (
     "robots.txt",
     "assets/site.css",
     "assets/site.js",
+    "assets/ontology.json",
+    "assets/items-index.json",
+    "ontology/index.html",
     "archive/index.html",
     "archive/search-index.json",
 )
@@ -63,7 +66,7 @@ def _exists_exact_case(root: Path, target: Path) -> bool:
 
 
 class _PageInspector(HTMLParser):
-    """Lightweight HTML5 parser capturing links, SEO metadata, landmarks, and JSON-LD blocks."""
+    """Lightweight HTML5 parser capturing links, SEO metadata, landmarks, and inline JSON blocks."""
 
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -78,9 +81,12 @@ class _PageInspector(HTMLParser):
         self.imgs: list[dict[str, str]] = []
         self.anchors: list[dict[str, str]] = []
         self.all_url_attrs: list[tuple[str, str, str]] = []
+        self.data_img_attrs: list[tuple[str, str, str]] = []
         self.metas: list[dict[str, str]] = []
         self.json_ld_blocks: list[str] = []
-        self._in_json_ld = False
+        self.inline_json_blocks: list[tuple[str, str]] = []
+        self._capture_json_kind: str | None = None
+        self._capture_json_id: str = ""
         self._json_buf: list[str] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
@@ -101,9 +107,16 @@ class _PageInspector(HTMLParser):
             self.links.append(amap)
         elif t == "script":
             self.scripts.append(amap)
-            if amap.get("type", "").lower() == "application/ld+json" and "src" not in amap:
-                self._in_json_ld = True
-                self._json_buf = []
+            stype = amap.get("type", "").lower()
+            if "src" not in amap:
+                if stype == "application/ld+json":
+                    self._capture_json_kind = "ld"
+                    self._capture_json_id = amap.get("id", "ld+json")
+                    self._json_buf = []
+                elif stype == "application/json":
+                    self._capture_json_kind = "json"
+                    self._capture_json_id = amap.get("id", "application/json")
+                    self._json_buf = []
         elif t == "img":
             self.imgs.append(amap)
         elif t == "a":
@@ -116,21 +129,34 @@ class _PageInspector(HTMLParser):
         for attr_name in ("href", "src"):
             if attr_name in amap:
                 self.all_url_attrs.append((t, attr_name, amap[attr_name]))
+        for attr_name in ("data-img-edition", "data-img-linkedin"):
+            if attr_name in amap and amap[attr_name].strip():
+                self.data_img_attrs.append((t, attr_name, amap[attr_name].strip()))
 
     def handle_data(self, data: str) -> None:
-        if self._in_json_ld:
+        if self._capture_json_kind is not None:
             self._json_buf.append(data)
 
     def handle_endtag(self, tag: str) -> None:
-        if tag.lower() == "script" and self._in_json_ld:
-            self.json_ld_blocks.append("".join(self._json_buf))
-            self._in_json_ld = False
+        if tag.lower() == "script" and self._capture_json_kind is not None:
+            raw_json = "".join(self._json_buf)
+            if self._capture_json_kind == "ld":
+                self.json_ld_blocks.append(raw_json)
+            else:
+                self.inline_json_blocks.append((self._capture_json_id, raw_json))
+            self._capture_json_kind = None
+            self._capture_json_id = ""
             self._json_buf = []
 
 
+def _is_forbidden_scheme(raw: str) -> bool:
+    low = raw.lstrip().lower()
+    return low.startswith(("javascript:", "vbscript:", "data:text/html"))
+
+
 def _is_external_scheme(raw: str) -> bool:
-    low = raw.lower()
-    return low.startswith(("http://", "https://", "//", "mailto:", "tel:", "data:", "javascript:"))
+    low = raw.lstrip().lower()
+    return low.startswith(("http://", "https://", "//", "mailto:", "tel:", "data:"))
 
 
 def _check_html_file(
@@ -150,10 +176,13 @@ def _check_html_file(
 
     checked_links = 0
 
-    # Verify zero root-relative internal paths and resolve all relative href/src exact-case
+    # Verify zero root-relative/unsafe internal paths and resolve all relative href/src exact-case
     for tag, attr, val in parser.all_url_attrs:
         s = val.strip()
         if not s:
+            continue
+        if _is_forbidden_scheme(s):
+            errors.append(f"{rel_name}: unsafe URI scheme forbidden in <{tag} {attr}> -> {s}")
             continue
         if s.startswith("//"):
             errors.append(f"{rel_name}: protocol-relative URL forbidden in <{tag} {attr}> -> {s}")
@@ -170,6 +199,22 @@ def _check_html_file(
         checked_links += 1
         if not _exists_exact_case(site_dir, resolved):
             errors.append(f"{rel_name}: broken or wrong-case relative target in <{tag} {attr}> -> {s}")
+
+    # Verify lightbox data-img-* site-relative targets exist exact-case
+    for tag, attr, val in parser.data_img_attrs:
+        if val.startswith("/") or _is_forbidden_scheme(val):
+            errors.append(f"{rel_name}: invalid {attr} in <{tag}> -> {val}")
+            continue
+        checked_links += 1
+        if not _exists_exact_case(site_dir, (site_dir / val).resolve()):
+            errors.append(f"{rel_name}: broken or wrong-case target in <{tag} {attr}> -> {val}")
+
+    # Verify inline <script type="application/json"> payloads parse cleanly
+    for block_id, raw_block in parser.inline_json_blocks:
+        try:
+            json.loads(raw_block)
+        except json.JSONDecodeError as exc:
+            errors.append(f"{rel_name}: invalid inline JSON script #{block_id}: {exc}")
 
     # Verify zero external CDNs on <link>, <script>, <img>
     for link in parser.links:
@@ -268,12 +313,13 @@ def audit_site(
         if not _exists_exact_case(sdir, target) or not target.is_file():
             errors.append(f"Missing required site file: {rel_p}")
 
-    # Defensive check on site.js: zero innerHTML assignments
+    # Defensive check on site.js: zero unsafe DOM HTML / eval sinks
     js_path = sdir / "assets" / "site.js"
     if js_path.is_file():
         js_text = js_path.read_text(encoding="utf-8")
-        if "innerHTML" in js_text:
-            errors.append("assets/site.js must not use innerHTML")
+        for forbidden_sink in ("innerHTML", "outerHTML", "insertAdjacentHTML", "document.write", "eval("):
+            if forbidden_sink in js_text:
+                errors.append(f"assets/site.js must not use {forbidden_sink}")
 
     # Robots check
     robots_path = sdir / "robots.txt"
@@ -421,7 +467,7 @@ def audit_site(
             if not locs:
                 locs = [(el.text or "").strip() for el in sm_xml.findall(".//loc")]
             sitemap_urls = len(locs)
-            expected_urls = 3 + len(years_seen) + len(months_seen) + len(committed)
+            expected_urls = 4 + len(years_seen) + len(months_seen) + len(committed)
             if sitemap_urls != expected_urls:
                 errors.append(f"sitemap.xml url count={sitemap_urls} != expected {expected_urls}")
             for loc in locs:
@@ -445,6 +491,61 @@ def audit_site(
                         errors.append(f"search-index.json {row.get('date')} broken {key}: {rel_val}")
         except Exception as exc:
             errors.append(f"archive/search-index.json invalid JSON: {exc}")
+
+    # 8. Validate assets/ontology.json & assets/items-index.json referential integrity
+    ont_doc: dict[str, Any] | None = None
+    ont_path = sdir / "assets" / "ontology.json"
+    if ont_path.is_file():
+        try:
+            ont_doc = json.loads(ont_path.read_text(encoding="utf-8"))
+            if len(ont_doc.get("editions") or []) != len(committed):
+                errors.append(f"assets/ontology.json editions count mismatch != {len(committed)}")
+            if not (ont_doc.get("domains") or []) or not (ont_doc.get("concepts") or []):
+                errors.append("assets/ontology.json missing domains or concepts")
+            for shard in ont_doc.get("item_shards") or []:
+                rel_shard = str(shard or "").strip()
+                if not rel_shard or rel_shard.startswith("/") or not _exists_exact_case(sdir, sdir / rel_shard):
+                    errors.append(f"assets/ontology.json broken item_shard: {rel_shard}")
+        except Exception as exc:
+            errors.append(f"assets/ontology.json invalid JSON: {exc}")
+
+    items_path = sdir / "assets" / "items-index.json"
+    if items_path.is_file():
+        try:
+            it_doc = json.loads(items_path.read_text(encoding="utf-8"))
+            items_list = it_doc.get("items") or []
+            if not items_list:
+                errors.append("assets/items-index.json contains zero items")
+            c_keys = it_doc.get("concept_keys") or []
+            e_keys = it_doc.get("entity_keys") or []
+            cl_keys = it_doc.get("cluster_keys") or []
+            if ont_doc is not None:
+                valid_c = {c.get("id") for c in (ont_doc.get("concepts") or [])}
+                valid_e = {e.get("id") for e in (ont_doc.get("entities") or [])}
+                valid_cl = {cl.get("id") for cl in (ont_doc.get("clusters") or [])}
+                bad_c = [k for k in c_keys if k not in valid_c]
+                bad_e = [k for k in e_keys if k not in valid_e]
+                bad_cl = [k for k in cl_keys if k not in valid_cl]
+                if bad_c:
+                    errors.append(f"assets/items-index.json unknown concept_keys: {bad_c[:5]}")
+                if bad_e:
+                    errors.append(f"assets/items-index.json unknown entity_keys: {bad_e[:5]}")
+                if bad_cl:
+                    errors.append(f"assets/items-index.json unknown cluster_keys: {bad_cl[:5]}")
+            for idx_i, row in enumerate(items_list):
+                for ci in row.get("c") or []:
+                    if not isinstance(ci, int) or ci < 0 or ci >= len(c_keys):
+                        errors.append(f"assets/items-index.json item[{idx_i}] out-of-range concept index: {ci}")
+                        break
+                for ei in row.get("e") or []:
+                    if not isinstance(ei, int) or ei < 0 or ei >= len(e_keys):
+                        errors.append(f"assets/items-index.json item[{idx_i}] out-of-range entity index: {ei}")
+                        break
+                cli = row.get("cl")
+                if cli is not None and (not isinstance(cli, int) or cli < 0 or cli >= len(cl_keys)):
+                    errors.append(f"assets/items-index.json item[{idx_i}] out-of-range cluster index: {cli}")
+        except Exception as exc:
+            errors.append(f"assets/items-index.json invalid JSON: {exc}")
 
     stats = {
         "editions": len(committed),

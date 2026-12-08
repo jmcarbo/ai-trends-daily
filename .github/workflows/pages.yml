@@ -6,6 +6,8 @@ on:
     paths:
       - "editions/**"
       - "scripts/build_pages.py"
+      - "scripts/ontology.py"
+      - "scripts/site_assets/**"
       - "scripts/audit_pages.py"
       - "scripts/common.py"
       - "scripts/render.py"

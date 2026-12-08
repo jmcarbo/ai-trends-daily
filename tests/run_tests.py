@@ -27,6 +27,7 @@ import build_pages  # noqa: E402
 import build_readmes  # noqa: E402
 import common  # noqa: E402
 import generate_daily  # noqa: E402
+import ontology  # noqa: E402
 import render  # noqa: E402
 import render_linkedin  # noqa: E402
 import verify  # noqa: E402
@@ -672,6 +673,114 @@ class TestAiTrendsDailyRepo(unittest.TestCase):
             git("rm", "--cached", "-q", "staged.txt", cwd=root)
             findings = scan_secrets.scan_history(root)
             self.assertTrue(any("dangling blob" in item for item in findings), findings)
+
+    def test_ontology_determinism_bucketing_emergent_and_urls(self) -> None:
+        import datetime as dt
+
+        # 1. GitHub monorepo /blob/ URLs do not collide on repo root
+        u1, _, _, _ = ontology.canonicalize_url("https://github.com/openai/math/blob/main/paper_a.pdf")
+        u2, _, _, _ = ontology.canonicalize_url("https://github.com/openai/math/blob/main/paper_b.pdf")
+        self.assertNotEqual(u1, u2)
+        self.assertIn("paper_a.pdf", u1)
+        self.assertIn("paper_b.pdf", u2)
+
+        # 2. Single-edition corpus works cleanly and deterministically
+        d0 = dt.date(2026, 11, 15)
+        rec1 = [{"date": d0.isoformat(), "date_obj": d0, "year": 2026, "month": 11, "day": 15, "doc": make_fixture_edition(d0.isoformat(), 1)}]
+        ont_a, idx_a = ontology.build_ontology(rec1)
+        ont_b, idx_b = ontology.build_ontology(rec1)
+        self.assertEqual(json.dumps(ont_a, sort_keys=True), json.dumps(ont_b, sort_keys=True))
+        self.assertEqual(json.dumps(idx_a, sort_keys=True), json.dumps(idx_b, sort_keys=True))
+        self.assertEqual(ont_a["timeline"]["bucket_mode"], "day")
+        self.assertGreater(len(idx_a["items"]), 0)
+
+        # 3. 65-edition corpus switches to weekly bucketing and promotes synthetic emergent concepts
+        many_recs = []
+        base = dt.date(2026, 10, 1)
+        for i in range(65):
+            di = base + dt.timedelta(days=i)
+            ed = make_fixture_edition(di.isoformat(), i + 1)
+            if i % 9 == 0:
+                verbs = ("ships", "benchmarks", "demoed", "deploys", "publishes", "expands", "completes", "unveils")
+                cities = ("Tokyo", "Zurich", "Munich", "Austin", "Seoul", "Boston", "Ottawa", "Osaka")
+                notes = (
+                    "Lowers rack thermal envelope dramatically.",
+                    "Doubles inter-node bandwidth in lab trials.",
+                    "Replaces copper backplanes with glass waveguides.",
+                    "Slashes tail latency across multi-rack jobs.",
+                    "Improves chip yield on silicon photonics wafers.",
+                    "Simplifies liquid-cooled blade routing.",
+                    "Eliminates transceiver bottlenecks at scale.",
+                    "Enables zero-hop collective reductions.",
+                )
+                k = i // 9
+                ed["trends"][0]["id"] = f"photonic-matrix-{i}"
+                ed["trends"][0]["kicker"] = "OPTICAL COMPUTE"
+                ed["trends"][0]["headline"] = f"Photonic Matrix {verbs[k % len(verbs)]} prototype in {cities[k % len(cities)]}"
+                ed["trends"][0]["why_it_matters"] = f"Photonic Matrix: {notes[k % len(notes)]}"
+                ed["trends"][0]["detail"] = f"Photonic Matrix brief {k}."
+                ed["trends"][0]["provenance"] = {"origin": "feeds", "cluster_ids": [f"c_pm_{i}"]}
+                ed["trends"][0]["sources"][0]["url"] = f"https://example.com/photonic-matrix-{i}"
+            many_recs.append({"date": di.isoformat(), "date_obj": di, "year": di.year, "month": di.month, "day": di.day, "doc": ed})
+        ont_65, idx_65 = ontology.build_ontology(many_recs)
+        self.assertEqual(ont_65["timeline"]["bucket_mode"], "week")
+        self.assertLess(len(ont_65["timeline"]["buckets"]), 65)
+        emergent_labels = [c["label"] for c in ont_65["concepts"] if c.get("origin") == "emergent"]
+        self.assertTrue(any("Photonic Matrix" in lbl for lbl in emergent_labels), emergent_labels)
+
+        # 4. Cluster titles are unique and all items-index references are in range
+        cl_titles = [cl["title"] for cl in ont_65["clusters"]]
+        self.assertEqual(len(cl_titles), len(set(cl_titles)))
+        for row in idx_65["items"]:
+            for ci in row["c"]:
+                self.assertTrue(0 <= ci < len(idx_65["concept_keys"]))
+            for ei in row["e"]:
+                self.assertTrue(0 <= ei < len(idx_65["entity_keys"]))
+            if row["cl"] is not None:
+                self.assertTrue(0 <= row["cl"] < len(idx_65["cluster_keys"]))
+
+    def test_safe_inline_json_and_audit_rejects_javascript_and_bad_json(self) -> None:
+        raw = "line\u2028sep\u2029end</script>"
+        escaped = build_pages._safe_inline_json({"s": raw})
+        self.assertNotIn("\u2028", escaped)
+        self.assertNotIn("\u2029", escaped)
+        self.assertNotIn("</script>", escaped)
+        self.assertEqual(json.loads(escaped)["s"], raw)
+
+        with tempfile.TemporaryDirectory() as td:
+            old_env = os.environ.get("AI_TRENDS_REPO_ROOT")
+            os.environ["AI_TRENDS_REPO_ROOT"] = td
+            try:
+                day = "2026-12-01"
+                ed = make_fixture_edition(day=day, ed_num=1)
+                rdir = common.run_dir_for_date(day)
+                rdir.mkdir(parents=True, exist_ok=True)
+                render.render_edition_day(ed, force=True, skip_png=True)
+                render_linkedin.render_linkedin_day(ed, run_dir=rdir, force=True, skip_png=True)
+                ddir = common.edition_dir(day)
+                (ddir / "edition.png").write_bytes(_dummy_png_bytes(3840, 2160))
+                (ddir / "linkedin.png").write_bytes(_dummy_png_bytes(2160, 2700))
+                (ddir / "thumbs").mkdir(parents=True, exist_ok=True)
+                (ddir / "thumbs" / "edition.jpg").write_bytes(b"\xff\xd8\xff\xd9")
+                (ddir / "thumbs" / "linkedin.jpg").write_bytes(b"\xff\xd8\xff\xd9")
+
+                build_pages.build_site(clean=True)
+                site = common.site_root()
+                idx_path = site / "index.html"
+                mut = idx_path.read_text(encoding="utf-8")
+                mut = mut.replace('href="privacy.html"', 'href="javascript:alert(1)"', 1)
+                mut = mut.replace('<script id="edition-ontology" type="application/json">', '<script id="edition-ontology" type="application/json">{BROKEN', 1)
+                idx_path.write_text(mut, encoding="utf-8")
+                ok, errs, _ = audit_pages.audit_site()
+                self.assertFalse(ok)
+                joined = "\n".join(errs)
+                self.assertIn("unsafe URI scheme", joined)
+                self.assertIn("invalid inline JSON script #edition-ontology", joined)
+            finally:
+                if old_env is None:
+                    os.environ.pop("AI_TRENDS_REPO_ROOT", None)
+                else:
+                    os.environ["AI_TRENDS_REPO_ROOT"] = old_env
 
 
 if __name__ == "__main__":
