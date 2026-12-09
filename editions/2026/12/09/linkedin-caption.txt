@@ -1,0 +1,40 @@
+What's cooking in AI today (9 DEC 2026) — Pulse 89/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/09/
+
+Crypto LLM essay, Huang hearing donations, and Qwen Space lead.
+
+Top 7 signals from the last 48 hours:
+#1 Umich essay opposes crypto LLM restrictions — Essay argues restricting LLM use hurts cryptography research.
+#2 Senators at Huang hearing got $1.2M — IBTimes reports Anthropic-linked Senate donations.
+#3 Qwen-2.1 image edit Space trends on HF — Bundles Qwen face swap, MOSS editing, and outpainting.
+#4 HN debates Klabbet's local LLM post — Klabbet post asks if local LLM development is here.
+#5 GitHub claims Copilot Fusion tops agents — GitHub cites top coding-agent rank at one-third cost.
+#6 zword decompiles binaries for AI agents — Rust engine backs answers with original binary bytes.
+#7 Nano Banana 3 brings image control — DeepMind details precise creative control for images.
+
+Builder Radar:
+• TOP REPO: wrong-nebula/sculta (14.4k GH stars) — Pure-Rust 3D modeling engine for AI agents.
+• STANDOUT PAPER: ZGCM-1.5-27B Benchmaxxing (64 HF upvotes) — Open 27B study maps benchmaxxing gains and limits.
+• TRENDING MODEL: Qwen-2.1-Turbo Space (281 HF likes) — Pairs Qwen face swap with MOSS image editing.
+• BY THE NUMBERS: $1.2M — Anthropic-linked donations to Huang hearing panel. (IBTimes · Dec 9)
+
+Compiled from 21/23 live public feeds (296 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Umich essay opposes crypto LLM restrictions: https://web.eecs.umich.edu/~paulgrub/essay.html
+#2 Senators at Huang hearing got $1.2M: https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380
+#3 Qwen-2.1 image edit Space trends on HF: https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer
+#4 HN debates Klabbet's local LLM post: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
+#5 GitHub claims Copilot Fusion tops agents: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+#6 zword decompiles binaries for AI agents: https://github.com/sai2fast/zword
+#7 Nano Banana 3 brings image control: https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+[TOP REPO] wrong-nebula/sculta: https://github.com/wrong-nebula/sculta
+[STANDOUT PAPER] ZGCM-1.5-27B Benchmaxxing: https://huggingface.co/papers/2612.09708
+[TRENDING MODEL] Qwen-2.1-Turbo Space: https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer
+[BY THE NUMBERS] $1.2M (IBTimes · Dec 9): https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380

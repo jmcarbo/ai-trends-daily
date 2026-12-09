@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-08 (Ed. #038)
+## Latest Edition — 2026-12-09 (Ed. #039)
 
-**VerticalExploit tests if agents exploit system flaws** — Pulse **85/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-Agent exploit tests, Vitalik on AI math, and harness rankings lead.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/08/edition.html)
+**Umich essay opposes crypto LLM restrictions** — Pulse **89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
+Crypto LLM essay, Huang hearing donations, and Qwen Space lead.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/09/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/09/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ Agent exploit tests, Vitalik on AI math, and harness rankings lead.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/08/linkedin.png"><img src="editions/2026/12/08/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-08"></a><br><a href="editions/2026/12/08/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/08/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/08/edition.png"><img src="editions/2026/12/08/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-08"></a><br><a href="editions/2026/12/08/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/08/README.md">Day Briefing</a> · <a href="editions/2026/12/08/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/09/linkedin.png"><img src="editions/2026/12/09/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-09"></a><br><a href="editions/2026/12/09/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/09/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/09/edition.png"><img src="editions/2026/12/09/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-09"></a><br><a href="editions/2026/12/09/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/09/README.md">Day Briefing</a> · <a href="editions/2026/12/09/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ Agent exploit tests, Vitalik on AI math, and harness rankings lead.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **38 daily editions** from **2026-11-01** to **2026-12-08**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **39 daily editions** from **2026-11-01** to **2026-12-09**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 38 editions (2026-11-01 → 2026-12-08)</summary>
+<summary><strong>2026</strong> — 39 editions (2026-11-01 → 2026-12-09)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **38 daily editions** from **2026-11-01** to **2026-12-08**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">8</td>
-      <td>2026-12-01 → 2026-12-08</td>
+      <td align="right">9</td>
+      <td>2026-12-01 → 2026-12-09</td>
       <td align="right">88/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **38 daily editions** from **2026-11-01** to **2026-12-08**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (8 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (9 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **38 daily editions** from **2026-11-01** to **2026-12-08**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/09/README.md"><strong>2026-12-09</strong></a></td>
+      <td>Ed. #039</td>
+      <td align="right"><strong>89</strong></td>
+      <td>Umich essay opposes crypto LLM restrictions</td>
+      <td><a href="editions/2026/12/09/README.md">Day Briefing</a> · <a href="editions/2026/12/09/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/09/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/08/README.md"><strong>2026-12-08</strong></a></td>
       <td>Ed. #038</td>

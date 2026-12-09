@@ -1,0 +1,563 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-09",
+  "edition_number": 39,
+  "generated_at": "2026-12-09T08:42:18Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Crypto LLM essay, Huang hearing donations, and Qwen Space lead.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+4 vs prior day · 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "ok": 21,
+    "degraded": 0,
+    "unavailable": 2,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 296,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 26,
+      "trend_count": 2,
+      "signal_count": 14
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 42
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 33,
+      "trend_count": 2,
+      "signal_count": 10
+    }
+  ],
+  "trends": [
+    {
+      "id": "un-cri-de",
+      "rank": 1,
+      "category": "industry",
+      "heat": 96,
+      "velocity": 76,
+      "raw_heat": 93,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Crypto LLM essay",
+      "bubble_meta": "H96 · 336 HN · 1/5",
+      "headline": "Umich essay opposes crypto LLM restrictions",
+      "why_it_matters": "Essay argues restricting LLM use hurts cryptography research.",
+      "plain_headline": "Umich essay opposes LLM crypto limits.",
+      "key_metric": "336 HN · 124 cmt",
+      "detail": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c4d12c02"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Un cri de Cœur chiffré",
+          "publisher": "Umich",
+          "family": "community",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+          "metric_label": "336 pts · 124 cmt"
+        }
+      ],
+      "plain_summary": "Umich essay argues against restricting LLM usage in cryptography research."
+    },
+    {
+      "id": "senators-at-jensen",
+      "rank": 2,
+      "category": "industry",
+      "heat": 91,
+      "velocity": 56,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Huang hearing $1.2M",
+      "bubble_meta": "H91 · 565 HN · 1/5",
+      "headline": "Senators at Huang hearing got $1.2M",
+      "why_it_matters": "IBTimes reports Anthropic-linked Senate donations.",
+      "plain_headline": "Senators at Huang hearing got $1.2M in donations.",
+      "key_metric": "565 HN · 295 cmt",
+      "detail": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2b3c72b7"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Senators at Jensen Huang's Hearing Got $1.2M",
+          "publisher": "IBTimes UK",
+          "family": "community",
+          "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+          "metric_label": "565 pts · 295 cmt"
+        }
+      ],
+      "plain_summary": "IBTimes reports Anthropic-linked Senate Banking donations."
+    },
+    {
+      "id": "hf-space",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 85,
+      "velocity": 80,
+      "raw_heat": 86,
+      "stage": "sustained",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 4,
+        "days_active": 3
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Qwen image Space",
+      "bubble_meta": "H85 · 281 HF · 1/5",
+      "headline": "Qwen-2.1 image edit Space trends on HF",
+      "why_it_matters": "Bundles Qwen face swap, MOSS editing, and outpainting.",
+      "plain_headline": "Qwen-2.1 image edit Space trends on Hugging Face.",
+      "key_metric": "281 HF likes",
+      "detail": "Trending HuggingFace space (amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_158eaa12"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Space",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+          "metric_label": "281 · space"
+        }
+      ],
+      "plain_summary": "amisima's Space pairs Qwen face swap with MOSS editing."
+    },
+    {
+      "id": "local-llm",
+      "rank": 4,
+      "category": "opensource",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 75,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Local LLM debate",
+      "bubble_meta": "H81 · 355 HN · 1/5",
+      "headline": "HN debates Klabbet's local LLM post",
+      "why_it_matters": "Klabbet post asks if local LLM development is here.",
+      "plain_headline": "HN debates whether local LLM development is here.",
+      "key_metric": "355 HN · 325 cmt",
+      "detail": "Local LLM development is here?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1df66038"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Local LLM development is here?",
+          "publisher": "Klabbet",
+          "family": "community",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+          "metric_label": "355 pts · 325 cmt"
+        }
+      ],
+      "plain_summary": "Klabbet's Dec 7 post asks whether local LLM development is here."
+    },
+    {
+      "id": "copilot-fusion",
+      "rank": 5,
+      "category": "agents",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 71,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Copilot Fusion",
+      "bubble_meta": "H76 · 199 HN · 1/5",
+      "headline": "GitHub claims Copilot Fusion tops agents",
+      "why_it_matters": "GitHub cites top coding-agent rank at one-third cost.",
+      "plain_headline": "GitHub claims Copilot Fusion leads coding agents.",
+      "key_metric": "199 HN · 119 cmt",
+      "detail": "Copilot Fusion",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bb2d38c4"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Copilot Fusion",
+          "publisher": "Github",
+          "family": "community",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "metric_label": "199 pts · 119 cmt"
+        }
+      ],
+      "plain_summary": "GitHub says Copilot Fusion tops coding agents at one-third the cost."
+    },
+    {
+      "id": "sai2fast-zword",
+      "rank": 6,
+      "category": "agents",
+      "heat": 70,
+      "velocity": 52,
+      "raw_heat": 67,
+      "stage": "sustained",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 4,
+        "days_active": 2
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "sai2fast/zword",
+      "bubble_meta": "H70 · 1.6k GH · 1/5",
+      "headline": "zword decompiles binaries for AI agents",
+      "why_it_matters": "Rust engine backs answers with original binary bytes.",
+      "plain_headline": "zword decompiles whole binaries for AI agents.",
+      "key_metric": "1.6k GH stars",
+      "detail": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ba9dcf9d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "sai2fast/zword: The reverse engineering engine",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/sai2fast/zword",
+          "metric_label": "1,555 (750/d)"
+        }
+      ],
+      "plain_summary": "Rust reverse-engineering engine backs answers with original bytes."
+    },
+    {
+      "id": "nano-banana-3",
+      "rank": 7,
+      "category": "models",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 48,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Nano Banana 3",
+      "bubble_meta": "H66 · DeepMind · 1/5",
+      "headline": "Nano Banana 3 brings image control",
+      "why_it_matters": "DeepMind details precise creative control for images.",
+      "plain_headline": "DeepMind's Nano Banana 3 brings image control.",
+      "key_metric": "DeepMind",
+      "detail": "Nano Banana 3 brings precise creative control to your images",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "lab"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_dae8af6d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Nano Banana 3 brings precise creative control",
+          "publisher": "DeepMind",
+          "family": "lab",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "metric_label": "DeepMind"
+        }
+      ],
+      "plain_summary": "DeepMind details precise creative control for user images."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-nano-banana-3-1",
+      "category": "industry",
+      "velocity": 11,
+      "heat": 74,
+      "headline": "Nano Banana 3",
+      "metric_label": "1030 pts · 495 cmt",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "cluster_id": "c_babec620"
+    },
+    {
+      "id": "amb-state-of-ai-2026-2",
+      "category": "industry",
+      "velocity": 11,
+      "heat": 74,
+      "headline": "State of AI, 2026",
+      "metric_label": "443 pts · 149 cmt",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "cluster_id": "c_bb3d5394"
+    },
+    {
+      "id": "amb-on-donald-knuth-s-le-3",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "On Donald Knuth’s lecture “Claude and The Art",
+      "metric_label": "851 pts · 563 cmt",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "cluster_id": "c_9381283c"
+    },
+    {
+      "id": "amb-hf-dataset-commoncra-4",
+      "category": "opensource",
+      "velocity": 27,
+      "heat": 74,
+      "headline": "HF Dataset: commoncrawl/atlantic-cc-v1.0",
+      "metric_label": "260 · dataset",
+      "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
+      "cluster_id": "c_10b753ac"
+    },
+    {
+      "id": "amb-i-am-curious-about-t-5",
+      "category": "industry",
+      "velocity": 12,
+      "heat": 72,
+      "headline": "I am curious about the anti-AI motivations",
+      "metric_label": "126 pts · 275 cmt",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "cluster_id": "c_6130e30c"
+    },
+    {
+      "id": "amb-hf-space-waitinghere-6",
+      "category": "opensource",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "HF Space: waitinghere/Krea2T-Revamped",
+      "metric_label": "315 · space",
+      "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
+      "cluster_id": "c_742982f1"
+    },
+    {
+      "id": "amb-hf-space-harness-hub-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "HF Space: harness-hub/harness-leaderboard",
+      "metric_label": "707 · space",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "cluster_id": "c_c9deb508"
+    },
+    {
+      "id": "amb-hf-dataset-harness-h-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 73,
+      "headline": "HF Dataset: harness-hub/UltraTerminal",
+      "metric_label": "351 · dataset",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "cluster_id": "c_da4fc1db"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "1809 · trend 858",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-google-cell-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: google/cellgemma-e4b",
+      "metric_label": "771 · trend 154",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "cluster_id": "c_1f2516f6"
+    },
+    {
+      "id": "amb-hf-model-sc117-qwen4-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "metric_label": "530 · trend 209",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "cluster_id": "c_27c565d2"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "wrong-nebula/sculta",
+      "note": "Pure-Rust 3D modeling engine for AI agents.",
+      "metric": "14.4k GH stars",
+      "category": "opensource",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "detail": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6cc55585"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "ZGCM-1.5-27B Benchmaxxing",
+      "note": "Open 27B study maps benchmaxxing gains and limits.",
+      "metric": "64 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.09708",
+      "detail": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing trade-offs in reasoning length and tool use.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f058f051"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Qwen-2.1-Turbo Space",
+      "note": "Pairs Qwen face swap with MOSS image editing.",
+      "metric": "281 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+      "detail": "Trending HuggingFace space (amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_158eaa12"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$1.2M",
+      "note": "Anthropic-linked donations to Huang hearing panel.",
+      "plain_note": "Anthropic-linked Senate panel donations.",
+      "source_label": "IBTimes · Dec 9",
+      "category": "industry",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "detail": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2b3c72b7"
+        ]
+      }
+    }
+  ]
+}

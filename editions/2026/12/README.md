@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**8 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**9 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 50 (Dec 7 – Dec 8) — 2 editions
+## Week 50 (Dec 7 – Dec 9) — 3 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="09/README.md"><strong>2026-12-09</strong></a><br>Ed. #039</td>
+      <td align="center"><a href="09/linkedin.png"><img src="09/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-09"></a></td>
+      <td align="center"><a href="09/edition.png"><img src="09/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-09"></a></td>
+      <td><strong>Umich essay opposes crypto LLM restrictions</strong><br>Pulse <strong>89</strong> (SEISMIC) · POLICY &amp; INFRA SHIFT<br><a href="09/README.md">Day Briefing</a> · <a href="09/linkedin.png">LinkedIn PNG</a> · <a href="09/edition.png">Broadsheet PNG</a> · <a href="09/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="08/README.md"><strong>2026-12-08</strong></a><br>Ed. #038</td>
       <td align="center"><a href="08/linkedin.png"><img src="08/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-08"></a></td>
