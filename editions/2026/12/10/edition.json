@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-10",
+  "edition_number": 40,
+  "generated_at": "2026-12-10T07:31:10Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "OpenAI energy study, Google AI Ultra, and US open-weights bill lead.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "ok": 20,
+    "degraded": 0,
+    "unavailable": 3,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml",
+      "rss_deepmind"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 294,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 17,
+      "trend_count": 1,
+      "signal_count": 2
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 11
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 45
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 10
+    }
+  ],
+  "trends": [
+    {
+      "id": "how-much-water",
+      "rank": 1,
+      "category": "models",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "OpenAI energy study",
+      "bubble_meta": "H96 · 236 HN · 2/5",
+      "headline": "OpenAI estimates ChatGPT water and energy use",
+      "why_it_matters": "Research details energy, water, and emissions for ChatGPT and Codex queries.",
+      "plain_headline": "OpenAI estimates ChatGPT energy and water.",
+      "key_metric": "236 HN · 254 cmt",
+      "detail": "How much water and electricity does AI use?",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e7643182"
+        ]
+      },
+      "sources": [
+        {
+          "label": "How much water and electricity does AI use?",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "metric_label": "236 pts · 254 cmt"
+        },
+        {
+          "label": "How much water and electricity does AI use?",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "metric_label": "OpenAI"
+        }
+      ],
+      "plain_summary": "New research details energy, water, and emissions for ChatGPT and Codex queries."
+    },
+    {
+      "id": "google-ai-ultra",
+      "rank": 2,
+      "category": "agents",
+      "heat": 91,
+      "velocity": 80,
+      "raw_heat": 94,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Google AI Ultra",
+      "bubble_meta": "H91 · 82 HN · 2/5",
+      "headline": "Google opens AI Ultra to coding agents",
+      "why_it_matters": "Lets users run Gemini 4 in participating coding agents.",
+      "plain_headline": "Google brings AI Ultra plan to coding agents.",
+      "key_metric": "82 HN · 91 cmt",
+      "detail": "Google AI Ultra plan in eligible coding agents",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_14fd495f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Google AI Ultra plan in eligible coding agents",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "metric_label": "82 pts · 91 cmt"
+        }
+      ],
+      "plain_summary": "Plan lets users run Gemini 4 directly in participating coding agents."
+    },
+    {
+      "id": "us-draft-law",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 85,
+      "velocity": 79,
+      "raw_heat": 85,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "US open-weights law",
+      "bubble_meta": "H85 · 233 HN · 1/5",
+      "headline": "US draft law could curb open weights",
+      "why_it_matters": "House SAFE AI Act may restrict open-weight releases.",
+      "plain_headline": "US draft law could restrict open-weight models.",
+      "key_metric": "233 HN · 149 cmt",
+      "detail": "US draft law that could restrict publication of open weights AI models",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1eeca6e0"
+        ]
+      },
+      "sources": [
+        {
+          "label": "US draft law that could restrict publication",
+          "publisher": "House",
+          "family": "community",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "metric_label": "233 pts · 149 cmt"
+        }
+      ],
+      "plain_summary": "House SAFE AI Act proposal may limit publishing open-weight AI models."
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "rank": 4,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 81,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Kimi K3.1 Pro",
+      "bubble_meta": "H81 · 411 HN · 1/5",
+      "headline": "Kimi K3.1 Pro matches Claude Mythos 5",
+      "why_it_matters": "UK AISI reports comparable results on cyber ranges.",
+      "plain_headline": "Kimi K3.1 Pro matches Claude Mythos 5.",
+      "key_metric": "411 HN · 135 cmt",
+      "detail": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ea44eb69"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro performs comparably to Claude",
+          "publisher": "Gov",
+          "family": "community",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "metric_label": "411 pts · 135 cmt"
+        }
+      ],
+      "plain_summary": "UK AISI reports comparable performance on its new cyber ranges."
+    },
+    {
+      "id": "theta",
+      "rank": 5,
+      "category": "industry",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 80,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Theta weight model",
+      "bubble_meta": "H76 · 534 HN · 1/5",
+      "headline": "Weightspacelabs unveils Theta AI model",
+      "why_it_matters": "Foundation model trained directly on neural weights.",
+      "plain_headline": "Weightspacelabs unveils Theta foundation model.",
+      "key_metric": "534 HN · 176 cmt",
+      "detail": "Theta – A foundation model trained on neural network weights directly",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ca703b29"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Theta – A foundation model trained on neural",
+          "publisher": "Weightspacelabs",
+          "family": "community",
+          "url": "https://weightspacelabs.ai/theta/",
+          "metric_label": "534 pts · 176 cmt"
+        }
+      ],
+      "plain_summary": "Theta is trained directly on neural network weights."
+    },
+    {
+      "id": "fiendpelicanmarch-o",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 70,
+      "velocity": 51,
+      "raw_heat": 80,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "OllamaDesktop app",
+      "bubble_meta": "H70 · 593 GH · 1/5",
+      "headline": "OllamaDesktop gives Ollama a Windows UI",
+      "why_it_matters": "Offers local chat, model management, and portable mode.",
+      "plain_headline": "OllamaDesktop brings a Windows interface to Ollama.",
+      "key_metric": "593 GH stars",
+      "detail": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_03875a55"
+        ]
+      },
+      "sources": [
+        {
+          "label": "fiendpelicanmarch/OllamaDesktop",
+          "publisher": "GitHub",
+          "family": "code",
+          "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
+          "metric_label": "593 (593/d)"
+        }
+      ],
+      "plain_summary": "Supports local LLM chat, model management, history, and portable mode."
+    },
+    {
+      "id": "quantum-attacks",
+      "rank": 7,
+      "category": "research",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 68,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Quantum ECC paper",
+      "bubble_meta": "H66 · 161 HN · 1/5",
+      "headline": "arXiv paper examines quantum ECC attacks",
+      "why_it_matters": "Analyzes ECC breaks within crypto block times.",
+      "plain_headline": "arXiv paper examines block-time quantum ECC attacks.",
+      "key_metric": "161 HN · 184 cmt",
+      "detail": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_00a4d0d5"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Quantum attacks on ECC within the block times",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2612.13694",
+          "metric_label": "161 pts · 184 cmt"
+        }
+      ],
+      "plain_summary": "Analyzes quantum attacks on ECC within cryptocurrency block times."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-why-are-we-taking-ai-1",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "Why are we taking AI executives seriously?",
+      "metric_label": "773 pts · 727 cmt",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "cluster_id": "c_d7249728"
+    },
+    {
+      "id": "amb-anthropic-tries-to-b-2",
+      "category": "industry",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "Anthropic tries to block Claude from being used",
+      "metric_label": "221 pts · 199 cmt",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "cluster_id": "c_46b36d30"
+    },
+    {
+      "id": "amb-un-cri-de-c-ur-chiff-3",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 72,
+      "headline": "Un cri de Cœur chiffré: restricting LLM usage",
+      "metric_label": "498 pts · 207 cmt",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "cluster_id": "c_c4d12c02"
+    },
+    {
+      "id": "amb-hf-dataset-amphionli-4",
+      "category": "opensource",
+      "velocity": 29,
+      "heat": 74,
+      "headline": "HF Dataset: AmphionLive/EmiliaDuplex",
+      "metric_label": "168 · dataset",
+      "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex",
+      "cluster_id": "c_cff0e253"
+    },
+    {
+      "id": "amb-anthropic-announces-5",
+      "category": "industry",
+      "velocity": 15,
+      "heat": 69,
+      "headline": "Anthropic announces Explore, a Claude artifacts app store",
+      "metric_label": "126 pts · 72 cmt",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "cluster_id": "c_7f620094"
+    },
+    {
+      "id": "amb-psyphys-bench-can-vi-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 73,
+      "headline": "PsyPhys-Bench: Can Vision-Language Models Perceive",
+      "metric_label": "106 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.13820",
+      "cluster_id": "c_6dffaed1"
+    },
+    {
+      "id": "amb-hf-space-x-highvolta-7",
+      "category": "opensource",
+      "velocity": 17,
+      "heat": 72,
+      "headline": "HF Space",
+      "metric_label": "186 · space",
+      "url": "https://huggingface.co/spaces/X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras",
+      "cluster_id": "c_0d2c2c9d"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "2158 · trend 991",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-kandinskyla-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: kandinskylab/Kandinsky-ImageSR-2.0",
+      "metric_label": "1374 · trend 202",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "cluster_id": "c_088cef03"
+    },
+    {
+      "id": "amb-hf-model-google-cell-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: google/cellgemma-e4b",
+      "metric_label": "849 · trend 207",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "cluster_id": "c_1f2516f6"
+    },
+    {
+      "id": "amb-hf-model-sc117-qwen4-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "metric_label": "676 · trend 242",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "cluster_id": "c_27c565d2"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "OllamaDesktop",
+      "note": "Windows desktop GUI for Ollama local LLM chat.",
+      "metric": "593 GH stars",
+      "category": "opensource",
+      "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
+      "detail": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_03875a55"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "PsyPhys-Bench: VLM Face Cues",
+      "note": "Benchmarks 31 VLMs on facial physiological cues.",
+      "metric": "106 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.13820",
+      "detail": "A benchmark of 31 vision-language models on facial and physiological cues shows that physiological state estimation fails while a modified 2B VLM with skin-color averaging and frame comparison improves heart rate, respiration, and exercise recognition.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6dffaed1"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "AmphionLive/EmiliaDuplex",
+      "note": "Trending Hugging Face dataset from AmphionLive.",
+      "metric": "168 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex",
+      "detail": "Trending HuggingFace dataset (AmphionLive/EmiliaDuplex)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cff0e253"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "773 pts",
+      "note": "HN debate on taking AI executives seriously.",
+      "plain_note": "Debate on taking AI executives seriously.",
+      "source_label": "HN · Dec 10",
+      "category": "industry",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "detail": "Reached 773 points on Hacker News: Why are we taking AI executives seriously?",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d7249728"
+        ]
+      }
+    }
+  ]
+}

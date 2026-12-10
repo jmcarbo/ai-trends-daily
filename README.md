@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-09 (Ed. #039)
+## Latest Edition — 2026-12-10 (Ed. #040)
 
-**Umich essay opposes crypto LLM restrictions** — Pulse **89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
-Crypto LLM essay, Huang hearing donations, and Qwen Space lead.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/09/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/09/edition.html)
+**OpenAI estimates ChatGPT water and energy use** — Pulse **89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
+OpenAI energy study, Google AI Ultra, and US open-weights bill lead.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/10/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/10/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ Crypto LLM essay, Huang hearing donations, and Qwen Space lead.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/09/linkedin.png"><img src="editions/2026/12/09/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-09"></a><br><a href="editions/2026/12/09/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/09/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/09/edition.png"><img src="editions/2026/12/09/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-09"></a><br><a href="editions/2026/12/09/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/09/README.md">Day Briefing</a> · <a href="editions/2026/12/09/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/10/linkedin.png"><img src="editions/2026/12/10/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-10"></a><br><a href="editions/2026/12/10/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/10/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/10/edition.png"><img src="editions/2026/12/10/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-10"></a><br><a href="editions/2026/12/10/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/10/README.md">Day Briefing</a> · <a href="editions/2026/12/10/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ Crypto LLM essay, Huang hearing donations, and Qwen Space lead.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **39 daily editions** from **2026-11-01** to **2026-12-09**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **40 daily editions** from **2026-11-01** to **2026-12-10**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 39 editions (2026-11-01 → 2026-12-09)</summary>
+<summary><strong>2026</strong> — 40 editions (2026-11-01 → 2026-12-10)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **39 daily editions** from **2026-11-01** to **2026-12-09**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">9</td>
-      <td>2026-12-01 → 2026-12-09</td>
+      <td align="right">10</td>
+      <td>2026-12-01 → 2026-12-10</td>
       <td align="right">88/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **39 daily editions** from **2026-11-01** to **2026-12-09**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (9 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (10 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **39 daily editions** from **2026-11-01** to **2026-12-09**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/10/README.md"><strong>2026-12-10</strong></a></td>
+      <td>Ed. #040</td>
+      <td align="right"><strong>89</strong></td>
+      <td>OpenAI estimates ChatGPT water and energy use</td>
+      <td><a href="editions/2026/12/10/README.md">Day Briefing</a> · <a href="editions/2026/12/10/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/10/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/09/README.md"><strong>2026-12-09</strong></a></td>
       <td>Ed. #039</td>

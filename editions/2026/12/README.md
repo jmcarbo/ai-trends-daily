@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**9 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**10 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 50 (Dec 7 – Dec 9) — 3 editions
+## Week 50 (Dec 7 – Dec 10) — 4 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="10/README.md"><strong>2026-12-10</strong></a><br>Ed. #040</td>
+      <td align="center"><a href="10/linkedin.png"><img src="10/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-10"></a></td>
+      <td align="center"><a href="10/edition.png"><img src="10/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-10"></a></td>
+      <td><strong>OpenAI estimates ChatGPT water and energy use</strong><br>Pulse <strong>89</strong> (SEISMIC) · POLICY &amp; INFRA SHIFT<br><a href="10/README.md">Day Briefing</a> · <a href="10/linkedin.png">LinkedIn PNG</a> · <a href="10/edition.png">Broadsheet PNG</a> · <a href="10/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="09/README.md"><strong>2026-12-09</strong></a><br>Ed. #039</td>
       <td align="center"><a href="09/linkedin.png"><img src="09/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-09"></a></td>
