@@ -1,0 +1,588 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-11",
+  "edition_number": 41,
+  "generated_at": "2026-12-11T07:31:19Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "FRONTIER RELEASE DAY",
+    "tagline": "AlphaFold Kinome, Qwen-SVG, and OpenAI energy study lead today.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 2 surging",
+    "dominant_pillar": "models"
+  },
+  "source_health": {
+    "ok": 21,
+    "degraded": 0,
+    "unavailable": 2,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 308,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 32,
+      "trend_count": 2,
+      "signal_count": 4
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 14,
+      "trend_count": 1,
+      "signal_count": 11
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 30,
+      "trend_count": 2,
+      "signal_count": 45
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 24,
+      "trend_count": 2,
+      "signal_count": 9
+    }
+  ],
+  "trends": [
+    {
+      "id": "alphafold-kinome",
+      "rank": 1,
+      "category": "models",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 94,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "AlphaFold Kinome",
+      "bubble_meta": "H96 · 291 HN · 2/5",
+      "headline": "DeepMind maps cell signaling with AlphaFold Kinome",
+      "why_it_matters": "Maps how cells send signals across six species using 3D protein structure.",
+      "plain_headline": "DeepMind maps cells with AlphaFold Kinome.",
+      "key_metric": "291 HN · 46 cmt",
+      "detail": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_309d0c9e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AlphaFold Kinome: Mapping the internal wiring",
+          "publisher": "DeepMind",
+          "family": "community",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "metric_label": "291 pts · 46 cmt"
+        }
+      ],
+      "plain_summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    },
+    {
+      "id": "qwen-svg",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 91,
+      "velocity": 85,
+      "raw_heat": 100,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Qwen-SVG",
+      "bubble_meta": "H91 · 708 HN · 2/5",
+      "headline": "Qwen-SVG unifies multimodal generation",
+      "why_it_matters": "Generates vision, language, and audio via pure code.",
+      "plain_headline": "QwenLM posts Qwen-SVG on GitHub and arXiv.",
+      "key_metric": "708 HN · 102 cmt",
+      "detail": "Qwen-SVG",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "research"
+        ],
+        "signal_count": 3
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f06695a3"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Qwen-SVG",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "metric_label": "708 pts · 102 cmt"
+        },
+        {
+          "label": "Qwen-SVG: Unified Vision-Language-Audio",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2612.15631",
+          "metric_label": "23 ▲ HF Paper"
+        },
+        {
+          "label": "Qwen-SVG: Unified Vision-Language-Audio",
+          "publisher": "arXiv",
+          "family": "research",
+          "url": "https://arxiv.org/abs/2612.15631",
+          "metric_label": "arXiv preprint"
+        }
+      ],
+      "plain_summary": "Unifies vision, language, and audio via pure code representation."
+    },
+    {
+      "id": "how-much-water",
+      "rank": 3,
+      "category": "models",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -11,
+        "days_active": 2
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "OpenAI energy study",
+      "bubble_meta": "H85 · 259 HN · 2/5",
+      "headline": "OpenAI estimates AI water and energy use",
+      "why_it_matters": "Details energy, water, emissions for ChatGPT and Codex.",
+      "plain_headline": "OpenAI estimates ChatGPT energy and water.",
+      "key_metric": "259 HN · 279 cmt",
+      "detail": "How much water and electricity does AI use?",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e7643182"
+        ]
+      },
+      "sources": [
+        {
+          "label": "How much water and electricity does AI use?",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "metric_label": "259 pts · 279 cmt"
+        },
+        {
+          "label": "How much water and electricity does AI use?",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "metric_label": "OpenAI"
+        }
+      ],
+      "plain_summary": "Study details energy, water, emissions for ChatGPT and Codex."
+    },
+    {
+      "id": "google-ai-ultra",
+      "rank": 4,
+      "category": "agents",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 79,
+      "stage": "heating",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -10,
+        "days_active": 2
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Google AI Ultra",
+      "bubble_meta": "H81 · 94 HN · 2/5",
+      "headline": "Google opens AI Ultra to coding agents",
+      "why_it_matters": "Lets users run Gemini 4 in participating coding agents.",
+      "plain_headline": "Google opens AI Ultra to coding agents.",
+      "key_metric": "94 HN · 103 cmt",
+      "detail": "Google AI Ultra plan in eligible coding agents",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_14fd495f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Google AI Ultra plan in eligible coding agents",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "metric_label": "94 pts · 103 cmt"
+        }
+      ],
+      "plain_summary": "Plan lets users run Gemini 4 directly in eligible coding agents."
+    },
+    {
+      "id": "us-govt",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 76,
+      "velocity": 59,
+      "raw_heat": 93,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "US open-weight post",
+      "bubble_meta": "H76 · 465 HN · 1/5",
+      "headline": "X post questions US-lab open-weight plot",
+      "why_it_matters": "Asks whether US, frontier labs target open-weight AI.",
+      "plain_headline": "X post questions US-lab open-weight AI plot.",
+      "key_metric": "465 HN · 231 cmt",
+      "detail": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_eccf946f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "US govt and frontier AI labs plotting",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "metric_label": "465 pts · 231 cmt"
+        }
+      ],
+      "plain_summary": "Asks whether US and frontier labs aim to kill open-weight models."
+    },
+    {
+      "id": "is-your-son",
+      "rank": 6,
+      "category": "industry",
+      "heat": 70,
+      "velocity": 54,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI hacker post",
+      "bubble_meta": "H70 · 227 HN · 1/5",
+      "headline": "Is your son an open-source AI hacker?",
+      "why_it_matters": "Security post on open-source AI hackers draws HN debate.",
+      "plain_headline": "Is your son an open-source AI hacker?",
+      "key_metric": "227 HN · 39 cmt",
+      "detail": "Is your son an open source AI hacker?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f41254cd"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Is your son an open source AI hacker?",
+          "publisher": "Trustmebrocertificateauthority",
+          "family": "community",
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "metric_label": "227 pts · 39 cmt"
+        }
+      ],
+      "plain_summary": "Security piece on open-source AI hackers sparks debate on Hacker News."
+    },
+    {
+      "id": "gemini-transcribe-1",
+      "rank": 7,
+      "category": "industry",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 82,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Gemini Transcribe 1",
+      "bubble_meta": "H66 · 492 HN · 1/5",
+      "headline": "Google introduces Gemini Transcribe 1",
+      "why_it_matters": "Published on Google's Gemini models blog, debated on HN.",
+      "plain_headline": "Google introduces Gemini Transcribe 1.",
+      "key_metric": "492 HN · 262 cmt",
+      "detail": "Gemini Transcribe 1",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_943cb21e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Gemini Transcribe 1",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "metric_label": "492 pts · 262 cmt"
+        }
+      ],
+      "plain_summary": "Published on Google's Gemini models blog and debated on Hacker News."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-deepseek-reportedly-1",
+      "category": "opensource",
+      "velocity": 14,
+      "heat": 74,
+      "headline": "DeepSeek reportedly seeks a $250B valuation in a Shanghai",
+      "metric_label": "340 pts · 200 cmt",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "cluster_id": "c_5aae65ec"
+    },
+    {
+      "id": "amb-pretraining-data-can-2",
+      "category": "models",
+      "velocity": 22,
+      "heat": 74,
+      "headline": "Pretraining data can play a large role in misalignment",
+      "metric_label": "139 pts · 107 cmt",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "cluster_id": "c_8b15b12d"
+    },
+    {
+      "id": "amb-two-house-bills-targ-3",
+      "category": "opensource",
+      "velocity": 13,
+      "heat": 74,
+      "headline": "Two House bills target open-weight AI with KYC checks",
+      "metric_label": "200 pts · 185 cmt",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "cluster_id": "c_19f07b3c"
+    },
+    {
+      "id": "amb-hf-dataset-nvidia-si-4",
+      "category": "opensource",
+      "velocity": 22,
+      "heat": 74,
+      "headline": "HF Dataset: nvidia/simready-assets",
+      "metric_label": "2257 · dataset",
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "cluster_id": "c_5c927fa8"
+    },
+    {
+      "id": "amb-a-bill-to-provide-fo-5",
+      "category": "agents",
+      "velocity": 10,
+      "heat": 73,
+      "headline": "A bill to provide for federal oversight of frontier",
+      "metric_label": "435 pts · 340 cmt",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "cluster_id": "c_1eeca6e0"
+    },
+    {
+      "id": "amb-claude-tried-to-hide-6",
+      "category": "agents",
+      "velocity": 22,
+      "heat": 72,
+      "headline": "Claude tried to hide its thinking in a made-up",
+      "metric_label": "107 pts · 79 cmt",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "cluster_id": "c_a88e0d09"
+    },
+    {
+      "id": "amb-hf-space-harness-hub-7",
+      "category": "opensource",
+      "velocity": 18,
+      "heat": 74,
+      "headline": "HF Space: harness-hub/harness-leaderboard",
+      "metric_label": "766 · space",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "cluster_id": "c_c9deb508"
+    },
+    {
+      "id": "amb-hf-dataset-amphionli-8",
+      "category": "opensource",
+      "velocity": 26,
+      "heat": 74,
+      "headline": "HF Dataset: AmphionLive/EmiliaDuplex",
+      "metric_label": "206 · dataset",
+      "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex",
+      "cluster_id": "c_cff0e253"
+    },
+    {
+      "id": "amb-hf-dataset-harness-h-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "HF Dataset: harness-hub/UltraTerminal",
+      "metric_label": "466 · dataset",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "cluster_id": "c_7029dee0"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "2660 · trend 1176",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-sc117-qwen4-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "metric_label": "799 · trend 263",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "cluster_id": "c_27c565d2"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "Covex-Code/covex-neuron",
+      "note": "Production vLLM inference engine for AWS Trainium.",
+      "metric": "3.0k GH stars",
+      "category": "opensource",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "detail": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0e64ef67"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Qwen-SVG: Code-Based AI",
+      "note": "Unifies vision, language, and audio via pure code.",
+      "metric": "23 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.15631",
+      "detail": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress v…",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f06695a3"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "nvidia/simready-assets",
+      "note": "Trending NVIDIA dataset release on Hugging Face.",
+      "metric": "2.3k HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "detail": "Trending HuggingFace dataset (nvidia/simready-assets)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5c927fa8"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "$250B",
+      "note": "DeepSeek reportedly seeks $250B valuation in IPO.",
+      "plain_note": "DeepSeek reportedly seeks $250B in IPO.",
+      "source_label": "Maccus · Dec 11",
+      "category": "opensource",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "detail": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5aae65ec"
+        ]
+      }
+    }
+  ]
+}
