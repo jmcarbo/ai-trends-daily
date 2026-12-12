@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**11 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**12 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 50 (Dec 7 – Dec 11) — 5 editions
+## Week 50 (Dec 7 – Dec 12) — 6 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="12/README.md"><strong>2026-12-12</strong></a><br>Ed. #042</td>
+      <td align="center"><a href="12/linkedin.png"><img src="12/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-12"></a></td>
+      <td align="center"><a href="12/edition.png"><img src="12/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-12"></a></td>
+      <td><strong>OpenAI introduces flagship model GPT-6.3 Astra</strong><br>Pulse <strong>89</strong> (SEISMIC) · POLICY &amp; INFRA SHIFT<br><a href="12/README.md">Day Briefing</a> · <a href="12/linkedin.png">LinkedIn PNG</a> · <a href="12/edition.png">Broadsheet PNG</a> · <a href="12/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="11/README.md"><strong>2026-12-11</strong></a><br>Ed. #041</td>
       <td align="center"><a href="11/linkedin.png"><img src="11/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-11"></a></td>

@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-11 (Ed. #041)
+## Latest Edition — 2026-12-12 (Ed. #042)
 
-**DeepMind maps cell signaling with AlphaFold Kinome** — Pulse **89/100 (SEISMIC)** · **FRONTIER RELEASE DAY**  
-AlphaFold Kinome, Qwen-SVG, and OpenAI energy study lead today.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/11/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/11/edition.html)
+**OpenAI introduces flagship model GPT-6.3 Astra** — Pulse **89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
+GPT-6.3 Astra launch, cost benchmarks, and Evolution scaling lead.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/12/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/12/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ AlphaFold Kinome, Qwen-SVG, and OpenAI energy study lead today.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/11/linkedin.png"><img src="editions/2026/12/11/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-11"></a><br><a href="editions/2026/12/11/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/11/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/11/edition.png"><img src="editions/2026/12/11/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-11"></a><br><a href="editions/2026/12/11/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/11/README.md">Day Briefing</a> · <a href="editions/2026/12/11/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/12/linkedin.png"><img src="editions/2026/12/12/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-12"></a><br><a href="editions/2026/12/12/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/12/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/12/edition.png"><img src="editions/2026/12/12/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-12"></a><br><a href="editions/2026/12/12/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/12/README.md">Day Briefing</a> · <a href="editions/2026/12/12/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ AlphaFold Kinome, Qwen-SVG, and OpenAI energy study lead today.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **41 daily editions** from **2026-11-01** to **2026-12-11**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **42 daily editions** from **2026-11-01** to **2026-12-12**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 41 editions (2026-11-01 → 2026-12-11)</summary>
+<summary><strong>2026</strong> — 42 editions (2026-11-01 → 2026-12-12)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **41 daily editions** from **2026-11-01** to **2026-12-11**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">11</td>
-      <td>2026-12-01 → 2026-12-11</td>
+      <td align="right">12</td>
+      <td>2026-12-01 → 2026-12-12</td>
       <td align="right">88/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **41 daily editions** from **2026-11-01** to **2026-12-11**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (11 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (12 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **41 daily editions** from **2026-11-01** to **2026-12-11**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/12/README.md"><strong>2026-12-12</strong></a></td>
+      <td>Ed. #042</td>
+      <td align="right"><strong>89</strong></td>
+      <td>OpenAI introduces flagship model GPT-6.3 Astra</td>
+      <td><a href="editions/2026/12/12/README.md">Day Briefing</a> · <a href="editions/2026/12/12/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/12/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/11/README.md"><strong>2026-12-11</strong></a></td>
       <td>Ed. #041</td>

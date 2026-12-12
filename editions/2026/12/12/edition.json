@@ -1,0 +1,586 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-12",
+  "edition_number": 42,
+  "generated_at": "2026-12-12T07:31:26Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "GPT-6.3 Astra launch, cost benchmarks, and Evolution scaling lead.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "ok": 20,
+    "degraded": 1,
+    "unavailable": 2,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 301,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 17,
+      "trend_count": 1,
+      "signal_count": 4
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 14,
+      "trend_count": 1,
+      "signal_count": 11
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 24,
+      "trend_count": 2,
+      "signal_count": 44
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 15,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 30,
+      "trend_count": 2,
+      "signal_count": 10
+    }
+  ],
+  "trends": [
+    {
+      "id": "gpt-6-3-astra",
+      "rank": 1,
+      "category": "models",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "GPT-6.3 Astra",
+      "bubble_meta": "H96 · 1352 HN · 3/5",
+      "headline": "OpenAI introduces flagship model GPT-6.3 Astra",
+      "why_it_matters": "OpenAI says Astra tops Gemini and Claude rivals at lower task cost.",
+      "plain_headline": "OpenAI introduces flagship GPT-6.3 Astra.",
+      "key_metric": "1352 HN · 747 cmt",
+      "detail": "GPT-6.3 Astra",
+      "cross_source": {
+        "family_count": 3,
+        "families": [
+          "community",
+          "lab",
+          "press"
+        ],
+        "signal_count": 3
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a0beaac7"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "metric_label": "1352 pts · 747 cmt"
+        },
+        {
+          "label": "Introducing GPT‑6.3 Astra",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "metric_label": "OpenAI"
+        },
+        {
+          "label": "GPT-6.3 Astra",
+          "publisher": "Simon Willison",
+          "family": "press",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "metric_label": "Simon Willison"
+        }
+      ],
+      "plain_summary": "OpenAI says GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1."
+    },
+    {
+      "id": "gpt-6-3-astra-2",
+      "rank": 2,
+      "category": "industry",
+      "heat": 91,
+      "velocity": 80,
+      "raw_heat": 83,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Astra trails Fable",
+      "bubble_meta": "H91 · 378 HN · 1/5",
+      "headline": "Astra ranks second to Claude Fable 5.2",
+      "why_it_matters": "Artificial Analysis cites lower cost per task for Astra.",
+      "plain_headline": "GPT-6.3 Astra places second to Claude Fable 5.2.",
+      "key_metric": "378 HN · 168 cmt",
+      "detail": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8176e92e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra is 1 point behind Claude Fable",
+          "publisher": "Artificialanalysis",
+          "family": "community",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "metric_label": "378 pts · 168 cmt"
+        }
+      ],
+      "plain_summary": "Artificial Analysis reports Astra trails slightly at ~4x lower cost."
+    },
+    {
+      "id": "evolution",
+      "rank": 3,
+      "category": "research",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Evolution for LLMs",
+      "bubble_meta": "H85 · 200 HN · 1/5",
+      "headline": "Evolution strategies scale LLM tuning",
+      "why_it_matters": "Paper explores LLM tuning beyond reinforcement learning.",
+      "plain_headline": "arXiv paper scales evolution for LLM fine-tuning.",
+      "key_metric": "200 HN · 39 cmt",
+      "detail": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8cd7fa4f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Evolution strategies at scale",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "metric_label": "200 pts · 39 cmt"
+        }
+      ],
+      "plain_summary": "arXiv paper explores LLM fine-tuning beyond reinforcement learning."
+    },
+    {
+      "id": "a-statement",
+      "rank": 4,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Cryptography letter",
+      "bubble_meta": "H81 · 411 HN · 1/5",
+      "headline": "Cryptography researchers issue statement",
+      "why_it_matters": "Open statement on cryptography-letter.ai sparks debate.",
+      "plain_headline": "Cryptography researchers issue a public statement.",
+      "key_metric": "411 HN · 121 cmt",
+      "detail": "A Statement from Cryptography Researchers",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0e2f954b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "A Statement from Cryptography Researchers",
+          "publisher": "Cryptography-letter",
+          "family": "community",
+          "url": "https://cryptography-letter.ai",
+          "metric_label": "411 pts · 121 cmt"
+        },
+        {
+          "label": "A Statement from Cryptography Researchers",
+          "publisher": "Cryptography-letter",
+          "family": "community",
+          "url": "https://cryptography-letter.ai/",
+          "metric_label": "25 ▲ Lobsters"
+        }
+      ],
+      "plain_summary": "Statement at cryptography-letter.ai draws Hacker News, Lobsters debate."
+    },
+    {
+      "id": "dario-amodei-wants",
+      "rank": 5,
+      "category": "agents",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 78,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Amodei & TRACE Act",
+      "bubble_meta": "H76 · 1947 HN · 1/5",
+      "headline": "Substack asks if Amodei targets open LLMs",
+      "why_it_matters": "Debates Anthropic CEO's TRACE Act stance on open LLMs.",
+      "plain_headline": "Substack questions Amodei on open LLMs, TRACE Act.",
+      "key_metric": "1947 HN · 938 cmt",
+      "detail": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c1f06581"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Dario Amodei wants to destroy open LLMs through",
+          "publisher": "Substack",
+          "family": "community",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "metric_label": "1947 pts · 938 cmt"
+        }
+      ],
+      "plain_summary": "Debates Anthropic CEO Dario Amodei's TRACE Act stance on open LLMs."
+    },
+    {
+      "id": "us-govt",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 70,
+      "velocity": 40,
+      "raw_heat": 72,
+      "stage": "emerging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -6,
+        "days_active": 2
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "US open-weight post",
+      "bubble_meta": "H70 · 944 HN · 1/5",
+      "headline": "Post questions US-lab open-weight plot",
+      "why_it_matters": "Asks whether US, frontier labs target open-weight AI.",
+      "plain_headline": "Post questions US-lab open-weight AI plot.",
+      "key_metric": "944 HN · 484 cmt",
+      "detail": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_eccf946f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "US govt and frontier AI labs plotting",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "metric_label": "944 pts · 484 cmt"
+        }
+      ],
+      "plain_summary": "Asks whether US and frontier labs aim to kill open-weight models."
+    },
+    {
+      "id": "hf-dataset",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 66,
+      "velocity": 58,
+      "raw_heat": 80,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Nvidia simready",
+      "bubble_meta": "H66 · 2.3k HF · 1/5",
+      "headline": "Nvidia's simready-assets trends on HF",
+      "why_it_matters": "Nvidia's simready-assets dataset gains traction on HF.",
+      "plain_headline": "Nvidia's simready-assets dataset trends on HF.",
+      "key_metric": "2.3k HF likes",
+      "detail": "Trending HuggingFace dataset (nvidia/simready-assets)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5c927fa8"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Dataset: nvidia/simready-assets",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+          "metric_label": "2288 · dataset"
+        }
+      ],
+      "plain_summary": "Nvidia's simready-assets dataset gains traction on Hugging Face."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-claude-suspected-i-w-1",
+      "category": "industry",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "Claude suspected I was removing DRM from Kindle books",
+      "metric_label": "435 pts · 302 cmt",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "cluster_id": "c_ecd947f2"
+    },
+    {
+      "id": "amb-openface-a-permanent-2",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "OpenFace – A permanent archive for open-source AI models",
+      "metric_label": "947 pts · 182 cmt",
+      "url": "https://openface.co/",
+      "cluster_id": "c_66d8794a"
+    },
+    {
+      "id": "amb-is-your-son-an-open-3",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 73,
+      "headline": "Is your son an open source AI hacker?",
+      "metric_label": "1114 pts · 195 cmt",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "cluster_id": "c_f41254cd"
+    },
+    {
+      "id": "amb-hf-dataset-google-ph-4",
+      "category": "opensource",
+      "velocity": 14,
+      "heat": 74,
+      "headline": "HF Dataset: google/physical-engineerings-last-exam",
+      "metric_label": "580 · dataset",
+      "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
+      "cluster_id": "c_cc53208e"
+    },
+    {
+      "id": "amb-hf-dataset-harness-h-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "HF Dataset: harness-hub/UltraTerminal",
+      "metric_label": "505 · dataset",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "cluster_id": "c_7029dee0"
+    },
+    {
+      "id": "amb-3d-coding-foundation-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "3D Coding: Foundations, Representations, Methods",
+      "metric_label": "125 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "cluster_id": "c_b0e48731"
+    },
+    {
+      "id": "amb-hf-dataset-commoncra-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Dataset: commoncrawl/atlantic-cc-v1.0",
+      "metric_label": "435 · dataset",
+      "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
+      "cluster_id": "c_10b753ac"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "3116 · trend 1178",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-facebook-un-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: facebook/universal-brain-base",
+      "metric_label": "315 · trend 189",
+      "url": "https://huggingface.co/facebook/universal-brain-base",
+      "cluster_id": "c_09ea10ee"
+    },
+    {
+      "id": "amb-hf-model-sc117-qwen4-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "metric_label": "919 · trend 264",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "cluster_id": "c_27c565d2"
+    },
+    {
+      "id": "amb-hf-model-orcarouter-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "metric_label": "1521 · trend 246",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "cluster_id": "c_2a11b7c2"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "ibelick/skills",
+      "note": "Markdown skills repo for making things with agents.",
+      "metric": "3.1k GH stars",
+      "category": "opensource",
+      "url": "https://github.com/ibelick/skills",
+      "detail": "Making things with agents.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9be82157"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "3D Coding: Foundations",
+      "note": "Surveys programmatic 3D generation and evaluation.",
+      "metric": "125 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "detail": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b0e48731"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "physical-engineerings-last-exam",
+      "note": "Trending Google engineering dataset on Hugging Face.",
+      "metric": "580 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
+      "detail": "Trending HuggingFace dataset (google/physical-engineerings-last-exam)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cc53208e"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.9k pts",
+      "note": "Substack on Amodei, TRACE Act leads HN discussion.",
+      "plain_note": "HN debate over Amodei and TRACE Act.",
+      "source_label": "HN · Dec 12",
+      "category": "agents",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "detail": "Reached 1947 points on Hacker News: Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c1f06581"
+        ]
+      }
+    }
+  ]
+}
