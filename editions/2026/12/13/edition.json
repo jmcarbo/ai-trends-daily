@@ -1,0 +1,608 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-13",
+  "edition_number": 43,
+  "generated_at": "2026-12-13T07:31:09Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "GPT-6.3 Astra, OpenAI revenue report, and math preprints lead today.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "ok": 20,
+    "degraded": 1,
+    "unavailable": 2,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 260,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 17,
+      "trend_count": 1,
+      "signal_count": 2
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 11
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 26,
+      "trend_count": 2,
+      "signal_count": 46
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 2
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 30,
+      "trend_count": 2,
+      "signal_count": 9
+    }
+  ],
+  "trends": [
+    {
+      "id": "gpt-6-3-astra",
+      "rank": 1,
+      "category": "models",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 93,
+      "stage": "sustained",
+      "delta": {
+        "direction": "flat",
+        "heat_delta": 0,
+        "days_active": 2
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "GPT-6.3 Astra",
+      "bubble_meta": "H96 · 1725 HN · 3/5",
+      "headline": "OpenAI introduces flagship model GPT-6.3 Astra",
+      "why_it_matters": "OpenAI says Astra tops Gemini and Claude rivals at lower task cost.",
+      "plain_headline": "OpenAI introduces flagship GPT-6.3 Astra.",
+      "key_metric": "1725 HN · 971 cmt",
+      "detail": "GPT-6.3 Astra",
+      "cross_source": {
+        "family_count": 3,
+        "families": [
+          "community",
+          "lab",
+          "press"
+        ],
+        "signal_count": 3
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a0beaac7"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "metric_label": "1725 pts · 971 cmt"
+        },
+        {
+          "label": "Introducing GPT‑6.3 Astra",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "metric_label": "OpenAI"
+        },
+        {
+          "label": "GPT-6.3 Astra",
+          "publisher": "Simon Willison",
+          "family": "press",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "metric_label": "Simon Willison"
+        }
+      ],
+      "plain_summary": "OpenAI says GPT-6.3 Astra tops Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1."
+    },
+    {
+      "id": "openai-reportedly",
+      "rank": 2,
+      "category": "industry",
+      "heat": 91,
+      "velocity": 80,
+      "raw_heat": 95,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "OpenAI revenue miss",
+      "bubble_meta": "H91 · 160 HN · 2/5",
+      "headline": "OpenAI reportedly sees revenue slowdown",
+      "why_it_matters": "Reports say OpenAI missed November revenue targets.",
+      "plain_headline": "OpenAI reportedly sees major revenue slowdown.",
+      "key_metric": "160 HN · 143 cmt",
+      "detail": "OpenAI reportedly sees major revenue slowdown",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "press"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1195a2b0"
+        ]
+      },
+      "sources": [
+        {
+          "label": "OpenAI reportedly sees major revenue slowdown",
+          "publisher": "Wsj",
+          "family": "community",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "metric_label": "160 pts · 143 cmt"
+        },
+        {
+          "label": "OpenAI reportedly sees major revenue slowdown",
+          "publisher": "TechCrunch",
+          "family": "press",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "metric_label": "TechCrunch AI"
+        }
+      ],
+      "plain_summary": "TechCrunch reports OpenAI missed most November revenue targets."
+    },
+    {
+      "id": "the-abc-conjecture",
+      "rank": 3,
+      "category": "research",
+      "heat": 85,
+      "velocity": 75,
+      "raw_heat": 88,
+      "stage": "surging",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 19,
+        "days_active": 3
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "OpenAI abc preprint",
+      "bubble_meta": "H85 · 538 HN · 1/5",
+      "headline": "OpenAI posts abc conjecture preprint",
+      "why_it_matters": "OpenAI posts abc, Schanuel, and zeta math preprints.",
+      "plain_headline": "OpenAI posts abc conjecture preprint on GitHub.",
+      "key_metric": "538 HN · 501 cmt",
+      "detail": "The abc conjecture",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 3
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1c3e9165"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The abc conjecture",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "metric_label": "538 pts · 501 cmt"
+        },
+        {
+          "label": "OpenAI claims a proof of Schanuel's conjecture",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+          "metric_label": "116 pts · 73 cmt"
+        },
+        {
+          "label": "Algebraic Independence of Odd Zeta Values",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+          "metric_label": "60 pts · 19 cmt"
+        }
+      ],
+      "plain_summary": "OpenAI's math repo also posts Schanuel and odd zeta preprints."
+    },
+    {
+      "id": "openai-s-proof",
+      "rank": 4,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "OpenAI Lean proof",
+      "bubble_meta": "H81 · 320 HN · 1/5",
+      "headline": "OpenAI's ERH proof passes Lean checks",
+      "why_it_matters": "Extended Riemann Hypothesis proof hosted on MIT math.",
+      "plain_headline": "OpenAI's Extended Riemann proof passes Lean checks.",
+      "key_metric": "320 HN · 171 cmt",
+      "detail": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9bb58167"
+        ]
+      },
+      "sources": [
+        {
+          "label": "OpenAI's proof of the Extended Riemann",
+          "publisher": "Mit",
+          "family": "community",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "metric_label": "320 pts · 171 cmt"
+        }
+      ],
+      "plain_summary": "MIT math hosts OpenAI's Extended Riemann Hypothesis Lean check."
+    },
+    {
+      "id": "hf-dataset",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 76,
+      "stage": "emerging",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 10,
+        "days_active": 2
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Nvidia USDCraft",
+      "bubble_meta": "H76 · 389 HF · 1/5",
+      "headline": "Nvidia's USDCraft-Daily-10K trends on HF",
+      "why_it_matters": "Nvidia's USDCraft dataset trends on Hugging Face.",
+      "plain_headline": "Nvidia's USDCraft-Daily-10K dataset trends on HF.",
+      "key_metric": "389 HF likes",
+      "detail": "Trending HuggingFace dataset (nvidia/USDCraft-Daily-10K)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5cb1c9eb"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Dataset: nvidia/USDCraft-Daily-10K",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
+          "metric_label": "389 · dataset"
+        }
+      ],
+      "plain_summary": "Nvidia's USDCraft-Daily-10K dataset gains traction on Hugging Face."
+    },
+    {
+      "id": "hf-dataset-6",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 70,
+      "velocity": 52,
+      "raw_heat": 75,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "UltraTerminal data",
+      "bubble_meta": "H70 · 508 HF · 1/5",
+      "headline": "Harness-hub's UltraTerminal trends on HF",
+      "why_it_matters": "UltraTerminal and UltraCyber datasets trend on HF.",
+      "plain_headline": "Harness-hub's UltraTerminal dataset trends on HF.",
+      "key_metric": "508 HF likes",
+      "detail": "Trending HuggingFace dataset (harness-hub/UltraTerminal)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7029dee0"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Dataset: harness-hub/UltraTerminal",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+          "metric_label": "508 · dataset"
+        },
+        {
+          "label": "HF Dataset: harness-hub/UltraCyber",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/datasets/harness-hub/UltraCyber",
+          "metric_label": "276 · dataset"
+        }
+      ],
+      "plain_summary": "UltraTerminal and UltraCyber datasets trend on Hugging Face."
+    },
+    {
+      "id": "evolution",
+      "rank": 7,
+      "category": "research",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 65,
+      "stage": "emerging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -19,
+        "days_active": 2
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Evolution for LLMs",
+      "bubble_meta": "H66 · 223 HN · 1/5",
+      "headline": "Evolution strategies scale LLM tuning",
+      "why_it_matters": "Paper explores LLM tuning beyond reinforcement learning.",
+      "plain_headline": "arXiv paper scales evolution for LLM fine-tuning.",
+      "key_metric": "223 HN · 42 cmt",
+      "detail": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8cd7fa4f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Evolution strategies at scale",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "metric_label": "223 pts · 42 cmt"
+        }
+      ],
+      "plain_summary": "arXiv paper explores LLM fine-tuning beyond reinforcement learning."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-search-smuggling-ai-1",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "Search smuggling: AI rigs its research to prove",
+      "metric_label": "720 pts · 202 cmt",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "cluster_id": "c_e1872195"
+    },
+    {
+      "id": "amb-gpt-6-3-astra-is-1-p-2",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 69,
+      "headline": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2",
+      "metric_label": "509 pts · 233 cmt",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "cluster_id": "c_8176e92e"
+    },
+    {
+      "id": "amb-3d-coding-foundation-3",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "3D Coding: Foundations, Representations, Methods",
+      "metric_label": "130 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "cluster_id": "c_b0e48731"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "3302 · trend 1087",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-facebook-un-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: facebook/universal-brain-base",
+      "metric_label": "337 · trend 209",
+      "url": "https://huggingface.co/facebook/universal-brain-base",
+      "cluster_id": "c_09ea10ee"
+    },
+    {
+      "id": "amb-hf-model-sc117-qwen4-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "metric_label": "1022 · trend 265",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "cluster_id": "c_27c565d2"
+    },
+    {
+      "id": "amb-hf-model-orcarouter-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "metric_label": "1572 · trend 227",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "cluster_id": "c_2a11b7c2"
+    },
+    {
+      "id": "amb-hf-model-sergiogmn-q-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "metric_label": "437 · trend 258",
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "cluster_id": "c_39a22473"
+    },
+    {
+      "id": "amb-hf-model-lumineresea-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: LumineResearch/Lumine2",
+      "metric_label": "889 · trend 202",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "cluster_id": "c_426f53cc"
+    },
+    {
+      "id": "amb-hf-model-ista-daslab-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "metric_label": "1961 · trend 1378",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "cluster_id": "c_48d8d43b"
+    },
+    {
+      "id": "amb-hf-model-ace-music-a-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: ACE-Music/ACE-Music-V1-Flash",
+      "metric_label": "475 · trend 421",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "cluster_id": "c_4944ffd0"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "maobao-ai/banana3-25d-parallax",
+      "note": "Builds 60fps 2.5D parallax reels from one image.",
+      "metric": "1.0k GH stars",
+      "category": "opensource",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "detail": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b2b634d9"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Harnessing Latent Knowledge",
+      "note": "Probes when foundation models use latent knowledge.",
+      "metric": "87 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.17246",
+      "detail": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_88da14d5"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "nvidia/USDCraft-Daily-10K",
+      "note": "Trending Nvidia dataset on Hugging Face.",
+      "metric": "389 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
+      "detail": "Trending HuggingFace dataset (nvidia/USDCraft-Daily-10K)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5cb1c9eb"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.7k pts",
+      "note": "OpenAI's GPT-6.3 Astra leads HN discussion.",
+      "plain_note": "OpenAI's GPT-6.3 Astra leads HN debate.",
+      "source_label": "HN · Dec 13",
+      "category": "models",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "detail": "Reached 1725 points on Hacker News: GPT-6.3 Astra",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a0beaac7"
+        ]
+      }
+    }
+  ]
+}

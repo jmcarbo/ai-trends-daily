@@ -1,0 +1,40 @@
+What's cooking in AI today (13 DEC 2026) — Pulse 89/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/13/
+
+GPT-6.3 Astra, OpenAI revenue report, and math preprints lead today.
+
+Top 7 signals from the last 48 hours:
+#1 OpenAI introduces flagship model GPT-6.3 Astra — OpenAI says Astra tops Gemini and Claude rivals at lower task cost.
+#2 OpenAI reportedly sees revenue slowdown — Reports say OpenAI missed November revenue targets.
+#3 OpenAI posts abc conjecture preprint — OpenAI posts abc, Schanuel, and zeta math preprints.
+#4 OpenAI's ERH proof passes Lean checks — Extended Riemann Hypothesis proof hosted on MIT math.
+#5 Nvidia's USDCraft-Daily-10K trends on HF — Nvidia's USDCraft dataset trends on Hugging Face.
+#6 Harness-hub's UltraTerminal trends on HF — UltraTerminal and UltraCyber datasets trend on HF.
+#7 Evolution strategies scale LLM tuning — Paper explores LLM tuning beyond reinforcement learning.
+
+Builder Radar:
+• TOP REPO: maobao-ai/banana3-25d-parallax (1.0k GH stars) — Builds 60fps 2.5D parallax reels from one image.
+• STANDOUT PAPER: Harnessing Latent Knowledge (87 HF upvotes) — Probes when foundation models use latent knowledge.
+• TRENDING MODEL: nvidia/USDCraft-Daily-10K (389 HF likes) — Trending Nvidia dataset on Hugging Face.
+• BY THE NUMBERS: 1.7k pts — OpenAI's GPT-6.3 Astra leads HN discussion. (HN · Dec 13)
+
+Compiled from 20/23 live public feeds (260 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 OpenAI introduces flagship model GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/
+#2 OpenAI reportedly sees revenue slowdown: https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98
+#3 OpenAI posts abc conjecture preprint: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+#4 OpenAI's ERH proof passes Lean checks: https://math.mit.edu/~drew/erh/
+#5 Nvidia's USDCraft-Daily-10K trends on HF: https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K
+#6 Harness-hub's UltraTerminal trends on HF: https://huggingface.co/datasets/harness-hub/UltraTerminal
+#7 Evolution strategies scale LLM tuning: https://arxiv.org/abs/2509.24372
+[TOP REPO] maobao-ai/banana3-25d-parallax: https://github.com/maobao-ai/banana3-25d-parallax
+[STANDOUT PAPER] Harnessing Latent Knowledge: https://huggingface.co/papers/2612.17246
+[TRENDING MODEL] nvidia/USDCraft-Daily-10K: https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K
+[BY THE NUMBERS] 1.7k pts (HN · Dec 13): https://openai.com/index/introducing-gpt-6-3-astra/
