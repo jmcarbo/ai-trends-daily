@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**14 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**15 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 51 (Dec 14) — 1 edition
+## Week 51 (Dec 14 – Dec 15) — 2 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="15/README.md"><strong>2026-12-15</strong></a><br>Ed. #045</td>
+      <td align="center"><a href="15/linkedin.png"><img src="15/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-15"></a></td>
+      <td align="center"><a href="15/edition.png"><img src="15/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-15"></a></td>
+      <td><strong>OpenAI introduces Skydive for live Mac control</strong><br>Pulse <strong>89</strong> (SEISMIC) · AGENT TOOLING SURGE<br><a href="15/README.md">Day Briefing</a> · <a href="15/linkedin.png">LinkedIn PNG</a> · <a href="15/edition.png">Broadsheet PNG</a> · <a href="15/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="14/README.md"><strong>2026-12-14</strong></a><br>Ed. #044</td>
       <td align="center"><a href="14/linkedin.png"><img src="14/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-14"></a></td>

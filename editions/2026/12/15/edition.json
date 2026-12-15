@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-15",
+  "edition_number": 45,
+  "generated_at": "2026-12-15T07:57:11Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "AGENT TOOLING SURGE",
+    "tagline": "OpenAI's Skydive, GPT-6.3 Astra, and DeepSeek V4.1 Flash lead.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+9 vs prior day · 2 surging",
+    "dominant_pillar": "agents"
+  },
+  "source_health": {
+    "ok": 20,
+    "degraded": 1,
+    "unavailable": 2,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 278,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 17,
+      "trend_count": 1,
+      "signal_count": 3
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 30,
+      "trend_count": 2,
+      "signal_count": 17
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 41
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 2
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 14,
+      "trend_count": 1,
+      "signal_count": 7
+    }
+  ],
+  "trends": [
+    {
+      "id": "skydive",
+      "rank": 1,
+      "category": "models",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 98,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Skydive runs Macs",
+      "bubble_meta": "H96 · 1343 HN · 2/5",
+      "headline": "OpenAI introduces Skydive for live Mac control",
+      "why_it_matters": "ChatGPT sees and operates Macs live via typed or voice instructions.",
+      "plain_headline": "OpenAI introduces Skydive for Mac control.",
+      "key_metric": "1343 HN · 1159 cmt",
+      "detail": "Skydive",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_250fe17b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Skydive",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/meet-skydive/",
+          "metric_label": "1343 pts · 1159 cmt"
+        },
+        {
+          "label": "Meet Skydive",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/meet-skydive",
+          "metric_label": "OpenAI"
+        }
+      ],
+      "plain_summary": "Skydive lets ChatGPT see and operate Macs live via typed or voice instructions."
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "rank": 2,
+      "category": "agents",
+      "heat": 91,
+      "velocity": 80,
+      "raw_heat": 100,
+      "stage": "surging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -5,
+        "days_active": 3
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "GPT-6.3 Astra 3D",
+      "bubble_meta": "H91 · 512 HN · 2/5",
+      "headline": "Willison tests GPT-6.3 Astra video and 3D",
+      "why_it_matters": "Willison praises its 2D and 3D animation and modeling.",
+      "plain_headline": "Willison praises GPT-6.3 Astra on video and 3D.",
+      "key_metric": "512 HN · 223 cmt",
+      "detail": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "press"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ee9a46c1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra is a beast at video creation",
+          "publisher": "Simon Willison",
+          "family": "community",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "metric_label": "512 pts · 223 cmt"
+        }
+      ],
+      "plain_summary": "Simon Willison highlights OpenAI's new model for 2D and 3D animation."
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 92,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "DeepSeek HF weights",
+      "bubble_meta": "H85 · 2.4k HF · 2/5",
+      "headline": "DeepSeek releases V4.1-Flash-1214 weights",
+      "why_it_matters": "Image-text-to-text transformers model trends on HF.",
+      "plain_headline": "DeepSeek releases V4.1-Flash-1214 weights on HF.",
+      "key_metric": "2.4k HF likes",
+      "detail": "image-text-to-text · transformers",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "code",
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_61a6ffe3"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "metric_label": "2372 · trend 2125"
+        }
+      ],
+      "plain_summary": "The image-text-to-text transformers model is trending on Hugging Face."
+    },
+    {
+      "id": "gemini-agent",
+      "rank": 4,
+      "category": "agents",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Google Gemini Agent",
+      "bubble_meta": "H81 · 509 HN · 1/5",
+      "headline": "Google posts Gemini Agent overview page",
+      "why_it_matters": "Gemini Agent overview page sparks heavy HN discussion.",
+      "plain_headline": "Google posts its Gemini Agent overview page.",
+      "key_metric": "509 HN · 249 cmt",
+      "detail": "Gemini Agent",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7887a50c"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Gemini Agent",
+          "publisher": "Gemini",
+          "family": "community",
+          "url": "https://gemini.google/overview/agent/",
+          "metric_label": "509 pts · 249 cmt"
+        }
+      ],
+      "plain_summary": "Google's Gemini Agent overview page draws active Hacker News debate."
+    },
+    {
+      "id": "how-do-you",
+      "rank": 5,
+      "category": "industry",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 80,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "AI anxiety debate",
+      "bubble_meta": "H76 · 619 HN · 1/5",
+      "headline": "HN users debate coping with AI anxiety",
+      "why_it_matters": "Ask HN thread on AI anxiety draws wide discussion.",
+      "plain_headline": "Hacker News users debate coping with AI anxiety.",
+      "key_metric": "619 HN · 699 cmt",
+      "detail": "How do you deal with AI anxiety?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b0864f3f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "How do you deal with AI anxiety?",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=50890747",
+          "metric_label": "619 pts · 699 cmt"
+        }
+      ],
+      "plain_summary": "Ask HN thread on dealing with AI anxiety draws wide debate."
+    },
+    {
+      "id": "deepseek-v4-1-flash-6",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 70,
+      "velocity": 40,
+      "raw_heat": 78,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "DeepSeek API update",
+      "bubble_meta": "H70 · 2094 HN · 1/5",
+      "headline": "DeepSeek logs V4.1-Flash-1214 API update",
+      "why_it_matters": "DeepSeek's API update note tops Hacker News debate.",
+      "plain_headline": "DeepSeek logs V4.1-Flash-1214 in API updates.",
+      "key_metric": "2094 HN · 887 cmt",
+      "detail": "DeepSeek-v4.1-Flash-1214",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cf9e7f8b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "DeepSeek-v4.1-Flash-1214",
+          "publisher": "Deepseek",
+          "family": "community",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "metric_label": "2094 pts · 887 cmt"
+        }
+      ],
+      "plain_summary": "DeepSeek's V4.1-Flash-1214 API update page leads Hacker News debate."
+    },
+    {
+      "id": "wait-till-ai",
+      "rank": 7,
+      "category": "research",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 73,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Humanities AI post",
+      "bubble_meta": "H66 · 164 HN · 1/5",
+      "headline": "Post flags AI focus on humanities papers",
+      "why_it_matters": "A paulg post sparks HN debate on humanities papers.",
+      "plain_headline": "Post flags AI turning toward humanities papers.",
+      "key_metric": "164 HN · 216 cmt",
+      "detail": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d56d8863"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Wait till AI turns its attention to papers",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/paulg/status/2132515722815316160",
+          "metric_label": "164 pts · 216 cmt"
+        }
+      ],
+      "plain_summary": "A paulg post sparks HN debate on humanities and social papers."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-hf-space-harness-hub-1",
+      "category": "opensource",
+      "velocity": 22,
+      "heat": 74,
+      "headline": "HF Space: harness-hub/harness-leaderboard",
+      "metric_label": "820 · space",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "cluster_id": "c_c9deb508"
+    },
+    {
+      "id": "amb-young-viewers-are-lo-2",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "Young viewers are losing interest in AI-made content",
+      "metric_label": "573 pts · 791 cmt",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "cluster_id": "c_aa1b61e8"
+    },
+    {
+      "id": "amb-walidboulanouar-free-3",
+      "category": "agents",
+      "velocity": 19,
+      "heat": 74,
+      "headline": "walidboulanouar/freefall",
+      "metric_label": "499 (499/d)",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "cluster_id": "c_cca71b6c"
+    },
+    {
+      "id": "amb-verification-of-the-4",
+      "category": "industry",
+      "velocity": 18,
+      "heat": 68,
+      "headline": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "metric_label": "98 pts · 68 cmt",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "cluster_id": "c_1135b003"
+    },
+    {
+      "id": "amb-show-hn-grad-open-so-5",
+      "category": "research",
+      "velocity": 11,
+      "heat": 68,
+      "headline": "Grad – open-source post-training stack for developers",
+      "metric_label": "189 pts · 19 cmt",
+      "url": "https://github.com/gradiated/grad",
+      "cluster_id": "c_adb3f47c"
+    },
+    {
+      "id": "amb-hf-dataset-harness-h-6",
+      "category": "opensource",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "HF Dataset: harness-hub/UltraTerminal",
+      "metric_label": "592 · dataset",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "cluster_id": "c_7029dee0"
+    },
+    {
+      "id": "amb-hf-dataset-amphionli-7",
+      "category": "opensource",
+      "velocity": 11,
+      "heat": 74,
+      "headline": "HF Dataset: AmphionLive/EmiliaDuplex",
+      "metric_label": "299 · dataset",
+      "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex",
+      "cluster_id": "c_cff0e253"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "3677 · trend 919",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-facebook-un-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: facebook/universal-brain-base",
+      "metric_label": "431 · trend 240",
+      "url": "https://huggingface.co/facebook/universal-brain-base",
+      "cluster_id": "c_09ea10ee"
+    },
+    {
+      "id": "amb-hf-model-cloudflare-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Cloudflare/clef-2",
+      "metric_label": "336 · trend 269",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "cluster_id": "c_20bac784"
+    },
+    {
+      "id": "amb-hf-model-sc117-qwen4-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "metric_label": "1223 · trend 262",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "cluster_id": "c_27c565d2"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "walidboulanouar/freefall",
+      "note": "Open-source macOS voice and screen agent.",
+      "metric": "499 GH stars",
+      "category": "opensource",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "detail": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cca71b6c"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "OpenPhysics-Bench",
+      "note": "Physics research benchmark for autonomous AI agents.",
+      "metric": "78 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.18501",
+      "detail": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics…",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ff4f743a"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "note": "Open image-text-to-text transformers weights on HF.",
+      "metric": "2.4k HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "detail": "image-text-to-text · transformers",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_61a6ffe3"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "2.1k pts",
+      "note": "DeepSeek V4.1 Flash API update tops HN debate.",
+      "plain_note": "DeepSeek V4.1 Flash leads HN debate.",
+      "source_label": "HN · Dec 15",
+      "category": "opensource",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "detail": "Reached 2094 points on Hacker News: DeepSeek-v4.1-Flash-1214",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cf9e7f8b"
+        ]
+      }
+    }
+  ]
+}

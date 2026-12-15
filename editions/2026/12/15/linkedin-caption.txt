@@ -1,0 +1,40 @@
+What's cooking in AI today (15 DEC 2026) — Pulse 89/100 (SEISMIC) · AGENT TOOLING SURGE.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/15/
+
+OpenAI's Skydive, GPT-6.3 Astra, and DeepSeek V4.1 Flash lead.
+
+Top 7 signals from the last 48 hours:
+#1 OpenAI introduces Skydive for live Mac control — ChatGPT sees and operates Macs live via typed or voice instructions.
+#2 Willison tests GPT-6.3 Astra video and 3D — Willison praises its 2D and 3D animation and modeling.
+#3 DeepSeek releases V4.1-Flash-1214 weights — Image-text-to-text transformers model trends on HF.
+#4 Google posts Gemini Agent overview page — Gemini Agent overview page sparks heavy HN discussion.
+#5 HN users debate coping with AI anxiety — Ask HN thread on AI anxiety draws wide discussion.
+#6 DeepSeek logs V4.1-Flash-1214 API update — DeepSeek's API update note tops Hacker News debate.
+#7 Post flags AI focus on humanities papers — A paulg post sparks HN debate on humanities papers.
+
+Builder Radar:
+• TOP REPO: walidboulanouar/freefall (499 GH stars) — Open-source macOS voice and screen agent.
+• STANDOUT PAPER: OpenPhysics-Bench (78 HF upvotes) — Physics research benchmark for autonomous AI agents.
+• TRENDING MODEL: DeepSeek-V4.1-Flash-1214 (2.4k HF likes) — Open image-text-to-text transformers weights on HF.
+• BY THE NUMBERS: 2.1k pts — DeepSeek V4.1 Flash API update tops HN debate. (HN · Dec 15)
+
+Compiled from 20/23 live public feeds (278 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 OpenAI introduces Skydive for live Mac control: https://openai.com/index/meet-skydive/
+#2 Willison tests GPT-6.3 Astra video and 3D: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+#3 DeepSeek releases V4.1-Flash-1214 weights: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+#4 Google posts Gemini Agent overview page: https://gemini.google/overview/agent/
+#5 HN users debate coping with AI anxiety: https://news.ycombinator.com/item?id=50890747
+#6 DeepSeek logs V4.1-Flash-1214 API update: https://api-docs.deepseek.com/zh-cn/updates/
+#7 Post flags AI focus on humanities papers: https://twitter.com/paulg/status/2132515722815316160
+[TOP REPO] walidboulanouar/freefall: https://github.com/walidboulanouar/freefall
+[STANDOUT PAPER] OpenPhysics-Bench: https://huggingface.co/papers/2612.18501
+[TRENDING MODEL] DeepSeek-V4.1-Flash-1214: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+[BY THE NUMBERS] 2.1k pts (HN · Dec 15): https://api-docs.deepseek.com/zh-cn/updates/
