@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-15 (Ed. #045)
+## Latest Edition — 2026-12-16 (Ed. #046)
 
-**OpenAI introduces Skydive for live Mac control** — Pulse **89/100 (SEISMIC)** · **AGENT TOOLING SURGE**  
-OpenAI's Skydive, GPT-6.3 Astra, and DeepSeek V4.1 Flash lead.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/15/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/15/edition.html)
+**DeepMind unveils Lyria 4 for music co-production** — Pulse **89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
+DeepMind's Lyria 4, OpenAI's Skydive, and OpenPilot 1.0 lead.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/16/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/16/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ OpenAI's Skydive, GPT-6.3 Astra, and DeepSeek V4.1 Flash lead.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/15/linkedin.png"><img src="editions/2026/12/15/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-15"></a><br><a href="editions/2026/12/15/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/15/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/15/edition.png"><img src="editions/2026/12/15/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-15"></a><br><a href="editions/2026/12/15/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/15/README.md">Day Briefing</a> · <a href="editions/2026/12/15/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/16/linkedin.png"><img src="editions/2026/12/16/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-16"></a><br><a href="editions/2026/12/16/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/16/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/16/edition.png"><img src="editions/2026/12/16/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-16"></a><br><a href="editions/2026/12/16/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/16/README.md">Day Briefing</a> · <a href="editions/2026/12/16/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ OpenAI's Skydive, GPT-6.3 Astra, and DeepSeek V4.1 Flash lead.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **45 daily editions** from **2026-11-01** to **2026-12-15**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **46 daily editions** from **2026-11-01** to **2026-12-16**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 45 editions (2026-11-01 → 2026-12-15)</summary>
+<summary><strong>2026</strong> — 46 editions (2026-11-01 → 2026-12-16)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **45 daily editions** from **2026-11-01** to **2026-12-15**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">15</td>
-      <td>2026-12-01 → 2026-12-15</td>
+      <td align="right">16</td>
+      <td>2026-12-01 → 2026-12-16</td>
       <td align="right">88/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **45 daily editions** from **2026-11-01** to **2026-12-15**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (15 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (16 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **45 daily editions** from **2026-11-01** to **2026-12-15**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/16/README.md"><strong>2026-12-16</strong></a></td>
+      <td>Ed. #046</td>
+      <td align="right"><strong>89</strong></td>
+      <td>DeepMind unveils Lyria 4 for music co-production</td>
+      <td><a href="editions/2026/12/16/README.md">Day Briefing</a> · <a href="editions/2026/12/16/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/16/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/15/README.md"><strong>2026-12-15</strong></a></td>
       <td>Ed. #045</td>

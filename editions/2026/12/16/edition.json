@@ -1,0 +1,593 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-16",
+  "edition_number": 46,
+  "generated_at": "2026-12-16T08:45:37Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "DeepMind's Lyria 4, OpenAI's Skydive, and OpenPilot 1.0 lead.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day · 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "ok": 21,
+    "degraded": 0,
+    "unavailable": 2,
+    "unavailable_names": [
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 309,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 4
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 12
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 14,
+      "trend_count": 1,
+      "signal_count": 42
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 14,
+      "trend_count": 1,
+      "signal_count": 2
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 32,
+      "trend_count": 2,
+      "signal_count": 10
+    }
+  ],
+  "trends": [
+    {
+      "id": "lyria-4-evolving",
+      "rank": 1,
+      "category": "industry",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 92,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "DeepMind Lyria 4",
+      "bubble_meta": "H96 · 110 HN · 2/5",
+      "headline": "DeepMind unveils Lyria 4 for music co-production",
+      "why_it_matters": "DeepMind shifts Lyria 4 from music generation to co-production.",
+      "plain_headline": "DeepMind unveils Lyria 4 for music.",
+      "key_metric": "110 HN · 103 cmt",
+      "detail": "Lyria 4: Evolving music generation into co-production",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c061f56d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Lyria 4: Evolving music generation",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "metric_label": "110 pts · 103 cmt"
+        },
+        {
+          "label": "Lyria 4: Evolving music generation",
+          "publisher": "DeepMind",
+          "family": "lab",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "metric_label": "DeepMind"
+        }
+      ],
+      "plain_summary": "Google DeepMind's Lyria 4 evolves music generation into co-production."
+    },
+    {
+      "id": "skydive",
+      "rank": 2,
+      "category": "models",
+      "heat": 91,
+      "velocity": 80,
+      "raw_heat": 81,
+      "stage": "surging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -5,
+        "days_active": 2
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Skydive runs Macs",
+      "bubble_meta": "H91 · 1676 HN · 2/5",
+      "headline": "OpenAI launches Skydive for Mac control",
+      "why_it_matters": "ChatGPT operates Macs live via typed or voice input.",
+      "plain_headline": "OpenAI debuts Skydive for live Mac control.",
+      "key_metric": "1676 HN · 1447 cmt",
+      "detail": "Skydive",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_250fe17b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Skydive",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/meet-skydive/",
+          "metric_label": "1676 pts · 1447 cmt"
+        },
+        {
+          "label": "Meet Skydive",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/meet-skydive",
+          "metric_label": "OpenAI"
+        }
+      ],
+      "plain_summary": "Skydive lets ChatGPT see and operate Macs in real time."
+    },
+    {
+      "id": "openpilot-1-0",
+      "rank": 3,
+      "category": "industry",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Comma OpenPilot 1.0",
+      "bubble_meta": "H85 · 827 HN · 1/5",
+      "headline": "Comma.ai releases OpenPilot 1.0",
+      "why_it_matters": "Comma.ai's OpenPilot 1.0 blog post sparks HN debate.",
+      "plain_headline": "Comma.ai unveils OpenPilot 1.0 on its blog.",
+      "key_metric": "827 HN · 303 cmt",
+      "detail": "OpenPilot 1.0",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9665f521"
+        ]
+      },
+      "sources": [
+        {
+          "label": "OpenPilot 1.0",
+          "publisher": "Comma",
+          "family": "community",
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "metric_label": "827 pts · 303 cmt"
+        }
+      ],
+      "plain_summary": "Comma.ai's OpenPilot 1.0 post draws heavy Hacker News discussion."
+    },
+    {
+      "id": "beal-s-conjecture",
+      "rank": 4,
+      "category": "research",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 80,
+      "stage": "heating",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 10,
+        "days_active": 3
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "OpenAI Beal paper",
+      "bubble_meta": "H81 · 168 HN · 1/5",
+      "headline": "OpenAI posts Beal's Conjecture preprint",
+      "why_it_matters": "Preprint links Beal's Conjecture to order-three primes.",
+      "plain_headline": "OpenAI posts Beal's Conjecture math preprint.",
+      "key_metric": "168 HN · 184 cmt",
+      "detail": "Beal's Conjecture Solved",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1c3e9165"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Beal's Conjecture Solved",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+          "metric_label": "168 pts · 184 cmt"
+        },
+        {
+          "label": "Beal's Conjecture has been solved by OpenAI",
+          "publisher": "Githubusercontent",
+          "family": "community",
+          "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+          "metric_label": "91 pts · 9 cmt"
+        }
+      ],
+      "plain_summary": "GitHub preprint ties Beal's Conjecture to primes of order three."
+    },
+    {
+      "id": "hf-dataset",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 76,
+      "velocity": 59,
+      "raw_heat": 90,
+      "stage": "heating",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 16,
+        "days_active": 4
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "CounterStrike on HF",
+      "bubble_meta": "H76 · 530 HF · 1/5",
+      "headline": "CounterStrike-Dataset trends on HF",
+      "why_it_matters": "ArnieRamesh's CounterStrike dataset climbs Hugging Face.",
+      "plain_headline": "CounterStrike-Dataset trends on Hugging Face.",
+      "key_metric": "530 HF likes",
+      "detail": "Trending HuggingFace dataset (ArnieRamesh/CounterStrike-Dataset)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a7ff1a11"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Dataset: ArnieRamesh/CounterStrike-Dataset",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
+          "metric_label": "530 · dataset"
+        }
+      ],
+      "plain_summary": "ArnieRamesh's CounterStrike dataset is trending on Hugging Face."
+    },
+    {
+      "id": "the-anthropic",
+      "rank": 6,
+      "category": "agents",
+      "heat": 70,
+      "velocity": 40,
+      "raw_heat": 70,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Bloated AI SDKs",
+      "bubble_meta": "H70 · 210 HN · 1/5",
+      "headline": "Anthropic, OpenAI SDKs bloat Go binaries",
+      "why_it_matters": "Developer flags 75 MB Go bloat from both SDKs.",
+      "plain_headline": "Anthropic and OpenAI SDKs bloat Go binaries.",
+      "key_metric": "210 HN · 116 cmt",
+      "detail": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8929de08"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The Anthropic and OpenAI SDKs blew up my",
+          "publisher": "Jo3-l",
+          "family": "community",
+          "url": "https://jo3-l.dev/posts/chonky-sdk/",
+          "metric_label": "210 pts · 116 cmt"
+        }
+      ],
+      "plain_summary": "Developer says both SDKs added 75 MB to Go binary."
+    },
+    {
+      "id": "how-gemini-4",
+      "rank": 7,
+      "category": "models",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 62,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Gemini 4 science",
+      "bubble_meta": "H66 · DeepMind · 1/5",
+      "headline": "DeepMind highlights Gemini 4 in science",
+      "why_it_matters": "DeepMind details how Gemini 4 speeds up research.",
+      "plain_headline": "DeepMind details Gemini 4 helping scientists.",
+      "key_metric": "DeepMind",
+      "detail": "How Gemini 4 is helping scientists accelerate their research",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "lab"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_175c6ba5"
+        ]
+      },
+      "sources": [
+        {
+          "label": "How Gemini 4 is helping scientists accelerate",
+          "publisher": "DeepMind",
+          "family": "lab",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "metric_label": "DeepMind"
+        },
+        {
+          "label": "How Gemini 4 is helping scientists accelerate",
+          "publisher": "Google",
+          "family": "lab",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "metric_label": "Google AI"
+        }
+      ],
+      "plain_summary": "DeepMind details how Gemini 4 accelerates scientific research."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-gemini-decision-2-1",
+      "category": "industry",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "Gemini Decision 2",
+      "metric_label": "390 pts · 114 cmt",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "cluster_id": "c_e04ac360"
+    },
+    {
+      "id": "amb-ai-attack-tools-are-2",
+      "category": "industry",
+      "velocity": 24,
+      "heat": 74,
+      "headline": "AI attack tools are making margin calls on tech",
+      "metric_label": "185 pts · 113 cmt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "cluster_id": "c_69aa693c"
+    },
+    {
+      "id": "amb-ai-was-cheap-until-w-3",
+      "category": "industry",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "AI was cheap until we couldn't work without it",
+      "metric_label": "217 pts · 262 cmt",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "cluster_id": "c_9f04a7b7"
+    },
+    {
+      "id": "amb-go-contributions-in-4",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "Go Contributions in the LLM Era",
+      "metric_label": "419 pts · 148 cmt",
+      "url": "https://go.dev/blog/llm-era",
+      "cluster_id": "c_ee80c8b2"
+    },
+    {
+      "id": "amb-way-faster-lossless-5",
+      "category": "industry",
+      "velocity": 19,
+      "heat": 71,
+      "headline": "Way faster lossless compression with LLMs",
+      "metric_label": "126 pts · 50 cmt",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "cluster_id": "c_1137d186"
+    },
+    {
+      "id": "amb-hf-dataset-harness-h-6",
+      "category": "opensource",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "HF Dataset: harness-hub/UltraTerminal",
+      "metric_label": "636 · dataset",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "cluster_id": "c_7029dee0"
+    },
+    {
+      "id": "amb-360-jepa-latent-pred-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 73,
+      "headline": "360°-JEPA: Latent Prediction Is All You Need",
+      "metric_label": "108 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "cluster_id": "c_81097b1b"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "3907 · trend 876",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-facebook-un-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: facebook/universal-brain-base",
+      "metric_label": "506 · trend 257",
+      "url": "https://huggingface.co/facebook/universal-brain-base",
+      "cluster_id": "c_09ea10ee"
+    },
+    {
+      "id": "amb-hf-model-cloudflare-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Cloudflare/clef-2",
+      "metric_label": "424 · trend 287",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "cluster_id": "c_20bac784"
+    },
+    {
+      "id": "amb-hf-model-unsloth-dee-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "metric_label": "287 · trend 230",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "cluster_id": "c_25a4d0ce"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "icodehq/icode-dive",
+      "note": "Local, voice-first open alternative to Skydive.",
+      "metric": "451 GH stars",
+      "category": "opensource",
+      "url": "https://github.com/icodehq/icode-dive",
+      "detail": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7f2b3998"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "360°-JEPA: Latent Prediction",
+      "note": "Adapts frozen visual encoders to 360 panoramas.",
+      "metric": "108 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "detail": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_81097b1b"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "CounterStrike-Dataset",
+      "note": "Trending dataset by ArnieRamesh on Hugging Face.",
+      "metric": "530 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
+      "detail": "Trending HuggingFace dataset (ArnieRamesh/CounterStrike-Dataset)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a7ff1a11"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.7k pts",
+      "note": "OpenAI's Skydive Mac agent tops HN debate.",
+      "plain_note": "OpenAI's Skydive leads HN debate.",
+      "source_label": "HN · Dec 16",
+      "category": "models",
+      "url": "https://openai.com/index/meet-skydive/",
+      "detail": "Reached 1676 points on Hacker News: Skydive",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_250fe17b"
+        ]
+      }
+    }
+  ]
+}
