@@ -163,7 +163,7 @@ resolve_connector_from_sprite_env() {
     return 0
   fi
   local raw=""
-  raw="$(sprite-env connectors list --json 2>/dev/null || sprite-env connectors list 2>/dev/null || true)"
+  raw="$(sprite-env connectors list 2>/dev/null || true)"
   if [ -n "$raw" ]; then
     local found=""
     found="$(node -e '

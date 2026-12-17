@@ -305,11 +305,11 @@ function enforceAndVerifyPolicy(connId, org) {
   return saved;
 }
 
-function verifyLinkedInViaSprite(sprite, org, gatewayUrl) {
+function verifyLinkedInViaSprite(sprite, org, gatewayUrl, connId) {
   if (!GATEWAY_URL_RE.test(gatewayUrl)) {
     throw new Error(`Refusing invalid gateway URL during verification: ${gatewayUrl}`);
   }
-  // Pass gateway URL as positional arg $1 (never interpolated into shell source).
+  // Prefer native Sprites 2 gateway_base_url (http://sprite.internal/...) when available.
   const res = flySpritesExec(
     sprite,
     [
@@ -317,13 +317,20 @@ function verifyLinkedInViaSprite(sprite, org, gatewayUrl) {
       '-lc',
       `set -euo pipefail
 cd "${SPRITE_REPO_DIR}"
-GW="$1"
+FALLBACK_GW="$1"
+CONN_ID="$2"
+GW=""
+if command -v sprite-env >/dev/null 2>&1 && [ -n "$CONN_ID" ]; then
+  GW="$(sprite-env connectors get "$CONN_ID" 2>/dev/null | node -e 'try{const d=JSON.parse(require("fs").readFileSync(0,"utf8")); const u=d.gateway_base_url||d.connector?.gateway_base_url||""; if(u) process.stdout.write(u);}catch{}' || true)"
+fi
+GW="\${GW:-$FALLBACK_GW}"
 URN="$(node -e 'const c=JSON.parse(require("fs").readFileSync(".sprite-config.json","utf8")); process.stdout.write(c.personUrn||"")')"
 EXP="$(node -e 'const c=JSON.parse(require("fs").readFileSync(".sprite-config.json","utf8")); process.stdout.write(c.tokenExpiresAt||"")')"
 LINKEDIN_API_BASE="$GW" LINKEDIN_PERSON_URN="$URN" LINKEDIN_TOKEN_EXPIRES_AT="$EXP" \
   node scripts/linkedin_renew.mjs --check --min-days 1 --live --require-expiry`,
       '--',
       gatewayUrl,
+      connId || '',
     ],
     { org },
   );
@@ -333,7 +340,7 @@ LINKEDIN_API_BASE="$GW" LINKEDIN_PERSON_URN="$URN" LINKEDIN_TOKEN_EXPIRES_AT="$E
   return res.stdout.trim();
 }
 
-function verifyGithubViaSprite(sprite, org, gatewayUrl, repo) {
+function verifyGithubViaSprite(sprite, org, gatewayUrl, repo, connId) {
   if (!GATEWAY_URL_RE.test(gatewayUrl)) {
     throw new Error(`Refusing invalid gateway URL during verification: ${gatewayUrl}`);
   }
@@ -343,6 +350,14 @@ function verifyGithubViaSprite(sprite, org, gatewayUrl, repo) {
       'bash',
       '-lc',
       `set -euo pipefail
+FALLBACK_GW="$1"
+REPO="$2"
+CONN_ID="$3"
+GW=""
+if command -v sprite-env >/dev/null 2>&1 && [ -n "$CONN_ID" ]; then
+  GW="$(sprite-env connectors get "$CONN_ID" 2>/dev/null | node -e 'try{const d=JSON.parse(require("fs").readFileSync(0,"utf8")); const u=d.gateway_base_url||d.connector?.gateway_base_url||""; if(u) process.stdout.write(u);}catch{}' || true)"
+fi
+GW="\${GW:-$FALLBACK_GW}"
 node -e '
   const [gw, repo] = process.argv.slice(1);
   (async () => {
@@ -356,10 +371,11 @@ node -e '
     if (!data?.permissions?.push) throw new Error("token lacks push (contents:write) permission on " + repo);
     console.log("GITHUB_GATEWAY_OK repo=" + data.full_name + " push=true");
   })().catch(e => { console.error(e.message); process.exit(1); });
-' "$1" "$2"`,
+' "$GW" "$REPO"`,
       '--',
       gatewayUrl,
       repo,
+      connId || '',
     ],
     { org },
   );
@@ -435,7 +451,7 @@ async function rotateLinkedIn(options) {
   console.log(`SYNCED non-secret metadata on sprite '${sprite}' (${Object.keys(metaPatch).join(', ')})`);
 
   if (!options['skip-test']) {
-    const checkOut = verifyLinkedInViaSprite(sprite, org, gatewayUrl);
+    const checkOut = verifyLinkedInViaSprite(sprite, org, gatewayUrl, connId);
     console.log(`SPRITE GATEWAY CHECK: ${checkOut}`);
   }
 
@@ -492,7 +508,7 @@ async function rotateGithub(options) {
   console.log(`SYNCED githubGatewayUrl on sprite '${sprite}'`);
 
   if (!options['skip-test']) {
-    const checkOut = verifyGithubViaSprite(sprite, org, gatewayUrl, repo);
+    const checkOut = verifyGithubViaSprite(sprite, org, gatewayUrl, repo, connId);
     console.log(`SPRITE GATEWAY CHECK: ${checkOut}`);
   }
 
