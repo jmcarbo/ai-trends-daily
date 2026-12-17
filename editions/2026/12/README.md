@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**16 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**17 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 51 (Dec 14 – Dec 16) — 3 editions
+## Week 51 (Dec 14 – Dec 17) — 4 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="17/README.md"><strong>2026-12-17</strong></a><br>Ed. #047</td>
+      <td align="center"><a href="17/linkedin.png"><img src="17/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-17"></a></td>
+      <td align="center"><a href="17/edition.png"><img src="17/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-17"></a></td>
+      <td><strong>Google advances cyber defense with Gemini Titanium</strong><br>Pulse <strong>89</strong> (SEISMIC) · POLICY &amp; INFRA SHIFT<br><a href="17/README.md">Day Briefing</a> · <a href="17/linkedin.png">LinkedIn PNG</a> · <a href="17/edition.png">Broadsheet PNG</a> · <a href="17/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="16/README.md"><strong>2026-12-16</strong></a><br>Ed. #046</td>
       <td align="center"><a href="16/linkedin.png"><img src="16/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-16"></a></td>
