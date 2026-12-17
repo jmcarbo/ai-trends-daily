@@ -27,6 +27,7 @@
     "sprite:deploy": "node scripts/sprite_deploy.mjs",
     "sprite:status": "node scripts/sprite_secrets.mjs status",
     "sprite:rotate": "node scripts/sprite_secrets.mjs rotate",
+    "sprite:seed-secrets": "node scripts/sprite_seed_secrets.mjs",
     "sprite:revoke": "node scripts/sprite_secrets.mjs revoke",
     "sprite:sync-config": "node scripts/sprite_secrets.mjs sync-config",
     "sprite:dry-run": "fly sprites exec -s ai-trends-daily -- bash /home/sprite/ai-trends-daily/sprite/daily-run.sh --dry-run"
