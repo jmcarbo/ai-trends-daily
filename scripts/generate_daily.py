@@ -14,12 +14,14 @@ Pipeline:
 from __future__ import annotations
 
 import argparse
+import copy
 import datetime as dt
 import json
 import math
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 from collections import Counter
 from pathlib import Path
@@ -601,8 +603,37 @@ def curate_live_edition(
     }
 
 
-def polish_with_gemini(edition: dict[str, Any], raw_doc: dict[str, Any], api_key: str, model: str = "gemini-2.5-flash") -> bool:
+class _NoRedirectHandler(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise urllib.error.HTTPError(req.full_url, code, f"Refused redirect ({code})", headers, fp)
+
+
+def _validate_gemini_api_base(raw: str) -> str:
+    base = raw.strip().rstrip("/")
+    parsed = urllib.parse.urlsplit(base)
+    if parsed.username or parsed.password or parsed.query or parsed.fragment:
+        raise ValueError("GEMINI_API_BASE must not contain credentials, query, or fragment")
+    host = (parsed.hostname or "").lower()
+    if parsed.scheme == "https" and host == "api.sprites.dev" and parsed.path.startswith("/v1/gateway/"):
+        return base
+    if parsed.scheme == "http" and host == "sprite.internal" and parsed.path.startswith("/v1/gateway/"):
+        return base
+    if parsed.scheme == "http" and host in ("127.0.0.1", "localhost"):
+        return base
+    raise ValueError("GEMINI_API_BASE must be a Fly Sprites connector gateway or loopback URL")
+
+
+def polish_with_gemini(
+    edition: dict[str, Any],
+    raw_doc: dict[str, Any],
+    api_key: str = "",
+    model: str = "gemini-2.5-flash",
+    api_base: str = "",
+) -> bool:
     """Optional zero-dependency Gemini REST editorial pass polishing headlines and radar notes."""
+    if not re.fullmatch(r"[A-Za-z0-9._-]+", model):
+        print(f"WARN: Invalid Gemini model identifier ({model!r}); skipping Gemini polish.", file=sys.stderr)
+        return False
     cmap = {c["cluster_id"]: c for c in (raw_doc.get("clusters") or [])}
     packet = {
         "date": edition["edition_date"],
@@ -638,7 +669,19 @@ def polish_with_gemini(edition: dict[str, Any], raw_doc: dict[str, Any], api_key
         + json.dumps(packet, ensure_ascii=False)
     )
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    encoded_model = urllib.parse.quote(model, safe="")
+    req_headers = {"Content-Type": "application/json"}
+    if api_base.strip():
+        try:
+            base = _validate_gemini_api_base(api_base)
+        except ValueError as exc:
+            print(f"WARN: {exc}; skipping Gemini polish.", file=sys.stderr)
+            return False
+        url = f"{base}/v1beta/models/{encoded_model}:generateContent"
+    else:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{encoded_model}:generateContent"
+        req_headers["x-goog-api-key"] = api_key
+
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
@@ -646,19 +689,26 @@ def polish_with_gemini(edition: dict[str, Any], raw_doc: dict[str, Any], api_key
     req = urllib.request.Request(
         url,
         data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
+        headers=req_headers,
         method="POST",
     )
+    opener = urllib.request.build_opener(_NoRedirectHandler)
     try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
+        with opener.open(req, timeout=30) as resp:
+            body = json.loads(resp.read(1_048_576).decode("utf-8"))
         text = body["candidates"][0]["content"]["parts"][0]["text"]
         override = json.loads(text)
         if isinstance(override, dict) and override.get("trends"):
-            backfill.apply_editorial_override(edition, override)
+            staged = copy.deepcopy(edition)
+            backfill.apply_editorial_override(staged, override)
+            edition.clear()
+            edition.update(staged)
             return True
     except Exception as exc:
-        print(f"WARN: Optional Gemini editorial polish skipped ({exc}); using deterministic copy.", file=sys.stderr)
+        err_msg = str(exc)
+        if api_key:
+            err_msg = err_msg.replace(api_key, "<redacted>")
+        print(f"WARN: Optional Gemini editorial polish skipped ({type(exc).__name__}: {err_msg[:180]}); using deterministic copy.", file=sys.stderr)
     return False
 
 
@@ -697,8 +747,9 @@ def main(argv: list[str] | None = None) -> int:
     print(f"[2/5] Curating edition.json for {day}")
     edition = curate_live_edition(raw_doc, fetch_log, edition_date=day)
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if api_key and not args.no_llm:
-        polished = polish_with_gemini(edition, raw_doc, api_key=api_key, model=args.gemini_model)
+    api_base = os.environ.get("GEMINI_API_BASE", "").strip()
+    if (api_key or api_base) and not args.no_llm:
+        polished = polish_with_gemini(edition, raw_doc, api_key=api_key, model=args.gemini_model, api_base=api_base)
         if polished:
             print(f"      Applied optional Gemini ({args.gemini_model}) editorial polish")
     write_json(rdir / "edition.json", edition)

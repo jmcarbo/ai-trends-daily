@@ -643,6 +643,7 @@ class TestAiTrendsDailyRepo(unittest.TestCase):
             git("init", "-q", cwd=root)
             git("config", "user.email", "scanner@example.test", cwd=root)
             git("config", "user.name", "scanner", cwd=root)
+            git("config", "core.excludesFile", os.devnull, cwd=root)
 
             (root / "canary.bin").write_bytes(b"\x00AQV" + b"A" * 70)
             (root / ".env").write_text("CLIENT_" + "SECRET=Zx9QwErTyUiOpAsDfGhJkLzXcVbNm\n")

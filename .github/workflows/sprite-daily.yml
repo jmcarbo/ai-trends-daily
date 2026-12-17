@@ -1,0 +1,126 @@
+name: Daily Fly Sprite Run
+
+on:
+  schedule:
+    # Fires at 07:00 UTC (CEST / UTC+2) and 08:00 UTC (CET / UTC+1).
+    # The DST gate matches github.event.schedule against TZ=Europe/Madrid offset
+    # so GitHub Actions queue jitter never causes a missed or duplicate run.
+    - cron: "0 7 * * *"
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Optional edition date (YYYY-MM-DD); blank uses today (Europe/Madrid)"
+        required: false
+        default: ""
+      visibility:
+        description: "LinkedIn post visibility"
+        type: choice
+        options: [PUBLIC, CONNECTIONS]
+        default: PUBLIC
+      dry_run:
+        description: "Validate without pushing or posting to LinkedIn"
+        type: boolean
+        default: false
+      force:
+        description: "Replace an already-published edition"
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: sprite-daily-run
+  cancel-in-progress: false
+
+jobs:
+  trigger:
+    # Manual runs always execute. Scheduled runs execute only on main when
+    # SPRITE_AUTOPUBLISH is explicitly set to "true" (paused by default).
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' || vars.SPRITE_AUTOPUBLISH == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check Europe/Madrid DST slot (jitter-safe 09:00 gate)
+        id: window
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE_CRON: ${{ github.event.schedule }}
+        run: |
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            OFFSET="$(TZ=Europe/Madrid date +%z)"
+            EXPECTED_CRON="0 8 * * *"
+            if [ "$OFFSET" = "+0200" ]; then
+              EXPECTED_CRON="0 7 * * *"
+            fi
+            echo "Europe/Madrid UTC offset=$OFFSET expected_cron='$EXPECTED_CRON' actual_cron='$SCHEDULE_CRON'"
+            if [ "$SCHEDULE_CRON" != "$EXPECTED_CRON" ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              echo "Skipping shadow DST cron slot."
+              exit 0
+            fi
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+
+      - name: Verify trigger token secret and expiry
+        if: steps.window.outputs.skip != 'true'
+        env:
+          SPRITE_TOKEN: ${{ secrets.SPRITE_TRIGGER_TOKEN }}
+          EXPIRES_AT: ${{ vars.SPRITE_TRIGGER_EXPIRES_AT }}
+        run: |
+          if [ -z "$SPRITE_TOKEN" ]; then
+            echo "::error::Missing SPRITE_TRIGGER_TOKEN secret. Run: npm run sprite:rotate -- --secret trigger"
+            exit 1
+          fi
+          if [ -n "${EXPIRES_AT:-}" ]; then
+            node -e '
+              const exp = Date.parse(process.env.EXPIRES_AT);
+              if (!Number.isFinite(exp)) {
+                console.log("::warning::SPRITE_TRIGGER_EXPIRES_AT is not a valid ISO timestamp");
+                process.exit(0);
+              }
+              const days = Math.floor((exp - Date.now()) / 86400000);
+              if (days < 0) {
+                console.log("::error::SPRITE_TRIGGER_TOKEN expired (" + process.env.EXPIRES_AT + "). Rotate via: npm run sprite:rotate -- --secret trigger");
+                process.exit(1);
+              }
+              if (days < 14) {
+                console.log("::warning::SPRITE_TRIGGER_TOKEN expires in " + days + " day(s). Rotate via: npm run sprite:rotate -- --secret trigger");
+              }
+            '
+          fi
+
+      - name: Install flyctl
+        if: steps.window.outputs.skip != 'true'
+        uses: superfly/flyctl-actions/setup-flyctl@bbcd1a56a152a17ba6a0f72011ea586b7364cbaa # master
+
+      - name: Run daily pipeline inside Fly Sprite
+        if: steps.window.outputs.skip != 'true'
+        env:
+          SPRITE_TOKEN: ${{ secrets.SPRITE_TRIGGER_TOKEN }}
+          SPRITE_NAME: ${{ vars.SPRITE_NAME || 'ai-trends-daily' }}
+          INPUT_DATE: ${{ github.event.inputs.date }}
+          INPUT_VISIBILITY: ${{ github.event.inputs.visibility }}
+          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          INPUT_FORCE: ${{ github.event.inputs.force || 'false' }}
+          FLY_NO_UPDATE_CHECK: "1"
+        run: |
+          set -euo pipefail
+          ARGS=()
+          if [ -n "${INPUT_DATE:-}" ]; then
+            ARGS+=(--date "$INPUT_DATE")
+          fi
+          if [ -n "${INPUT_VISIBILITY:-}" ]; then
+            ARGS+=(--visibility "$INPUT_VISIBILITY")
+          fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          if [ "$INPUT_FORCE" = "true" ]; then
+            ARGS+=(--force)
+          fi
+          timeout --signal=TERM --kill-after=30s 2400 \
+            fly sprites exec -s "$SPRITE_NAME" -- \
+            bash /home/sprite/ai-trends-daily/sprite/daily-run.sh "${ARGS[@]}"

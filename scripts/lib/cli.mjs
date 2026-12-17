@@ -17,6 +17,9 @@ export function parseOptions(argv, start, spec) {
     const name = equals === -1 ? body : body.slice(0, equals);
     const inline = equals === -1 ? undefined : body.slice(equals + 1);
 
+    if (Object.hasOwn(options, name)) {
+      throw new UsageError(`duplicate option --${name}`);
+    }
     if (flags.has(name)) {
       if (inline !== undefined) throw new UsageError(`--${name} does not take a value`);
       options[name] = true;

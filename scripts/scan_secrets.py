@@ -34,6 +34,10 @@ PATTERNS = [
     r"sk-ant-[A-Za-z0-9_-]{20,}",
     r"sk-[A-Za-z0-9_-]{20,}",
     r"xox[baprs]-[A-Za-z0-9-]{10,}",
+    r"FlyV1[[:space:]]+fm2_[A-Za-z0-9+/=_-]{40,}",
+    r"fm2_[A-Za-z0-9+/=_-]{40,}",
+    r"fo1_[A-Za-z0-9_-]{32,}",
+    r"fm1[ar]_[A-Za-z0-9+/=_-]{40,}",
     r"-----BEGIN (RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----",
     r"""(client_secret|clientsecret|access_token|accesstoken|refresh_token|api_key|apikey|password|passwd)[[:space:]]*[:=][[:space:]]*["']?[A-Za-z0-9_/+=-]{16,}""",
 ]
@@ -74,19 +78,46 @@ def _known_secret_values(root: Path) -> list[str]:
             if isinstance(value, str) and len(value) >= 20:
                 values.append(value)
 
-    # CI has no .secrets/; still check the live token when it is provided.
-    env_token = os.environ.get("LINKEDIN_ACCESS_TOKEN", "")
-    if len(env_token) >= 20:
-        values.append(env_token)
-    return values
+    # CI has no .secrets/; still check live tokens when provided in env.
+    for env_name in (
+        "LINKEDIN_ACCESS_TOKEN",
+        "SPRITE_TRIGGER_TOKEN",
+        "FLY_API_TOKEN",
+        "FLY_ACCESS_TOKEN",
+        "SPRITE_TOKEN",
+        "GITHUB_TOKEN",
+        "GH_TOKEN",
+        "GEMINI_API_KEY",
+    ):
+        env_val = os.environ.get(env_name, "")
+        if len(env_val) >= 20:
+            values.append(env_val)
+    return sorted(set(values))
 
 
-def _grep(patterns_path: str, root: Path, revs: list[str] | None, *, fixed: bool = False) -> list[str]:
+def _grep(
+    patterns_path: str,
+    root: Path,
+    revs: list[str] | None,
+    *,
+    fixed: bool = False,
+    stdin_patterns: str | None = None,
+) -> list[str]:
     mode = "-F" if fixed else "-E"
     matches: list[str] = []
     chunks = [revs[i : i + 40] for i in range(0, len(revs), 40)] if revs else [[]]
     for chunk in chunks:
-        result = _git(["grep", "-a", "-i", "-n", mode, "-f", patterns_path, *chunk, "--", "."], root)
+        if stdin_patterns is not None:
+            result = subprocess.run(
+                ["git", "grep", "-a", "-i", "-n", mode, "-f", "-", *chunk, "--", "."],
+                cwd=root,
+                input=stdin_patterns,
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+        else:
+            result = _git(["grep", "-a", "-i", "-n", mode, "-f", patterns_path, *chunk, "--", "."], root)
         if result.returncode not in (0, 1):
             raise RuntimeError(result.stderr.strip() or "git grep failed")
         if result.stdout:
@@ -98,14 +129,8 @@ def _known_findings(root: Path, revs: list[str] | None) -> list[str]:
     values = _known_secret_values(root)
     if not values:
         return []
-    handle = tempfile.NamedTemporaryFile("w", suffix=".known", delete=False, encoding="utf-8")
-    handle.write("\n".join(values))
-    handle.write("\n")
-    handle.close()
-    try:
-        return _grep(handle.name, root, revs, fixed=True)
-    finally:
-        Path(handle.name).unlink(missing_ok=True)
+    # Pass live secret values over stdin (-f -) so they are never materialized on disk.
+    return _grep("-", root, revs, fixed=True, stdin_patterns="\n".join(values) + "\n")
 
 
 def _location(line: str, *, history: bool) -> str:

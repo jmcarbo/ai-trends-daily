@@ -22,3 +22,5 @@ node_modules/
 
 .secrets/
 .e2e/*.png
+.sprite
+.sprite-config.json

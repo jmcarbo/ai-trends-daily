@@ -2,8 +2,8 @@
 // repository secrets/variables used by the publish workflow.
 //
 //   node scripts/linkedin_renew.mjs --check [--min-days 14] [--live]
-//   node scripts/linkedin_renew.mjs [--force] [--min-days 14] [--repo owner/name] [--no-gh]
-//   node scripts/linkedin_renew.mjs --sync [--repo owner/name]
+//   node scripts/linkedin_renew.mjs [--force] [--min-days 14] [--repo owner/name] [--no-gh] [--sprite ai-trends-daily]
+//   node scripts/linkedin_renew.mjs --sync [--repo owner/name] [--sprite ai-trends-daily]
 //
 // The token is never printed and is passed to `gh` over stdin, never argv.
 import { spawnSync } from 'node:child_process';
@@ -13,27 +13,56 @@ import path from 'node:path';
 import { parseOptions, UsageError } from './lib/cli.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const DEFAULT_API = 'https://api.linkedin.com';
 const TOKEN_FILE = path.isAbsolute(process.env.LINKEDIN_TOKEN_FILE ?? '')
   ? process.env.LINKEDIN_TOKEN_FILE
   : path.join(ROOT, process.env.LINKEDIN_TOKEN_FILE ?? '.secrets/linkedin-token.json');
 
 let OPTIONS = {};
 
+function resolveApiBase() {
+  const raw = (process.env.LINKEDIN_API_BASE ?? '').trim().replace(/\/+$/, '');
+  if (!raw) return DEFAULT_API;
+  const parsed = new URL(raw);
+  if (parsed.username || parsed.password || parsed.search || parsed.hash) {
+    throw new Error(`Refusing malformed LINKEDIN_API_BASE: ${raw}`);
+  }
+  if (raw === DEFAULT_API) return DEFAULT_API;
+  const host = parsed.hostname.toLowerCase();
+  const isSpritesV1 = parsed.protocol === 'https:' && host === 'api.sprites.dev' && parsed.pathname.startsWith('/v1/gateway/');
+  const isSpritesV2 = parsed.protocol === 'http:' && host === 'sprite.internal' && parsed.pathname.startsWith('/v1/gateway/');
+  const isLoopback = parsed.protocol === 'http:' && (host === '127.0.0.1' || host === 'localhost');
+  if (!isSpritesV1 && !isSpritesV2 && !isLoopback) {
+    throw new Error(`Refusing insecure or non-gateway LINKEDIN_API_BASE: ${raw}`);
+  }
+  return raw;
+}
+
 function loadAuth() {
+  const apiBase = resolveApiBase();
   const token = process.env.LINKEDIN_ACCESS_TOKEN;
   const personUrn = process.env.LINKEDIN_PERSON_URN;
+  if (apiBase !== DEFAULT_API) {
+    if (token) {
+      throw new Error('Refusing to send LINKEDIN_ACCESS_TOKEN when LINKEDIN_API_BASE connector gateway is set');
+    }
+    if (!personUrn) {
+      throw new Error('LINKEDIN_PERSON_URN is required when using LINKEDIN_API_BASE connector gateway');
+    }
+    return { accessToken: null, personUrn, expiresAt: process.env.LINKEDIN_TOKEN_EXPIRES_AT ?? '', apiBase };
+  }
   if (token || personUrn) {
     if (!token || !personUrn) {
       throw new Error('set both LINKEDIN_ACCESS_TOKEN and LINKEDIN_PERSON_URN, or neither');
     }
-    return { accessToken: token, personUrn, expiresAt: process.env.LINKEDIN_TOKEN_EXPIRES_AT ?? '' };
+    return { accessToken: token, personUrn, expiresAt: process.env.LINKEDIN_TOKEN_EXPIRES_AT ?? '', apiBase };
   }
   if (!existsSync(TOKEN_FILE)) return null;
   const stored = JSON.parse(readFileSync(TOKEN_FILE, 'utf8'));
   if (typeof stored?.accessToken !== 'string' || !stored.accessToken || typeof stored?.personUrn !== 'string' || !stored.personUrn) {
     throw new Error(`invalid token file ${TOKEN_FILE}: missing accessToken or personUrn`);
   }
-  return stored;
+  return { ...stored, apiBase };
 }
 
 function fail(message) {
@@ -99,19 +128,69 @@ function updateGithub(token, repo) {
   console.log(`GITHUB UPDATED ${repo}: secret LINKEDIN_ACCESS_TOKEN, variables LINKEDIN_PERSON_URN + LINKEDIN_TOKEN_EXPIRES_AT`);
 }
 
+function updateSprite(token, spriteName, org = null) {
+  const args = [
+    path.join(ROOT, 'scripts/sprite_secrets.mjs'),
+    'rotate',
+    '--secret',
+    'linkedin',
+    '--stdin',
+    '--sprite',
+    spriteName,
+    '--person-urn',
+    token.personUrn,
+  ];
+  if (org) args.push('--org', org);
+  if (token.expiresAt) {
+    args.push('--expires-at', token.expiresAt);
+  }
+  const result = spawnSync(process.execPath, args, {
+    input: token.accessToken,
+    encoding: 'utf8',
+    cwd: ROOT,
+  });
+  if (result.error) throw new Error(`could not rotate Sprite secret: ${result.error.message}`);
+  if (result.status !== 0) {
+    throw new Error(`Sprite secret rotation failed: ${(result.stderr || result.stdout).trim()}`);
+  }
+  if (result.stdout.trim()) console.log(result.stdout.trim());
+}
+
 async function validateLive(token) {
-  const response = await fetch('https://api.linkedin.com/v2/userinfo', {
-    headers: { Authorization: `Bearer ${token.accessToken}` },
+  const apiBase = token.apiBase ?? DEFAULT_API;
+  const response = await fetch(`${apiBase}/v2/userinfo`, {
+    headers: token.accessToken ? { Authorization: `Bearer ${token.accessToken}` } : {},
+    redirect: 'manual',
     signal: AbortSignal.timeout(20_000),
   });
-  return response.status;
+  if (response.status !== 200) {
+    return { ok: false, detail: `/v2/userinfo returned ${response.status}` };
+  }
+  const ct = (response.headers.get('content-type') || '').toLowerCase();
+  if (!ct.includes('application/json')) {
+    return { ok: false, detail: `/v2/userinfo returned non-JSON content-type (${ct || 'none'})` };
+  }
+  let me;
+  try {
+    me = await response.json();
+  } catch {
+    return { ok: false, detail: '/v2/userinfo returned malformed JSON' };
+  }
+  if (!me?.sub || typeof me.sub !== 'string') {
+    return { ok: false, detail: '/v2/userinfo response missing sub' };
+  }
+  const actualUrn = `urn:li:person:${me.sub}`;
+  if (actualUrn !== token.personUrn) {
+    return { ok: false, detail: `/v2/userinfo identity mismatch: got ${actualUrn}, expected ${token.personUrn}` };
+  }
+  return { ok: true, detail: 'ok' };
 }
 
 async function main() {
   try {
     OPTIONS = parseOptions(process.argv, 2, {
       flags: ['check', 'sync', 'force', 'no-gh', 'live', 'require-expiry'],
-      values: ['min-days', 'repo'],
+      values: ['min-days', 'repo', 'sprite', 'org'],
     });
   } catch (error) {
     console.error('ERROR', error.message);
@@ -121,6 +200,8 @@ async function main() {
   const checkOnly = Boolean(OPTIONS.check);
   const syncOnly = Boolean(OPTIONS.sync);
   if (checkOnly && syncOnly) throw new Error('--check and --sync are mutually exclusive');
+  if (checkOnly && OPTIONS.force) throw new Error('--check and --force are mutually exclusive');
+  if (syncOnly && OPTIONS.force) throw new Error('--sync and --force are mutually exclusive');
   const minDays = OPTIONS['min-days'] === undefined ? 14 : Number(OPTIONS['min-days']);
   if (!Number.isInteger(minDays) || minDays < 0) throw new Error('--min-days must be a non-negative integer');
 
@@ -134,9 +215,27 @@ async function main() {
   console.log(`TOKEN ${token.personUrn} · expires ${when}${days === null ? '' : ` (${days} days left)`}`);
 
   if (syncOnly) {
-    if (OPTIONS['no-gh']) throw new Error('--sync needs GitHub; remove --no-gh');
-    if (!token.expiresAt) throw new Error('token has no expiresAt; run linkedin:auth again');
-    updateGithub(token, currentRepo());
+    if (OPTIONS['no-gh'] && !OPTIONS.sprite) throw new Error('--sync needs GitHub or --sprite; remove --no-gh or pass --sprite');
+    if (!token.expiresAt || days === null || days < 0) {
+      throw new Error('refusing to --sync an expired or undated token; run linkedin:renew first');
+    }
+    let ghDone = false;
+    if (!OPTIONS['no-gh']) {
+      updateGithub(token, currentRepo());
+      ghDone = true;
+    }
+    if (OPTIONS.sprite) {
+      try {
+        updateSprite(token, OPTIONS.sprite, OPTIONS.org || null);
+      } catch (err) {
+        if (ghDone) {
+          throw new Error(
+            `${err.message}\nGitHub was updated, but Sprite sync failed. Recover with: npm run linkedin:sync -- --no-gh --sprite ${OPTIONS.sprite}${OPTIONS.org ? ` --org ${OPTIONS.org}` : ''}`,
+          );
+        }
+        throw err;
+      }
+    }
     return;
   }
 
@@ -145,9 +244,9 @@ async function main() {
       fail('TOKEN EXPIRY UNKNOWN: set LINKEDIN_TOKEN_EXPIRES_AT or run the renewal script.');
     }
     if (OPTIONS.live || days === null) {
-      const status = await validateLive(token);
-      if (status !== 200) {
-        fail(`TOKEN INVALID: /v2/userinfo returned ${status}`);
+      const live = await validateLive(token);
+      if (!live.ok) {
+        fail(`TOKEN INVALID: ${live.detail}`);
       }
     }
     if (days !== null && days < minDays) {
@@ -181,12 +280,28 @@ async function main() {
     throw new Error('renewal returned a token that is not newer than the current one');
   }
 
-  if (OPTIONS['no-gh']) {
+  if (OPTIONS['no-gh'] && !OPTIONS.sprite) {
     console.log('LOCAL TOKEN RENEWED (GitHub not updated because --no-gh)');
     return;
   }
 
-  updateGithub(renewed, currentRepo());
+  let ghDone = false;
+  if (!OPTIONS['no-gh']) {
+    updateGithub(renewed, currentRepo());
+    ghDone = true;
+  }
+  if (OPTIONS.sprite) {
+    try {
+      updateSprite(renewed, OPTIONS.sprite, OPTIONS.org || null);
+    } catch (err) {
+      if (ghDone) {
+        throw new Error(
+          `${err.message}\nGitHub was updated, but Sprite rotation failed. Recover with: npm run linkedin:sync -- --no-gh --sprite ${OPTIONS.sprite}${OPTIONS.org ? ` --org ${OPTIONS.org}` : ''}`,
+        );
+      }
+      throw err;
+    }
+  }
   console.log('DONE: access token valid until', renewed.expiresAt);
 }
 

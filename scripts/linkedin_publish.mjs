@@ -21,7 +21,7 @@ import path from 'node:path';
 import { parseCommand, UsageError } from './lib/cli.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
-const API = 'https://api.linkedin.com';
+const DEFAULT_API = 'https://api.linkedin.com';
 const VERSION = '202611';
 const VISIBILITIES = new Set(['PUBLIC', 'CONNECTIONS']);
 const COMMENT_MARKER = /^---\s*FIRST COMMENT.*---\s*$/m;
@@ -34,7 +34,68 @@ const TOKEN_FILE = path.isAbsolute(process.env.LINKEDIN_TOKEN_FILE ?? '')
   : path.join(ROOT, process.env.LINKEDIN_TOKEN_FILE ?? '.secrets/linkedin-token.json');
 
 function fetchWithTimeout(url, options) {
-  return fetch(url, { ...options, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
+  return fetch(url, {
+    ...options,
+    redirect: 'manual',
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+  });
+}
+
+export function resolveApiBase(override = process.env.LINKEDIN_API_BASE) {
+  const raw = (override ?? '').trim().replace(/\/+$/, '');
+  if (!raw) return DEFAULT_API;
+  let parsed;
+  try {
+    parsed = new URL(raw);
+  } catch {
+    throw new Error(`Invalid LINKEDIN_API_BASE URL: ${raw}`);
+  }
+  if (parsed.username || parsed.password || parsed.search || parsed.hash) {
+    throw new Error(`Refusing malformed LINKEDIN_API_BASE: ${raw}`);
+  }
+  if (raw === DEFAULT_API) return DEFAULT_API;
+  const host = parsed.hostname.toLowerCase();
+  const isSpritesV1 = parsed.protocol === 'https:' && host === 'api.sprites.dev' && parsed.pathname.startsWith('/v1/gateway/');
+  const isSpritesV2 = parsed.protocol === 'http:' && host === 'sprite.internal' && parsed.pathname.startsWith('/v1/gateway/');
+  const isLoopback = parsed.protocol === 'http:' && (host === '127.0.0.1' || host === 'localhost');
+  if (!isSpritesV1 && !isSpritesV2 && !isLoopback) {
+    throw new Error(`Refusing insecure or non-gateway LINKEDIN_API_BASE: ${raw}`);
+  }
+  return raw;
+}
+
+const LINKEDIN_UPLOAD_ORIGINS = new Set(['https://api.linkedin.com', 'https://www.linkedin.com']);
+
+export function resolveUploadUrl(
+  uploadUrl,
+  apiBase = resolveApiBase(),
+  uploadApiBase = process.env.LINKEDIN_UPLOAD_API_BASE,
+) {
+  let parsed;
+  try {
+    parsed = new URL(uploadUrl);
+  } catch {
+    throw new Error(`Invalid LinkedIn uploadUrl: ${uploadUrl}`);
+  }
+  if (parsed.protocol !== 'https:' || parsed.username || parsed.password || parsed.port) {
+    throw new Error(`Refusing unsafe LinkedIn uploadUrl: ${parsed.origin}`);
+  }
+  if (!LINKEDIN_UPLOAD_ORIGINS.has(parsed.origin)) {
+    throw new Error(`Refusing LinkedIn uploadUrl on unexpected origin ${parsed.origin}`);
+  }
+  if (apiBase === DEFAULT_API) return uploadUrl;
+  if (parsed.origin === DEFAULT_API) {
+    return `${apiBase}${parsed.pathname}${parsed.search}`;
+  }
+  // LinkedIn's Images API can return a signed upload URL on https://www.linkedin.com/dms-uploads/...
+  if (uploadApiBase && uploadApiBase.trim()) {
+    const resolvedUploadBase = resolveApiBase(uploadApiBase);
+    return `${resolvedUploadBase}${parsed.pathname}${parsed.search}`;
+  }
+  throw new Error(
+    `Cannot proxy uploadUrl on ${parsed.origin} through the api.linkedin.com connector gateway; ` +
+      'configure LINKEDIN_UPLOAD_API_BASE for https://www.linkedin.com if LinkedIn returns www.linkedin.com upload URLs',
+  );
 }
 
 export function detectPagesBaseUrl(root = ROOT) {
@@ -167,8 +228,29 @@ export function buildPostBody({ author, text, visibility = 'PUBLIC', media = nul
 }
 
 async function loadAuth() {
+  const apiBase = resolveApiBase();
   const envToken = process.env.LINKEDIN_ACCESS_TOKEN;
   const envUrn = process.env.LINKEDIN_PERSON_URN;
+  const isGateway = apiBase !== DEFAULT_API;
+
+  if (isGateway) {
+    if (envToken) {
+      throw new Error('Refusing to send LINKEDIN_ACCESS_TOKEN when LINKEDIN_API_BASE connector gateway is set');
+    }
+    if (!envUrn) {
+      throw new Error('LINKEDIN_PERSON_URN is required when using LINKEDIN_API_BASE connector gateway');
+    }
+    const expiresAt = process.env.LINKEDIN_TOKEN_EXPIRES_AT;
+    if (!expiresAt) {
+      throw new Error('LINKEDIN_TOKEN_EXPIRES_AT is required when using LINKEDIN_API_BASE connector gateway');
+    }
+    const expires = Date.parse(expiresAt);
+    if (!Number.isFinite(expires) || expires < Date.now()) {
+      throw new Error(`Token expired or invalid (${expiresAt}). Rotate the LinkedIn connector token.`);
+    }
+    return { accessToken: null, personUrn: envUrn, apiBase, viaConnector: true };
+  }
+
   if (envToken || envUrn) {
     if (!envToken || !envUrn) {
       throw new Error('set both LINKEDIN_ACCESS_TOKEN and LINKEDIN_PERSON_URN, or neither');
@@ -180,7 +262,7 @@ async function loadAuth() {
         throw new Error(`Token expired or invalid (${expiresAt}). Run: node scripts/linkedin_renew.mjs`);
       }
     }
-    return { accessToken: envToken, personUrn: envUrn };
+    return { accessToken: envToken, personUrn: envUrn, apiBase, viaConnector: false };
   }
 
   if (!existsSync(TOKEN_FILE)) throw new Error(`Missing ${TOKEN_FILE}. Run: node scripts/linkedin_oauth.mjs`);
@@ -192,12 +274,12 @@ async function loadAuth() {
   if (!Number.isFinite(expires) || expires < Date.now()) {
     throw new Error(`Token expired or invalid (${token.expiresAt}). Run: node scripts/linkedin_renew.mjs`);
   }
-  return token;
+  return { ...token, apiBase, viaConnector: false };
 }
 
 function headers(auth, json = true) {
   return {
-    Authorization: `Bearer ${auth.accessToken}`,
+    ...(auth.accessToken ? { Authorization: `Bearer ${auth.accessToken}` } : {}),
     'X-Restli-Protocol-Version': '2.0.0',
     'LinkedIn-Version': VERSION,
     ...(json ? { 'Content-Type': 'application/json' } : {}),
@@ -205,52 +287,91 @@ function headers(auth, json = true) {
 }
 
 async function uploadImage(auth, imagePath) {
-  const init = await fetchWithTimeout(`${API}/rest/images?action=initializeUpload`, {
+  const apiBase = auth.apiBase ?? DEFAULT_API;
+  const init = await fetchWithTimeout(`${apiBase}/rest/images?action=initializeUpload`, {
     method: 'POST',
     headers: headers(auth),
     body: JSON.stringify({ initializeUploadRequest: { owner: auth.personUrn } }),
   });
   const initText = await init.text();
-  if (!init.ok) throw new Error(`initializeUpload ${init.status}: ${initText}`);
-  const { value } = JSON.parse(initText);
-  if (!value?.uploadUrl || !value?.image) {
+  if (init.status !== 200) throw new Error(`initializeUpload ${init.status}: ${initText.slice(0, 300)}`);
+  let initJson;
+  try {
+    initJson = JSON.parse(initText);
+  } catch {
+    throw new Error(`initializeUpload returned non-JSON (${init.status}): ${initText.slice(0, 200)}`);
+  }
+  const { value } = initJson;
+  if (!value?.uploadUrl || typeof value?.image !== 'string' || !/^urn:li:image:/.test(value.image)) {
     throw new Error(`initializeUpload returned an unexpected payload: ${initText.slice(0, 200)}`);
   }
 
   const bytes = await readFile(imagePath);
-  const put = await fetchWithTimeout(value.uploadUrl, {
+  const uploadTarget = resolveUploadUrl(value.uploadUrl, apiBase);
+  const put = await fetchWithTimeout(uploadTarget, {
     method: 'PUT',
-    headers: { Authorization: `Bearer ${auth.accessToken}`, 'Content-Type': 'image/png' },
+    headers: {
+      ...(auth.accessToken ? { Authorization: `Bearer ${auth.accessToken}` } : {}),
+      'Content-Type': 'image/png',
+    },
     body: bytes,
   });
-  if (!put.ok) throw new Error(`image upload ${put.status}: ${await put.text()}`);
+  const putContentType = (put.headers.get('content-type') || '').toLowerCase();
+  if (![200, 201].includes(put.status) || putContentType.includes('text/html')) {
+    throw new Error(`image upload ${put.status}: ${(await put.text()).slice(0, 300)}`);
+  }
   return value.image;
 }
 
 async function addComment(auth, postUrn, text) {
-  const res = await fetchWithTimeout(`${API}/rest/socialActions/${encodeURIComponent(postUrn)}/comments`, {
+  const apiBase = auth.apiBase ?? DEFAULT_API;
+  const res = await fetchWithTimeout(`${apiBase}/rest/socialActions/${encodeURIComponent(postUrn)}/comments`, {
     method: 'POST',
     headers: headers(auth),
     body: JSON.stringify({ actor: auth.personUrn, object: postUrn, message: { text } }),
   });
-  if (!res.ok) throw new Error(`comment ${res.status}: ${await res.text()}`);
+  if (!res.ok) throw new Error(`comment ${res.status}: ${(await res.text()).slice(0, 300)}`);
   return res.headers.get('x-restli-id');
 }
 
-export async function publishPost({ text, imagePath, visibility = 'PUBLIC', altText = '', firstComment = '' }) {
+export async function publishPost({
+  text,
+  imagePath,
+  visibility = 'PUBLIC',
+  altText = '',
+  firstComment = '',
+  onBeforeCreate = null,
+  onPostCreated = null,
+}) {
   validatePost({ text, firstComment, visibility });
   const auth = await loadAuth();
+  const apiBase = auth.apiBase ?? DEFAULT_API;
   const media = imagePath ? await uploadImage(auth, imagePath) : null;
   const body = buildPostBody({ author: auth.personUrn, text, visibility, media, altText });
 
-  const res = await fetchWithTimeout(`${API}/rest/posts`, {
+  if (typeof onBeforeCreate === 'function') onBeforeCreate();
+
+  const res = await fetchWithTimeout(`${apiBase}/rest/posts`, {
     method: 'POST',
     headers: headers(auth),
     body: JSON.stringify(body),
   });
   const postUrn = res.headers.get('x-restli-id');
-  if (res.status !== 201) throw new Error(`create post ${res.status}: ${await res.text()}`);
-  if (!postUrn) throw new Error('post created but LinkedIn returned no x-restli-id; check the profile before retrying');
+  if (res.status !== 201) {
+    const err = new Error(`create post ${res.status}: ${(await res.text()).slice(0, 300)}`);
+    err.status = res.status;
+    throw err;
+  }
+  if (!postUrn) {
+    const err = new Error('post created but LinkedIn returned no x-restli-id; check the profile before retrying');
+    err.ambiguous = true;
+    throw err;
+  }
+
+  const url = `https://www.linkedin.com/feed/update/${postUrn}/`;
+  if (typeof onPostCreated === 'function') {
+    onPostCreated({ postUrn, url });
+  }
 
   let commentUrn = null;
   let commentError = null;
@@ -266,7 +387,7 @@ export async function publishPost({ text, imagePath, visibility = 'PUBLIC', altT
 
   return {
     postUrn,
-    url: `https://www.linkedin.com/feed/update/${postUrn}/`,
+    url,
     commentUrn,
     commentError,
   };
@@ -274,7 +395,8 @@ export async function publishPost({ text, imagePath, visibility = 'PUBLIC', altT
 
 export async function deletePost(urn) {
   const auth = await loadAuth();
-  const res = await fetchWithTimeout(`${API}/rest/posts/${encodeURIComponent(urn)}`, {
+  const apiBase = auth.apiBase ?? DEFAULT_API;
+  const res = await fetchWithTimeout(`${apiBase}/rest/posts/${encodeURIComponent(urn)}`, {
     method: 'DELETE',
     headers: headers(auth, false),
   });
@@ -494,13 +616,56 @@ async function main() {
     });
   }
 
-  const result = await publishPost({
-    text: postText,
-    imagePath,
-    visibility,
-    altText: `AI Trends Daily edition ${date}`,
-    firstComment: comment,
-  });
+  const replacing = Boolean(priorLive && force);
+  let createdPost = null;
+  let result;
+  try {
+    result = await publishPost({
+      text: postText,
+      imagePath,
+      visibility,
+      altText: `AI Trends Daily edition ${date}`,
+      firstComment: comment,
+      onBeforeCreate: () => {
+        // Persist a pending marker BEFORE POST /rest/posts so an ambiguous timeout
+        // or crash never allows an automated retry to double-post.
+        writeMarker(markerPath, {
+          status: 'pending',
+          ...(replacing ? { replacing: true } : {}),
+          visibility,
+          startedAt: new Date().toISOString(),
+          ...(history.length > 0 ? { previous: history } : {}),
+        });
+      },
+      onPostCreated: ({ postUrn, url }) => {
+        createdPost = { postUrn, url };
+        // Persist postUrn immediately on 201 before attempting optional firstComment.
+        writeMarker(markerPath, {
+          postUrn,
+          url,
+          commentUrn: null,
+          visibility,
+          publishedAt: new Date().toISOString(),
+          ...(history.length > 0 ? { previous: history } : {}),
+        });
+      },
+    });
+  } catch (error) {
+    // Only clear a fresh pending marker on clean client-side rejection (400/401/403/422)
+    // where LinkedIn definitely did not create a post. On network/timeout/5xx/ambiguous
+    // errors, keep the pending marker so automated retries block for operator review.
+    const definitelyNotCreated =
+      !createdPost && !error.ambiguous && [400, 401, 403, 422].includes(error.status);
+    if (definitelyNotCreated && !replacing && existsSync(markerPath)) {
+      try {
+        unlinkSync(markerPath);
+      } catch {
+        // Best-effort cleanup.
+      }
+    }
+    throw error;
+  }
+
   console.log('PUBLISHED', result.postUrn);
   console.log(result.url);
 

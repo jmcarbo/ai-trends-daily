@@ -19,10 +19,16 @@
     "linkedin:app": "node scripts/linkedin_app_setup.mjs",
     "linkedin:products": "node scripts/linkedin_enable_products.mjs",
     "linkedin:auth": "node scripts/linkedin_oauth.mjs",
-    "linkedin:check": "node scripts/linkedin_renew.mjs --check",
+    "linkedin:check": "node scripts/linkedin_renew.mjs --check --live",
     "linkedin:renew": "node scripts/linkedin_renew.mjs",
     "linkedin:sync": "node scripts/linkedin_renew.mjs --sync",
     "linkedin:publish": "node scripts/linkedin_publish.mjs publish",
-    "linkedin:dry": "node scripts/linkedin_publish.mjs publish --latest --dry-run"
+    "linkedin:dry": "node scripts/linkedin_publish.mjs publish --latest --dry-run",
+    "sprite:deploy": "node scripts/sprite_deploy.mjs",
+    "sprite:status": "node scripts/sprite_secrets.mjs status",
+    "sprite:rotate": "node scripts/sprite_secrets.mjs rotate",
+    "sprite:revoke": "node scripts/sprite_secrets.mjs revoke",
+    "sprite:sync-config": "node scripts/sprite_secrets.mjs sync-config",
+    "sprite:dry-run": "fly sprites exec -s ai-trends-daily -- bash /home/sprite/ai-trends-daily/sprite/daily-run.sh --dry-run"
   }
 }

@@ -1,0 +1,31 @@
+{
+  "rules": [
+    { "domain": "api.sprites.dev", "action": "allow" },
+    { "domain": "github.com", "action": "allow" },
+    { "domain": "api.github.com", "action": "allow" },
+    { "domain": "objects.githubusercontent.com", "action": "allow" },
+    { "domain": "raw.githubusercontent.com", "action": "allow" },
+    { "domain": "codeload.github.com", "action": "allow" },
+    { "domain": "jmcarbo.github.io", "action": "allow" },
+
+    { "domain": "hn.algolia.com", "action": "allow" },
+    { "domain": "lobste.rs", "action": "allow" },
+    { "domain": "huggingface.co", "action": "allow" },
+    { "domain": "rss.arxiv.org", "action": "allow" },
+    { "domain": "export.arxiv.org", "action": "allow" },
+    { "domain": "www.reddit.com", "action": "allow" },
+    { "domain": "openai.com", "action": "allow" },
+    { "domain": "deepmind.google", "action": "allow" },
+    { "domain": "blog.google", "action": "allow" },
+    { "domain": "blogs.nvidia.com", "action": "allow" },
+    { "domain": "simonwillison.net", "action": "allow" },
+    { "domain": "www.interconnects.ai", "action": "allow" },
+    { "domain": "www.latent.space", "action": "allow" },
+    { "domain": "latent.space", "action": "allow" },
+    { "domain": "magazine.sebastianraschka.com", "action": "allow" },
+    { "domain": "importai.substack.com", "action": "allow" },
+    { "domain": "techcrunch.com", "action": "allow" },
+    { "domain": "www.theverge.com", "action": "allow" },
+    { "domain": "www.technologyreview.com", "action": "allow" }
+  ]
+}
