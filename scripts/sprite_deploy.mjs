@@ -157,7 +157,15 @@ if ! "$REPO_DIR/.venv/bin/python" -c 'from playwright.sync_api import sync_playw
 fi
 
 "$REPO_DIR/.venv/bin/python" -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); p.chromium.launch().close(); p.stop()'
-echo "BOOTSTRAP_OK: node=$(node -v) python=$("$REPO_DIR/.venv/bin/python" -V) chromium=ok"
+
+# Install OpenCode v2 CLI for editorial copy polishing via Fly Sprites ollama connector.
+export PATH="$HOME/.opencode/bin:$HOME/.local/bin:$PATH"
+if ! command -v opencode >/dev/null 2>&1; then
+  echo "Installing OpenCode v2 CLI..."
+  curl -fsSL https://opencode.ai/v2/install | bash || npm install -g @opencode/cli@latest
+fi
+command -v opencode >/dev/null 2>&1 || { echo "ERROR: opencode installation failed"; exit 1; }
+echo "BOOTSTRAP_OK: node=$(node -v) python=$("$REPO_DIR/.venv/bin/python" -V) opencode=$(opencode --version) chromium=ok"
 `;
 
   const res = run(
@@ -338,14 +346,15 @@ async function main() {
   console.log('Next steps:');
   console.log('  1. Seed/rotate LinkedIn token:  npm run sprite:rotate -- --secret linkedin --stdin');
   console.log('  2. Seed/rotate GitHub PAT:      npm run sprite:rotate -- --secret github --stdin');
-  console.log('  3. (Optional) Gemini API key:   npm run sprite:rotate -- --secret gemini --stdin');
+  console.log('  3. Seed/rotate Ollama Cloud:    npm run sprite:rotate -- --secret ollama --stdin');
+  console.log('  4. (Optional) Gemini API key:   npm run sprite:rotate -- --secret gemini --stdin');
   if (schedulerMode === 'github-actions') {
-    console.log('  4. Mint/rotate trigger token:   npm run sprite:rotate -- --secret trigger');
-    console.log('  5. Smoke-test (dry-run):        npm run sprite:dry-run');
-    console.log('  6. Enable daily schedule:       gh variable set SPRITE_AUTOPUBLISH --body true');
+    console.log('  5. Mint/rotate trigger token:   npm run sprite:rotate -- --secret trigger');
+    console.log('  6. Smoke-test (dry-run):        npm run sprite:dry-run');
+    console.log('  7. Enable daily schedule:       gh variable set SPRITE_AUTOPUBLISH --body true');
   } else {
-    console.log('  4. Smoke-test (dry-run):        npm run sprite:dry-run');
-    console.log(`  5. Enable daily schedule:       fly sprites automations resume -s ${sprite} ${AUTOMATION_NAME}`);
+    console.log('  5. Smoke-test (dry-run):        npm run sprite:dry-run');
+    console.log(`  6. Enable daily schedule:       fly sprites automations resume -s ${sprite} ${AUTOMATION_NAME}`);
   }
 }
 

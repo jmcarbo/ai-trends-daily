@@ -88,6 +88,7 @@ def _known_secret_values(root: Path) -> list[str]:
         "GITHUB_TOKEN",
         "GH_TOKEN",
         "GEMINI_API_KEY",
+        "OLLAMA_API_KEY",
     ):
         env_val = os.environ.get(env_name, "")
         if len(env_val) >= 20:

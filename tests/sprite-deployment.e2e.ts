@@ -21,6 +21,12 @@ import {
   redactText,
   SPRITE_LABELS,
 } from '../scripts/sprite_secrets.mjs';
+import {
+  buildOpenCodeGatewayConfig,
+  normalizeOllamaCloudModel,
+  resolveOllamaApiBase,
+  validatePolishedEdition,
+} from '../scripts/polish_with_opencode.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 
@@ -289,5 +295,58 @@ describe('Fly Sprite zero-secret deployment contract', () => {
 
     expect(missing).toEqual([]);
     expect(wildcards).toEqual([]);
+  });
+
+  test('normalizes Ollama Cloud model tags and builds zero-secret OpenCode gateway config', () => {
+    const model = normalizeOllamaCloudModel('deepseek-v4.1-flash:1214-cloud');
+    const base = resolveOllamaApiBase('http://sprite.internal/v1/gateway/ollama/conn_ol/');
+    const cfg = buildOpenCodeGatewayConfig(base, 'deepseek-v4.1-flash:1214-cloud');
+    let badBaseErr: unknown;
+    try {
+      resolveOllamaApiBase('https://ollama.com');
+    } catch (caught) {
+      badBaseErr = caught;
+    }
+    expect(model).toBe('deepseek-v4.1-flash:1214');
+    expect(cfg.providers['ollama-gateway'].settings.baseURL).toBe(
+      'http://sprite.internal/v1/gateway/ollama/conn_ol/v1',
+    );
+    expect(cfg.providers['ollama-gateway'].models['deepseek-v4.1-flash:1214']).toBeDefined();
+    expect(badBaseErr).toBeDefined();
+  });
+
+  test('validates OpenCode polished edition invariants and rejects provenance tampering or non-ASCII', () => {
+    const before = {
+      edition_date: '2026-12-17',
+      edition_number: 47,
+      source_health: { ok: 21 },
+      masthead: { tagline: 'Clean baseline tagline.' },
+      trends: [
+        {
+          id: 't1',
+          rank: 1,
+          pillar: 'models',
+          heat: 90,
+          velocity: 10,
+          delta: 5,
+          provenance: { cluster_ids: ['c1'] },
+          headline: 'Baseline headline',
+          why_it_matters: 'Baseline summary.',
+        },
+      ],
+      radar: [{ slot: 'repo', url: 'https://github.com/org/repo', title: 'Repo', note: 'Clean note.' }],
+    };
+    const validAfter = structuredClone(before);
+    validAfter.trends[0].headline = 'OpenAI ships new reasoning model';
+    validAfter.trends[0].why_it_matters = 'OpenAI cuts inference cost for enterprise reasoning workloads.';
+
+    const tamperedAfter = structuredClone(before);
+    tamperedAfter.trends[0].provenance = { cluster_ids: ['c999'] };
+    tamperedAfter.trends[0].headline = 'Bad em-dash — headline';
+
+    expect(validatePolishedEdition(before, validAfter)).toEqual([]);
+    const errs = validatePolishedEdition(before, tamperedAfter);
+    expect(errs.some((e: string) => e.includes("immutable field 'provenance'"))).toBe(true);
+    expect(errs.some((e: string) => e.includes('non-ASCII'))).toBe(true);
   });
 });

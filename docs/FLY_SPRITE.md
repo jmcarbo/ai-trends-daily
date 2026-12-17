@@ -8,7 +8,7 @@ third-party secrets stored inside the VM**.
 
 | Layer | Control |
 |---|---|
-| **Zero secrets in VM** | LinkedIn, GitHub, and optional Gemini credentials live encrypted at rest in Fly.io's organization control plane (**Sprites Connectors**). The Sprite calls the Sprites gateway (`https://api.sprites.dev/v1/gateway/...` on Sprites 1, `http://sprite.internal/v1/gateway/...` on Sprites 2) with no `Authorization` header; Fly's edge proxy authenticates the Sprite cryptographically and injects the token on the fly. |
+| **Zero secrets in VM** | LinkedIn, GitHub, Ollama Cloud (for OpenCode editorial polish), and optional Gemini credentials live encrypted at rest in Fly.io's organization control plane (**Sprites Connectors**). The Sprite calls the Sprites gateway (`http://sprite.internal/v1/gateway/...` on Sprites 2, `https://api.sprites.dev/v1/gateway/...` on Sprites 1) with no `Authorization` header; Fly's edge proxy authenticates the Sprite cryptographically and injects the token on the fly. |
 | **Deny-by-default connector scoping** | Every connector's `access_policy` restricts usage exclusively to Sprites carrying `app:ai-trends-daily` and `role:publisher` (`allow_all: false`), verified by re-reading the connector after every rotation. |
 | **No git credentials on disk** | Commits (`README.md`, `editions/`, `linkedin-post.json`) go through the GitHub Git Data REST API (`scripts/github_commit_api.mjs`) via the `github-api` connector. Public `git fetch` needs no token. |
 | **Host-enforced egress allowlist** | `sprite/network-policy.json` restricts outbound DNS and TCP/HTTPS connections to `api.sprites.dev`, GitHub fetch hosts (`github.com`, `api.github.com`, `objects.githubusercontent.com`, `raw.githubusercontent.com`, `codeload.github.com`), `jmcarbo.github.io`, and the exact public feed domains in `config.json` (including `latent.space` for the `www.latent.space` 301 redirect). Enforced outside the VM. |
@@ -24,8 +24,8 @@ third-party secrets stored inside the VM**.
 1. Reconciles any unpushed local `linkedin-post.json` ledgers, then syncs `origin/main` and cleans stale untracked artifacts.
 2. Resolves Fly Sprites Connector gateway URLs (`sprite-env connectors` on Sprites 2, or non-secret `.sprite-config.json` gateway URLs on Sprites 1).
 3. Verifies LinkedIn token liveness, account identity (`/v2/userinfo` `sub` matches `personUrn`), and expiry (`--require-expiry`), warning when `< 21` days remain.
-4. Generates today's edition (`scripts/generate_daily.py --force`, using the optional Gemini connector if configured), verifies all 14 gates, audits the repo, and runs `tests/run_tests.py`.
-5. Commits `README.md` + `editions/` to `jmcarbo/ai-trends-daily` via `scripts/github_commit_api.mjs` (triggering GitHub Pages deploy).
+4. Generates today's edition (`scripts/generate_daily.py --force`), then runs the **OpenCode editorial polish harness** (`scripts/polish_with_opencode.mjs` with Ollama Cloud `deepseek-v4.1-flash:1214` via Fly's `ollama` connector) applying the M1–M6 meaning rubric with strict provenance/ASCII/14-gate verification and automatic rollback on any gate failure.
+5. Runs final `verify.py`, `audit_repo.py`, and `tests/run_tests.py`, then commits `README.md` + `editions/` to `jmcarbo/ai-trends-daily` via `scripts/github_commit_api.mjs` (triggering GitHub Pages deploy).
 6. Polls `prepare_linkedin.py --check --check-live` until the edition's GitHub Pages URL returns HTTP 200.
 7. Publishes the 4:5 graphic + briefing link to LinkedIn via `scripts/linkedin_publish.mjs`.
 8. Commits `editions/YYYY/MM/DD/linkedin-post.json` back to `main`.
@@ -73,15 +73,23 @@ printf '%s' "$NEW_GITHUB_PAT" | npm run sprite:rotate -- --secret github --stdin
 
 Rotation verifies `permissions.push === true` on `jmcarbo/ai-trends-daily` from inside the Sprite through the gateway before removing any superseded connector ID.
 
-### 3. Gemini API Key (optional — enables AI editorial headline polish)
+### 3. Ollama Cloud API Key (for OpenCode `deepseek-v4.1-flash:1214` editorial polish)
+
+Create an API key at [ollama.com/settings/keys](https://ollama.com/settings/keys), then seed/rotate Fly Sprites' built-in `ollama` connector:
+
+```bash
+printf '%s' "$NEW_OLLAMA_API_KEY" | npm run sprite:rotate -- --secret ollama --stdin
+```
+
+Without an `ollama` connector, `daily-run.sh` keeps the verified baseline copy.
+
+### 4. Gemini API Key (optional — alternative single-shot headline polish in `generate_daily.py`)
 
 ```bash
 printf '%s' "$NEW_GEMINI_API_KEY" | npm run sprite:rotate -- --secret gemini --stdin
 ```
 
-Without a Gemini connector, `generate_daily.py` runs cleanly in deterministic zero-key mode.
-
-### 4. Daily Trigger Token (Sprites 1 GitHub Actions scheduler)
+### 5. Daily Trigger Token (Sprites 1 GitHub Actions scheduler only — not needed on Sprites 2)
 
 - **On Sprites 2** (narrowed strictly to `ai-trends-daily=read,exec,start`, 90d default):
   ```bash
@@ -104,6 +112,7 @@ npm run sprite:status
 # or revoke all active Fly trigger tokens:
 npm run sprite:revoke -- --secret linkedin
 npm run sprite:revoke -- --secret github
+npm run sprite:revoke -- --secret ollama
 npm run sprite:revoke -- --secret gemini
 npm run sprite:revoke -- --secret trigger
 ```

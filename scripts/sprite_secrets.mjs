@@ -18,8 +18,9 @@
 //   node scripts/sprite_secrets.mjs rotate --secret linkedin [--from-file PATH | --stdin] [--person-urn URN] [--expires-at ISO] [--sprite NAME] [--org ORG] [--skip-test]
 //   node scripts/sprite_secrets.mjs rotate --secret github [--stdin] [--repo owner/name] [--sprite NAME] [--org ORG] [--skip-test]
 //   node scripts/sprite_secrets.mjs rotate --secret gemini [--stdin] [--sprite NAME] [--org ORG]
+//   node scripts/sprite_secrets.mjs rotate --secret ollama [--stdin] [--sprite NAME] [--org ORG]
 //   node scripts/sprite_secrets.mjs rotate --secret trigger [--expiry 2160h] [--allow-unrestricted-v1] [--repo owner/name] [--sprite NAME] [--org ORG]
-//   node scripts/sprite_secrets.mjs revoke --secret <linkedin|github|gemini|trigger> [--sprite NAME] [--org ORG]
+//   node scripts/sprite_secrets.mjs revoke --secret <linkedin|github|gemini|ollama|trigger> [--sprite NAME] [--org ORG]
 //   node scripts/sprite_secrets.mjs sync-config [--sprite NAME] [--org ORG] [--person-urn URN] [--expires-at ISO] [--visibility PUBLIC|CONNECTIONS] [--repo owner/name] [--branch main]
 import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, realpathSync } from 'node:fs';
@@ -42,6 +43,7 @@ const CONNECTOR_NAMES = {
   linkedin: 'linkedin-api',
   github: 'github-api',
   gemini: 'gemini',
+  ollama: 'ollama',
 };
 
 export function redactText(text, secrets = []) {
@@ -198,6 +200,9 @@ export function findConnectionsForSecret(connections, secretKind) {
     if (secretKind === 'gemini') {
       return candidates.includes('gemini') || candidates.includes('gemini-api');
     }
+    if (secretKind === 'ollama') {
+      return candidates.includes('ollama') || candidates.includes('ollama-cloud');
+    }
     return candidates.includes(targetName);
   });
 }
@@ -244,6 +249,8 @@ export function writeSpriteConfig(sprite, patch, { org = null } = {}) {
     linkedinConnector: CONNECTOR_NAMES.linkedin,
     githubConnector: CONNECTOR_NAMES.github,
     geminiConnector: CONNECTOR_NAMES.gemini,
+    ollamaConnector: CONNECTOR_NAMES.ollama,
+    polishModel: 'deepseek-v4.1-flash:1214',
     pagesWaitAttempts: 40,
     pagesWaitSeconds: 15,
     ...existing,
@@ -568,6 +575,50 @@ async function rotateGemini(options) {
   console.log(`ROTATED connector 'gemini' (id=${newId}, labels=${SPRITE_LABELS.join(',')})`);
 }
 
+async function rotateOllama(options) {
+  const sprite = options.sprite || DEFAULT_SPRITE;
+  const org = options.org || null;
+  const apiKey = await readSecretValue({ label: 'Ollama Cloud API key (ollama.com/settings/keys)', useStdin: Boolean(options.stdin) });
+
+  const existingBefore = findConnectionsForSecret(listConnections(org), 'ollama');
+  const saved = flySpritesApi('/v1/oauth/connections/api_key', {
+    method: 'POST',
+    body: {
+      provider: 'ollama',
+      api_key: apiKey,
+      access_policy: buildAccessPolicy(),
+    },
+    org,
+    redactSecrets: [apiKey],
+  });
+  const conn = saved?.connection ?? saved;
+  const newId = conn?.id || '';
+  const gatewayUrl = gatewayUrlForConnection({ id: newId, provider: conn?.provider || 'ollama' });
+
+  try {
+    enforceAndVerifyPolicy(newId, org);
+    writeSpriteConfig(sprite, { ollamaGatewayUrl: gatewayUrl }, { org });
+    console.log(`SYNCED ollamaGatewayUrl on sprite '${sprite}'`);
+  } catch (err) {
+    if (newId && !existingBefore.some((old) => old.id === newId)) {
+      try {
+        flySpritesApi(`/v1/oauth/connections/${encodeURIComponent(newId)}`, { method: 'DELETE', org });
+      } catch {
+        // Best-effort rollback.
+      }
+    }
+    throw err;
+  }
+
+  for (const old of existingBefore) {
+    if (old.id && old.id !== newId) {
+      flySpritesApi(`/v1/oauth/connections/${encodeURIComponent(old.id)}`, { method: 'DELETE', org });
+      console.log(`REMOVED superseded ollama connector id=${old.id}`);
+    }
+  }
+  console.log(`ROTATED connector 'ollama' (id=${newId}, labels=${SPRITE_LABELS.join(',')})`);
+}
+
 function resolveFlyOrgSlug(sprite, explicitOrg) {
   if (explicitOrg) return explicitOrg;
   // Resolve the org owning the Sprite via fly orgs list matched against sprite info.
@@ -713,6 +764,7 @@ const UPSTREAM_REVOKE_HINT = {
   linkedin: 'Also revoke the LinkedIn app/token under LinkedIn Settings -> Data privacy -> Permitted services if compromised.',
   github: 'Also revoke the GitHub fine-grained PAT under GitHub Settings -> Developer settings -> Personal access tokens if compromised.',
   gemini: 'Also delete/rotate the Gemini API key in Google AI Studio if compromised.',
+  ollama: 'Also delete/rotate the Ollama Cloud API key at https://ollama.com/settings/keys if compromised.',
 };
 
 function revokeSecret(options) {
@@ -732,7 +784,7 @@ function revokeSecret(options) {
   }
 
   if (!CONNECTOR_NAMES[secret]) {
-    throw new UsageError('Pass --secret linkedin | github | gemini | trigger');
+    throw new UsageError('Pass --secret linkedin | github | gemini | ollama | trigger');
   }
   const connections = listConnections(org);
   const matches = findConnectionsForSecret(connections, secret);
@@ -767,10 +819,11 @@ function showStatus(options) {
   let nonCompliant = 0;
 
   console.log(`=== Fly Sprites Connectors (org=${org || 'default'}) ===`);
-  for (const kind of ['linkedin', 'github', 'gemini']) {
+  for (const kind of ['linkedin', 'github', 'ollama', 'gemini']) {
     const matches = findConnectionsForSecret(connections, kind);
     if (matches.length === 0) {
-      console.log(`  ${kind.padEnd(10)} NOT CONFIGURED${kind === 'gemini' ? ' (optional)' : ' (required)'}`);
+      const optional = kind === 'gemini' || kind === 'ollama';
+      console.log(`  ${kind.padEnd(10)} NOT CONFIGURED${optional ? ' (optional)' : ' (required)'}`);
       continue;
     }
     for (const m of matches) {
@@ -795,6 +848,7 @@ function showStatus(options) {
       console.log(`  tokenExpiresAt:   ${cfg.tokenExpiresAt ?? '(unset)'}${Number.isFinite(days) ? ` (${days} days left)` : ''}`);
       console.log(`  linkedinGateway:  ${cfg.linkedinGatewayUrl ? 'configured' : 'unset'}`);
       console.log(`  githubGateway:    ${cfg.githubGatewayUrl ? 'configured' : 'unset'}`);
+      console.log(`  ollamaGateway:    ${cfg.ollamaGatewayUrl ? 'configured' : 'unset'} (model=${cfg.polishModel ?? 'deepseek-v4.1-flash:1214'})`);
       console.log(`  geminiGateway:    ${cfg.geminiGatewayUrl ? 'configured' : 'optional-unset'}`);
     }
   } catch (err) {
@@ -865,8 +919,9 @@ async function main() {
     if (secret === 'linkedin') return rotateLinkedIn(options);
     if (secret === 'github') return rotateGithub(options);
     if (secret === 'gemini') return rotateGemini(options);
+    if (secret === 'ollama') return rotateOllama(options);
     if (secret === 'trigger') return rotateTriggerToken(options);
-    throw new UsageError('Pass --secret linkedin | github | gemini | trigger');
+    throw new UsageError('Pass --secret linkedin | github | gemini | ollama | trigger');
   }
 }
 

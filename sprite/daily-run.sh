@@ -11,10 +11,11 @@
 #
 # Usage:
 #   bash sprite/daily-run.sh [--date YYYY-MM-DD] [--dry-run] [--force] \
-#     [--visibility PUBLIC|CONNECTIONS] [--skip-generate] [--skip-push] \
-#     [--skip-publish] [--skip-pull] [--skip-live-check]
+#     [--visibility PUBLIC|CONNECTIONS] [--skip-generate] [--skip-polish] \
+#     [--skip-push] [--skip-publish] [--skip-pull] [--skip-live-check]
 set -euo pipefail
 
+export PATH="$HOME/.opencode/bin:$HOME/.local/bin:$PATH"
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_DIR"
 
@@ -24,6 +25,7 @@ DRY_RUN=0
 FORCE=0
 VISIBILITY_OVERRIDE=""
 SKIP_GENERATE=0
+SKIP_POLISH=0
 SKIP_PUSH=0
 SKIP_PUBLISH=0
 SKIP_PULL=0
@@ -49,6 +51,10 @@ while [ $# -gt 0 ]; do
       ;;
     --skip-generate)
       SKIP_GENERATE=1
+      shift
+      ;;
+    --skip-polish)
+      SKIP_POLISH=1
       shift
       ;;
     --skip-push)
@@ -126,9 +132,12 @@ VISIBILITY="${VISIBILITY_OVERRIDE:-$(cfg_get visibility PUBLIC)}"
 LINKEDIN_CONNECTOR="$(cfg_get linkedinConnector linkedin-api)"
 GITHUB_CONNECTOR="$(cfg_get githubConnector github-api)"
 GEMINI_CONNECTOR="$(cfg_get geminiConnector gemini)"
+OLLAMA_CONNECTOR="$(cfg_get ollamaConnector ollama)"
+POLISH_MODEL="$(cfg_get polishModel deepseek-v4.1-flash:1214)"
 LINKEDIN_GATEWAY_CFG="$(cfg_get linkedinGatewayUrl "")"
 GITHUB_GATEWAY_CFG="$(cfg_get githubGatewayUrl "")"
 GEMINI_GATEWAY_CFG="$(cfg_get geminiGatewayUrl "")"
+OLLAMA_GATEWAY_CFG="$(cfg_get ollamaGatewayUrl "")"
 PAGES_WAIT_ATTEMPTS="$(cfg_get pagesWaitAttempts 40)"
 PAGES_WAIT_SECONDS="$(cfg_get pagesWaitSeconds 15)"
 
@@ -216,14 +225,17 @@ GITHUB_API_BASE="${GITHUB_API_BASE:-$(resolve_connector_from_sprite_env "$GITHUB
 GITHUB_API_BASE="${GITHUB_API_BASE:-$GITHUB_GATEWAY_CFG}"
 GEMINI_API_BASE="${GEMINI_API_BASE:-$(resolve_connector_from_sprite_env "$GEMINI_CONNECTOR")}"
 GEMINI_API_BASE="${GEMINI_API_BASE:-$GEMINI_GATEWAY_CFG}"
+OLLAMA_API_BASE="${OLLAMA_API_BASE:-$(resolve_connector_from_sprite_env "$OLLAMA_CONNECTOR")}"
+OLLAMA_API_BASE="${OLLAMA_API_BASE:-$OLLAMA_GATEWAY_CFG}"
 
-echo "[connectors] linkedin=$([ -n "$LINKEDIN_API_BASE" ] && echo connected || echo missing) github=$([ -n "$GITHUB_API_BASE" ] && echo connected || echo missing) gemini=$([ -n "$GEMINI_API_BASE" ] && echo connected || echo optional-unset)"
+echo "[connectors] linkedin=$([ -n "$LINKEDIN_API_BASE" ] && echo connected || echo missing) github=$([ -n "$GITHUB_API_BASE" ] && echo connected || echo missing) ollama=$([ -n "$OLLAMA_API_BASE" ] && echo connected || echo optional-unset) gemini=$([ -n "$GEMINI_API_BASE" ] && echo connected || echo optional-unset)"
 
 export LINKEDIN_PERSON_URN
 export LINKEDIN_TOKEN_EXPIRES_AT
 [ -n "$LINKEDIN_API_BASE" ] && export LINKEDIN_API_BASE
 [ -n "$GITHUB_API_BASE" ] && export GITHUB_API_BASE
 [ -n "$GEMINI_API_BASE" ] && export GEMINI_API_BASE
+[ -n "$OLLAMA_API_BASE" ] && export OLLAMA_API_BASE
 
 # Reconcile any dirty/untracked local linkedin-post.json ledgers BEFORE git reset!
 reconcile_local_ledgers() {
@@ -343,10 +355,19 @@ if [ "$DRY_RUN" -eq 0 ] && [ "$SKIP_PUSH" -eq 0 ]; then
   fi
 fi
 
-# Step 1: Generate, render, verify (14 gates), rebuild READMEs, audit, and run unit tests.
+# Step 1: Generate, optionally polish via OpenCode + Ollama Cloud, verify (14 gates), audit, and test.
 if [ "$SKIP_GENERATE" -eq 0 ]; then
   echo "[1/4] Generating daily edition for $DAY..."
   "$PY" scripts/generate_daily.py --date "$DAY" --force
+  if [ "$SKIP_POLISH" -eq 0 ] && [ -n "${OLLAMA_API_BASE:-}" ]; then
+    if command -v opencode >/dev/null 2>&1; then
+      node scripts/polish_with_opencode.mjs --date "$DAY" --model "$POLISH_MODEL" --python "$PY"
+    else
+      echo "WARN: ollama connector is configured but opencode CLI is not installed; skipping editorial polish." >&2
+    fi
+  elif [ "$SKIP_POLISH" -eq 0 ]; then
+    echo "[polish] Ollama Cloud connector not configured; keeping baseline copy (seed via: npm run sprite:rotate -- --secret ollama --stdin)."
+  fi
   "$PY" scripts/verify.py "$EDIR" --variant both
   "$PY" scripts/audit_repo.py
   "$PY" tests/run_tests.py
