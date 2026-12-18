@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**17 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**18 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 51 (Dec 14 – Dec 17) — 4 editions
+## Week 51 (Dec 14 – Dec 18) — 5 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="18/README.md"><strong>2026-12-18</strong></a><br>Ed. #048</td>
+      <td align="center"><a href="18/linkedin.png"><img src="18/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-18"></a></td>
+      <td align="center"><a href="18/edition.png"><img src="18/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-18"></a></td>
+      <td><strong>Mistral debuts 5 Nano and Flash models</strong><br>Pulse <strong>83</strong> (HEATED) · OPEN-WEIGHTS WAVE<br><a href="18/README.md">Day Briefing</a> · <a href="18/linkedin.png">LinkedIn PNG</a> · <a href="18/edition.png">Broadsheet PNG</a> · <a href="18/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="17/README.md"><strong>2026-12-17</strong></a><br>Ed. #047</td>
       <td align="center"><a href="17/linkedin.png"><img src="17/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-17"></a></td>
