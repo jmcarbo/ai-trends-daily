@@ -130,11 +130,13 @@ LINKEDIN_PERSON_URN="$(cfg_get personUrn "")"
 LINKEDIN_TOKEN_EXPIRES_AT="$(cfg_get tokenExpiresAt "")"
 VISIBILITY="${VISIBILITY_OVERRIDE:-$(cfg_get visibility PUBLIC)}"
 LINKEDIN_CONNECTOR="$(cfg_get linkedinConnector linkedin-api)"
+LINKEDIN_UPLOAD_CONNECTOR="$(cfg_get linkedinUploadConnector linkedin-upload-api)"
 GITHUB_CONNECTOR="$(cfg_get githubConnector github-api)"
 GEMINI_CONNECTOR="$(cfg_get geminiConnector gemini)"
 OLLAMA_CONNECTOR="$(cfg_get ollamaConnector ollama)"
 POLISH_MODEL="$(cfg_get polishModel deepseek-v4.1-flash:1214)"
 LINKEDIN_GATEWAY_CFG="$(cfg_get linkedinGatewayUrl "")"
+LINKEDIN_UPLOAD_GATEWAY_CFG="$(cfg_get linkedinUploadGatewayUrl "")"
 GITHUB_GATEWAY_CFG="$(cfg_get githubGatewayUrl "")"
 GEMINI_GATEWAY_CFG="$(cfg_get geminiGatewayUrl "")"
 OLLAMA_GATEWAY_CFG="$(cfg_get ollamaGatewayUrl "")"
@@ -220,6 +222,8 @@ resolve_connector_from_sprite_env() {
 
 LINKEDIN_API_BASE="${LINKEDIN_API_BASE:-$(resolve_connector_from_sprite_env "$LINKEDIN_CONNECTOR")}"
 LINKEDIN_API_BASE="${LINKEDIN_API_BASE:-$LINKEDIN_GATEWAY_CFG}"
+LINKEDIN_UPLOAD_API_BASE="${LINKEDIN_UPLOAD_API_BASE:-$(resolve_connector_from_sprite_env "$LINKEDIN_UPLOAD_CONNECTOR")}"
+LINKEDIN_UPLOAD_API_BASE="${LINKEDIN_UPLOAD_API_BASE:-$LINKEDIN_UPLOAD_GATEWAY_CFG}"
 # Do NOT fall back to un-revokable built-in github OAuth; require explicit githubConnector/config.
 GITHUB_API_BASE="${GITHUB_API_BASE:-$(resolve_connector_from_sprite_env "$GITHUB_CONNECTOR")}"
 GITHUB_API_BASE="${GITHUB_API_BASE:-$GITHUB_GATEWAY_CFG}"
@@ -228,11 +232,12 @@ GEMINI_API_BASE="${GEMINI_API_BASE:-$GEMINI_GATEWAY_CFG}"
 OLLAMA_API_BASE="${OLLAMA_API_BASE:-$(resolve_connector_from_sprite_env "$OLLAMA_CONNECTOR")}"
 OLLAMA_API_BASE="${OLLAMA_API_BASE:-$OLLAMA_GATEWAY_CFG}"
 
-echo "[connectors] linkedin=$([ -n "$LINKEDIN_API_BASE" ] && echo connected || echo missing) github=$([ -n "$GITHUB_API_BASE" ] && echo connected || echo missing) ollama=$([ -n "$OLLAMA_API_BASE" ] && echo connected || echo optional-unset) gemini=$([ -n "$GEMINI_API_BASE" ] && echo connected || echo optional-unset)"
+echo "[connectors] linkedin=$([ -n "$LINKEDIN_API_BASE" ] && echo connected || echo missing) linkedin_upload=$([ -n "$LINKEDIN_UPLOAD_API_BASE" ] && echo connected || echo missing) github=$([ -n "$GITHUB_API_BASE" ] && echo connected || echo missing) ollama=$([ -n "$OLLAMA_API_BASE" ] && echo connected || echo optional-unset) gemini=$([ -n "$GEMINI_API_BASE" ] && echo connected || echo optional-unset)"
 
 export LINKEDIN_PERSON_URN
 export LINKEDIN_TOKEN_EXPIRES_AT
 [ -n "$LINKEDIN_API_BASE" ] && export LINKEDIN_API_BASE
+[ -n "$LINKEDIN_UPLOAD_API_BASE" ] && export LINKEDIN_UPLOAD_API_BASE
 [ -n "$GITHUB_API_BASE" ] && export GITHUB_API_BASE
 [ -n "$GEMINI_API_BASE" ] && export GEMINI_API_BASE
 [ -n "$OLLAMA_API_BASE" ] && export OLLAMA_API_BASE
@@ -276,6 +281,10 @@ reconcile_local_ledgers() {
 if [ "$DRY_RUN" -eq 0 ]; then
   reconcile_local_ledgers
 fi
+
+# Log every run to a persistent non-secret file on the Sprite for easy post-mortem debugging.
+mkdir -p "$REPO_DIR/.runs"
+exec > >(tee "$REPO_DIR/.runs/last-run.log") 2>&1
 
 # Sync repository cleanly to latest origin branch.
 if [ "$SKIP_PULL" -eq 0 ] && [ "$DRY_RUN" -eq 0 ]; then

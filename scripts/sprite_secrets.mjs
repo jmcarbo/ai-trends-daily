@@ -41,6 +41,7 @@ const GATEWAY_URL_RE = /^(https:\/\/api\.sprites\.dev|http:\/\/sprite\.internal)
 
 const CONNECTOR_NAMES = {
   linkedin: 'linkedin-api',
+  linkedinUpload: 'linkedin-upload-api',
   github: 'github-api',
   gemini: 'gemini',
   ollama: 'ollama',
@@ -247,6 +248,7 @@ export function writeSpriteConfig(sprite, patch, { org = null } = {}) {
     branch: 'main',
     visibility: 'PUBLIC',
     linkedinConnector: CONNECTOR_NAMES.linkedin,
+    linkedinUploadConnector: CONNECTOR_NAMES.linkedinUpload,
     githubConnector: CONNECTOR_NAMES.github,
     geminiConnector: CONNECTOR_NAMES.gemini,
     ollamaConnector: CONNECTOR_NAMES.ollama,
@@ -420,6 +422,7 @@ async function rotateLinkedIn(options) {
   }
 
   const existingBefore = findConnectionsForSecret(listConnections(org), 'linkedin');
+  const existingUploadBefore = findConnectionsForSecret(listConnections(org), 'linkedinUpload');
   const connectorPayload = {
     name: CONNECTOR_NAMES.linkedin,
     description: 'AI Trends Daily LinkedIn publishing API (rotatable)',
@@ -449,8 +452,35 @@ async function rotateLinkedIn(options) {
   const gatewayUrl = gatewayUrlForConnection({ id: connId, provider: conn?.provider || 'custom_api' });
   enforceAndVerifyPolicy(connId, org);
 
+  // LinkedIn's Images API returns uploadUrl on https://www.linkedin.com/dms-uploads/...;
+  // provision a companion connector scoped to the same Sprite labels so binary PUTs stay zero-secret.
+  const uploadPayload = {
+    name: CONNECTOR_NAMES.linkedinUpload,
+    description: 'AI Trends Daily LinkedIn image upload gateway (www.linkedin.com, rotatable)',
+    base_api_url: 'https://www.linkedin.com',
+    access_token: accessToken,
+    auth_method: 'header',
+    auth_header_prefix: 'Bearer',
+    auth_custom_header_name: 'Authorization',
+    access_policy: buildAccessPolicy(),
+  };
+  const savedUpload = flySpritesApi('/v1/oauth/connections/custom_api', {
+    method: 'POST',
+    body: uploadPayload,
+    org,
+    redactSecrets: [accessToken],
+  });
+  const uploadConn = savedUpload?.connection ?? savedUpload;
+  const uploadConnId = uploadConn?.id || '';
+  const uploadGatewayUrl = gatewayUrlForConnection({
+    id: uploadConnId,
+    provider: uploadConn?.provider || 'custom_api',
+  });
+  enforceAndVerifyPolicy(uploadConnId, org);
+
   const metaPatch = {
     linkedinGatewayUrl: gatewayUrl,
+    linkedinUploadGatewayUrl: uploadGatewayUrl,
     ...(personUrn ? { personUrn } : {}),
     ...(expiresAt ? { tokenExpiresAt: expiresAt } : {}),
   };
@@ -462,14 +492,20 @@ async function rotateLinkedIn(options) {
     console.log(`SPRITE GATEWAY CHECK: ${checkOut}`);
   }
 
-  // Zero-downtime cleanup: remove any superseded connector IDs after new one is verified.
+  // Zero-downtime cleanup: remove any superseded connector IDs after new ones are verified.
   for (const old of existingBefore) {
     if (old.id && old.id !== connId) {
       flySpritesApi(`/v1/oauth/connections/${encodeURIComponent(old.id)}`, { method: 'DELETE', org });
       console.log(`REMOVED superseded linkedin connector id=${old.id}`);
     }
   }
-  console.log(`ROTATED connector '${CONNECTOR_NAMES.linkedin}' (id=${connId}, labels=${SPRITE_LABELS.join(',')})`);
+  for (const old of existingUploadBefore) {
+    if (old.id && old.id !== uploadConnId) {
+      flySpritesApi(`/v1/oauth/connections/${encodeURIComponent(old.id)}`, { method: 'DELETE', org });
+      console.log(`REMOVED superseded linkedin-upload connector id=${old.id}`);
+    }
+  }
+  console.log(`ROTATED connectors '${CONNECTOR_NAMES.linkedin}' (id=${connId}) + '${CONNECTOR_NAMES.linkedinUpload}' (id=${uploadConnId}), labels=${SPRITE_LABELS.join(',')}`);
 }
 
 async function rotateGithub(options) {
@@ -783,11 +819,14 @@ function revokeSecret(options) {
     return;
   }
 
-  if (!CONNECTOR_NAMES[secret]) {
+  if (!CONNECTOR_NAMES[secret] || secret === 'linkedinUpload') {
     throw new UsageError('Pass --secret linkedin | github | gemini | ollama | trigger');
   }
   const connections = listConnections(org);
-  const matches = findConnectionsForSecret(connections, secret);
+  const matches = [
+    ...findConnectionsForSecret(connections, secret),
+    ...(secret === 'linkedin' ? findConnectionsForSecret(connections, 'linkedinUpload') : []),
+  ];
   if (matches.length === 0) {
     console.log(`NO_MATCH: no active Fly connector found for '${secret}'`);
   } else {
@@ -802,9 +841,11 @@ function revokeSecret(options) {
       console.warn(`WARN: organization also has ${builtIn.length} built-in GitHub OAuth connector(s); remove in Fly dashboard if unused.`);
     }
   }
-  const cfgKey = `${secret}GatewayUrl`;
+  const cfgPatch = secret === 'linkedin'
+    ? { linkedinGatewayUrl: null, linkedinUploadGatewayUrl: null }
+    : { [`${secret}GatewayUrl`]: null };
   try {
-    writeSpriteConfig(sprite, { [cfgKey]: null }, { org });
+    writeSpriteConfig(sprite, cfgPatch, { org });
   } catch {
     // Sprite may not exist yet.
   }
@@ -819,11 +860,11 @@ function showStatus(options) {
   let nonCompliant = 0;
 
   console.log(`=== Fly Sprites Connectors (org=${org || 'default'}) ===`);
-  for (const kind of ['linkedin', 'github', 'ollama', 'gemini']) {
+  for (const kind of ['linkedin', 'linkedinUpload', 'github', 'ollama', 'gemini']) {
     const matches = findConnectionsForSecret(connections, kind);
     if (matches.length === 0) {
       const optional = kind === 'gemini' || kind === 'ollama';
-      console.log(`  ${kind.padEnd(10)} NOT CONFIGURED${optional ? ' (optional)' : ' (required)'}`);
+      console.log(`  ${kind.padEnd(15)} NOT CONFIGURED${optional ? ' (optional)' : ' (required)'}`);
       continue;
     }
     for (const m of matches) {
@@ -831,7 +872,7 @@ function showStatus(options) {
       const compliant = isPolicyCompliant(m.access_policy);
       if (!compliant) nonCompliant += 1;
       const policyTag = compliant ? 'COMPLIANT' : 'NON-COMPLIANT';
-      console.log(`  ${kind.padEnd(10)} CONNECTED id=${m.id} name=${label} policy=${policyTag} ${JSON.stringify(m.access_policy ?? null)}`);
+      console.log(`  ${kind.padEnd(15)} CONNECTED id=${m.id} name=${label} policy=${policyTag} ${JSON.stringify(m.access_policy ?? null)}`);
     }
   }
 
@@ -847,6 +888,7 @@ function showStatus(options) {
       console.log(`  personUrn:        ${cfg.personUrn ?? '(unset)'}`);
       console.log(`  tokenExpiresAt:   ${cfg.tokenExpiresAt ?? '(unset)'}${Number.isFinite(days) ? ` (${days} days left)` : ''}`);
       console.log(`  linkedinGateway:  ${cfg.linkedinGatewayUrl ? 'configured' : 'unset'}`);
+      console.log(`  linkedinUploadGw: ${cfg.linkedinUploadGatewayUrl ? 'configured' : 'unset'}`);
       console.log(`  githubGateway:    ${cfg.githubGatewayUrl ? 'configured' : 'unset'}`);
       console.log(`  ollamaGateway:    ${cfg.ollamaGatewayUrl ? 'configured' : 'unset'} (model=${cfg.polishModel ?? 'deepseek-v4.1-flash:1214'})`);
       console.log(`  geminiGateway:    ${cfg.geminiGatewayUrl ? 'configured' : 'optional-unset'}`);
