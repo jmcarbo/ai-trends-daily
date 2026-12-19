@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**18 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**19 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 51 (Dec 14 – Dec 18) — 5 editions
+## Week 51 (Dec 14 – Dec 19) — 6 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="19/README.md"><strong>2026-12-19</strong></a><br>Ed. #049</td>
+      <td align="center"><a href="19/linkedin.png"><img src="19/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-19"></a></td>
+      <td align="center"><a href="19/edition.png"><img src="19/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-19"></a></td>
+      <td><strong>OpenAI brings full-duplex video to ChatGPT</strong><br>Pulse <strong>89</strong> (SEISMIC) · POLICY &amp; INFRA SHIFT<br><a href="19/README.md">Day Briefing</a> · <a href="19/linkedin.png">LinkedIn PNG</a> · <a href="19/edition.png">Broadsheet PNG</a> · <a href="19/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="18/README.md"><strong>2026-12-18</strong></a><br>Ed. #048</td>
       <td align="center"><a href="18/linkedin.png"><img src="18/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-18"></a></td>

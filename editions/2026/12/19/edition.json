@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-19",
+  "edition_number": 49,
+  "generated_at": "2026-12-19T08:00:12Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "OpenAI adds real-time video, Anthropic expands safeguards.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+6 vs prior day, 3 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "ok": 18,
+    "degraded": 1,
+    "unavailable": 4,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 250,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 8
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 26,
+      "trend_count": 2,
+      "signal_count": 52
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 9
+    }
+  ],
+  "trends": [
+    {
+      "id": "gpt-live-1-2",
+      "rank": 1,
+      "category": "agents",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 95,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "OpenAI adds video",
+      "bubble_meta": "H96 · 434 HN · 2/5",
+      "headline": "OpenAI brings full-duplex video to ChatGPT",
+      "why_it_matters": "OpenAI lets ChatGPT and its API watch and listen in real time.",
+      "plain_headline": "OpenAI brings full-duplex video to ChatGPT.",
+      "key_metric": "434 HN · 198 cmt",
+      "detail": "OpenAI brings full-duplex video to ChatGPT and the OpenAI API.",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "lab"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3aeade93"
+        ]
+      },
+      "sources": [
+        {
+          "label": "GPT‑Live‑1.2 with full-duplex video",
+          "publisher": "OpenAI",
+          "family": "community",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "metric_label": "434 pts · 198 cmt"
+        },
+        {
+          "label": "Introducing GPT-Live-1.2 with full-duplex video",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "metric_label": "OpenAI"
+        }
+      ],
+      "plain_summary": "OpenAI adds full-duplex video to ChatGPT and API so it sees and hears live."
+    },
+    {
+      "id": "expanding-our",
+      "rank": 2,
+      "category": "models",
+      "heat": 91,
+      "velocity": 80,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Anthropic expands",
+      "bubble_meta": "H91 · 458 HN · 1/5",
+      "headline": "Anthropic expands AI research safeguards",
+      "why_it_matters": "Anthropic expands safeguards on AI research.",
+      "plain_headline": "Anthropic expands safeguards on AI research.",
+      "key_metric": "458 HN · 448 cmt",
+      "detail": "Anthropic expands safeguards on AI research.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_64dacc56"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Expanding our safeguards on AI research",
+          "publisher": "Anthropic",
+          "family": "community",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "metric_label": "458 pts · 448 cmt"
+        }
+      ],
+      "plain_summary": "Anthropic widens its safeguards on AI research."
+    },
+    {
+      "id": "three-bugs",
+      "rank": 3,
+      "category": "industry",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 86,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Modulovalue flags",
+      "bubble_meta": "H85 · 442 HN · 1/5",
+      "headline": "Modulovalue finds 3 bugs in Rattle parser",
+      "why_it_matters": "Modulovalue finds three flaws in Anthropic's parser.",
+      "plain_headline": "Modulovalue finds 3 bugs in Rattle parser.",
+      "key_metric": "442 HN · 104 cmt",
+      "detail": "Modulovalue reports three bugs in Anthropic's verified Rattle parser.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0aac0c93"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Three bugs in Anthropic's verified Rattle parser",
+          "publisher": "Modulovalue",
+          "family": "community",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "metric_label": "442 pts · 104 cmt"
+        }
+      ],
+      "plain_summary": "Modulovalue reports three bugs in Anthropic's verified parser."
+    },
+    {
+      "id": "muse-glimmer-1-5",
+      "rank": 4,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 72,
+      "raw_heat": 85,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Meta lists Muse",
+      "bubble_meta": "H81 · 491 HN · 1/5",
+      "headline": "Meta lists Muse Glimmer 1.5 model",
+      "why_it_matters": "Meta's developer site lists the Muse Glimmer 1.5 model.",
+      "plain_headline": "Meta lists Muse Glimmer 1.5 for developers.",
+      "key_metric": "491 HN · 154 cmt",
+      "detail": "Meta lists the Muse Glimmer 1.5 model on its developer site.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c0c7f0ab"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Muse Glimmer 1.5",
+          "publisher": "Meta",
+          "family": "community",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "metric_label": "491 pts · 154 cmt"
+        }
+      ],
+      "plain_summary": "Meta lists Muse Glimmer 1.5 on its developer site."
+    },
+    {
+      "id": "hf-space",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 76,
+      "velocity": 59,
+      "raw_heat": 92,
+      "stage": "sustained",
+      "delta": {
+        "direction": "flat",
+        "heat_delta": -2,
+        "days_active": 6
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "HF Space trends",
+      "bubble_meta": "H76 · 918 HF · 1/5",
+      "headline": "HuggingFace trends harness leaderboard",
+      "why_it_matters": "HuggingFace trends the harness-hub leaderboard space.",
+      "plain_headline": "HuggingFace trends the harness leaderboard space.",
+      "key_metric": "918 HF likes",
+      "detail": "HuggingFace lists the harness-hub leaderboard space as trending.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c9deb508"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Space: harness-hub/harness-leaderboard",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+          "metric_label": "918 · space"
+        }
+      ],
+      "plain_summary": "HuggingFace lists the harness-hub leaderboard space as trending."
+    },
+    {
+      "id": "anthropic-s-rattle",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 70,
+      "velocity": 40,
+      "raw_heat": 81,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Anthropic hosts",
+      "bubble_meta": "H70 · 638 HN · 1/5",
+      "headline": "Anthropic hosts Rattle language repo",
+      "why_it_matters": "Anthropic's Rattle language repo is public on GitHub.",
+      "plain_headline": "Anthropic hosts its Rattle language repo on GitHub.",
+      "key_metric": "638 HN · 373 cmt",
+      "detail": "Anthropic hosts the Rattle language repo on GitHub.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5236489d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic's Rattle Language",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/anthropics/rattle",
+          "metric_label": "638 pts · 373 cmt"
+        }
+      ],
+      "plain_summary": "Anthropic hosts its Rattle language in a public GitHub repo."
+    },
+    {
+      "id": "muse-video-2",
+      "rank": 7,
+      "category": "agents",
+      "heat": 66,
+      "velocity": 56,
+      "raw_heat": 70,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Meta lists video",
+      "bubble_meta": "H66 · 101 HN · 1/5",
+      "headline": "Meta lists Muse Video 2 model page",
+      "why_it_matters": "Meta's developer site lists the Muse Video 2 model.",
+      "plain_headline": "Meta lists Muse Video 2 for developers.",
+      "key_metric": "101 HN · 73 cmt",
+      "detail": "Meta lists the Muse Video 2 model on its developer site.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0767f447"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Muse Video 2",
+          "publisher": "Meta",
+          "family": "community",
+          "url": "https://dev.meta.ai/models/muse-video",
+          "metric_label": "101 pts · 73 cmt"
+        }
+      ],
+      "plain_summary": "Meta lists Muse Video 2 on its developer site."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-gemini-helium-1",
+      "category": "industry",
+      "velocity": 12,
+      "heat": 74,
+      "headline": "Gemini Helium",
+      "metric_label": "673 pts · 551 cmt",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "cluster_id": "c_fb9ba942"
+    },
+    {
+      "id": "amb-show-hn-107-9-tok-s-2",
+      "category": "opensource",
+      "velocity": 14,
+      "heat": 74,
+      "headline": "107.9 tok/s on one RTX 3090 with Mistral 5",
+      "metric_label": "284 pts · 86 cmt",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "cluster_id": "c_32407140"
+    },
+    {
+      "id": "amb-hf-dataset-rpgforgea-3",
+      "category": "opensource",
+      "velocity": 17,
+      "heat": 74,
+      "headline": "HF Dataset: RPGForgeAI/librivox-character-voices",
+      "metric_label": "583 · dataset",
+      "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
+      "cluster_id": "c_2b75b19c"
+    },
+    {
+      "id": "amb-run-gemma-4-faster-o-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 68,
+      "headline": "Run Gemma 4 faster on desktop with new LiteRT",
+      "metric_label": "203 pts · 41 cmt",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "cluster_id": "c_29554482"
+    },
+    {
+      "id": "amb-hf-space-kandinskyla-5",
+      "category": "opensource",
+      "velocity": 13,
+      "heat": 74,
+      "headline": "HF Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "metric_label": "477 · space",
+      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "cluster_id": "c_74e5f774"
+    },
+    {
+      "id": "amb-aasist4-a-large-scal-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection",
+      "metric_label": "341 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "cluster_id": "c_46e907d8"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "4295 · trend 522",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-meta-models-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: meta-models/Muse-Glimmer-1.5-30B",
+      "metric_label": "424 · trend 408",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "cluster_id": "c_0e317f07"
+    },
+    {
+      "id": "amb-hf-model-banyohavlus-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model",
+      "metric_label": "488 · trend 284",
+      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "cluster_id": "c_10bb0609"
+    },
+    {
+      "id": "amb-hf-model-cloudflare-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Cloudflare/clef-2",
+      "metric_label": "539 · trend 277",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "cluster_id": "c_20bac784"
+    },
+    {
+      "id": "amb-hf-model-naklecha-ca-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: naklecha/caramel-2",
+      "metric_label": "280 · trend 164",
+      "url": "https://huggingface.co/naklecha/caramel-2",
+      "cluster_id": "c_21bb625d"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "OpenAI adds full-duplex video",
+      "note": "OpenAI adds full-duplex video to ChatGPT.",
+      "metric": "434 HN · 198 cmt",
+      "category": "opensource",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "detail": "OpenAI brings full-duplex video to ChatGPT and the OpenAI API.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3aeade93"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "AASIST4 tests speech deepfakes",
+      "note": "AASIST4 tests deepfake detection on new audio.",
+      "metric": "341 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "detail": "AASIST4 presents a speech deepfake detector that generalises across new generators, languages and channels.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_46e907d8"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "RPGForgeAI posts voice dataset",
+      "note": "HuggingFace trends RPGForgeAI voice dataset.",
+      "metric": "583 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
+      "detail": "HuggingFace lists the RPGForgeAI librivox-character-voices dataset as trending.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2b75b19c"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "673 pts",
+      "note": "Google introduces Gemini Helium model.",
+      "plain_note": "Google introduces Gemini Helium.",
+      "source_label": "HN, Dec 19",
+      "category": "industry",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "detail": "Google introduces Gemini Helium.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_fb9ba942"
+        ]
+      }
+    }
+  ]
+}

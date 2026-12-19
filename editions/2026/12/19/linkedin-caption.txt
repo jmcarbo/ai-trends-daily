@@ -1,0 +1,40 @@
+What's cooking in AI today (19 DEC 2026) — Pulse 89/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/19/
+
+OpenAI adds real-time video, Anthropic expands safeguards.
+
+Top 7 signals from the last 48 hours:
+#1 OpenAI brings full-duplex video to ChatGPT — OpenAI lets ChatGPT and its API watch and listen in real time.
+#2 Anthropic expands AI research safeguards — Anthropic expands safeguards on AI research.
+#3 Modulovalue finds 3 bugs in Rattle parser — Modulovalue finds three flaws in Anthropic's parser.
+#4 Meta lists Muse Glimmer 1.5 model — Meta's developer site lists the Muse Glimmer 1.5 model.
+#5 HuggingFace trends harness leaderboard — HuggingFace trends the harness-hub leaderboard space.
+#6 Anthropic hosts Rattle language repo — Anthropic's Rattle language repo is public on GitHub.
+#7 Meta lists Muse Video 2 model page — Meta's developer site lists the Muse Video 2 model.
+
+Builder Radar:
+• TOP REPO: OpenAI adds full-duplex video (434 HN · 198 cmt) — OpenAI adds full-duplex video to ChatGPT.
+• STANDOUT PAPER: AASIST4 tests speech deepfakes (341 HF upvotes) — AASIST4 tests deepfake detection on new audio.
+• TRENDING MODEL: RPGForgeAI posts voice dataset (583 HF likes) — HuggingFace trends RPGForgeAI voice dataset.
+• BY THE NUMBERS: 673 pts — Google introduces Gemini Helium model. (HN, Dec 19)
+
+Compiled from 18/23 live public feeds (250 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 OpenAI brings full-duplex video to ChatGPT: https://openai.com/index/introducing-gpt-live-1-2/
+#2 Anthropic expands AI research safeguards: https://www.anthropic.com/news/expanding-safeguards-ai-research
+#3 Modulovalue finds 3 bugs in Rattle parser: https://modulovalue.com/blog/bugs-in-a-verified-parser/
+#4 Meta lists Muse Glimmer 1.5 model: https://dev.meta.ai/models/muse-glimmer
+#5 HuggingFace trends harness leaderboard: https://huggingface.co/spaces/harness-hub/harness-leaderboard
+#6 Anthropic hosts Rattle language repo: https://github.com/anthropics/rattle
+#7 Meta lists Muse Video 2 model page: https://dev.meta.ai/models/muse-video
+[TOP REPO] OpenAI adds full-duplex video: https://openai.com/index/introducing-gpt-live-1-2/
+[STANDOUT PAPER] AASIST4 tests speech deepfakes: https://huggingface.co/papers/2612.23279
+[TRENDING MODEL] RPGForgeAI posts voice dataset: https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+[BY THE NUMBERS] 673 pts (HN, Dec 19): https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/

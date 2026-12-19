@@ -1,6 +1,6 @@
 # AI Trends Daily — Friday, 18 December 2026
 
-[Home](../../../../README.md) / [2026](../../README.md) / [December 2026](../README.md) &nbsp;|&nbsp; [← 2026-12-17](../17/README.md) &nbsp;·&nbsp; Latest Edition →
+[Home](../../../../README.md) / [2026](../../README.md) / [December 2026](../README.md) &nbsp;|&nbsp; [← 2026-12-17](../17/README.md) &nbsp;·&nbsp; [2026-12-19 →](../19/README.md)
 
 **Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/18/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/18/edition.html)
 
@@ -100,4 +100,4 @@ Engineered by JM Carbo-Arnau, distilled by Neon.
 
 *Compiled from 19/23 live public feeds (245 signals → 70 clusters). Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-[← 2026-12-17](../17/README.md) &nbsp;·&nbsp; [December 2026](../README.md) &nbsp;·&nbsp; Latest Edition →
+[← 2026-12-17](../17/README.md) &nbsp;·&nbsp; [December 2026](../README.md) &nbsp;·&nbsp; [2026-12-19 →](../19/README.md)

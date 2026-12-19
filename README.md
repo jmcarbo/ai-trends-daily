@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-18 (Ed. #048)
+## Latest Edition — 2026-12-19 (Ed. #049)
 
-**Mistral debuts 5 Nano and Flash models** — Pulse **83/100 (HEATED)** · **OPEN-WEIGHTS WAVE**  
-Mistral 5 Nano, Claude Conjectures, and HF Space lead today.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/18/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/18/edition.html)
+**OpenAI brings full-duplex video to ChatGPT** — Pulse **89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
+OpenAI adds real-time video, Anthropic expands safeguards.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/19/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/19/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ Mistral 5 Nano, Claude Conjectures, and HF Space lead today.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/18/linkedin.png"><img src="editions/2026/12/18/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-18"></a><br><a href="editions/2026/12/18/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/18/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/18/edition.png"><img src="editions/2026/12/18/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-18"></a><br><a href="editions/2026/12/18/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/18/README.md">Day Briefing</a> · <a href="editions/2026/12/18/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/19/linkedin.png"><img src="editions/2026/12/19/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-19"></a><br><a href="editions/2026/12/19/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/19/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/19/edition.png"><img src="editions/2026/12/19/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-19"></a><br><a href="editions/2026/12/19/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/19/README.md">Day Briefing</a> · <a href="editions/2026/12/19/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ Mistral 5 Nano, Claude Conjectures, and HF Space lead today.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **48 daily editions** from **2026-11-01** to **2026-12-18**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **49 daily editions** from **2026-11-01** to **2026-12-19**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 48 editions (2026-11-01 → 2026-12-18)</summary>
+<summary><strong>2026</strong> — 49 editions (2026-11-01 → 2026-12-19)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **48 daily editions** from **2026-11-01** to **2026-12-18**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">18</td>
-      <td>2026-12-01 → 2026-12-18</td>
+      <td align="right">19</td>
+      <td>2026-12-01 → 2026-12-19</td>
       <td align="right">88/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **48 daily editions** from **2026-11-01** to **2026-12-18**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (18 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (19 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **48 daily editions** from **2026-11-01** to **2026-12-18**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/19/README.md"><strong>2026-12-19</strong></a></td>
+      <td>Ed. #049</td>
+      <td align="right"><strong>89</strong></td>
+      <td>OpenAI brings full-duplex video to ChatGPT</td>
+      <td><a href="editions/2026/12/19/README.md">Day Briefing</a> · <a href="editions/2026/12/19/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/19/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/18/README.md"><strong>2026-12-18</strong></a></td>
       <td>Ed. #048</td>
