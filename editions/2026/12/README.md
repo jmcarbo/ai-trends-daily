@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**19 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**20 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 51 (Dec 14 – Dec 19) — 6 editions
+## Week 51 (Dec 14 – Dec 20) — 7 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="20/README.md"><strong>2026-12-20</strong></a><br>Ed. #050</td>
+      <td align="center"><a href="20/linkedin.png"><img src="20/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-20"></a></td>
+      <td align="center"><a href="20/edition.png"><img src="20/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-20"></a></td>
+      <td><strong>Lukasschwab urges skipping Claude API rates</strong><br>Pulse <strong>87</strong> (SEISMIC) · OPEN-WEIGHTS WAVE<br><a href="20/README.md">Day Briefing</a> · <a href="20/linkedin.png">LinkedIn PNG</a> · <a href="20/edition.png">Broadsheet PNG</a> · <a href="20/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="19/README.md"><strong>2026-12-19</strong></a><br>Ed. #049</td>
       <td align="center"><a href="19/linkedin.png"><img src="19/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-19"></a></td>

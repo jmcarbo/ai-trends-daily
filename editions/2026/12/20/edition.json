@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-20",
+  "edition_number": 50,
+  "generated_at": "2026-12-20T08:00:13Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "OPEN-WEIGHTS WAVE",
+    "tagline": "Claude API rates, DeepSeek Flash and Opus 5.5 refusal lead.",
+    "pulse_index": 87,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "-2 vs prior day · 2 surging",
+    "dominant_pillar": "opensource"
+  },
+  "source_health": {
+    "ok": 18,
+    "degraded": 1,
+    "unavailable": 4,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 211,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 15,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 24,
+      "trend_count": 2,
+      "signal_count": 4
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 31,
+      "trend_count": 2,
+      "signal_count": 56
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 30,
+      "trend_count": 2,
+      "signal_count": 9
+    }
+  ],
+  "trends": [
+    {
+      "id": "don-t-pay-claude",
+      "rank": 1,
+      "category": "industry",
+      "heat": 94,
+      "velocity": 84,
+      "raw_heat": 88,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Lukasschwab urges",
+      "bubble_meta": "H94 · 704 HN · 1/5",
+      "headline": "Lukasschwab urges skipping Claude API rates",
+      "why_it_matters": "Lukasschwab's post against paying Claude API rates tops Hacker News.",
+      "plain_headline": "Lukasschwab says stop paying Claude rates.",
+      "key_metric": "704 HN · 327 cmt",
+      "detail": "Lukasschwab publishes a post urging developers not to pay Claude API rates; it tops Hacker News.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7bbd39d1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Don't pay Claude API rates",
+          "publisher": "Lukasschwab",
+          "family": "community",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "metric_label": "704 pts · 327 cmt"
+        }
+      ],
+      "plain_summary": "A Lukasschwab post tells developers not to pay Claude API rates and tops Hacker News."
+    },
+    {
+      "id": "cheapest-fastest",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 89,
+      "velocity": 80,
+      "raw_heat": 85,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Compute lists Flash",
+      "bubble_meta": "H89 · 303 HN · 1/5",
+      "headline": "Compute lists DeepSeek v4.1 Flash fastest",
+      "why_it_matters": "Compute lists uncensored DeepSeek at 812 token/s.",
+      "plain_headline": "Compute lists DeepSeek v4.1 Flash as fastest.",
+      "key_metric": "303 HN · 123 cmt",
+      "detail": "Compute lists uncensored DeepSeek v4.1 1214 Flash at 812 token/s.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_63cf05c9"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214",
+          "publisher": "Compute",
+          "family": "community",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "metric_label": "303 pts · 123 cmt"
+        }
+      ],
+      "plain_summary": "Compute lists an uncensored DeepSeek v4.1 Flash at 812 token/s."
+    },
+    {
+      "id": "opus-5-5-refuses",
+      "rank": 3,
+      "category": "models",
+      "heat": 83,
+      "velocity": 60,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Opus 5.5 refuses",
+      "bubble_meta": "H83 · 1375 HN · 1/5",
+      "headline": "Opus 5.5 refuses 'biology-adjacent' code",
+      "why_it_matters": "A post reports Opus 5.5 refuses biology-adjacent code.",
+      "plain_headline": "Opus 5.5 refuses biology-adjacent code.",
+      "key_metric": "1375 HN · 436 cmt",
+      "detail": "A Tell HN post says Opus 5.5 refuses to work on any \"biology-adjacent\" code.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_dbac23fc"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Opus 5.5 refuses to work on any",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=50968353",
+          "metric_label": "1375 pts · 436 cmt"
+        }
+      ],
+      "plain_summary": "A Hacker News post says Opus 5.5 refuses biology-adjacent code."
+    },
+    {
+      "id": "hf-space",
+      "rank": 4,
+      "category": "opensource",
+      "heat": 79,
+      "velocity": 62,
+      "raw_heat": 92,
+      "stage": "sustained",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 3,
+        "days_active": 7
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "HF space trends",
+      "bubble_meta": "H79 · 927 HF · 1/5",
+      "headline": "Harness leaderboard trends on HuggingFace",
+      "why_it_matters": "HuggingFace marks harness-leaderboard as trending.",
+      "plain_headline": "HuggingFace lists harness-leaderboard as trending.",
+      "key_metric": "927 HF likes",
+      "detail": "HuggingFace marks harness-hub/harness-leaderboard as a trending space.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c9deb508"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Space: harness-hub/harness-leaderboard",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+          "metric_label": "927 · space"
+        }
+      ],
+      "plain_summary": "HuggingFace lists harness-hub harness-leaderboard as trending."
+    },
+    {
+      "id": "anthropic-is",
+      "rank": 5,
+      "category": "industry",
+      "heat": 74,
+      "velocity": 40,
+      "raw_heat": 79,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Post hits Anthropic",
+      "bubble_meta": "H74 · 2330 HN · 1/5",
+      "headline": "Anthropic faces science freedom criticism",
+      "why_it_matters": "A tweet calls Anthropic a threat to scientific freedom.",
+      "plain_headline": "A tweet calls Anthropic a scientific freedom threat.",
+      "key_metric": "2330 HN · 792 cmt",
+      "detail": "A Twitter post calls Anthropic one of the greatest threats to scientific freedom.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c8674f29"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic is becoming one of the greatest",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "metric_label": "2330 pts · 792 cmt"
+        }
+      ],
+      "plain_summary": "A Twitter post calls Anthropic a threat to scientific freedom."
+    },
+    {
+      "id": "staying-in",
+      "rank": 6,
+      "category": "agents",
+      "heat": 68,
+      "velocity": 40,
+      "raw_heat": 39,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "OpenAI tracks Codex",
+      "bubble_meta": "H68 · OpenAI · 1/5",
+      "headline": "OpenAI tracks human oversight of Codex",
+      "why_it_matters": "OpenAI tracks whether researchers catch Codex choices.",
+      "plain_headline": "OpenAI tracks human oversight of Codex choices.",
+      "key_metric": "OpenAI",
+      "detail": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "lab"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7937d54a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Staying in the loop: Measuring human oversight",
+          "publisher": "OpenAI",
+          "family": "lab",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "metric_label": "OpenAI"
+        }
+      ],
+      "plain_summary": "OpenAI tracks how often researchers spot Codex experiment decisions."
+    },
+    {
+      "id": "how-datasette-io",
+      "rank": 7,
+      "category": "agents",
+      "heat": 64,
+      "velocity": 54,
+      "raw_heat": 44,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Simon details site",
+      "bubble_meta": "H64 · Simon · 1/5",
+      "headline": "Simon Willison details datasette.io build",
+      "why_it_matters": "Simon Willison shows datasette.io runs on Datasette.",
+      "plain_headline": "Simon Willison explains how datasette.io runs.",
+      "key_metric": "Simon Willison",
+      "detail": "Simon Willison gives a behind-the-scenes look at how datasette.io runs on Datasette and how the Advent calendar works.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "press"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b34e890b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "How datasette.io (and the Datasette advent",
+          "publisher": "Simon Willison",
+          "family": "press",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "metric_label": "Simon Willison"
+        }
+      ],
+      "plain_summary": "Simon Willison also shows how the Datasette advent calendar works."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-mit-no-claude-licens-1",
+      "category": "opensource",
+      "velocity": 11,
+      "heat": 74,
+      "headline": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "metric_label": "1859 pts · 440 cmt",
+      "url": "https://github.com/the-shop/mitnc",
+      "cluster_id": "c_7ead477d"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-2",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "4402 · trend 474",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-3",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "metric_label": "363 · trend 191",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "cluster_id": "c_08351306"
+    },
+    {
+      "id": "amb-hf-model-meta-models-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: meta-models/Muse-Glimmer-1.5-30B",
+      "metric_label": "881 · trend 809",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "cluster_id": "c_0e317f07"
+    },
+    {
+      "id": "amb-hf-model-banyohavlus-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model",
+      "metric_label": "547 · trend 305",
+      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "cluster_id": "c_10bb0609"
+    },
+    {
+      "id": "amb-hf-model-cloudflare-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Cloudflare/clef-2",
+      "metric_label": "581 · trend 187",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "cluster_id": "c_20bac784"
+    },
+    {
+      "id": "amb-hf-model-unsloth-dee-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "metric_label": "507 · trend 324",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "cluster_id": "c_25a4d0ce"
+    },
+    {
+      "id": "amb-hf-model-sc117-qwen4-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "metric_label": "1590 · trend 186",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "cluster_id": "c_27c565d2"
+    },
+    {
+      "id": "amb-hf-model-sandflow-du-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Sandflow/dust-research-v1-9b",
+      "metric_label": "387 · trend 248",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "cluster_id": "c_292b13d2"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model",
+      "metric_label": "614 · trend 263",
+      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "cluster_id": "c_2a9010a8"
+    },
+    {
+      "id": "amb-hf-model-mistralai-n-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "metric_label": "1824 · trend 1651",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "cluster_id": "c_3fc9f34a"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "HF Space",
+      "note": "HuggingFace lists harness-leaderboard as trending.",
+      "metric": "927 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "detail": "HuggingFace marks harness-hub/harness-leaderboard as a trending space.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c9deb508"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "ARC-AGI-3D: Benchmarking Task",
+      "note": "ARC-AGI-3D benchmarks agents on abstract 3D tasks.",
+      "metric": "83 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "detail": "ARC-AGI-3D is a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4). It tests how well agents execute tasks from abstract goals through visual interaction in 3D environments.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1a3e9df6"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "HF Model",
+      "note": "Uncensored Muse-Glimmer 30B reads image and text.",
+      "metric": "363 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "detail": "AtomicChat's Muse-Glimmer-1.5-30B-Uncensored-GGUF is an image-text-to-text GGUF model.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_08351306"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "2.3k pts",
+      "note": "Tweet calls Anthropic threat to scientific freedom.",
+      "plain_note": "Tweet faults Anthropic on science freedom.",
+      "source_label": "HN, Dec 20",
+      "category": "industry",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "detail": "A Twitter post calls Anthropic one of the greatest threats to scientific freedom.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c8674f29"
+        ]
+      }
+    }
+  ]
+}
