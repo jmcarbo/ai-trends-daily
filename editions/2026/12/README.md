@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**21 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**22 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 52 (Dec 21) — 1 edition
+## Week 52 (Dec 21 – Dec 22) — 2 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="22/README.md"><strong>2026-12-22</strong></a><br>Ed. #052</td>
+      <td align="center"><a href="22/linkedin.png"><img src="22/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-22"></a></td>
+      <td align="center"><a href="22/edition.png"><img src="22/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-22"></a></td>
+      <td><strong>Claude 5.6 Sonnet and Opus, provided Anthropic will let</strong><br>Pulse <strong>89</strong> (SEISMIC) · AGENT TOOLING SURGE<br><a href="22/README.md">Day Briefing</a> · <a href="22/linkedin.png">LinkedIn PNG</a> · <a href="22/edition.png">Broadsheet PNG</a> · <a href="22/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="21/README.md"><strong>2026-12-21</strong></a><br>Ed. #051</td>
       <td align="center"><a href="21/linkedin.png"><img src="21/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-21"></a></td>

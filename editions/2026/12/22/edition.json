@@ -1,0 +1,566 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-22",
+  "edition_number": 52,
+  "generated_at": "2026-12-22T08:00:18Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "AGENT TOOLING SURGE",
+    "tagline": "Claude 5.6 Sonnet, DeepSeek prices may, and Kimi K3.2 Flash lead",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+1 vs prior day · 2 surging",
+    "dominant_pillar": "agents"
+  },
+  "source_health": {
+    "ok": 18,
+    "degraded": 1,
+    "unavailable": 4,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 234,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 25,
+      "trend_count": 2,
+      "signal_count": 10
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 30,
+      "trend_count": 2,
+      "signal_count": 6
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 16,
+      "trend_count": 1,
+      "signal_count": 48
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 6
+    }
+  ],
+  "trends": [
+    {
+      "id": "claude-5-6-sonnet",
+      "rank": 1,
+      "category": "agents",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Claude 5.6 Sonnet",
+      "bubble_meta": "H96 · 363 HN · 2/5",
+      "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let",
+      "why_it_matters": "Drew 363 points and 61 comments across Simon Willison and Hacker News.",
+      "plain_headline": "Claude 5.6 Sonnet and Opus, provided Anthropic.",
+      "key_metric": "363 HN · 61 cmt",
+      "detail": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "press"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7f261ffd"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude 5.6 Sonnet and Opus, provided Anthropic",
+          "publisher": "Simon Willison",
+          "family": "community",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "metric_label": "363 pts · 61 cmt"
+        }
+      ],
+      "plain_summary": "Drew 363 points and 61 comments across Simon Willison and Hacker News."
+    },
+    {
+      "id": "deepseek-prices-may",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 91,
+      "velocity": 80,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "DeepSeek prices may",
+      "bubble_meta": "H91 · 520 HN · 1/5",
+      "headline": "DeepSeek prices may be causing Anthropic",
+      "why_it_matters": "520 HN pts and 197 replies via Mutable.",
+      "plain_headline": "DeepSeek prices may be causing Anthropic.",
+      "key_metric": "520 HN · 197 cmt",
+      "detail": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_73ecc1a3"
+        ]
+      },
+      "sources": [
+        {
+          "label": "DeepSeek prices may be causing Anthropic",
+          "publisher": "Mutable",
+          "family": "community",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "metric_label": "520 pts · 197 cmt"
+        }
+      ],
+      "plain_summary": "520 HN pts and 197 replies via Mutable."
+    },
+    {
+      "id": "kimi-k3-2-flash",
+      "rank": 3,
+      "category": "industry",
+      "heat": 85,
+      "velocity": 68,
+      "raw_heat": 90,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Kimi K3.2 Flash",
+      "bubble_meta": "H85 · 494 HN · 1/5",
+      "headline": "Kimi K3.2 Flash",
+      "why_it_matters": "494 HN pts and 100 replies via Kimi.",
+      "plain_headline": "Kimi K3.2 Flash.",
+      "key_metric": "494 HN · 100 cmt",
+      "detail": "Kimi K3.2 Flash",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cbf4bdeb"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.2 Flash",
+          "publisher": "Kimi",
+          "family": "community",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "metric_label": "494 pts · 100 cmt"
+        }
+      ],
+      "plain_summary": "494 HN pts and 100 replies via Kimi."
+    },
+    {
+      "id": "i-can-t-give",
+      "rank": 4,
+      "category": "industry",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 89,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "\"I can't give",
+      "bubble_meta": "H81 · 1798 HN · 1/5",
+      "headline": "\"I can't give you that tokenizer\"",
+      "why_it_matters": "1798 HN pts and 529 replies via Claude.",
+      "plain_headline": "\"I can't give you that tokenizer\".",
+      "key_metric": "1798 HN · 529 cmt",
+      "detail": "\"I can't give you that tokenizer\"",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_93b81fb3"
+        ]
+      },
+      "sources": [
+        {
+          "label": "\"I can't give you that tokenizer\"",
+          "publisher": "Claude",
+          "family": "community",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "metric_label": "1798 pts · 529 cmt"
+        }
+      ],
+      "plain_summary": "1798 HN pts and 529 replies via Claude."
+    },
+    {
+      "id": "opus-5-6-blocks",
+      "rank": 5,
+      "category": "models",
+      "heat": 76,
+      "velocity": 54,
+      "raw_heat": 87,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Opus 5.6 blocks",
+      "bubble_meta": "H76 · 458 HN · 1/5",
+      "headline": "Opus 5.6 blocks any research in number",
+      "why_it_matters": "458 HN pts and 86 replies via Twitter.",
+      "plain_headline": "Opus 5.6 blocks any research in number theory.",
+      "key_metric": "458 HN · 86 cmt",
+      "detail": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_89df51f9"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Opus 5.6 blocks any research in number theory",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/littmath/status/2135122318204526837",
+          "metric_label": "458 pts · 86 cmt"
+        }
+      ],
+      "plain_summary": "458 HN pts and 86 replies via Twitter."
+    },
+    {
+      "id": "upload-your-agent",
+      "rank": 6,
+      "category": "agents",
+      "heat": 70,
+      "velocity": 40,
+      "raw_heat": 85,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Upload your agent",
+      "bubble_meta": "H70 · 673 HN · 1/5",
+      "headline": "Upload your agent logs to accelerate",
+      "why_it_matters": "673 HN pts and 240 replies via Commontraces.",
+      "plain_headline": "Upload your agent logs to accelerate open-source LLM.",
+      "key_metric": "673 HN · 240 cmt",
+      "detail": "Upload your agent logs to accelerate open-source LLM research",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_71764760"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Upload your agent logs to accelerate open-source",
+          "publisher": "Commontraces",
+          "family": "community",
+          "url": "https://commontraces.org/",
+          "metric_label": "673 pts · 240 cmt"
+        }
+      ],
+      "plain_summary": "673 HN pts and 240 replies via Commontraces."
+    },
+    {
+      "id": "anthropic-and-opus",
+      "rank": 7,
+      "category": "models",
+      "heat": 66,
+      "velocity": 68,
+      "raw_heat": 84,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Anthropic and Opus",
+      "bubble_meta": "H66 · 315 HN · 1/5",
+      "headline": "Anthropic and Opus 5.6 safeguards block",
+      "why_it_matters": "315 HN pts and 53 replies via Hacker News.",
+      "plain_headline": "Anthropic and Opus 5.6 safeguards block researching.",
+      "key_metric": "315 HN · 53 cmt",
+      "detail": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_beabcd4d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic and Opus 5.6 safeguards block",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "metric_label": "315 pts · 53 cmt"
+        }
+      ],
+      "plain_summary": "315 HN pts and 53 replies via Hacker News."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-claude-won-t-finish-1",
+      "category": "industry",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "Claude won't finish an XSS audit on my own",
+      "metric_label": "285 pts · 82 cmt",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "cluster_id": "c_6a204b9f"
+    },
+    {
+      "id": "amb-opus-5-6-and-sonnet-2",
+      "category": "models",
+      "velocity": 14,
+      "heat": 74,
+      "headline": "Opus 5.6 and Sonnet 5.6",
+      "metric_label": "1148 pts · 1261 cmt",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "cluster_id": "c_4600b918"
+    },
+    {
+      "id": "amb-hf-space-harness-hub-3",
+      "category": "opensource",
+      "velocity": 18,
+      "heat": 74,
+      "headline": "HF Space: harness-hub/harness-leaderboard",
+      "metric_label": "985 · space",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "cluster_id": "c_c9deb508"
+    },
+    {
+      "id": "amb-hf-dataset-google-ph-4",
+      "category": "opensource",
+      "velocity": 13,
+      "heat": 74,
+      "headline": "HF Dataset: google/physical-engineerings-last-exam",
+      "metric_label": "1064 · dataset",
+      "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
+      "cluster_id": "c_cc53208e"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "4650 · trend 408",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "metric_label": "731 · trend 367",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "cluster_id": "c_08351306"
+    },
+    {
+      "id": "amb-hf-model-meta-models-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: meta-models/Muse-Glimmer-1.5-30B",
+      "metric_label": "1370 · trend 1193",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "cluster_id": "c_0e317f07"
+    },
+    {
+      "id": "amb-hf-model-banyohavlus-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model",
+      "metric_label": "637 · trend 189",
+      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "cluster_id": "c_10bb0609"
+    },
+    {
+      "id": "amb-hf-model-naklecha-ca-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: naklecha/caramel-2",
+      "metric_label": "425 · trend 210",
+      "url": "https://huggingface.co/naklecha/caramel-2",
+      "cluster_id": "c_21bb625d"
+    },
+    {
+      "id": "amb-hf-model-unsloth-dee-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "metric_label": "595 · trend 217",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "cluster_id": "c_25a4d0ce"
+    },
+    {
+      "id": "amb-hf-model-sandflow-du-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Sandflow/dust-research-v1-9b",
+      "metric_label": "476 · trend 285",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "cluster_id": "c_292b13d2"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "Claude 5.6 Sonnet and Opus",
+      "note": "Claude 5.6 Sonnet and Opus, provided Anthropic will.",
+      "metric": "363 HN · 61 cmt",
+      "category": "opensource",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "detail": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_7f261ffd"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Can Video Generation Models",
+      "note": "Post-training alone does not make video generation.",
+      "metric": "61 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "detail": "Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8d5b1455"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "HF Model",
+      "note": "image-text-to-text · transformers · 24,309 dl.",
+      "metric": "1.4k HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "detail": "image-text-to-text · transformers · 24,309 dl",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0e317f07"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.8k pts",
+      "note": "Hacker News points on \"I can't give you.",
+      "plain_note": "Top AI discussion: \"I can't give you.",
+      "source_label": "HN · Dec 22",
+      "category": "industry",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "detail": "Reached 1798 points on Hacker News: \"I can't give you that tokenizer\"",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_93b81fb3"
+        ]
+      }
+    }
+  ]
+}
