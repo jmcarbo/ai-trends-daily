@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**22 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**23 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 52 (Dec 21 – Dec 22) — 2 editions
+## Week 52 (Dec 21 – Dec 23) — 3 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="23/README.md"><strong>2026-12-23</strong></a><br>Ed. #053</td>
+      <td align="center"><a href="23/linkedin.png"><img src="23/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-23"></a></td>
+      <td align="center"><a href="23/edition.png"><img src="23/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-23"></a></td>
+      <td><strong>Cloudflare drops its no-training claim on user data</strong><br>Pulse <strong>86</strong> (SEISMIC) · POLICY &amp; INFRA SHIFT<br><a href="23/README.md">Day Briefing</a> · <a href="23/linkedin.png">LinkedIn PNG</a> · <a href="23/edition.png">Broadsheet PNG</a> · <a href="23/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="22/README.md"><strong>2026-12-22</strong></a><br>Ed. #052</td>
       <td align="center"><a href="22/linkedin.png"><img src="22/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-22"></a></td>

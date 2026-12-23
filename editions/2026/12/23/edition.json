@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-23",
+  "edition_number": 53,
+  "generated_at": "2026-12-23T08:00:20Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Cloudflare, OpenRouter, and Google top today's AI news.",
+    "pulse_index": 86,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "-3 vs prior day / 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "ok": 19,
+    "degraded": 0,
+    "unavailable": 4,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 240,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 8
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 6
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 50
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 2
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 33,
+      "trend_count": 2,
+      "signal_count": 4
+    }
+  ],
+  "trends": [
+    {
+      "id": "cloudflare-s",
+      "rank": 1,
+      "category": "industry",
+      "heat": 92,
+      "velocity": 84,
+      "raw_heat": 86,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Cloudflare drops",
+      "bubble_meta": "H92 / 430 HN / 1/5",
+      "headline": "Cloudflare drops its no-training claim on user data",
+      "why_it_matters": "Cloudflare's AI page no longer says it won't train on user data.",
+      "plain_headline": "Cloudflare drops its no-training claim.",
+      "key_metric": "430 HN / 48 cmt",
+      "detail": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1f2a872a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Cloudflare's Responsible AI page stops saying",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "metric_label": "430 pts / 48 cmt"
+        }
+      ],
+      "plain_summary": "Cloudflare's Responsible AI page stops saying it won't train LLMs on user data."
+    },
+    {
+      "id": "verified-zdr",
+      "rank": 2,
+      "category": "industry",
+      "heat": 87,
+      "velocity": 68,
+      "raw_heat": 84,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "OpenRouter posts",
+      "bubble_meta": "H87 / 456 HN / 1/5",
+      "headline": "OpenRouter announces Verified ZDR",
+      "why_it_matters": "OpenRouter published a Verified ZDR announcement.",
+      "plain_headline": "OpenRouter announces Verified ZDR.",
+      "key_metric": "456 HN / 207 cmt",
+      "detail": "OpenRouter blog announcement: Verified ZDR",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3af358c9"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Verified ZDR",
+          "publisher": "Openrouter",
+          "family": "community",
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "metric_label": "456 pts / 207 cmt"
+        }
+      ],
+      "plain_summary": "OpenRouter posted a Verified ZDR announcement to its blog."
+    },
+    {
+      "id": "google-got-gemini",
+      "rank": 3,
+      "category": "research",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 81,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Google explains",
+      "bubble_meta": "H81 / 391 HN / 1/5",
+      "headline": "Google gets Gemini back to the frontier",
+      "why_it_matters": "Google's Melvin Johnson explains Gemini post-training.",
+      "plain_headline": "Google gets Gemini back to the frontier.",
+      "key_metric": "391 HN / 175 cmt",
+      "detail": "Google gets Gemini back to the frontier",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bc5ac5f2"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Google got Gemini back to the frontier",
+          "publisher": "Google",
+          "family": "community",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "metric_label": "391 pts / 175 cmt"
+        }
+      ],
+      "plain_summary": "Google published a Gemini post-training Q&A with Melvin Johnson."
+    },
+    {
+      "id": "mistral-discovery",
+      "rank": 4,
+      "category": "opensource",
+      "heat": 77,
+      "velocity": 60,
+      "raw_heat": 81,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Mistral announces",
+      "bubble_meta": "H77 / 1465 HN / 1/5",
+      "headline": "Mistral brings frontier AI to scientists",
+      "why_it_matters": "Mistral's Discovery puts AI in scientists' hands.",
+      "plain_headline": "Mistral brings frontier AI to scientists.",
+      "key_metric": "1465 HN / 300 cmt",
+      "detail": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_89ef39eb"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Mistral Discovery: Frontier AI in the hands",
+          "publisher": "Mistral",
+          "family": "community",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "metric_label": "1465 pts / 300 cmt"
+        }
+      ],
+      "plain_summary": "Mistral announced Discovery to bring frontier AI to scientists."
+    },
+    {
+      "id": "hf-space",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 72,
+      "velocity": 71,
+      "raw_heat": 90,
+      "stage": "surging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -8,
+        "days_active": 8
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "OpenEvals trends",
+      "bubble_meta": "H72 / 406 HF / 1/5",
+      "headline": "OpenEvals hosts local LLM leaderboard",
+      "why_it_matters": "OpenEvals' leaderboard trends on HuggingFace.",
+      "plain_headline": "OpenEvals hosts a local LLM leaderboard.",
+      "key_metric": "406 HF likes",
+      "detail": "Trending HuggingFace space (OpenEvals/local-llm-leaderboard)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6470d6e8"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Space: OpenEvals/local-llm-leaderboard",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+          "metric_label": "406 / space"
+        }
+      ],
+      "plain_summary": "The OpenEvals space is trending on HuggingFace."
+    },
+    {
+      "id": "independent",
+      "rank": 6,
+      "category": "agents",
+      "heat": 66,
+      "velocity": 54,
+      "raw_heat": 67,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "METR assesses",
+      "bubble_meta": "H66 / 67 HN / 1/5",
+      "headline": "METR assesses Anthropic's agent controls",
+      "why_it_matters": "METR independently reviews Anthropic's agent controls.",
+      "plain_headline": "METR assesses Anthropic's agent controls.",
+      "key_metric": "67 HN / 20 cmt",
+      "detail": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f73cadd1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Independent Assessment of Anthropic's Agent",
+          "publisher": "Metr",
+          "family": "community",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "metric_label": "67 pts / 20 cmt"
+        }
+      ],
+      "plain_summary": "METR published an assessment of Anthropic's agent controls."
+    },
+    {
+      "id": "ai-in-programming",
+      "rank": 7,
+      "category": "research",
+      "heat": 62,
+      "velocity": 40,
+      "raw_heat": 60,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Irif examines",
+      "bubble_meta": "H62 / Irif / 1/5",
+      "headline": "Irif paper examines AI in PL theory",
+      "why_it_matters": "Irif's position paper examines AI in PL theory.",
+      "plain_headline": "Irif paper examines AI in PL theory.",
+      "key_metric": "45 Lobsters",
+      "detail": "AI in programming languages theory: a position paper",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8419cc72"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI in programming languages theory",
+          "publisher": "Irif",
+          "family": "community",
+          "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+          "metric_label": "45 Lobsters"
+        }
+      ],
+      "plain_summary": "Irif published a position paper on AI in PL theory."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-mistral-launching-ne-1",
+      "category": "opensource",
+      "velocity": 16,
+      "heat": 74,
+      "headline": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "metric_label": "286 pts / 62 cmt",
+      "url": "https://mistral.ai/pricing/",
+      "cluster_id": "c_b25022c8"
+    },
+    {
+      "id": "amb-miniskydive-explorin-2",
+      "category": "opensource",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "MiniSkydive: Exploring Open-Source Full-Duplex Agents",
+      "metric_label": "60 HF Paper",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "cluster_id": "c_c4a0a6ae"
+    },
+    {
+      "id": "amb-hf-dataset-cyberplay-3",
+      "category": "opensource",
+      "velocity": 28,
+      "heat": 74,
+      "headline": "HF Dataset: cyberplayground-bench/cyberplayground",
+      "metric_label": "252 / dataset",
+      "url": "https://huggingface.co/datasets/cyberplayground-bench/cyberplayground",
+      "cluster_id": "c_32a0e587"
+    },
+    {
+      "id": "amb-the-bitter-lesson-is-4",
+      "category": "industry",
+      "velocity": 23,
+      "heat": 72,
+      "headline": "The bitter lesson is still upon us",
+      "metric_label": "117 pts / 53 cmt",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "cluster_id": "c_8593d6d7"
+    },
+    {
+      "id": "amb-hf-space-harness-hub-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "HF Space: harness-hub/harness-leaderboard",
+      "metric_label": "1015 / space",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "cluster_id": "c_c9deb508"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "metric_label": "4765 / trend 371",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "cluster_id": "c_0271db4d"
+    },
+    {
+      "id": "amb-hf-model-atomicchat-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "metric_label": "844 / trend 418",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "cluster_id": "c_08351306"
+    },
+    {
+      "id": "amb-hf-model-meta-models-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: meta-models/Muse-Glimmer-1.5-30B",
+      "metric_label": "1546 / trend 1320",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "cluster_id": "c_0e317f07"
+    },
+    {
+      "id": "amb-hf-model-banyohavlus-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model",
+      "metric_label": "673 / trend 184",
+      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "cluster_id": "c_10bb0609"
+    },
+    {
+      "id": "amb-hf-model-naklecha-ca-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: naklecha/caramel-2",
+      "metric_label": "469 / trend 200",
+      "url": "https://huggingface.co/naklecha/caramel-2",
+      "cluster_id": "c_21bb625d"
+    },
+    {
+      "id": "amb-hf-model-sandflow-du-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Sandflow/dust-research-v1-9b",
+      "metric_label": "525 / trend 188",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "cluster_id": "c_292b13d2"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "OpenEvals leaderboard",
+      "note": "OpenEvals' local LLM leaderboard is trending.",
+      "metric": "406 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+      "detail": "Trending HuggingFace space (OpenEvals/local-llm-leaderboard)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6470d6e8"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "MiniSkydive",
+      "note": "MiniSkydive targets real-time desktop agents.",
+      "metric": "60 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "detail": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c4a0a6ae"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "cyberplayground dataset",
+      "note": "cyberplayground dataset trends on HuggingFace.",
+      "metric": "252 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/datasets/cyberplayground-bench/cyberplayground",
+      "detail": "Trending HuggingFace dataset (cyberplayground-bench/cyberplayground)",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_32a0e587"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "1.5k pts",
+      "note": "Mistral Discovery leads Hacker News today.",
+      "plain_note": "Mistral Discovery leads the discussion.",
+      "source_label": "HN / Dec 23",
+      "category": "opensource",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "detail": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_89ef39eb"
+        ]
+      }
+    }
+  ]
+}

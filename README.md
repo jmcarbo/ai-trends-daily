@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-22 (Ed. #052)
+## Latest Edition — 2026-12-23 (Ed. #053)
 
-**Claude 5.6 Sonnet and Opus, provided Anthropic will let** — Pulse **89/100 (SEISMIC)** · **AGENT TOOLING SURGE**  
-Claude 5.6 Sonnet, DeepSeek prices may, and Kimi K3.2 Flash lead  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/22/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/22/edition.html)
+**Cloudflare drops its no-training claim on user data** — Pulse **86/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
+Cloudflare, OpenRouter, and Google top today's AI news.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/23/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/23/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ Claude 5.6 Sonnet, DeepSeek prices may, and Kimi K3.2 Flash lead
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/22/linkedin.png"><img src="editions/2026/12/22/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-22"></a><br><a href="editions/2026/12/22/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/22/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/22/edition.png"><img src="editions/2026/12/22/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-22"></a><br><a href="editions/2026/12/22/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/22/README.md">Day Briefing</a> · <a href="editions/2026/12/22/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/23/linkedin.png"><img src="editions/2026/12/23/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-23"></a><br><a href="editions/2026/12/23/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/23/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/23/edition.png"><img src="editions/2026/12/23/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-23"></a><br><a href="editions/2026/12/23/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/23/README.md">Day Briefing</a> · <a href="editions/2026/12/23/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ Claude 5.6 Sonnet, DeepSeek prices may, and Kimi K3.2 Flash lead
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **52 daily editions** from **2026-11-01** to **2026-12-22**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **53 daily editions** from **2026-11-01** to **2026-12-23**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 52 editions (2026-11-01 → 2026-12-22)</summary>
+<summary><strong>2026</strong> — 53 editions (2026-11-01 → 2026-12-23)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **52 daily editions** from **2026-11-01** to **2026-12-22**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">22</td>
-      <td>2026-12-01 → 2026-12-22</td>
+      <td align="right">23</td>
+      <td>2026-12-01 → 2026-12-23</td>
       <td align="right">88/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **52 daily editions** from **2026-11-01** to **2026-12-22**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (22 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (23 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **52 daily editions** from **2026-11-01** to **2026-12-22**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/23/README.md"><strong>2026-12-23</strong></a></td>
+      <td>Ed. #053</td>
+      <td align="right"><strong>86</strong></td>
+      <td>Cloudflare drops its no-training claim on user data</td>
+      <td><a href="editions/2026/12/23/README.md">Day Briefing</a> · <a href="editions/2026/12/23/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/23/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/22/README.md"><strong>2026-12-22</strong></a></td>
       <td>Ed. #052</td>
