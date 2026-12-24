@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**23 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**24 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 52 (Dec 21 – Dec 23) — 3 editions
+## Week 52 (Dec 21 – Dec 24) — 4 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="24/README.md"><strong>2026-12-24</strong></a><br>Ed. #054</td>
+      <td align="center"><a href="24/linkedin.png"><img src="24/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-24"></a></td>
+      <td align="center"><a href="24/edition.png"><img src="24/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-24"></a></td>
+      <td><strong>OpenAI probes surprising behavior in agent teams</strong><br>Pulse <strong>89</strong> (SEISMIC) · AGENT TOOLING SURGE<br><a href="24/README.md">Day Briefing</a> · <a href="24/linkedin.png">LinkedIn PNG</a> · <a href="24/edition.png">Broadsheet PNG</a> · <a href="24/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="23/README.md"><strong>2026-12-23</strong></a><br>Ed. #053</td>
       <td align="center"><a href="23/linkedin.png"><img src="23/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-23"></a></td>

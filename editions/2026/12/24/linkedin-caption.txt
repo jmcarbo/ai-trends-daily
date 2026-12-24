@@ -1,0 +1,40 @@
+What's cooking in AI today (24 DEC 2026) — Pulse 89/100 (SEISMIC) · AGENT TOOLING SURGE.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/24/
+
+OpenAI probes agent teams; Micjm ranks Opus 5.6 most condescending.
+
+Top 7 signals from the last 48 hours:
+#1 OpenAI probes surprising behavior in agent teams — OpenAI studies agent teams for alignment and control risks.
+#2 Opus 5.6 passes Opus 5.5 on condescension — Micjm calls Opus 5.6 more condescending than 5.5.
+#3 OpenEvals local LLM leaderboard trends — OpenEvals LLM leaderboard trends on HuggingFace.
+#4 Devin compares Neon and Opus — Devin says it measures what benchmarks miss.
+#5 Adriankrebs launches HN lab tracker — It tracks HN sentiment across labs and models.
+#6 Vectorware beats optimized CUDA with Rust — Vectorware says ordinary Rust beats optimized CUDA.
+#7 r3nzsec dataset trends on HuggingFace — HuggingFace lists r3nzsec dataset as trending.
+
+Builder Radar:
+• TOP REPO: OpenAI probes agent teams (346 HN · 355 cmt) — OpenAI studies surprising behavior in agent teams.
+• STANDOUT PAPER: MemoraX trains memory writers (72 HF upvotes) — MemoraX uses two-stage training for memory writers.
+• TRENDING MODEL: maurienne-ai archive index dataset (259 HF likes) — maurienne-ai archive index dataset trends.
+• BY THE NUMBERS: 512 pts — Moonshot Kimi 3.2 Flash leads Hacker News. (HN - Dec 24)
+
+Compiled from 18/23 live public feeds (227 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 OpenAI probes surprising behavior in agent teams: https://openai.com/index/surprising-agent-behavior-in-eim1/
+#2 Opus 5.6 passes Opus 5.5 on condescension: https://micjm.com/blog/opus-5.6-most-condescending/
+#3 OpenEvals local LLM leaderboard trends: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard
+#4 Devin compares Neon and Opus: https://devin.ai/blog/neon-vs-opus
+#5 Adriankrebs launches HN lab tracker: https://www.adriankrebs.ch/hn-lab-sentiment/
+#6 Vectorware beats optimized CUDA with Rust: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/
+#7 r3nzsec dataset trends on HuggingFace: https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
+[TOP REPO] OpenAI probes agent teams: https://openai.com/index/surprising-agent-behavior-in-eim1/
+[STANDOUT PAPER] MemoraX trains memory writers: https://huggingface.co/papers/2612.37536
+[TRENDING MODEL] maurienne-ai archive index dataset: https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet
+[BY THE NUMBERS] 512 pts (HN - Dec 24): https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
