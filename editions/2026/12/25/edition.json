@@ -1,0 +1,566 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-25",
+  "edition_number": 55,
+  "generated_at": "2026-12-25T08:00:06Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "OPEN-WEIGHTS WAVE",
+    "tagline": "WebsiteBench tests agents; Greptile customers allow bot merges.",
+    "pulse_index": 76,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "-13 vs prior day | 1 surging",
+    "dominant_pillar": "opensource"
+  },
+  "source_health": {
+    "ok": 18,
+    "degraded": 0,
+    "unavailable": 5,
+    "unavailable_names": [
+      "hn_top",
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 203,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 6
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 45,
+      "trend_count": 3,
+      "signal_count": 62
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 2
+    }
+  ],
+  "trends": [
+    {
+      "id": "websitebench-can",
+      "rank": 1,
+      "category": "opensource",
+      "heat": 82,
+      "velocity": 84,
+      "raw_heat": 75,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "RESEARCH PAPER",
+      "bubble_label": "WebsiteBench tests",
+      "bubble_meta": "H82 | 208 HF | 1/5",
+      "headline": "WebsiteBench tests AI agents rebuilding websites",
+      "why_it_matters": "Authors launch a 70-site benchmark for agent website rebuilding.",
+      "plain_headline": "WebsiteBench tests agents rebuilding sites.",
+      "key_metric": "208 HF upvotes",
+      "detail": "Authors introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. An agent has 16 hours to explore a reference website through a browser and build an offline replica.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "research"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_501fbb81"
+        ]
+      },
+      "sources": [
+        {
+          "label": "WebsiteBench: Can AI Agents Rebuild Websites",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2612.39766",
+          "metric_label": "208 ▲ HF Paper"
+        }
+      ],
+      "plain_summary": "Authors built a 70-site benchmark where agents rebuild sites from browsers."
+    },
+    {
+      "id": "hf-dataset",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 77,
+      "velocity": 68,
+      "raw_heat": 71,
+      "stage": "heating",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 11,
+        "days_active": 6
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "HF dataset trends",
+      "bubble_meta": "H77 | 401 HF | 1/5",
+      "headline": "OpenFrontier-10K trends on Hugging Face",
+      "why_it_matters": "The aimar00/OpenFrontier-10K dataset trends on HF.",
+      "plain_headline": "The aimar00 dataset trends on Hugging Face.",
+      "key_metric": "401 HF likes",
+      "detail": "aimar00/OpenFrontier-10K is a trending Hugging Face dataset.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f959c17a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Dataset: aimar00/OpenFrontier-10K",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/datasets/aimar00/OpenFrontier-10K",
+          "metric_label": "401 · dataset"
+        }
+      ],
+      "plain_summary": "The aimar00/OpenFrontier-10K dataset trends on Hugging Face."
+    },
+    {
+      "id": "the-death",
+      "rank": 3,
+      "category": "industry",
+      "heat": 71,
+      "velocity": 60,
+      "raw_heat": 42,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Greptile bot merges",
+      "bubble_meta": "H71 | Latent | 1/5",
+      "headline": "Greptile customers let bot merge PRs",
+      "why_it_matters": "Customers let Greptile's bot merge despite known flaws.",
+      "plain_headline": "Greptile's customers let its bot merge PRs.",
+      "key_metric": "Latent Space",
+      "detail": "Greptile's customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "press"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a32d39ab"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The Death of Human Code Review?",
+          "publisher": "Latent",
+          "family": "press",
+          "url": "https://latent.space/p/greptile/",
+          "metric_label": "Latent Space"
+        }
+      ],
+      "plain_summary": "Customers let Greptile's bot merge PRs despite known flaws."
+    },
+    {
+      "id": "ainews-agent",
+      "rank": 4,
+      "category": "agents",
+      "heat": 67,
+      "velocity": 60,
+      "raw_heat": 37,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Labs oversee agents",
+      "bubble_meta": "H67 | Latent | 1/5",
+      "headline": "Three labs oversee model-building agents",
+      "why_it_matters": "Three labs supervise agents building their next models.",
+      "plain_headline": "Three labs supervise agents building models.",
+      "key_metric": "Latent Space",
+      "detail": "December 23, 2026: How three labs supervise the agents helping build their next models.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "press"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_28d6296f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "[AINews] Agent Oversight at OpenAI (EIM-1)",
+          "publisher": "Latent",
+          "family": "press",
+          "url": "https://latent.space/p/ainews-agent-oversight/",
+          "metric_label": "Latent Space"
+        }
+      ],
+      "plain_summary": "OpenAI, Anthropic, Thinking Machines supervise model-building agents."
+    },
+    {
+      "id": "datasette-edit",
+      "rank": 5,
+      "category": "agents",
+      "heat": 62,
+      "velocity": 40,
+      "raw_heat": 34,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Datasette adds Edit",
+      "bubble_meta": "H62 | Simon | 1/5",
+      "headline": "Simon Willison introduces Datasette Edit",
+      "why_it_matters": "Browser tool creates, edits and cleans SQLite files.",
+      "plain_headline": "Simon Willison introduces Datasette Edit.",
+      "key_metric": "Simon Willison",
+      "detail": "Datasette Edit provides a new way to use Datasette that is designed to help create, modify and clean SQLite database files. It evolved from Datasette Lite, Datasette in the browser using WebAssembly.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "press"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0ab801a7"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Datasette Edit (Datasette Advent Day 23)",
+          "publisher": "Simon Willison",
+          "family": "press",
+          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+          "metric_label": "Simon Willison"
+        }
+      ],
+      "plain_summary": "Datasette Edit helps create, modify and clean SQLite database files."
+    },
+    {
+      "id": "why-tech-made",
+      "rank": 6,
+      "category": "industry",
+      "heat": 56,
+      "velocity": 40,
+      "raw_heat": 27,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "TechCrunch finds",
+      "bubble_meta": "H56 | TechCrunch |",
+      "headline": "TechCrunch finds tech quirks less amusing",
+      "why_it_matters": "TechCrunch argues AI makes industry quirks less amusing.",
+      "plain_headline": "TechCrunch finds tech quirks less amusing.",
+      "key_metric": "TechCrunch AI",
+      "detail": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "press"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e1e48335"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Why tech made us feel insane this year",
+          "publisher": "TechCrunch",
+          "family": "press",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "metric_label": "TechCrunch AI"
+        }
+      ],
+      "plain_summary": "TechCrunch argues tech eccentricities grow less amusing as AI spreads."
+    },
+    {
+      "id": "hf-model",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 52,
+      "velocity": 40,
+      "raw_heat": 71,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "NVIDIA model trends",
+      "bubble_meta": "H52 | 292 HF | 1/5",
+      "headline": "NVIDIA's Dory 2.0 GGUF trends on HF",
+      "why_it_matters": "NVIDIA's GGUF model runs text generation via llama.cpp.",
+      "plain_headline": "NVIDIA's Dory 2.0 GGUF model trends on HF.",
+      "key_metric": "292 HF likes",
+      "detail": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a text-generation GGUF model compatible with llama.cpp.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2e431281"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "metric_label": "292 · trend 220"
+        }
+      ],
+      "plain_summary": "NVIDIA's Dory 2.0 GGUF model runs text generation via llama.cpp."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-hf-model-mistralai-n-1",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "metric_label": "2715 · trend 1328",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "cluster_id": "c_3fc9f34a"
+    },
+    {
+      "id": "amb-hf-model-ista-daslab-2",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "metric_label": "2777 · trend 193",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "cluster_id": "c_48d8d43b"
+    },
+    {
+      "id": "amb-hf-model-ace-music-a-3",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: ACE-Music/ACE-Music-V1-Flash",
+      "metric_label": "1462 · trend 181",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "cluster_id": "c_4944ffd0"
+    },
+    {
+      "id": "amb-hf-model-ideogram-ai-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "metric_label": "1715 · trend 174",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "cluster_id": "c_4f63f94d"
+    },
+    {
+      "id": "amb-hf-model-mistralai-n-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "metric_label": "979 · trend 361",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "cluster_id": "c_65914e02"
+    },
+    {
+      "id": "amb-hf-model-unsloth-qwe-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: unsloth/Qwen4-35B-A3B-GGUF",
+      "metric_label": "4787 · trend 292",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "cluster_id": "c_712274c2"
+    },
+    {
+      "id": "amb-hf-model-facebook-ac-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: facebook/ActionMeshV2",
+      "metric_label": "286 · trend 165",
+      "url": "https://huggingface.co/facebook/ActionMeshV2",
+      "cluster_id": "c_718aa975"
+    },
+    {
+      "id": "amb-hf-model-black-fores-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: black-forest-labs/flux-3-image-klein-comfy",
+      "metric_label": "5786 · trend 190",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+      "cluster_id": "c_76151004"
+    },
+    {
+      "id": "amb-hf-model-fermionrese-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: FermionResearch/Neutrino-2",
+      "metric_label": "336 · trend 288",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "cluster_id": "c_7cec14a4"
+    },
+    {
+      "id": "amb-hf-model-zai-org-glm-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: zai-org/GLM-5.4",
+      "metric_label": "811 · trend 706",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "cluster_id": "c_89deb963"
+    },
+    {
+      "id": "amb-hf-model-jesdga-mist-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: jesdga/Mistral-5-Nano-Basalt",
+      "metric_label": "454 · trend 179",
+      "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+      "cluster_id": "c_8de42ab5"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "Muse-Glimmer-1.5-30B-NVFP4",
+      "note": "Muse-Glimmer NVFP4 handles image-text-to-text.",
+      "metric": "389 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+      "detail": "Muse-Glimmer-1.5-30B-NVFP4 is an image-text-to-text model.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0e5de6c8"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Projection cuts forgetting",
+      "note": "Gradient projection cuts LoRA forgetting.",
+      "metric": "64 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.32044",
+      "detail": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8cb83a9c"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Muse-Glimmer-1.5-30B-GGUF",
+      "note": "Muse-Glimmer GGUF handles image-text-to-text.",
+      "metric": "502 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "detail": "Muse-Glimmer-1.5-30B-GGUF is an image-text-to-text model.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_68b8232f"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "17.2k",
+      "note": "Lightricks' LTX-2.5 draws attention on Hugging Face.",
+      "plain_note": "LTX-2.5 turns images into video on HF.",
+      "source_label": "HF | Dec 25",
+      "category": "opensource",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "detail": "Lightricks' LTX-2.5 is an image-to-video model on Hugging Face.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f6146f2f"
+        ]
+      }
+    }
+  ]
+}
