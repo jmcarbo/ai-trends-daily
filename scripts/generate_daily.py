@@ -69,7 +69,7 @@ def _norm_url(url: str) -> str:
 
 
 def _featured_keys(doc: dict[str, Any]) -> tuple[set[str], set[str]]:
-    """Collect (normalized_urls, cluster_ids) featured in an edition's trends + radar."""
+    """Collect (normalized_urls, cluster_ids) featured in an edition's trends, radar, and ambient."""
     cids: set[str] = set()
     urls: set[str] = set()
     for t in doc.get("trends") or []:
@@ -88,6 +88,16 @@ def _featured_keys(doc: dict[str, Any]) -> tuple[set[str], set[str]]:
             if cid:
                 cids.add(str(cid))
         u = _norm_url(r.get("url") or "")
+        if u:
+            urls.add(u)
+    for a in doc.get("ambient_signals") or []:
+        cid = str(a.get("cluster_id") or "")
+        if cid:
+            cids.add(cid)
+        for cid in (a.get("provenance") or {}).get("cluster_ids") or []:
+            if cid:
+                cids.add(str(cid))
+        u = _norm_url(a.get("url") or "")
         if u:
             urls.add(u)
     return urls, cids
