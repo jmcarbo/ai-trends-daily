@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-27",
+  "edition_number": 57,
+  "generated_at": "2026-12-27T08:00:06Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "OPEN-WEIGHTS WAVE",
+    "tagline": "Open models, frontier AI, and Intel GPU lead today.",
+    "pulse_index": 81,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "0 vs prior day · 3 surging",
+    "dominant_pillar": "opensource"
+  },
+  "source_health": {
+    "ok": 18,
+    "degraded": 1,
+    "unavailable": 4,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 193,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 6
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 43,
+      "trend_count": 3,
+      "signal_count": 56
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 8
+    }
+  ],
+  "trends": [
+    {
+      "id": "frontier-ai-arrives",
+      "rank": 1,
+      "category": "industry",
+      "heat": 87,
+      "velocity": 84,
+      "raw_heat": 81,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Frontier AI arrives",
+      "bubble_meta": "H87 · 976 HN · 1/5",
+      "headline": "Frontier AI reaches laptop open models 11 months later",
+      "why_it_matters": "Epoch data shows frontier AI reaching laptop-sized open models.",
+      "plain_headline": "Frontier AI reaches laptop open models.",
+      "key_metric": "976 HN · 392 cmt",
+      "detail": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a9af9ae6"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Frontier AI arrives in laptop-sized open models",
+          "publisher": "Epoch",
+          "family": "community",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "metric_label": "976 pts · 392 cmt"
+        }
+      ],
+      "plain_summary": "Epoch data shows frontier AI reaching laptop-sized open models after about 11 months."
+    },
+    {
+      "id": "hf-model",
+      "rank": 2,
+      "category": "opensource",
+      "heat": 82,
+      "velocity": 80,
+      "raw_heat": 71,
+      "stage": "surging",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 25,
+        "days_active": 3
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Sauers posts model",
+      "bubble_meta": "H82 · 238 HF · 1/5",
+      "headline": "Sauers publishes daughter-eim1 model",
+      "why_it_matters": "Sauers' text model uses PyTorch on Hugging Face.",
+      "plain_headline": "Sauers publishes daughter-eim1 model.",
+      "key_metric": "238 HF likes",
+      "detail": "text-generation · pytorch · 2,374 dl",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0ec401d4"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model: Sauers/daughter-eim1",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/Sauers/daughter-eim1",
+          "metric_label": "238 · trend 160"
+        }
+      ],
+      "plain_summary": "Sauers' text-generation model uses PyTorch on Hugging Face."
+    },
+    {
+      "id": "hf-model-3",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 76,
+      "velocity": 60,
+      "raw_heat": 71,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "ISTA-DASLab ships",
+      "bubble_meta": "H76 · 2.8k HF · 1/5",
+      "headline": "ISTA-DASLab posts Qwen4-35B GGUF",
+      "why_it_matters": "ISTA-DASLab ships image-text-to-text Qwen4-35B as GGUF.",
+      "plain_headline": "ISTA-DASLab releases Qwen4-35B GGUF model.",
+      "key_metric": "2.8k HF likes",
+      "detail": "image-text-to-text · gguf · 7,453,998 dl",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_48d8d43b"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "metric_label": "2841 · trend 173"
+        }
+      ],
+      "plain_summary": "ISTA-DASLab's image-text-to-text Qwen4-35B ships as GGUF."
+    },
+    {
+      "id": "worldflow",
+      "rank": 4,
+      "category": "agents",
+      "heat": 72,
+      "velocity": 75,
+      "raw_heat": 57,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "WorldFlow generates",
+      "bubble_meta": "H72 · 43 HN · 1/5",
+      "headline": "WorldFlow generates large-scale video",
+      "why_it_matters": "WorldFlow generates video in representation space.",
+      "plain_headline": "WorldFlow generates large-scale video.",
+      "key_metric": "43 HN · 2 cmt",
+      "detail": "WorldFlow - Large-scale Text-to-Video Generation in Representation Space",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d6ca66c3"
+        ]
+      },
+      "sources": [
+        {
+          "label": "WorldFlow – Large-scale Text-to-Video Generation",
+          "publisher": "Github",
+          "family": "community",
+          "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+          "metric_label": "43 pts · 2 cmt"
+        }
+      ],
+      "plain_summary": "WorldFlow generates text-to-video in representation space."
+    },
+    {
+      "id": "the-grug-brained",
+      "rank": 5,
+      "category": "agents",
+      "heat": 67,
+      "velocity": 40,
+      "raw_heat": 55,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Remote-mcp posts",
+      "bubble_meta": "H67 · Remote-mcp ·",
+      "headline": "Remote-mcp publishes Grug AI appendix",
+      "why_it_matters": "Remote-mcp adds a Grug appendix on AI developers.",
+      "plain_headline": "Remote-mcp publishes a Grug AI appendix.",
+      "key_metric": "56 ▲ Lobsters",
+      "detail": "The Grug Brained AI-Developer: An LLM appendix",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2f7888b3"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The Grug Brained AI-Developer: An LLM appendix",
+          "publisher": "Remote-mcp",
+          "family": "community",
+          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+          "metric_label": "56 ▲ Lobsters"
+        }
+      ],
+      "plain_summary": "Remote-mcp adds a Grug Brained appendix on AI developers."
+    },
+    {
+      "id": "intel-gpu-d270",
+      "rank": 6,
+      "category": "industry",
+      "heat": 61,
+      "velocity": 54,
+      "raw_heat": 47,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Intel readies D270",
+      "bubble_meta": "H61 · 20 HN · 1/5",
+      "headline": "Intel says D270 GPU software is ready",
+      "why_it_matters": "Intel says software supports evolving AI models.",
+      "plain_headline": "Intel says D270 GPU software is ready.",
+      "key_metric": "20 HN · 5 cmt",
+      "detail": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f89281e1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Intel GPU D270: Software Ready for Evolving AI",
+          "publisher": "Intel",
+          "family": "community",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "metric_label": "20 pts · 5 cmt"
+        }
+      ],
+      "plain_summary": "Intel says D270 GPU software is ready for evolving AI models."
+    },
+    {
+      "id": "hf-model-7",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 57,
+      "velocity": 40,
+      "raw_heat": 71,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "ISTA ships Nano",
+      "bubble_meta": "H57 · 261 HF · 1/5",
+      "headline": "ISTA-DASLab posts NemoChonk Nano GGUF",
+      "why_it_matters": "ISTA-DASLab ships NemoChonk preview as GGUF.",
+      "plain_headline": "ISTA-DASLab posts NemoChonk Nano GGUF.",
+      "key_metric": "261 HF likes",
+      "detail": "image-text-to-text · gguf · 325,572 dl",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4ee20bc8"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+          "metric_label": "261 · trend 197"
+        }
+      ],
+      "plain_summary": "ISTA-DASLab's NemoChonk Nano preview ships as GGUF."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-hf-model-ideogram-ai-1",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "metric_label": "1844 · trend 168",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "cluster_id": "c_4f63f94d"
+    },
+    {
+      "id": "amb-hf-model-zyphra-zono-2",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Zyphra/ZONOS3-Small",
+      "metric_label": "240 · trend 166",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+      "cluster_id": "c_617f07ba"
+    },
+    {
+      "id": "amb-hf-model-mistralai-n-3",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "metric_label": "1038 · trend 158",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "cluster_id": "c_65914e02"
+    },
+    {
+      "id": "amb-hf-model-unsloth-qwe-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: unsloth/Qwen4-35B-A3B-GGUF",
+      "metric_label": "4888 · trend 230",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "cluster_id": "c_712274c2"
+    },
+    {
+      "id": "amb-hf-model-facebook-ac-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: facebook/ActionMeshV2",
+      "metric_label": "339 · trend 183",
+      "url": "https://huggingface.co/facebook/ActionMeshV2",
+      "cluster_id": "c_718aa975"
+    },
+    {
+      "id": "amb-hf-model-black-fores-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: black-forest-labs/flux-3-image-klein-comfy",
+      "metric_label": "5977 · trend 187",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+      "cluster_id": "c_76151004"
+    },
+    {
+      "id": "amb-hf-model-fermionrese-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: FermionResearch/Neutrino-2",
+      "metric_label": "562 · trend 478",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "cluster_id": "c_7cec14a4"
+    },
+    {
+      "id": "amb-hf-model-zai-org-glm-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: zai-org/GLM-5.4",
+      "metric_label": "988 · trend 822",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "cluster_id": "c_89deb963"
+    },
+    {
+      "id": "amb-hf-model-neuphonic-n-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: neuphonic/neutts-mini-1",
+      "metric_label": "385 · trend 250",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "cluster_id": "c_8abb4a7a"
+    },
+    {
+      "id": "amb-hf-model-inclusionai-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: inclusionAI/Ling-3.3-flash",
+      "metric_label": "392 · trend 351",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "cluster_id": "c_a437e965"
+    },
+    {
+      "id": "amb-hf-model-ista-daslab-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "metric_label": "543 · trend 370",
+      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "cluster_id": "c_aa1733be"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "unsloth Muse-Glimmer 30B",
+      "note": "Unsloth ships Muse-Glimmer GGUF for image tasks.",
+      "metric": "1.0k HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "detail": "image-text-to-text · transformers · 3,483,991 dl",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_acdab0c4"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "ReSink hybrid LLM paper",
+      "note": "ReSink ties retained states to repetition loops.",
+      "metric": "77 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.32186",
+      "detail": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_34d3636e"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "NVIDIA Nemotron Cascade 3",
+      "note": "NVIDIA ships Nemotron Cascade for text generation.",
+      "metric": "1.2k HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "detail": "text-generation · transformers · 20,602 dl",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b3cb19dd"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "4.1k",
+      "note": "ZeroGPU space runs Wan 2.2 faster.",
+      "plain_note": "ZeroGPU space speeds up Wan 2.2.",
+      "source_label": "HF · Dec 27",
+      "category": "opensource",
+      "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+      "detail": "ZeroGPU Hugging Face space runs Wan 2.2 faster.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3044f5e5"
+        ]
+      }
+    }
+  ]
+}

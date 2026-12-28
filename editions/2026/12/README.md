@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**26 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**27 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 52 (Dec 21 – Dec 26) — 6 editions
+## Week 52 (Dec 21 – Dec 27) — 7 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="27/README.md"><strong>2026-12-27</strong></a><br>Ed. #057</td>
+      <td align="center"><a href="27/linkedin.png"><img src="27/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-27"></a></td>
+      <td align="center"><a href="27/edition.png"><img src="27/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-27"></a></td>
+      <td><strong>Frontier AI reaches laptop open models 11 months later</strong><br>Pulse <strong>81</strong> (HEATED) · OPEN-WEIGHTS WAVE<br><a href="27/README.md">Day Briefing</a> · <a href="27/linkedin.png">LinkedIn PNG</a> · <a href="27/edition.png">Broadsheet PNG</a> · <a href="27/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="26/README.md"><strong>2026-12-26</strong></a><br>Ed. #056</td>
       <td align="center"><a href="26/linkedin.png"><img src="26/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-26"></a></td>
