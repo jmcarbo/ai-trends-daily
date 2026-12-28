@@ -54,20 +54,60 @@ from common import (  # noqa: E402
 )
 
 
-def _recent_radar_urls(before_date: str, lookback_days: int = 10) -> set[str]:
-    """Collect URLs already featured in recent Builder Radar cards to avoid multi-day repeats."""
+def _norm_url(url: str) -> str:
+    """Normalize a URL for dedup (case-insensitive scheme/host, no trailing slash or fragment)."""
+    raw = str(url or "").strip()
+    if not raw:
+        return ""
+    try:
+        p = urllib.parse.urlsplit(raw)
+    except ValueError:
+        return raw
+    if not p.scheme or not p.netloc:
+        return raw
+    return urllib.parse.urlunsplit((p.scheme.lower(), p.netloc.lower(), p.path.rstrip("/"), p.query, ""))
+
+
+def _featured_keys(doc: dict[str, Any]) -> tuple[set[str], set[str]]:
+    """Collect (normalized_urls, cluster_ids) featured in an edition's trends + radar."""
+    cids: set[str] = set()
     urls: set[str] = set()
+    for t in doc.get("trends") or []:
+        for cid in (t.get("provenance") or {}).get("cluster_ids") or []:
+            if cid:
+                cids.add(str(cid))
+        for s in t.get("sources") or []:
+            u = _norm_url(s.get("url") or "")
+            if u:
+                urls.add(u)
+        u = _norm_url(t.get("url") or "")
+        if u:
+            urls.add(u)
+    for r in doc.get("radar") or []:
+        for cid in (r.get("provenance") or {}).get("cluster_ids") or []:
+            if cid:
+                cids.add(str(cid))
+        u = _norm_url(r.get("url") or "")
+        if u:
+            urls.add(u)
+    return urls, cids
+
+
+def _recent_featured(before_date: str, lookback_days: int = 10) -> tuple[set[str], set[str]]:
+    """Return (normalized_urls, cluster_ids) already featured in recent committed editions."""
+    urls: set[str] = set()
+    cids: set[str] = set()
     cutoff = (dt.date.fromisoformat(before_date) - dt.timedelta(days=lookback_days)).isoformat()
     for day, path in list_committed_editions():
         if cutoff <= day < before_date:
             try:
                 doc = json.loads(path.read_text(encoding="utf-8"))
-                for r in doc.get("radar") or []:
-                    if r.get("url"):
-                        urls.add(str(r["url"]))
             except Exception:
                 continue
-    return urls
+            u, c = _featured_keys(doc)
+            urls |= u
+            cids |= c
+    return urls, cids
 
 
 def _live_sig_metric(sig: dict[str, Any]) -> tuple[str, str]:
@@ -131,15 +171,31 @@ def _live_why_it_matters(cluster: dict[str, Any], is_hero: bool) -> str:
     return out
 
 
-def _extract_live_figure(clusters: list[dict[str, Any]], day: str, used_urls: set[str]) -> dict[str, Any]:
+def _extract_live_figure(
+    clusters: list[dict[str, Any]],
+    day: str,
+    used_urls: set[str],
+    used_cids: set[str] | None = None,
+    recent_urls: set[str] | None = None,
+    recent_cids: set[str] | None = None,
+) -> dict[str, Any]:
     d = dt.date.fromisoformat(day)
     day_lbl = f"{d.strftime('%b')} {d.day}"
     money_re = re.compile(r"\$\d+(?:\.\d+)?[BMKT]\b")
+    used_urls_norm = {_norm_url(u) for u in used_urls}
+    excluded_cids = {str(c) for c in (used_cids or set())}
+    excluded_cids |= {str(c) for c in (recent_cids or set())}
+    excluded_urls = used_urls_norm | {_norm_url(u) for u in (recent_urls or set())}
+
+    def _skip(c: dict[str, Any]) -> bool:
+        if str(c.get("cluster_id") or "") in excluded_cids:
+            return True
+        return any(_norm_url(s.get("url") or "") in excluded_urls for s in (c.get("signals") or []))
 
     # 1. Real monetary figure from lab/press/HN clusters
     for c in clusters[:20]:
         sig0 = c["signals"][0]
-        if sig0["source"] in ("gh_repos", "gh_archive") or sig0["url"] in used_urls:
+        if sig0["source"] in ("gh_repos", "gh_archive") or _skip(c):
             continue
         title = backfill.strip_hn_chrome(c["canonical_title"])
         m = money_re.search(title)
@@ -165,7 +221,7 @@ def _extract_live_figure(clusters: list[dict[str, Any]], day: str, used_urls: se
             }
 
     # 2. Highest-scored HN story of the day
-    hn_clusters = [c for c in clusters if any(s["source"] in ("hn_top", "hn_recent") for s in c["signals"])]
+    hn_clusters = [c for c in clusters if not _skip(c) and any(s["source"] in ("hn_top", "hn_recent") for s in c["signals"])]
     if hn_clusters:
         top_hn = max(hn_clusters, key=lambda c: int((c["signals"][0].get("metrics") or {}).get("points") or 0))
         sig = top_hn["signals"][0]
@@ -189,7 +245,7 @@ def _extract_live_figure(clusters: list[dict[str, Any]], day: str, used_urls: se
             }
 
     # 3. Highest-liked Hugging Face model/space or GitHub repo
-    hf_models = [c for c in clusters if any(s["source"] in ("hf_models", "hf_trending") for s in c["signals"])]
+    hf_models = [c for c in clusters if not _skip(c) and any(s["source"] in ("hf_models", "hf_trending") for s in c["signals"])]
     if hf_models:
         top_m = max(hf_models, key=lambda c: int((c["signals"][0].get("metrics") or {}).get("likes") or 0))
         sig = top_m["signals"][0]
@@ -208,7 +264,7 @@ def _extract_live_figure(clusters: list[dict[str, Any]], day: str, used_urls: se
             "provenance": {"origin": "feeds", "cluster_ids": [top_m["cluster_id"]]},
         }
 
-    c0 = clusters[0]
+    c0 = next((c for c in clusters if not _skip(c)), clusters[0])
     sig0 = c0["signals"][0]
     return {
         "slot": "figure",
@@ -272,24 +328,52 @@ def curate_live_edition(
 
     ranked_pool = sorted(candidates, key=_rank_key, reverse=True)
 
-    # Select up to 7 diverse trends (cap any single pillar at 2 when pool is broad)
+    recent_urls, recent_cids = _recent_featured(edition_date)
+
+    def _cluster_urls(c: dict[str, Any]) -> set[str]:
+        return {
+            u
+            for u in (_norm_url(s.get("url") or "") for s in (c.get("signals") or []))
+            if u
+        }
+
+    def _cluster_is_recent(c: dict[str, Any]) -> bool:
+        if str(c.get("cluster_id") or "") in recent_cids:
+            return True
+        return bool(_cluster_urls(c) & recent_urls)
+
+    # Select up to 7 diverse trends (cap any single pillar at 2 when pool is broad),
+    # preferring stories not already featured in the last few editions.
     selected: list[dict[str, Any]] = []
     cat_counts: Counter[str] = Counter()
     used_cids: set[str] = set()
-    for cap in (2, 3, 7):
-        for c in ranked_pool:
+    used_urls_today: set[str] = set()
+
+    def _fill_trends(pool: list[dict[str, Any]]) -> None:
+        nonlocal used_urls_today
+        for cap in (2, 3, 7):
+            for c in pool:
+                if len(selected) >= 7:
+                    break
+                if c["cluster_id"] in used_cids:
+                    continue
+                cu = _cluster_urls(c)
+                if cu & used_urls_today:
+                    continue
+                cat = c["suggested_category"]
+                if cat_counts[cat] >= cap:
+                    continue
+                selected.append(c)
+                cat_counts[cat] += 1
+                used_cids.add(c["cluster_id"])
+                used_urls_today |= cu
             if len(selected) >= 7:
                 break
-            if c["cluster_id"] in used_cids:
-                continue
-            cat = c["suggested_category"]
-            if cat_counts[cat] >= cap:
-                continue
-            selected.append(c)
-            cat_counts[cat] += 1
-            used_cids.add(c["cluster_id"])
-        if len(selected) >= 7:
-            break
+
+    fresh_pool = [c for c in ranked_pool if not _cluster_is_recent(c)]
+    _fill_trends(fresh_pool)
+    if len(selected) < 7:
+        _fill_trends(ranked_pool)
 
     # Descending heat curve
     lead_raw = float(selected[0].get("raw_heat", 82))
@@ -414,9 +498,11 @@ def curate_live_edition(
             t_obj["plain_summary"] = plain_sum
         trends.append(t_obj)
 
-    # Ambient signals (up to 11 runner-ups)
+    # Ambient signals (up to 11 runner-ups), also preferring fresh stories
+    fresh_ids = {c["cluster_id"] for c in fresh_pool}
+    ambient_pool = fresh_pool + [c for c in ranked_pool if c["cluster_id"] not in fresh_ids]
     ambient: list[dict[str, Any]] = []
-    for c in ranked_pool:
+    for c in ambient_pool:
         if len(ambient) >= 11:
             break
         if c["cluster_id"] in used_cids:
@@ -436,23 +522,46 @@ def curate_live_edition(
                 "cluster_id": c["cluster_id"],
             }
         )
+        used_cids.add(c["cluster_id"])
+        used_urls_today |= _cluster_urls(c)
 
-    # Builder Radar: 4 distinct slots ['repo', 'paper', 'model', 'figure'] avoiding recent repeats
-    recent_urls = _recent_radar_urls(edition_date)
-    used_today: set[str] = set()
+    # Builder Radar: 4 distinct slots ['repo', 'paper', 'model', 'figure'], never
+    # repeating an item already shown in today's trends/ambient or recent editions.
+    used_today: set[str] = set(used_urls_today)
+    used_cids_today: set[str] = set(used_cids)
 
     def _pick(sources_pref: tuple[str, ...]) -> dict[str, Any]:
-        for avoid_recent in (True, False):
-            for c in clusters:
-                u = c["signals"][0]["url"]
-                if u in used_today or (avoid_recent and u in recent_urls):
-                    continue
-                if any(s["source"] in sources_pref for s in c["signals"]):
-                    return c
+        def _ok(c: dict[str, Any], avoid_recent: bool) -> bool:
+            if str(c.get("cluster_id") or "") in used_cids_today:
+                return False
+            cu = _cluster_urls(c)
+            if cu & used_today:
+                return False
+            if avoid_recent and (str(c.get("cluster_id") or "") in recent_cids or (cu & recent_urls)):
+                return False
+            return True
+
         for c in clusters:
-            if c["signals"][0]["url"] not in used_today:
+            if _ok(c, True) and any(s["source"] in sources_pref for s in c["signals"]):
+                return c
+        for c in clusters:
+            if _ok(c, True):
+                return c
+        for c in clusters:
+            if _ok(c, False) and any(s["source"] in sources_pref for s in c["signals"]):
+                return c
+        for c in clusters:
+            if _ok(c, False):
                 return c
         return clusters[0]
+
+    def _mark_radar(c: dict[str, Any], s: dict[str, Any]) -> None:
+        nonlocal used_today
+        used_cids_today.add(str(c.get("cluster_id") or ""))
+        used_today |= _cluster_urls(c)
+        u = _norm_url(s.get("url") or "")
+        if u:
+            used_today.add(u)
 
     def _clean_title(name: str, fallback: str) -> str:
         n = (name or "").strip()
@@ -466,25 +575,27 @@ def curate_live_edition(
 
     c_repo = _pick(("gh_repos", "gh_archive"))
     s_repo = next((s for s in c_repo["signals"] if s["source"] in ("gh_repos", "gh_archive")), c_repo["signals"][0])
-    used_today.add(s_repo["url"])
+    _mark_radar(c_repo, s_repo)
     repo_note = backfill.smart_trim(backfill._sig_desc(s_repo) or backfill.strip_hn_chrome(c_repo["canonical_title"]), 54, 9)
     if repo_note and not repo_note.endswith("."):
         repo_note += "."
 
     c_paper = _pick(("hf_papers", "arxiv_rss"))
     s_paper = next((s for s in c_paper["signals"] if s["source"] in ("hf_papers", "arxiv_rss")), c_paper["signals"][0])
-    used_today.add(s_paper["url"])
+    _mark_radar(c_paper, s_paper)
     paper_note = backfill.smart_trim(backfill._sig_desc(s_paper) or "Highlighted research paper on Hugging Face.", 54, 9)
     if paper_note and not paper_note.endswith("."):
         paper_note += "."
 
     c_model = _pick(("hf_models", "hf_trending"))
     s_model = next((s for s in c_model["signals"] if s["source"] in ("hf_models", "hf_trending")), c_model["signals"][0])
-    used_today.add(s_model["url"])
+    _mark_radar(c_model, s_model)
     model_name = backfill.strip_hn_chrome(s_model["title"]).split(":", 1)[0].replace("HF Model ", "").replace("HF Space ", "").strip()
     model_note = backfill.smart_trim(_live_why_it_matters(c_model, is_hero=False), 54, 9)
 
-    fig_card = _extract_live_figure(clusters, edition_date, used_today)
+    fig_card = _extract_live_figure(
+        clusters, edition_date, used_today, used_cids_today, recent_urls, recent_cids
+    )
 
     radar = [
         {

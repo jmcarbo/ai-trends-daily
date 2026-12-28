@@ -39,11 +39,26 @@ from common import (  # noqa: E402
 
 E = html.escape
 COMPOUND_RE = re.compile(r"([A-Za-z0-9]+(?:-[A-Za-z0-9]+)+)")
+SLASH_BREAK_RE = re.compile(r"/(?=\S)")
+NB_MAX_CHARS = 16
 
 
 def keep_compounds(text: str) -> str:
-    """Escape text and keep hyphenated compounds (AI-assisted, LLM-built) on one line."""
-    return COMPOUND_RE.sub(r'<span class="nb">\1</span>', E(text))
+    """Escape text and keep short hyphenated compounds (AI-assisted, LLM-built) on one line.
+
+    Long hyphenated slugs such as 'OpenEvals/local-llm-leaderboard' must stay breakable
+    so they cannot overflow the fixed-width 4:5 poster and fail the L1 safe-frame gate.
+    Slashes also get a <wbr> break opportunity for path-like names.
+    """
+    escaped = SLASH_BREAK_RE.sub("/<wbr>", E(text))
+
+    def _wrap(match: re.Match[str]) -> str:
+        token = match.group(1)
+        if len(token) > NB_MAX_CHARS:
+            return token
+        return f'<span class="nb">{token}</span>'
+
+    return COMPOUND_RE.sub(_wrap, escaped)
 
 
 def format_short_date(edition_date: str) -> str:
@@ -205,6 +220,9 @@ html, body {
   overflow: hidden;
 }
 .nb { white-space: nowrap; }
+.li-hero-headline, .li-hero-why, .li-row-headline, .li-row-why, .li-stat-note {
+  overflow-wrap: anywhere;
+}
 
 /* BAND 1: Swiss Top Rule & Masthead */
 .li-masthead {

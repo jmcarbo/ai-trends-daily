@@ -275,6 +275,36 @@ class TestAiTrendsDailyRepo(unittest.TestCase):
         self.assertIn("Engineered by JM Carbo-Arnau, distilled by Neon.", html_out)
         self.assertNotIn("<script", html_out.lower())
         self.assertIn("Content-Security-Policy", html_out)
+        self.assertIn("overflow-wrap: anywhere", html_out)
+
+    def test_keep_compounds_only_nowraps_short_tokens_and_breaks_slashes(self) -> None:
+        short = render_linkedin.keep_compounds("AI-assisted LLM-built tooling")
+        self.assertIn('<span class="nb">AI-assisted</span>', short)
+        self.assertIn('<span class="nb">LLM-built</span>', short)
+        long_slug = render_linkedin.keep_compounds("HF Space: OpenEvals/local-llm-leaderboard.")
+        self.assertNotIn('<span class="nb">local-llm-leaderboard</span>', long_slug)
+        self.assertIn("OpenEvals/<wbr>local-llm-leaderboard.", long_slug)
+
+    def test_linkedin_long_hf_slug_hero_stays_inside_safe_frame(self) -> None:
+        """Regression: HF Space/Dataset slugs must wrap instead of breaching the L1 safe frame."""
+        try:
+            import playwright.sync_api  # noqa: F401
+        except Exception:
+            self.skipTest("playwright unavailable")
+        ed = make_fixture_edition()
+        ed["trends"][0]["plain_headline"] = "HF Space: OpenEvals/local-llm-leaderboard."
+        ed["trends"][0]["plain_summary"] = "Trending HuggingFace space (OpenEvals/local-llm-leaderboard)."
+        ed["trends"][1]["plain_headline"] = "HF Dataset: aimar00/OpenFrontier-10K."
+        ed["trends"][1]["plain_summary"] = "Trending HuggingFace dataset (aimar00/OpenFrontier-10K)."
+        with tempfile.TemporaryDirectory() as td:
+            html_path = Path(td) / "card.html"
+            png_path = Path(td) / "card.png"
+            html_path.write_text(render_linkedin.render_linkedin_html(ed), encoding="utf-8")
+            render_linkedin.export_linkedin_png(html_path, png_path)
+            audit = verify.run_linkedin_browser_audit(html_path, png_path)
+            self.assertEqual(audit.get("l1Errors"), [])
+            self.assertEqual(audit.get("l2Errors"), [])
+            self.assertGreaterEqual(round(float(audit.get("minFont") or 0)), 26)
 
     def test_linkedin_card_fits_long_ideas(self) -> None:
         """The 4:5 card must render full mover sentences without clipping on long copy."""
@@ -348,8 +378,69 @@ class TestAiTrendsDailyRepo(unittest.TestCase):
                 start=1,
             )
         ]
+        # Keep the $2.4B figure available for Radar and add fresh Radar candidates.
+        clusters[3]["raw_heat"] = 30
+        for k in range(15):
+            cat = ("models", "research", "industry", "agents", "opensource")[k % 5]
+            title = f"Fresh AI development {k} ships open tooling"
+            clusters.append(
+                {
+                    "cluster_id": f"c_high_{k}",
+                    "canonical_title": title,
+                    "raw_heat": 80 - k,
+                    "raw_velocity": 70 - k,
+                    "families": ["press"],
+                    "family_count": 1,
+                    "signal_count": 1,
+                    "suggested_category": cat,
+                    "signals": [
+                        {
+                            "signal_id": f"s_high_{k}",
+                            "source": "rss_verge_ai",
+                            "family": "press",
+                            "title": title,
+                            "url": f"https://example.com/fresh-{k}",
+                            "ts": "2026-12-02T07:00:00Z",
+                            "metric_label": "Press report",
+                            "metrics": {},
+                            "snippet": "Fresh open-source AI tooling shipped by a research team today.",
+                        }
+                    ],
+                }
+            )
+        radar_candidates = [
+            ("c_radar_repo", "fresh-radar/repo-agent: Open agent toolkit", "opensource", "gh_repos", "code", "https://github.com/fresh-radar/repo-agent", {"stars": 900, "full_name": "fresh-radar/repo-agent"}, "Fresh open agent toolkit for local coding workflows."),
+            ("c_radar_paper", "FreshBench: Long-horizon robotics eval", "research", "hf_papers", "research", "https://huggingface.co/papers/2612.09999", {"upvotes": 61}, "New benchmark evaluates long-horizon robotics agents."),
+            ("c_radar_model", "HF Model: fresh-lab/Fresh-7B-Instruct", "models", "hf_models", "code", "https://huggingface.co/fresh-lab/Fresh-7B-Instruct", {"likes": 700}, "Compact open-weights instruction model from fresh-lab."),
+        ]
+        for cid, title, cat, src, fam, url, metrics, desc in radar_candidates:
+            clusters.append(
+                {
+                    "cluster_id": cid,
+                    "canonical_title": title,
+                    "raw_heat": 30,
+                    "raw_velocity": 40,
+                    "families": [fam],
+                    "family_count": 1,
+                    "signal_count": 1,
+                    "suggested_category": cat,
+                    "signals": [
+                        {
+                            "signal_id": f"s_{cid}",
+                            "source": src,
+                            "family": fam,
+                            "title": title,
+                            "url": url,
+                            "ts": "2026-12-02T07:00:00Z",
+                            "metric_label": "Radar candidate",
+                            "metrics": metrics,
+                            "snippet": desc,
+                        }
+                    ],
+                }
+            )
         raw_doc = {"generated_at": "2026-12-02T07:30:00Z", "window_hours": 48, "clusters": clusters}
-        fetch_log = {"summary": {"ok": 20, "degraded": 1, "unavailable": 2, "unavailable_names": ["reddit_ml", "reddit_localllama"], "total_raw_signals": 180, "total_clusters": 6}}
+        fetch_log = {"summary": {"ok": 20, "degraded": 1, "unavailable": 2, "unavailable_names": ["reddit_ml", "reddit_localllama"], "total_raw_signals": 180, "total_clusters": len(clusters)}}
 
         with tempfile.TemporaryDirectory() as td:
             old_env = os.environ.get("AI_TRENDS_REPO_ROOT")
@@ -368,6 +459,136 @@ class TestAiTrendsDailyRepo(unittest.TestCase):
                 self.assertTrue(ok_d, rep_d)
                 self.assertTrue(ok_l, rep_l)
                 self.assertEqual(ed["radar"][3]["big_figure"], "$2.4B")
+
+                # No story may appear in both trends/ambient and Radar (or twice in Radar).
+                main_urls = {s["url"] for t in ed["trends"] for s in t.get("sources", [])}
+                main_urls |= {a["url"] for a in ed.get("ambient_signals", [])}
+                main_cids = {
+                    cid
+                    for t in ed["trends"]
+                    for cid in (t.get("provenance") or {}).get("cluster_ids", [])
+                }
+                main_cids |= {a["cluster_id"] for a in ed.get("ambient_signals", [])}
+                radar_urls = {r["url"] for r in ed["radar"]}
+                radar_cids = {
+                    cid
+                    for r in ed["radar"]
+                    for cid in (r.get("provenance") or {}).get("cluster_ids", [])
+                }
+                self.assertEqual(len(radar_urls), 4)
+                self.assertFalse(main_urls & radar_urls, main_urls & radar_urls)
+                self.assertFalse(main_cids & radar_cids, main_cids & radar_cids)
+            finally:
+                if old_env is None:
+                    os.environ.pop("AI_TRENDS_REPO_ROOT", None)
+                else:
+                    os.environ["AI_TRENDS_REPO_ROOT"] = old_env
+
+    def test_generate_daily_avoids_repeating_recent_stories(self) -> None:
+        """A story featured in a recent edition must not be featured again."""
+        clusters = []
+        for i in range(30):
+            cat = ("models", "research", "industry", "agents", "opensource")[i % 5]
+            title = f"Fresh AI milestone {i} reaches developers"
+            clusters.append(
+                {
+                    "cluster_id": f"c_fresh_{i}",
+                    "canonical_title": title,
+                    "raw_heat": 80 - i * 2,
+                    "raw_velocity": 70,
+                    "families": ["press"],
+                    "family_count": 1,
+                    "signal_count": 1,
+                    "suggested_category": cat,
+                    "signals": [
+                        {
+                            "signal_id": f"s_fresh_{i}",
+                            "source": "rss_verge_ai",
+                            "family": "press",
+                            "title": title,
+                            "url": f"https://example.com/fresh-news-{i}",
+                            "ts": "2026-12-02T07:00:00Z",
+                            "metric_label": "Press report",
+                            "metrics": {},
+                            "snippet": "New AI milestone reached by an open research team.",
+                        }
+                    ],
+                }
+            )
+        old_url = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
+        old_title = "HF Space: OpenEvals/local-llm-leaderboard"
+        clusters.insert(
+            0,
+            {
+                "cluster_id": "c_old_openevals",
+                "canonical_title": old_title,
+                "raw_heat": 95,
+                "raw_velocity": 90,
+                "families": ["code"],
+                "family_count": 1,
+                "signal_count": 1,
+                "suggested_category": "opensource",
+                "signals": [
+                    {
+                        "signal_id": "s_old_openevals",
+                        "source": "hf_trending",
+                        "family": "code",
+                        "title": old_title,
+                        "url": old_url,
+                        "ts": "2026-12-02T07:00:00Z",
+                        "metric_label": "1.2k HF likes",
+                        "metrics": {"likes": 1200},
+                        "snippet": "Trending HuggingFace space.",
+                    }
+                ],
+            },
+        )
+        raw_doc = {"generated_at": "2026-12-02T07:30:00Z", "window_hours": 48, "clusters": clusters}
+        fetch_log = {"summary": {"ok": 20, "degraded": 0, "unavailable": 0, "total_raw_signals": 21, "total_clusters": len(clusters)}}
+        prior = {
+            "edition_date": "2026-12-01",
+            "edition_number": 1,
+            "trends": [
+                {
+                    "id": "openevals-local-llm-leaderboard-trends",
+                    "rank": 1,
+                    "category": "opensource",
+                    "heat": 90,
+                    "velocity": 85,
+                    "headline": "OpenEvals local LLM leaderboard trends",
+                    "why_it_matters": "Trending Hugging Face leaderboard space.",
+                    "provenance": {"origin": "feeds", "cluster_ids": ["c_old_openevals"]},
+                    "sources": [{"url": old_url}],
+                }
+            ],
+            "radar": [],
+        }
+        with tempfile.TemporaryDirectory() as td:
+            old_env = os.environ.get("AI_TRENDS_REPO_ROOT")
+            os.environ["AI_TRENDS_REPO_ROOT"] = td
+            try:
+                prior_path = Path(td) / "editions/2026/12/01/edition.json"
+                prior_path.parent.mkdir(parents=True, exist_ok=True)
+                prior_path.write_text(json.dumps(prior), encoding="utf-8")
+
+                ed = generate_daily.curate_live_edition(raw_doc, fetch_log, edition_date="2026-12-02")
+                featured_urls = {s["url"] for t in ed["trends"] for s in t.get("sources", [])}
+                featured_urls |= {a["url"] for a in ed.get("ambient_signals", [])}
+                featured_urls |= {r["url"] for r in ed["radar"]}
+                featured_cids = {
+                    cid
+                    for t in ed["trends"]
+                    for cid in (t.get("provenance") or {}).get("cluster_ids", [])
+                }
+                featured_cids |= {a["cluster_id"] for a in ed.get("ambient_signals", [])}
+                featured_cids |= {
+                    cid
+                    for r in ed["radar"]
+                    for cid in (r.get("provenance") or {}).get("cluster_ids", [])
+                }
+                self.assertNotIn(old_url, featured_urls)
+                self.assertNotIn("c_old_openevals", featured_cids)
+                self.assertNotIn("OpenEvals", ed["masthead"]["tagline"])
             finally:
                 if old_env is None:
                     os.environ.pop("AI_TRENDS_REPO_ROOT", None)

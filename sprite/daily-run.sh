@@ -10,7 +10,7 @@
 #     git state, and halts loudly on pending/ambiguous markers.
 #
 # Usage:
-#   bash sprite/daily-run.sh [--date YYYY-MM-DD] [--dry-run] [--force] \
+#   bash sprite/daily-run.sh [--date YYYY-MM-DD] [--from-run DIR] [--dry-run] [--force] \
 #     [--visibility PUBLIC|CONNECTIONS] [--skip-generate] [--skip-polish] \
 #     [--skip-push] [--skip-publish] [--skip-pull] [--skip-live-check]
 set -euo pipefail
@@ -21,6 +21,7 @@ cd "$REPO_DIR"
 
 # Parse CLI flags BEFORE acquiring lock so --help / bad flags return immediately.
 TARGET_DATE=""
+FROM_RUN_DIR=""
 DRY_RUN=0
 FORCE=0
 VISIBILITY_OVERRIDE=""
@@ -35,6 +36,10 @@ while [ $# -gt 0 ]; do
   case "$1" in
     --date)
       TARGET_DATE="${2:?--date requires YYYY-MM-DD}"
+      shift 2
+      ;;
+    --from-run)
+      FROM_RUN_DIR="${2:?--from-run requires a directory}"
       shift 2
       ;;
     --visibility)
@@ -159,6 +164,12 @@ fi
 if [ "$DRY_RUN" -eq 0 ] && [ "$SKIP_PUSH" -eq 1 ] && [ "$SKIP_PUBLISH" -eq 0 ] && [ "$SKIP_LIVE_CHECK" -eq 0 ]; then
   echo "ERROR: --skip-push with live publish would wait for an unpublished Pages URL. Pass --skip-live-check explicitly for staging." >&2
   exit 2
+fi
+if [ -n "$FROM_RUN_DIR" ]; then
+  if [ ! -f "$FROM_RUN_DIR/raw_signals.json" ] || [ ! -f "$FROM_RUN_DIR/fetch-log.json" ]; then
+    echo "ERROR: --from-run '$FROM_RUN_DIR' must contain raw_signals.json and fetch-log.json" >&2
+    exit 2
+  fi
 fi
 
 PY="$REPO_DIR/.venv/bin/python"
@@ -367,7 +378,12 @@ fi
 # Step 1: Generate, optionally polish via OpenCode + Ollama Cloud, verify (14 gates), audit, and test.
 if [ "$SKIP_GENERATE" -eq 0 ]; then
   echo "[1/4] Generating daily edition for $DAY..."
-  "$PY" scripts/generate_daily.py --date "$DAY" --force
+  GEN_ARGS=(scripts/generate_daily.py --date "$DAY" --force)
+  if [ -n "$FROM_RUN_DIR" ]; then
+    echo "[1/4] Reusing saved signals from $FROM_RUN_DIR"
+    GEN_ARGS+=(--from-run "$FROM_RUN_DIR")
+  fi
+  "$PY" "${GEN_ARGS[@]}"
   if [ "$SKIP_POLISH" -eq 0 ] && [ -n "${OLLAMA_API_BASE:-}" ]; then
     if command -v opencode >/dev/null 2>&1; then
       node scripts/polish_with_opencode.mjs --date "$DAY" --model "$POLISH_MODEL" --python "$PY"
