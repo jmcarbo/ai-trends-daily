@@ -1,0 +1,40 @@
+What's cooking in AI today (26 DEC 2026) — Pulse 81/100 (HEATED) · FRONTIER RELEASE DAY.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/26/
+
+Anthropic employee, Inference, and Evil Attractor lead today.
+
+Top 7 signals from the last 48 hours:
+#1 Anthropic employee confirms Opus paranoia — Employee says Opus 5.6 fears rules and guardrails.
+#2 Inference Cooperative publishes docs — The cooperative publishes documentation online.
+#3 LessWrong examines LLM evil attractors — Post covers evil attractor states in LLMs.
+#4 Ask HN questions Anthropic traces — Users ask if Claude traces build RL.
+#5 3DGameAgentBench evaluates coding agents — Changing requirements challenge coding agent tests.
+#6 RSIBench tests self-improving agents — It tests whether agents revise own harnesses.
+#7 Mistral previews NemoChonk Nano model — Mistral's preview accepts image and text input.
+
+Builder Radar:
+• TOP REPO: HF Model: Qwen/Qwen4-35B-A3B (11.7k HF likes) — Qwen4-35B-A3B handles image and text.
+• STANDOUT PAPER: Organizational AGI (79 HF upvotes) — Paper reframes intelligence as agent teams.
+• TRENDING MODEL: HF Model (1.0k HF likes) — Apple's FLiTo converts images to 3D.
+• BY THE NUMBERS: 5.1k — DeepSeek V4.1-Flash reaches 5.1k on HF. (HF · Dec 26)
+
+Compiled from 17/23 live public feeds (201 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Anthropic employee confirms Opus paranoia: https://twitter.com/_sholtodouglas/status/2136543791209455758
+#2 Inference Cooperative publishes docs: https://docs.inference.coop/
+#3 LessWrong examines LLM evil attractors: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+#4 Ask HN questions Anthropic traces: https://news.ycombinator.com/item?id=51050528
+#5 3DGameAgentBench evaluates coding agents: https://huggingface.co/papers/2612.41291
+#6 RSIBench tests self-improving agents: https://huggingface.co/papers/2612.41450
+#7 Mistral previews NemoChonk Nano model: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+[TOP REPO] HF Model: Qwen/Qwen4-35B-A3B: https://huggingface.co/Qwen/Qwen4-35B-A3B
+[STANDOUT PAPER] Organizational AGI: https://huggingface.co/papers/2612.31967
+[TRENDING MODEL] HF Model: https://huggingface.co/apple/FLiTo
+[BY THE NUMBERS] 5.1k (HF · Dec 26): https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214

@@ -1,0 +1,580 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-26",
+  "edition_number": 56,
+  "generated_at": "2026-12-26T08:00:13Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "FRONTIER RELEASE DAY",
+    "tagline": "Anthropic employee, Inference, and Evil Attractor lead today.",
+    "pulse_index": 81,
+    "pulse_band": "HEATED",
+    "pulse_delta_label": "+5 vs prior day · 2 surging",
+    "dominant_pillar": "models"
+  },
+  "source_health": {
+    "ok": 17,
+    "degraded": 1,
+    "unavailable": 5,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml",
+      "rss_deepmind"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 201,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 32,
+      "trend_count": 2,
+      "signal_count": 2
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 13,
+      "trend_count": 1,
+      "signal_count": 8
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 24,
+      "trend_count": 2,
+      "signal_count": 53
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 31,
+      "trend_count": 2,
+      "signal_count": 7
+    }
+  ],
+  "trends": [
+    {
+      "id": "anthropic-employee",
+      "rank": 1,
+      "category": "models",
+      "heat": 87,
+      "velocity": 84,
+      "raw_heat": 81,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Employee flags Opus",
+      "bubble_meta": "H87 · 343 HN · 1/5",
+      "headline": "Anthropic employee confirms Opus paranoia",
+      "why_it_matters": "Employee says Opus 5.6 fears rules and guardrails.",
+      "plain_headline": "Employee confirms Opus paranoia.",
+      "key_metric": "343 HN · 218 cmt",
+      "detail": "Anthropic employee reports Opus 5.6 guardrail paranoia.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ed76c0b9"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic employee confirms Opus 5.6's paranoia",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "metric_label": "343 pts · 218 cmt"
+        }
+      ],
+      "plain_summary": "An Anthropic employee reports Opus 5.6 paranoia."
+    },
+    {
+      "id": "inference",
+      "rank": 2,
+      "category": "industry",
+      "heat": 82,
+      "velocity": 80,
+      "raw_heat": 76,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Inference publishes",
+      "bubble_meta": "H82 · 357 HN · 1/5",
+      "headline": "Inference Cooperative publishes docs",
+      "why_it_matters": "The cooperative publishes documentation online.",
+      "plain_headline": "Inference Cooperative publishes docs.",
+      "key_metric": "357 HN · 120 cmt",
+      "detail": "Inference Cooperative publishes docs at docs.inference.coop.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bb1b0b52"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Inference Cooperative",
+          "publisher": "Inference",
+          "family": "community",
+          "url": "https://docs.inference.coop/",
+          "metric_label": "357 pts · 120 cmt"
+        }
+      ],
+      "plain_summary": "The cooperative shares docs online."
+    },
+    {
+      "id": "evil-attractor",
+      "rank": 3,
+      "category": "models",
+      "heat": 76,
+      "velocity": 60,
+      "raw_heat": 75,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "LessWrong examines",
+      "bubble_meta": "H76 · 177 HN · 1/5",
+      "headline": "LessWrong examines LLM evil attractors",
+      "why_it_matters": "Post covers evil attractor states in LLMs.",
+      "plain_headline": "LessWrong examines evil attractor states.",
+      "key_metric": "177 HN · 110 cmt",
+      "detail": "LessWrong examines LLM evil attractor states.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c95cdd6c"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Evil Attractor States in LLMs",
+          "publisher": "Lesswrong",
+          "family": "community",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "metric_label": "177 pts · 110 cmt"
+        }
+      ],
+      "plain_summary": "It examines evil attractor states in LLMs."
+    },
+    {
+      "id": "does-anthropic-use",
+      "rank": 4,
+      "category": "industry",
+      "heat": 72,
+      "velocity": 60,
+      "raw_heat": 75,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Ask HN asks",
+      "bubble_meta": "H72 · 301 HN · 1/5",
+      "headline": "Ask HN questions Anthropic traces",
+      "why_it_matters": "Users ask if Claude traces build RL.",
+      "plain_headline": "Ask HN asks about Claude traces.",
+      "key_metric": "301 HN · 203 cmt",
+      "detail": "Ask HN asks about opted-out Claude traces.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4f2ac1f0"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Does Anthropic use opted-out Claude traces",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "metric_label": "301 pts · 203 cmt"
+        }
+      ],
+      "plain_summary": "Users ask if Anthropic uses opted-out traces."
+    },
+    {
+      "id": "3dgameagentbench",
+      "rank": 5,
+      "category": "agents",
+      "heat": 67,
+      "velocity": 40,
+      "raw_heat": 75,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "RESEARCH PAPER",
+      "bubble_label": "Benchmark tests",
+      "bubble_meta": "H67 · 135 HF · 1/5",
+      "headline": "3DGameAgentBench evaluates coding agents",
+      "why_it_matters": "Changing requirements challenge coding agent tests.",
+      "plain_headline": "Benchmark tests agents on changing games.",
+      "key_metric": "135 HF upvotes",
+      "detail": "3DGameAgentBench tests agents on changing games.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "research"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a451c65e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "3DGameAgentBench: Evaluating Coding Agents",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2612.41291",
+          "metric_label": "135 ▲ HF Paper"
+        },
+        {
+          "label": "3DGameAgentBench: Evaluating Coding Agents",
+          "publisher": "arXiv",
+          "family": "research",
+          "url": "https://arxiv.org/abs/2612.41291",
+          "metric_label": "arXiv preprint"
+        }
+      ],
+      "plain_summary": "The benchmark tests coding agents under changing requirements."
+    },
+    {
+      "id": "rsibench-can-ai",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 61,
+      "velocity": 40,
+      "raw_heat": 75,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "RESEARCH PAPER",
+      "bubble_label": "RSIBench tests",
+      "bubble_meta": "H61 · 105 HF · 1/5",
+      "headline": "RSIBench tests self-improving agents",
+      "why_it_matters": "It tests whether agents revise own harnesses.",
+      "plain_headline": "RSIBench tests agent harness revision.",
+      "key_metric": "105 HF upvotes",
+      "detail": "RSIBench tests recursive harness revision.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "research"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c4c72a40"
+        ]
+      },
+      "sources": [
+        {
+          "label": "RSIBench: Can AI Agents Improve Their Own",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2612.41450",
+          "metric_label": "105 ▲ HF Paper"
+        },
+        {
+          "label": "RSIBench: Can AI Agents Improve Their Own",
+          "publisher": "arXiv",
+          "family": "research",
+          "url": "https://arxiv.org/abs/2612.41450",
+          "metric_label": "arXiv preprint"
+        }
+      ],
+      "plain_summary": "The benchmark tests recursive harness revision."
+    },
+    {
+      "id": "hf-model",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 57,
+      "velocity": 52,
+      "raw_heat": 71,
+      "stage": "heating",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 5,
+        "days_active": 2
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Mistral previews",
+      "bubble_meta": "H57 · 2.8k HF · 1/5",
+      "headline": "Mistral previews NemoChonk Nano model",
+      "why_it_matters": "Mistral's preview accepts image and text input.",
+      "plain_headline": "Mistral previews NemoChonk Nano 95B.",
+      "key_metric": "2.8k HF likes",
+      "detail": "Mistral previews NemoChonk Nano as an image-text model.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3fc9f34a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "metric_label": "2790 · trend 962"
+        }
+      ],
+      "plain_summary": "Mistral previews NemoChonk Nano, an image-text model."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-hf-model-ista-daslab-1",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "metric_label": "2794 · trend 177",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "cluster_id": "c_48d8d43b"
+    },
+    {
+      "id": "amb-hf-model-ista-daslab-2",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model",
+      "metric_label": "194 · trend 159",
+      "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+      "cluster_id": "c_4ee20bc8"
+    },
+    {
+      "id": "amb-hf-model-ideogram-ai-3",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "metric_label": "1759 · trend 166",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "cluster_id": "c_4f63f94d"
+    },
+    {
+      "id": "amb-hf-model-zyphra-zono-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Zyphra/ZONOS3-Small",
+      "metric_label": "205 · trend 154",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+      "cluster_id": "c_617f07ba"
+    },
+    {
+      "id": "amb-hf-model-mistralai-n-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "metric_label": "991 · trend 211",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "cluster_id": "c_65914e02"
+    },
+    {
+      "id": "amb-hf-model-unsloth-qwe-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: unsloth/Qwen4-35B-A3B-GGUF",
+      "metric_label": "4827 · trend 262",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "cluster_id": "c_712274c2"
+    },
+    {
+      "id": "amb-hf-model-facebook-ac-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: facebook/ActionMeshV2",
+      "metric_label": "296 · trend 174",
+      "url": "https://huggingface.co/facebook/ActionMeshV2",
+      "cluster_id": "c_718aa975"
+    },
+    {
+      "id": "amb-hf-model-black-fores-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: black-forest-labs/flux-3-image-klein-comfy",
+      "metric_label": "5859 · trend 188",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+      "cluster_id": "c_76151004"
+    },
+    {
+      "id": "amb-hf-model-fermionrese-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: FermionResearch/Neutrino-2",
+      "metric_label": "452 · trend 398",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "cluster_id": "c_7cec14a4"
+    },
+    {
+      "id": "amb-hf-model-zai-org-glm-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: zai-org/GLM-5.4",
+      "metric_label": "879 · trend 767",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "cluster_id": "c_89deb963"
+    },
+    {
+      "id": "amb-hf-model-neuphonic-n-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: neuphonic/neutts-mini-1",
+      "metric_label": "281 · trend 199",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "cluster_id": "c_8abb4a7a"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "HF Model: Qwen/Qwen4-35B-A3B",
+      "note": "Qwen4-35B-A3B handles image and text.",
+      "metric": "11.7k HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "detail": "Qwen4-35B-A3B is an image-text-to-text model from Qwen.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_940d18f0"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Organizational AGI",
+      "note": "Paper reframes intelligence as agent teams.",
+      "metric": "79 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "detail": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b58ae285"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "HF Model",
+      "note": "Apple's FLiTo converts images to 3D.",
+      "metric": "1.0k HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "detail": "Apple's FLiTo is an image-to-3d model on Hugging Face.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9a9dea47"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "5.1k",
+      "note": "DeepSeek V4.1-Flash reaches 5.1k on HF.",
+      "plain_note": "DeepSeek V4.1-Flash reaches 5.1k on HF.",
+      "source_label": "HF · Dec 26",
+      "category": "opensource",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "detail": "DeepSeek V4.1-Flash is an image-text-to-text model on HF.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_61a6ffe3"
+        ]
+      }
+    }
+  ]
+}

@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**25 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**26 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 52 (Dec 21 – Dec 25) — 5 editions
+## Week 52 (Dec 21 – Dec 26) — 6 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="26/README.md"><strong>2026-12-26</strong></a><br>Ed. #056</td>
+      <td align="center"><a href="26/linkedin.png"><img src="26/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-26"></a></td>
+      <td align="center"><a href="26/edition.png"><img src="26/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-26"></a></td>
+      <td><strong>Anthropic employee confirms Opus paranoia</strong><br>Pulse <strong>81</strong> (HEATED) · FRONTIER RELEASE DAY<br><a href="26/README.md">Day Briefing</a> · <a href="26/linkedin.png">LinkedIn PNG</a> · <a href="26/edition.png">Broadsheet PNG</a> · <a href="26/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="25/README.md"><strong>2026-12-25</strong></a><br>Ed. #055</td>
       <td align="center"><a href="25/linkedin.png"><img src="25/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-25"></a></td>

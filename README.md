@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-25 (Ed. #055)
+## Latest Edition — 2026-12-26 (Ed. #056)
 
-**WebsiteBench tests AI agents rebuilding websites** — Pulse **76/100 (HEATED)** · **OPEN-WEIGHTS WAVE**  
-WebsiteBench tests agents; Greptile customers allow bot merges.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/25/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/25/edition.html)
+**Anthropic employee confirms Opus paranoia** — Pulse **81/100 (HEATED)** · **FRONTIER RELEASE DAY**  
+Anthropic employee, Inference, and Evil Attractor lead today.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/26/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/26/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ WebsiteBench tests agents; Greptile customers allow bot merges.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/25/linkedin.png"><img src="editions/2026/12/25/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-25"></a><br><a href="editions/2026/12/25/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/25/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/25/edition.png"><img src="editions/2026/12/25/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-25"></a><br><a href="editions/2026/12/25/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/25/README.md">Day Briefing</a> · <a href="editions/2026/12/25/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/26/linkedin.png"><img src="editions/2026/12/26/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-26"></a><br><a href="editions/2026/12/26/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/26/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/26/edition.png"><img src="editions/2026/12/26/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-26"></a><br><a href="editions/2026/12/26/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/26/README.md">Day Briefing</a> · <a href="editions/2026/12/26/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ WebsiteBench tests agents; Greptile customers allow bot merges.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **55 daily editions** from **2026-11-01** to **2026-12-25**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **56 daily editions** from **2026-11-01** to **2026-12-26**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 55 editions (2026-11-01 → 2026-12-25)</summary>
+<summary><strong>2026</strong> — 56 editions (2026-11-01 → 2026-12-26)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **55 daily editions** from **2026-11-01** to **2026-12-25**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">25</td>
-      <td>2026-12-01 → 2026-12-25</td>
+      <td align="right">26</td>
+      <td>2026-12-01 → 2026-12-26</td>
       <td align="right">87/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **55 daily editions** from **2026-11-01** to **2026-12-25**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (25 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (26 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **55 daily editions** from **2026-11-01** to **2026-12-25**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/26/README.md"><strong>2026-12-26</strong></a></td>
+      <td>Ed. #056</td>
+      <td align="right"><strong>81</strong></td>
+      <td>Anthropic employee confirms Opus paranoia</td>
+      <td><a href="editions/2026/12/26/README.md">Day Briefing</a> · <a href="editions/2026/12/26/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/26/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/25/README.md"><strong>2026-12-25</strong></a></td>
       <td>Ed. #055</td>
