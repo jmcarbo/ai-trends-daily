@@ -1,0 +1,40 @@
+What's cooking in AI today (28 DEC 2026) — Pulse 89/100 (SEISMIC) · POLICY & INFRA SHIFT.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/28/
+
+Anthropic trojan claim and Nvidia's EUV share lead today.
+
+Top 7 signals from the last 48 hours:
+#1 Anthropic engineer confirms Claude Desktop trojan — Anthropic engineer confirms a Claude Desktop trojan, a security risk.
+#2 Anthropic engineer defends Claude killing — Anthropic engineer argues for allowing Claude to kill.
+#3 Researchers use RH Lean to leapfrog Qwen — Researchers use RH Lean to leapfrog Qwen's math.
+#4 ISTA-DASLab releases DeepSeek-V4.1 GGUF — ISTA-DASLab ships a GGUF build of DeepSeek-V4.1-Flash.
+#5 Coding agents recover hidden data — Benchmark shows agents recover hidden side-channel data.
+#6 Willison cites Ronacher agentic review — Willison cites Ronacher's agentic engineering review.
+#7 Nvidia's AI chips use 6-9% of EUV — Nvidia's chips use 6-9% of EUV, up from 1%.
+
+Builder Radar:
+• TOP REPO: Nvidia ships Nemotron Dory 2.0 4B (330 HF likes) — Text-generation model posted in transformers format.
+• STANDOUT PAPER: Angle-Scheduled Muon (38 HF upvotes) — Muon update uses an explicit angular-step schedule.
+• TRENDING MODEL: State in Plain Words (13 HF upvotes) — Natural-language handoffs can drop critical context.
+• BY THE NUMBERS: 70 — AI topic clusters tracked across live feeds today. (Live - Dec 28)
+
+Compiled from 17/23 live public feeds (146 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Anthropic engineer confirms Claude Desktop trojan: https://twitter.com/addyosmani/status/2137276318526148657
+#2 Anthropic engineer defends Claude killing: https://twitter.com/nicodalporto/status/2137242152950452287
+#3 Researchers use RH Lean to leapfrog Qwen: https://arxiv.org/abs/2612.32252
+#4 ISTA-DASLab releases DeepSeek-V4.1 GGUF: https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF
+#5 Coding agents recover hidden data: https://huggingface.co/papers/2612.39025
+#6 Willison cites Ronacher agentic review: https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
+#7 Nvidia's AI chips use 6-9% of EUV: https://epoch.ai/data-insights/nvidia-euv-capacity-share
+[TOP REPO] Nvidia ships Nemotron Dory 2.0 4B: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
+[STANDOUT PAPER] Angle-Scheduled Muon: https://huggingface.co/papers/2612.34357
+[TRENDING MODEL] State in Plain Words: https://huggingface.co/papers/2612.40097
+[BY THE NUMBERS] 70 (Live - Dec 28): https://huggingface.co/papers/2612.40502

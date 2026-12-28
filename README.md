@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-27 (Ed. #057)
+## Latest Edition — 2026-12-28 (Ed. #058)
 
-**Frontier AI reaches laptop open models 11 months later** — Pulse **81/100 (HEATED)** · **OPEN-WEIGHTS WAVE**  
-Open models, frontier AI, and Intel GPU lead today.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/27/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/27/edition.html)
+**Anthropic engineer confirms Claude Desktop trojan** — Pulse **89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
+Anthropic trojan claim and Nvidia's EUV share lead today.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/28/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/28/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ Open models, frontier AI, and Intel GPU lead today.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/27/linkedin.png"><img src="editions/2026/12/27/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-27"></a><br><a href="editions/2026/12/27/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/27/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/27/edition.png"><img src="editions/2026/12/27/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-27"></a><br><a href="editions/2026/12/27/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/27/README.md">Day Briefing</a> · <a href="editions/2026/12/27/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/28/linkedin.png"><img src="editions/2026/12/28/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-28"></a><br><a href="editions/2026/12/28/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/28/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/28/edition.png"><img src="editions/2026/12/28/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-28"></a><br><a href="editions/2026/12/28/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/28/README.md">Day Briefing</a> · <a href="editions/2026/12/28/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ Open models, frontier AI, and Intel GPU lead today.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **57 daily editions** from **2026-11-01** to **2026-12-27**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **58 daily editions** from **2026-11-01** to **2026-12-28**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 57 editions (2026-11-01 → 2026-12-27)</summary>
+<summary><strong>2026</strong> — 58 editions (2026-11-01 → 2026-12-28)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **57 daily editions** from **2026-11-01** to **2026-12-27**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">27</td>
-      <td>2026-12-01 → 2026-12-27</td>
+      <td align="right">28</td>
+      <td>2026-12-01 → 2026-12-28</td>
       <td align="right">87/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **57 daily editions** from **2026-11-01** to **2026-12-27**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (27 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (28 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **57 daily editions** from **2026-11-01** to **2026-12-27**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/28/README.md"><strong>2026-12-28</strong></a></td>
+      <td>Ed. #058</td>
+      <td align="right"><strong>89</strong></td>
+      <td>Anthropic engineer confirms Claude Desktop trojan</td>
+      <td><a href="editions/2026/12/28/README.md">Day Briefing</a> · <a href="editions/2026/12/28/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/28/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/27/README.md"><strong>2026-12-27</strong></a></td>
       <td>Ed. #057</td>

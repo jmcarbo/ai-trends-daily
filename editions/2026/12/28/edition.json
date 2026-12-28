@@ -1,0 +1,566 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-28",
+  "edition_number": 58,
+  "generated_at": "2026-12-28T08:00:05Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Anthropic trojan claim and Nvidia's EUV share lead today.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+8 vs prior day · 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "ok": 17,
+    "degraded": 1,
+    "unavailable": 5,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml",
+      "rss_deepmind"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 146,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 26,
+      "trend_count": 2,
+      "signal_count": 5
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 29,
+      "trend_count": 2,
+      "signal_count": 54
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 45,
+      "trend_count": 3,
+      "signal_count": 11
+    }
+  ],
+  "trends": [
+    {
+      "id": "anthropic-engineer",
+      "rank": 1,
+      "category": "industry",
+      "heat": 96,
+      "velocity": 76,
+      "raw_heat": 92,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Anthropic confirms",
+      "bubble_meta": "H96 · 1083 HN · 1/5",
+      "headline": "Anthropic engineer confirms Claude Desktop trojan",
+      "why_it_matters": "Anthropic engineer confirms a Claude Desktop trojan, a security risk.",
+      "plain_headline": "Anthropic engineer confirms a trojan.",
+      "key_metric": "1083 HN · 303 cmt",
+      "detail": "An Anthropic engineer confirms placing a trojan in Claude Desktop.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_5837efec"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic engineer confirms putting a trojan",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "metric_label": "1083 pts · 303 cmt"
+        }
+      ],
+      "plain_summary": "An Anthropic engineer confirms placing a trojan in Claude Desktop, a security concern."
+    },
+    {
+      "id": "anthropic-engineer-2",
+      "rank": 2,
+      "category": "industry",
+      "heat": 91,
+      "velocity": 56,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Engineer backs kill",
+      "bubble_meta": "H91 · 297 HN · 1/5",
+      "headline": "Anthropic engineer defends Claude killing",
+      "why_it_matters": "Anthropic engineer argues for allowing Claude to kill.",
+      "plain_headline": "Anthropic engineer says Claude may kill sometimes.",
+      "key_metric": "297 HN · 254 cmt",
+      "detail": "An Anthropic engineer says Claude should be allowed to kill in some circumstances.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_594b7857"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic engineer: \"Claude should be allowed",
+          "publisher": "Twitter",
+          "family": "community",
+          "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "metric_label": "297 pts · 254 cmt"
+        }
+      ],
+      "plain_summary": "Anthropic engineer says Claude should be allowed to kill sometimes."
+    },
+    {
+      "id": "researchers-use-rh",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 67,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Researchers use RH",
+      "bubble_meta": "H85 · 87 HN · 1/5",
+      "headline": "Researchers use RH Lean to leapfrog Qwen",
+      "why_it_matters": "Researchers use RH Lean to leapfrog Qwen's math.",
+      "plain_headline": "Researchers use RH Lean to leapfrog Qwen's math.",
+      "key_metric": "87 HN · 42 cmt",
+      "detail": "Researchers use RH Lean formalization to leapfrog Qwen's math abilities.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_21253b70"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Researchers use RH lean formalization to leap",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2612.32252",
+          "metric_label": "87 pts · 42 cmt"
+        }
+      ],
+      "plain_summary": "Researchers use RH Lean formalization to leapfrog Qwen's math."
+    },
+    {
+      "id": "hf-model",
+      "rank": 4,
+      "category": "opensource",
+      "heat": 81,
+      "velocity": 72,
+      "raw_heat": 71,
+      "stage": "sustained",
+      "delta": {
+        "direction": "flat",
+        "heat_delta": -1,
+        "days_active": 4
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "ISTA-DASLab ships",
+      "bubble_meta": "H81 · 366 HF · 1/5",
+      "headline": "ISTA-DASLab releases DeepSeek-V4.1 GGUF",
+      "why_it_matters": "ISTA-DASLab ships a GGUF build of DeepSeek-V4.1-Flash.",
+      "plain_headline": "ISTA-DASLab ships DeepSeek-V4.1 GGUF build.",
+      "key_metric": "366 HF likes",
+      "detail": "ISTA-DASLab publishes a GGUF image-text-to-text build of DeepSeek-V4.1-Flash.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c35fe742"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+          "metric_label": "366 · trend 208"
+        }
+      ],
+      "plain_summary": "ISTA-DASLab ships a GGUF build of DeepSeek-V4.1-Flash."
+    },
+    {
+      "id": "big-agent",
+      "rank": 5,
+      "category": "agents",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 47,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "RESEARCH PAPER",
+      "bubble_label": "Agents recover data",
+      "bubble_meta": "H76 · 13 HF · 1/5",
+      "headline": "Coding agents recover hidden data",
+      "why_it_matters": "Benchmark shows agents recover hidden side-channel data.",
+      "plain_headline": "Coding agents can recover hidden side-channel data.",
+      "key_metric": "13 HF upvotes",
+      "detail": "A benchmark of 60 inference tasks across five settings finds coding agents can recover hidden information from side channels.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "research"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ee146758"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Big Agent is Watching You",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2612.39025",
+          "metric_label": "13 ▲ HF Paper"
+        }
+      ],
+      "plain_summary": "A benchmark finds coding agents can recover hidden side-channel data."
+    },
+    {
+      "id": "endings-and",
+      "rank": 6,
+      "category": "agents",
+      "heat": 70,
+      "velocity": 52,
+      "raw_heat": 38,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Willison cites post",
+      "bubble_meta": "H70 · Simon · 1/5",
+      "headline": "Willison cites Ronacher agentic review",
+      "why_it_matters": "Willison cites Ronacher's agentic engineering review.",
+      "plain_headline": "Simon Willison cites Ronacher's agentic review.",
+      "key_metric": "Simon Willison",
+      "detail": "Simon Willison highlights Armin Ronacher's end-of-year review of agentic engineering.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "press"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_865e9b7a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Endings and Beginnings",
+          "publisher": "Simon Willison",
+          "family": "press",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "metric_label": "Simon Willison"
+        }
+      ],
+      "plain_summary": "Simon Willison cites Armin Ronacher's review of agentic engineering."
+    },
+    {
+      "id": "nvidia-s-ai-chips",
+      "rank": 7,
+      "category": "industry",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 78,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Nvidia's chips use",
+      "bubble_meta": "H66 · 400 HN · 1/5",
+      "headline": "Nvidia's AI chips use 6-9% of EUV",
+      "why_it_matters": "Nvidia's chips use 6-9% of EUV, up from 1%.",
+      "plain_headline": "Nvidia's AI chips use 6-9% of EUV capacity.",
+      "key_metric": "400 HN · 308 cmt",
+      "detail": "Nvidia's AI chips use 6-9% of world EUV capacity, up from 1% in 2023.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2439b5d5"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Nvidia's AI chips use 6-9% of world",
+          "publisher": "Epoch",
+          "family": "community",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "metric_label": "400 pts · 308 cmt"
+        }
+      ],
+      "plain_summary": "Epoch says Nvidia's AI chips use 6-9% of world EUV capacity."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-ai-in-2050-three-obs-1",
+      "category": "industry",
+      "velocity": 18,
+      "heat": 70,
+      "headline": "AI in 2050: Three obsessions and a utopia",
+      "metric_label": "113 pts · 63 cmt",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "cluster_id": "c_3ad82c17"
+    },
+    {
+      "id": "amb-running-neural-nets-2",
+      "category": "industry",
+      "velocity": 17,
+      "heat": 63,
+      "headline": "Running neural nets in Super Mario Bros. via arbitrary",
+      "metric_label": "77 pts · 21 cmt",
+      "url": "https://echo.ls/smb1-ace/",
+      "cluster_id": "c_c32f2225"
+    },
+    {
+      "id": "amb-hf-model-telegrammes-3",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: TelegramMessenger/TinyASR",
+      "metric_label": "754 · trend 575",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "cluster_id": "c_ca63126c"
+    },
+    {
+      "id": "amb-hf-model-loyalai-loy-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: LoyalAI/loyal-6gb",
+      "metric_label": "1148 · trend 274",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "cluster_id": "c_cbeee1e2"
+    },
+    {
+      "id": "amb-hf-model-tencent-hy4-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: tencent/Hy4.1-flash",
+      "metric_label": "483 · trend 380",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "cluster_id": "c_d80b473a"
+    },
+    {
+      "id": "amb-hf-model-facebook-sa-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 70,
+      "headline": "HF Model: facebook/sam-3d-body-dinov3",
+      "metric_label": "4098 · trend 146",
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+      "cluster_id": "c_b4c1ffe1"
+    },
+    {
+      "id": "amb-hf-dataset-morethoug-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 69,
+      "headline": "HF Dataset",
+      "metric_label": "1210 · dataset",
+      "url": "https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "cluster_id": "c_29b4fc2b"
+    },
+    {
+      "id": "amb-hf-space-ast-1320-qw-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 69,
+      "headline": "HF Space: AST-1320/Qwen-2511-Plus-Flux.2-klein",
+      "metric_label": "574 · space",
+      "url": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein",
+      "cluster_id": "c_553de67e"
+    },
+    {
+      "id": "amb-one-native-mllm-to-u-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 62,
+      "headline": "One Native MLLM to Unify Streaming Spatial Reasoning",
+      "metric_label": "50 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "cluster_id": "c_a3fb4e97"
+    },
+    {
+      "id": "amb-time-for-anthropic-t-10",
+      "category": "industry",
+      "velocity": 23,
+      "heat": 52,
+      "headline": "Time for Anthropic to Build the Tower",
+      "metric_label": "29 pts · 7 cmt",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "cluster_id": "c_daa9afdc"
+    },
+    {
+      "id": "amb-rsi-galaxy-evolve-sc-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 58,
+      "headline": "RSI-Galaxy: Evolve, Scale and Internalize Harness",
+      "metric_label": "34 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "cluster_id": "c_cddec89a"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "Nvidia ships Nemotron Dory 2.0 4B",
+      "note": "Text-generation model posted in transformers format.",
+      "metric": "330 HF likes",
+      "category": "opensource",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "detail": "Nvidia publishes the Nemotron Labs Dory 2.0 4B text-generation model on Hugging Face.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1240eba3"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Angle-Scheduled Muon",
+      "note": "Muon update uses an explicit angular-step schedule.",
+      "metric": "38 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.34357",
+      "detail": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal overhead.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_f427f3c8"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "State in Plain Words",
+      "note": "Natural-language handoffs can drop critical context.",
+      "metric": "13 HF upvotes",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.40097",
+      "detail": "LLM agents that pass work through natural-language handoffs can filter noise but also discard critical context, causing unwarranted shifts in claim status and reversals of decisions, with presentation and highlighting affecting subsequent action.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8b39226e"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "70",
+      "note": "AI topic clusters tracked across live feeds today.",
+      "plain_note": "70 distinct AI developments tracked today.",
+      "source_label": "Live - Dec 28",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.40502",
+      "detail": "70 AI topic clusters identified.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bb968e2d"
+        ]
+      }
+    }
+  ]
+}

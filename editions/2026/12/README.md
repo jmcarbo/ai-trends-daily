@@ -4,7 +4,28 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**27 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**28 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+
+## Week 53 (Dec 28) — 1 edition
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Date</th>
+      <th align="center">LinkedIn (4:5)</th>
+      <th align="center">Broadsheet (16:9)</th>
+      <th align="left">Lead Signal &amp; Assets</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="28/README.md"><strong>2026-12-28</strong></a><br>Ed. #058</td>
+      <td align="center"><a href="28/linkedin.png"><img src="28/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-28"></a></td>
+      <td align="center"><a href="28/edition.png"><img src="28/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-28"></a></td>
+      <td><strong>Anthropic engineer confirms Claude Desktop trojan</strong><br>Pulse <strong>89</strong> (SEISMIC) · POLICY &amp; INFRA SHIFT<br><a href="28/README.md">Day Briefing</a> · <a href="28/linkedin.png">LinkedIn PNG</a> · <a href="28/edition.png">Broadsheet PNG</a> · <a href="28/edition.html">HTML Source</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Week 52 (Dec 21 – Dec 27) — 7 editions
 
