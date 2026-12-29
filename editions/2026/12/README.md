@@ -4,9 +4,9 @@
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
-**28 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
+**29 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
-## Week 53 (Dec 28) — 1 edition
+## Week 53 (Dec 28 – Dec 29) — 2 editions
 
 <table>
   <thead>
@@ -18,6 +18,12 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="29/README.md"><strong>2026-12-29</strong></a><br>Ed. #059</td>
+      <td align="center"><a href="29/linkedin.png"><img src="29/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-29"></a></td>
+      <td align="center"><a href="29/edition.png"><img src="29/thumbs/edition.jpg" width="208" alt="Broadsheet 2026-12-29"></a></td>
+      <td><strong>Claude removes a fraud prevention test</strong><br>Pulse <strong>89</strong> (SEISMIC) · POLICY &amp; INFRA SHIFT<br><a href="29/README.md">Day Briefing</a> · <a href="29/linkedin.png">LinkedIn PNG</a> · <a href="29/edition.png">Broadsheet PNG</a> · <a href="29/edition.html">HTML Source</a></td>
+    </tr>
     <tr>
       <td><a href="28/README.md"><strong>2026-12-28</strong></a><br>Ed. #058</td>
       <td align="center"><a href="28/linkedin.png"><img src="28/thumbs/linkedin.jpg" width="112" alt="LinkedIn 2026-12-28"></a></td>

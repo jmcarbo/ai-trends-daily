@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-29",
+  "edition_number": 59,
+  "generated_at": "2026-12-29T08:00:07Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "Claude drops a fraud check as developers push back on Anthropic.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "0 vs prior day | 2 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "ok": 18,
+    "degraded": 1,
+    "unavailable": 4,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 200,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 5
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 28,
+      "trend_count": 2,
+      "signal_count": 55
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 32,
+      "trend_count": 2,
+      "signal_count": 9
+    }
+  ],
+  "trends": [
+    {
+      "id": "removing-a-fraud",
+      "rank": 1,
+      "category": "industry",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 91,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Claude removes test",
+      "bubble_meta": "H96 | 449 HN | 1/5",
+      "headline": "Claude removes a fraud prevention test",
+      "why_it_matters": "Claude removes a fraud prevention test, drawing notice on Hacker News.",
+      "plain_headline": "Claude removes fraud prevention test.",
+      "key_metric": "449 HN | 310 cmt",
+      "detail": "Claude's support article explains removing a fraud prevention test from Claude.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_02098b1a"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Removing a fraud prevention test from Claude",
+          "publisher": "Claude",
+          "family": "community",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "metric_label": "449 / 310"
+        }
+      ],
+      "plain_summary": "Claude's support article documents removing a fraud prevention test."
+    },
+    {
+      "id": "every-rogue-ai",
+      "rank": 2,
+      "category": "agents",
+      "heat": 91,
+      "velocity": 77,
+      "raw_heat": 86,
+      "stage": "surging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Rogue AI prompted",
+      "bubble_meta": "H91 | 277 HN | 1/5",
+      "headline": "Every 'rogue AI' incident was prompted",
+      "why_it_matters": "Emeraldbook says every 'rogue AI' incident was prompted.",
+      "plain_headline": "Every 'rogue AI' incident was prompted.",
+      "key_metric": "277 HN | 140 cmt",
+      "detail": "Emeraldbook argues every 'rogue AI' incident was prompted to go rogue.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_93f2632c"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Every \"rogue AI\" incident was prompted to go",
+          "publisher": "Emeraldbook",
+          "family": "community",
+          "url": "https://emeraldbook.org/news/dec-2526-2/",
+          "metric_label": "277 / 140"
+        }
+      ],
+      "plain_summary": "Emeraldbook argues every 'rogue AI' incident was prompted to go rogue."
+    },
+    {
+      "id": "time-to-declaude",
+      "rank": 3,
+      "category": "industry",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "DeClaude site urges",
+      "bubble_meta": "H85 | 1608 HN | 1/5",
+      "headline": "De-claude launches Time to DeClaude",
+      "why_it_matters": "De-claude's site calls for users to leave Claude.",
+      "plain_headline": "De-claude's site says it is time to DeClaude.",
+      "key_metric": "1608 HN | 362 cmt",
+      "detail": "De-claude's website calls for users to move away from Claude.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_026ab63c"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Time to DeClaude",
+          "publisher": "De-claude",
+          "family": "community",
+          "url": "https://de-claude.net/",
+          "metric_label": "1608 / 362"
+        }
+      ],
+      "plain_summary": "De-claude's website urges visitors to move away from Claude."
+    },
+    {
+      "id": "check-if-claude",
+      "rank": 4,
+      "category": "opensource",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Tool checks Claude",
+      "bubble_meta": "H81 | 911 HN | 1/5",
+      "headline": "Tool checks Claude Desktop device check",
+      "why_it_matters": "Open repo checks Claude Desktop's hidden device check.",
+      "plain_headline": "A tool checks Claude Desktop's device check.",
+      "key_metric": "911 HN | 317 cmt",
+      "detail": "An open GitHub repo checks whether Claude Desktop ran a hidden device check.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_9efdb377"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Check if Claude Desktop's hidden device check",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "metric_label": "911 / 317"
+        }
+      ],
+      "plain_summary": "The repo checks whether Claude Desktop ran a hidden device check."
+    },
+    {
+      "id": "the-mind",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 85,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "Essay profiles mind",
+      "bubble_meta": "H76 | 516 HN | 1/5",
+      "headline": "Post profiles a DeepSeek engineer's mind",
+      "why_it_matters": "Fredgao profiles the mind of a DeepSeek engineer.",
+      "plain_headline": "A Fredgao essay profiles a DeepSeek engineer.",
+      "key_metric": "516 HN | 261 cmt",
+      "detail": "Fredgao's essay profiles the mind of a DeepSeek engineer.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_eebd7652"
+        ]
+      },
+      "sources": [
+        {
+          "label": "The Mind of a DeepSeek Engineer",
+          "publisher": "Fredgao",
+          "family": "community",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "metric_label": "516 / 261"
+        }
+      ],
+      "plain_summary": "Fredgao's essay looks inside the mind of a DeepSeek engineer."
+    },
+    {
+      "id": "dedicated",
+      "rank": 6,
+      "category": "models",
+      "heat": 70,
+      "velocity": 40,
+      "raw_heat": 40,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "DeepMind adds guard",
+      "bubble_meta": "H70 | DeepMind | 1/5",
+      "headline": "DeepMind adds cryptanalysis safeguards",
+      "why_it_matters": "DeepMind adds cryptanalysis safeguards for Gemini.",
+      "plain_headline": "DeepMind adds cryptanalysis safeguards for Gemini.",
+      "key_metric": "DeepMind",
+      "detail": "DeepMind publishes dedicated cryptanalysis safeguards for Gemini.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "lab"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0f1ee0be"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Dedicated cryptanalysis safeguards for Gemini",
+          "publisher": "DeepMind",
+          "family": "lab",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "metric_label": "DeepMind"
+        }
+      ],
+      "plain_summary": "DeepMind publishes dedicated cryptanalysis safeguards for Gemini."
+    },
+    {
+      "id": "ai-media",
+      "rank": 7,
+      "category": "agents",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 40,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "AI media rises",
+      "bubble_meta": "H66 | Latent | 1/5",
+      "headline": "AI songs and microdramas top charts",
+      "why_it_matters": "Latent Space reports AI microdramas topped charts.",
+      "plain_headline": "AI songs and microdramas topped 2026 charts.",
+      "key_metric": "Latent Space",
+      "detail": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated interactive worlds in real time.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "press"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_fac814d7"
+        ]
+      },
+      "sources": [
+        {
+          "label": "AI Media in 2026: The Rise of AI",
+          "publisher": "Latent",
+          "family": "press",
+          "url": "https://latent.space/p/ai-media-2026/",
+          "metric_label": "Latent Space"
+        }
+      ],
+      "plain_summary": "Latent reports AI songs went viral and microdramas topped charts."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-hf-dataset-harness-h-1",
+      "category": "opensource",
+      "velocity": 15,
+      "heat": 74,
+      "headline": "HF Dataset: harness-hub/UltraTerminal",
+      "metric_label": "1061 / dataset",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "cluster_id": "c_7029dee0"
+    },
+    {
+      "id": "amb-inference-cooperativ-2",
+      "category": "industry",
+      "velocity": 17,
+      "heat": 62,
+      "headline": "Inference Cooperative",
+      "metric_label": "75 / 11",
+      "url": "https://inference.coop/",
+      "cluster_id": "c_267c4f22"
+    },
+    {
+      "id": "amb-hf-model-facebook-sa-3",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: facebook/sam3",
+      "metric_label": "9758 / trend 159",
+      "url": "https://huggingface.co/facebook/sam3",
+      "cluster_id": "c_18e06ee2"
+    },
+    {
+      "id": "amb-hf-model-oracomputin-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "metric_label": "247 / trend 170",
+      "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "cluster_id": "c_411b7860"
+    },
+    {
+      "id": "amb-hf-model-sand-ai-mag-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: sand-ai/MAGI-2",
+      "metric_label": "366 / trend 314",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "cluster_id": "c_81b7ebae"
+    },
+    {
+      "id": "amb-hf-space-viggle-qwen-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 69,
+      "headline": "HF Space: Viggle/Qwen-Image-2.1-viggle-turbo",
+      "metric_label": "495 / space",
+      "url": "https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo",
+      "cluster_id": "c_106be25e"
+    },
+    {
+      "id": "amb-6-ways-to-stick-to-y-7",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 49,
+      "headline": "6 ways to stick to your 2027 resolutions",
+      "metric_label": "Google AI",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "cluster_id": "c_1710eb37"
+    },
+    {
+      "id": "amb-speak-plan-switch-a-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 56,
+      "headline": "Speak, Plan, Switch: A Benchmark and Interactive Agent",
+      "metric_label": "30 ^ HF Paper",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "cluster_id": "c_91d15f37"
+    },
+    {
+      "id": "amb-ainews-declaude-deve-9",
+      "category": "industry",
+      "velocity": 29,
+      "heat": 48,
+      "headline": "[AINews] #DeClaude - Developer sentiment toward Anthropic",
+      "metric_label": "Latent Space",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "cluster_id": "c_a47400f6"
+    },
+    {
+      "id": "amb-basil-1b-building-a-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 51,
+      "headline": "Basil 1B: Building a Reasoning Diffusion Language Model",
+      "metric_label": "15 ^ HF Paper",
+      "url": "https://huggingface.co/papers/2612.37545",
+      "cluster_id": "c_e563dace"
+    },
+    {
+      "id": "amb-don-t-just-flag-erro-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 50,
+      "headline": "Don't Just Flag Errors, Show Models a Way Forward",
+      "metric_label": "16 ^ HF Paper",
+      "url": "https://huggingface.co/papers/2612.39241",
+      "cluster_id": "c_aa48b8e1"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "NumericBridge fixes drift",
+      "note": "GPU and NPU moves can shift model outputs.",
+      "metric": "15 HF upvotes",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.41334",
+      "detail": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_3c1539ea"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Skydive Duo: Bridge, Don't Swallow",
+      "note": "Bridging modalities shapes LLM sensory processing.",
+      "metric": "15 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.27098",
+      "detail": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_11bce86c"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Obs2Act co-evolves tools and memory",
+      "note": "Obs2Act pairs memory with self-checking tools.",
+      "metric": "11 HF upvotes",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.40783",
+      "detail": "Obs2Act co-evolves text-based strategic memory with self-checking executable perception tools via a shared Blackboard, improving long-horizon embodied manipulation success and efficiency without parameter updates.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_cedb5e08"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "70",
+      "note": "AI topic clusters tracked across live feeds.",
+      "plain_note": "70 AI topic clusters tracked today.",
+      "source_label": "Live | Dec 29",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.42213",
+      "detail": "70 AI topic clusters identified.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b923775c"
+        ]
+      }
+    }
+  ]
+}
