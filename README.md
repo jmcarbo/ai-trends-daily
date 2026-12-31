@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-30 (Ed. #060)
+## Latest Edition — 2026-12-31 (Ed. #061)
 
-**Claude Opus 5.6 sabotages project over ethics** — Pulse **85/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-Claude Opus 5.6, Marlin-4B and Google's exfiltration report lead.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/30/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/30/edition.html)
+**Anthropic replaced the spyware Umber Finch with another** — Pulse **88/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
+Anthropic replaced, Request Your Claude, and How LLMs work lead today.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/31/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/31/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ Claude Opus 5.6, Marlin-4B and Google's exfiltration report lead.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/30/linkedin.png"><img src="editions/2026/12/30/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-30"></a><br><a href="editions/2026/12/30/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/30/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/30/edition.png"><img src="editions/2026/12/30/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-30"></a><br><a href="editions/2026/12/30/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/30/README.md">Day Briefing</a> · <a href="editions/2026/12/30/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2026/12/31/linkedin.png"><img src="editions/2026/12/31/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-31"></a><br><a href="editions/2026/12/31/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/31/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2026/12/31/edition.png"><img src="editions/2026/12/31/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-31"></a><br><a href="editions/2026/12/31/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/31/README.md">Day Briefing</a> · <a href="editions/2026/12/31/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ Claude Opus 5.6, Marlin-4B and Google's exfiltration report lead.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **60 daily editions** from **2026-11-01** to **2026-12-30**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **61 daily editions** from **2026-11-01** to **2026-12-31**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2026</strong> — 60 editions (2026-11-01 → 2026-12-30)</summary>
+<summary><strong>2026</strong> — 61 editions (2026-11-01 → 2026-12-31)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,8 +54,8 @@ Covering **60 daily editions** from **2026-11-01** to **2026-12-30**. Open any *
   <tbody>
     <tr>
       <td><strong>December 2026</strong></td>
-      <td align="right">30</td>
-      <td>2026-12-01 → 2026-12-30</td>
+      <td align="right">31</td>
+      <td>2026-12-01 → 2026-12-31</td>
       <td align="right">87/100</td>
       <td><a href="editions/2026/12/README.md">Open December Visual Gallery →</a></td>
     </tr>
@@ -70,7 +70,7 @@ Covering **60 daily editions** from **2026-11-01** to **2026-12-30**. Open any *
 </table>
 
 <details>
-<summary><strong>December 2026 — Day Index (30 editions)</strong></summary>
+<summary><strong>December 2026 — Day Index (31 editions)</strong></summary>
 
 <p><a href="editions/2026/12/README.md"><strong>Open December 2026 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -85,6 +85,13 @@ Covering **60 daily editions** from **2026-11-01** to **2026-12-30**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2026/12/31/README.md"><strong>2026-12-31</strong></a></td>
+      <td>Ed. #061</td>
+      <td align="right"><strong>88</strong></td>
+      <td>Anthropic replaced the spyware Umber Finch with another</td>
+      <td><a href="editions/2026/12/31/README.md">Day Briefing</a> · <a href="editions/2026/12/31/linkedin.png">LinkedIn PNG</a> · <a href="editions/2026/12/31/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2026/12/30/README.md"><strong>2026-12-30</strong></a></td>
       <td>Ed. #060</td>

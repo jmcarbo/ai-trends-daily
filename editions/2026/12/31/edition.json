@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-31",
+  "edition_number": 61,
+  "generated_at": "2026-12-31T08:00:05Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "OPEN-WEIGHTS WAVE",
+    "tagline": "Anthropic replaced, Request Your Claude, and How LLMs work lead today.",
+    "pulse_index": 88,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+3 vs prior day · 1 surging",
+    "dominant_pillar": "opensource"
+  },
+  "source_health": {
+    "ok": 19,
+    "degraded": 0,
+    "unavailable": 4,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 211,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 4
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 40,
+      "trend_count": 3,
+      "signal_count": 54
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 0
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 33,
+      "trend_count": 2,
+      "signal_count": 12
+    }
+  ],
+  "trends": [
+    {
+      "id": "anthropic-replaced",
+      "rank": 1,
+      "category": "industry",
+      "heat": 95,
+      "velocity": 84,
+      "raw_heat": 89,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Anthropic replaced",
+      "bubble_meta": "H95 · 470 HN · 1/5",
+      "headline": "Anthropic replaced the spyware Umber Finch with another",
+      "why_it_matters": "Drew 470 points and 119 comments across Reddit and Hacker News.",
+      "plain_headline": "Anthropic replaced the spyware Umber Finch.",
+      "key_metric": "470 HN · 119 cmt",
+      "detail": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c6b54fba"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Anthropic replaced the spyware Umber Finch",
+          "publisher": "Reddit",
+          "family": "community",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+          "metric_label": "470 pts · 119 cmt"
+        }
+      ],
+      "plain_summary": "Drew 470 points and 119 comments across Reddit and Hacker News."
+    },
+    {
+      "id": "request-your-claude",
+      "rank": 2,
+      "category": "industry",
+      "heat": 90,
+      "velocity": 66,
+      "raw_heat": 82,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Request Your Claude",
+      "bubble_meta": "H90 · 242 HN · 1/5",
+      "headline": "Request Your Claude Data",
+      "why_it_matters": "242 HN pts and 36 replies via Declauding.",
+      "plain_headline": "Request Your Claude Data.",
+      "key_metric": "242 HN · 36 cmt",
+      "detail": "Request Your Claude Data",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_c9994b92"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Request Your Claude Data",
+          "publisher": "Declauding",
+          "family": "community",
+          "url": "https://declauding.org/",
+          "metric_label": "242 pts · 36 cmt"
+        }
+      ],
+      "plain_summary": "242 HN pts and 36 replies via Declauding."
+    },
+    {
+      "id": "how-llms-work",
+      "rank": 3,
+      "category": "agents",
+      "heat": 84,
+      "velocity": 60,
+      "raw_heat": 81,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "How LLMs work",
+      "bubble_meta": "H84 · 958 HN · 1/5",
+      "headline": "How LLMs work, an intuitive and visual",
+      "why_it_matters": "958 HN pts and 201 replies via Jonathanlhuang.",
+      "plain_headline": "How LLMs work, an intuitive and visual guide.",
+      "key_metric": "958 HN · 201 cmt",
+      "detail": "How LLMs work, an intuitive and visual guide",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2621724d"
+        ]
+      },
+      "sources": [
+        {
+          "label": "How LLMs work, an intuitive and visual guide",
+          "publisher": "Jonathanlhuang",
+          "family": "community",
+          "url": "https://www.jonathanlhuang.com/llms/",
+          "metric_label": "958 pts · 201 cmt"
+        }
+      ],
+      "plain_summary": "958 HN pts and 201 replies via Jonathanlhuang."
+    },
+    {
+      "id": "hf-model",
+      "rank": 4,
+      "category": "opensource",
+      "heat": 80,
+      "velocity": 60,
+      "raw_heat": 71,
+      "stage": "sustained",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 3,
+        "days_active": 6
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "HF Model",
+      "bubble_meta": "H80 · 319 HF · 1/5",
+      "headline": "HF Model: facebook/stem-fission",
+      "why_it_matters": "audio-to-audio · stem-fission.",
+      "plain_headline": "HF Model: facebook/stem-fission.",
+      "key_metric": "319 HF likes",
+      "detail": "audio-to-audio · stem-fission",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b8b69f43"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model: facebook/stem-fission",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/facebook/stem-fission",
+          "metric_label": "319 · trend 224"
+        }
+      ],
+      "plain_summary": "audio-to-audio · stem-fission."
+    },
+    {
+      "id": "hf-model-5",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 75,
+      "velocity": 40,
+      "raw_heat": 71,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "HF Model",
+      "bubble_meta": "H75 · 248 HF · 1/5",
+      "headline": "HF Model: vllm-sr/mobius-1-flash",
+      "why_it_matters": "zero-shot-classification · transformers · 828 dl.",
+      "plain_headline": "HF Model: vllm-sr/mobius-1-flash.",
+      "key_metric": "248 HF likes",
+      "detail": "zero-shot-classification · transformers · 828 dl",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e3c93b79"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model: vllm-sr/mobius-1-flash",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+          "metric_label": "248 · trend 156"
+        }
+      ],
+      "plain_summary": "zero-shot-classification · transformers · 828 dl."
+    },
+    {
+      "id": "how-ai-agents",
+      "rank": 6,
+      "category": "agents",
+      "heat": 69,
+      "velocity": 40,
+      "raw_heat": 43,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "How AI Agents",
+      "bubble_meta": "H69 · Latent · 1/5",
+      "headline": "How AI Agents are Transforming Healthcare",
+      "why_it_matters": "Why General Catalyst bought a $515M hospital system.",
+      "plain_headline": "How AI Agents are Transforming Healthcare.",
+      "key_metric": "Latent Space",
+      "detail": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "press"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_24f59246"
+        ]
+      },
+      "sources": [
+        {
+          "label": "How AI Agents are Transforming Healthcare",
+          "publisher": "Latent",
+          "family": "press",
+          "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+          "metric_label": "Latent Space"
+        }
+      ],
+      "plain_summary": "Why General Catalyst bought a $515M hospital system."
+    },
+    {
+      "id": "worv-0-native",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 65,
+      "velocity": 64,
+      "raw_heat": 67,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "RESEARCH PAPER",
+      "bubble_label": "WoRV-0: Native",
+      "bubble_meta": "H65 · 70 HF · 1/5",
+      "headline": "WoRV-0: Native Robot Control with Memory",
+      "why_it_matters": "A compact 9B vision-language model trained in simulation.",
+      "plain_headline": "WoRV-0: Native Robot Control with Memory.",
+      "key_metric": "70 HF upvotes",
+      "detail": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "research"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_295f3805"
+        ]
+      },
+      "sources": [
+        {
+          "label": "WoRV-0: Native Robot Control with Memory",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2612.47164",
+          "metric_label": "70 ▲ HF Paper"
+        }
+      ],
+      "plain_summary": "A compact 9B vision-language model trained in simulation."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-omni-agents-last-exa-1",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 62,
+      "headline": "Omni Agents' Last Exam",
+      "metric_label": "52 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "cluster_id": "c_47268524"
+    },
+    {
+      "id": "amb-precisegen-enabling-2",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 60,
+      "headline": "PreciseGen: Enabling Precise Image Generation and Editing",
+      "metric_label": "43 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.47191",
+      "cluster_id": "c_e59a9ac9"
+    },
+    {
+      "id": "amb-reelvolve-recursivel-3",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "metric_label": "35 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.45391",
+      "cluster_id": "c_11224e54"
+    },
+    {
+      "id": "amb-learning-the-dynamic-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 57,
+      "headline": "Learning the dynamics of clinical trajectories during",
+      "metric_label": "35 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.47620",
+      "cluster_id": "c_d8617732"
+    },
+    {
+      "id": "amb-designx-coding-and-g-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 55,
+      "headline": "DesignX: Coding and Generation for Recommendation-Based",
+      "metric_label": "29 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.43775",
+      "cluster_id": "c_fb7f26b2"
+    },
+    {
+      "id": "amb-ainews-alibaba-ships-6",
+      "category": "opensource",
+      "velocity": 29,
+      "heat": 48,
+      "headline": "[AINews] Alibaba ships the #3 Image model",
+      "metric_label": "Latent Space",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "cluster_id": "c_e0dbd7b6"
+    },
+    {
+      "id": "amb-visualfd-27k-buildin-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 51,
+      "headline": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex",
+      "metric_label": "23 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.46430",
+      "cluster_id": "c_25f0078f"
+    },
+    {
+      "id": "amb-dory2-0-4b-a-looped-8",
+      "category": "opensource",
+      "velocity": 26,
+      "heat": 47,
+      "headline": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "metric_label": "6 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.47240",
+      "cluster_id": "c_26f4da5d"
+    },
+    {
+      "id": "amb-learning-motion-corr-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 47,
+      "headline": "Learning Motion Correspondence for Generative Line-Art",
+      "metric_label": "16 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.47616",
+      "cluster_id": "c_900650d5"
+    },
+    {
+      "id": "amb-skycua-towards-real-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 47,
+      "headline": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "metric_label": "17 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "cluster_id": "c_a8d63299"
+    },
+    {
+      "id": "amb-does-looping-really-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 46,
+      "headline": "Does Looping Really Reduce Chain-of-Thought Length",
+      "metric_label": "16 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.45939",
+      "cluster_id": "c_50b2b258"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "DaCapo: Unified Real-Time",
+      "note": "Video character replacement swaps people in a source.",
+      "metric": "12 HF upvotes",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.41409",
+      "detail": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired…",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_208d45c0"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Cast: Locality-Aware",
+      "note": "Multi-agent systems repeatedly invoke identifiable.",
+      "metric": "11 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.46239",
+      "detail": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, a…",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6eeeb221"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "FlashLVSM",
+      "note": "FlashLVSM is a constant-time view-synthesis",
+      "metric": "11 HF upvotes",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.46632",
+      "detail": "FlashLVSM is a constant-time view-synthesis transformer that combines a 3D-expressive latent representation, grouped source-view encoding, target-aware token pruning, and mixed-precision inference to render high-quality novel views at low cost independent of source-view count.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a158fb26"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "70",
+      "note": "Distinct AI topic clusters tracked across live feeds.",
+      "plain_note": "70 distinct AI developments tracked today.",
+      "source_label": "Live · Dec 31",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.47186",
+      "detail": "70 AI topic clusters identified.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bbaf26a0"
+        ]
+      }
+    }
+  ]
+}
