@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2026-12-31 (Ed. #061)
+## Latest Edition — 2027-01-01 (Ed. #062)
 
-**Anthropic replaced the spyware Umber Finch with another** — Pulse **88/100 (SEISMIC)** · **OPEN-WEIGHTS WAVE**  
-Anthropic replaced, Request Your Claude, and How LLMs work lead today.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/31/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/31/edition.html)
+**Opus 5.5 is aggressively checking licenses** — Pulse **86/100 (SEISMIC)** · **FRONTIER RELEASE DAY**  
+Opus 5.5, Grok 5, and River-1-Base lead today.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2027/01/01/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2027/01/01/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ Anthropic replaced, Request Your Claude, and How LLMs work lead today.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2026/12/31/linkedin.png"><img src="editions/2026/12/31/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2026-12-31"></a><br><a href="editions/2026/12/31/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2026/12/31/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2026/12/31/edition.png"><img src="editions/2026/12/31/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2026-12-31"></a><br><a href="editions/2026/12/31/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2026/12/31/README.md">Day Briefing</a> · <a href="editions/2026/12/31/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2027/01/01/linkedin.png"><img src="editions/2027/01/01/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2027-01-01"></a><br><a href="editions/2027/01/01/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2027/01/01/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2027/01/01/edition.png"><img src="editions/2027/01/01/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2027-01-01"></a><br><a href="editions/2027/01/01/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2027/01/01/README.md">Day Briefing</a> · <a href="editions/2027/01/01/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,9 +34,65 @@ Anthropic replaced, Request Your Claude, and How LLMs work lead today.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **61 daily editions** from **2026-11-01** to **2026-12-31**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **62 daily editions** from **2026-11-01** to **2027-01-01**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
+<summary><strong>2027</strong> — 1 edition (2027-01-01)</summary>
+
+<p>Browse <a href="editions/2027/README.md"><strong>2027 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Month</th>
+      <th align="right">Editions</th>
+      <th align="left">Date Range</th>
+      <th align="right">Avg Pulse</th>
+      <th align="left">Visual Gallery</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>January 2027</strong></td>
+      <td align="right">1</td>
+      <td>2027-01-01</td>
+      <td align="right">86/100</td>
+      <td><a href="editions/2027/01/README.md">Open January Visual Gallery →</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<details>
+<summary><strong>January 2027 — Day Index (1 edition)</strong></summary>
+
+<p><a href="editions/2027/01/README.md"><strong>Open January 2027 Visual Thumbnail Gallery →</strong></a></p>
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Date</th>
+      <th align="left">Ed.</th>
+      <th align="right">Pulse</th>
+      <th align="left">Lead Signal</th>
+      <th align="left">Graphics</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="editions/2027/01/01/README.md"><strong>2027-01-01</strong></a></td>
+      <td>Ed. #062</td>
+      <td align="right"><strong>86</strong></td>
+      <td>Opus 5.5 is aggressively checking licenses</td>
+      <td><a href="editions/2027/01/01/README.md">Day Briefing</a> · <a href="editions/2027/01/01/linkedin.png">LinkedIn PNG</a> · <a href="editions/2027/01/01/edition.png">Broadsheet PNG</a></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
+</details>
+
+<details>
 <summary><strong>2026</strong> — 61 editions (2026-11-01 → 2026-12-31)</summary>
 
 <p>Browse <a href="editions/2026/README.md"><strong>2026 Year Overview</strong></a> or open a Month Visual Gallery below:</p>

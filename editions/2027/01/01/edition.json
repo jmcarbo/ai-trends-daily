@@ -1,0 +1,566 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2027-01-01",
+  "edition_number": 62,
+  "generated_at": "2027-01-01T08:00:05Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "FRONTIER RELEASE DAY",
+    "tagline": "Opus 5.5, Grok 5, and River-1-Base lead today.",
+    "pulse_index": 86,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "-2 vs prior day · 1 surging",
+    "dominant_pillar": "models"
+  },
+  "source_health": {
+    "ok": 18,
+    "degraded": 0,
+    "unavailable": 5,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml",
+      "rss_deepmind"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 204,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 33,
+      "trend_count": 2,
+      "signal_count": 4
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 14,
+      "trend_count": 1,
+      "signal_count": 5
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 27,
+      "trend_count": 2,
+      "signal_count": 54
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 12,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 14,
+      "trend_count": 1,
+      "signal_count": 6
+    }
+  ],
+  "trends": [
+    {
+      "id": "opus-5-5",
+      "rank": 1,
+      "category": "models",
+      "heat": 93,
+      "velocity": 84,
+      "raw_heat": 87,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Opus 5.5",
+      "bubble_meta": "H93 · 506 HN · 1/5",
+      "headline": "Opus 5.5 is aggressively checking licenses",
+      "why_it_matters": "Drew 506 points and 370 comments across Hacker News and Hacker News.",
+      "plain_headline": "Opus 5.5 is aggressively checking licenses.",
+      "key_metric": "506 HN · 370 cmt",
+      "detail": "Opus 5.5 is aggressively checking licenses",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4c6ab943"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Opus 5.5 is aggressively checking licenses",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=51139671",
+          "metric_label": "506 pts · 370 cmt"
+        }
+      ],
+      "plain_summary": "Drew 506 points and 370 comments across Hacker News and Hacker News."
+    },
+    {
+      "id": "grok-5",
+      "rank": 2,
+      "category": "models",
+      "heat": 88,
+      "velocity": 68,
+      "raw_heat": 85,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "FRONTIER MODELS",
+      "bubble_label": "Grok 5",
+      "bubble_meta": "H88 · 926 HN · 1/5",
+      "headline": "Grok 5",
+      "why_it_matters": "926 HN pts and 650 replies via Spacexsi.",
+      "plain_headline": "Grok 5.",
+      "key_metric": "926 HN · 650 cmt",
+      "detail": "Grok 5",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_bf63ea3e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Grok 5",
+          "publisher": "Spacexsi",
+          "family": "community",
+          "url": "https://spacexsi.com/news/grok-5",
+          "metric_label": "926 pts · 650 cmt"
+        }
+      ],
+      "plain_summary": "926 HN pts and 650 replies via Spacexsi."
+    },
+    {
+      "id": "river-1-base",
+      "rank": 3,
+      "category": "opensource",
+      "heat": 82,
+      "velocity": 60,
+      "raw_heat": 83,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "River-1-Base",
+      "bubble_meta": "H82 · 799 HN · 1/5",
+      "headline": "River-1-Base: 2.66T-parameter open-weight",
+      "why_it_matters": "799 HN pts and 193 replies via River.",
+      "plain_headline": "River-1-Base: 2.66T-parameter open-weight model.",
+      "key_metric": "799 HN · 193 cmt",
+      "detail": "River-1-Base: 2.66T-parameter open-weight model",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_90f724a6"
+        ]
+      },
+      "sources": [
+        {
+          "label": "River-1-Base: 2.66T-parameter open-weight model",
+          "publisher": "River",
+          "family": "community",
+          "url": "https://river.ai/river-1-base",
+          "metric_label": "799 pts · 193 cmt"
+        }
+      ],
+      "plain_summary": "799 HN pts and 193 replies via River."
+    },
+    {
+      "id": "good-alternatives",
+      "rank": 4,
+      "category": "industry",
+      "heat": 78,
+      "velocity": 60,
+      "raw_heat": 81,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "Good alternatives",
+      "bubble_meta": "H78 · 303 HN · 1/5",
+      "headline": "Good alternatives to Claude?",
+      "why_it_matters": "303 HN pts and 178 replies via Hacker News.",
+      "plain_headline": "Good alternatives to Claude?",
+      "key_metric": "303 HN · 178 cmt",
+      "detail": "Good alternatives to Claude?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_a9aeabbf"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Good alternatives to Claude?",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=51139409",
+          "metric_label": "303 pts · 178 cmt"
+        }
+      ],
+      "plain_summary": "303 HN pts and 178 replies via Hacker News."
+    },
+    {
+      "id": "claude-sift-beacon",
+      "rank": 5,
+      "category": "agents",
+      "heat": 73,
+      "velocity": 40,
+      "raw_heat": 81,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Claude Sift Beacon",
+      "bubble_meta": "H73 · 859 HN · 1/5",
+      "headline": "Claude Sift Beacon Evidence",
+      "why_it_matters": "859 HN pts and 606 replies via GitHub.",
+      "plain_headline": "Claude Sift Beacon Evidence.",
+      "key_metric": "859 HN · 606 cmt",
+      "detail": "Claude Sift Beacon Evidence",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_09bca2d1"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Claude Sift Beacon Evidence",
+          "publisher": "GitHub",
+          "family": "community",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "metric_label": "859 pts · 606 cmt"
+        }
+      ],
+      "plain_summary": "859 HN pts and 606 replies via GitHub."
+    },
+    {
+      "id": "honest-errors",
+      "rank": 6,
+      "category": "research",
+      "heat": 67,
+      "velocity": 44,
+      "raw_heat": 75,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Honest errors",
+      "bubble_meta": "H67 · 183 HN · 1/5",
+      "headline": "Honest errors or fraud? AI audits",
+      "why_it_matters": "183 HN pts and 128 replies via Science.",
+      "plain_headline": "Honest errors or fraud? AI audits of scientific.",
+      "key_metric": "183 HN · 128 cmt",
+      "detail": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6a1ecda2"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Honest errors or fraud? AI audits of scientific",
+          "publisher": "Science",
+          "family": "community",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "metric_label": "183 pts · 128 cmt"
+        }
+      ],
+      "plain_summary": "183 HN pts and 128 replies via Science."
+    },
+    {
+      "id": "hf-model",
+      "rank": 7,
+      "category": "opensource",
+      "heat": 63,
+      "velocity": 40,
+      "raw_heat": 72,
+      "stage": "emerging",
+      "delta": {
+        "direction": "down",
+        "heat_delta": -17,
+        "days_active": 7
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "HF Model",
+      "bubble_meta": "H63 · 215 HF · 1/5",
+      "headline": "HF Model: Agnes-AI/Agnes-3.1-Flash",
+      "why_it_matters": "image-text-to-text · transformers.",
+      "plain_headline": "HF Model: Agnes-AI/Agnes-3.1-Flash.",
+      "key_metric": "215 HF likes",
+      "detail": "image-text-to-text · transformers",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_6a788c72"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model: Agnes-AI/Agnes-3.1-Flash",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+          "metric_label": "215 · trend 205"
+        }
+      ],
+      "plain_summary": "image-text-to-text · transformers."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-hf-model-riverai-org-1",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: riverai-org/River-1-Base",
+      "metric_label": "260 · trend 248",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "cluster_id": "c_c250e402"
+    },
+    {
+      "id": "amb-youtu-vl-gui-a-compa-2",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 62,
+      "headline": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward",
+      "metric_label": "45 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "cluster_id": "c_78853a62"
+    },
+    {
+      "id": "amb-r-dit-recursive-diff-3",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 53,
+      "headline": "R-DiT: Recursive Diffusion Transformers",
+      "metric_label": "25 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "cluster_id": "c_d3cc5b26"
+    },
+    {
+      "id": "amb-dreamone-video-only-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 51,
+      "headline": "DreamOne: Video-Only Dreaming Enables Self-Improving",
+      "metric_label": "23 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "cluster_id": "c_98f1f038"
+    },
+    {
+      "id": "amb-ainews-grok-5-beats-5",
+      "category": "models",
+      "velocity": 18,
+      "heat": 45,
+      "headline": "[AINews] Grok 5 beats Neon, puts SpaceXSI back",
+      "metric_label": "Latent Space",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "cluster_id": "c_44ad8013"
+    },
+    {
+      "id": "amb-grok-5-and-river-1-b-6",
+      "category": "models",
+      "velocity": 14,
+      "heat": 44,
+      "headline": "Grok 5 and River-1-Base",
+      "metric_label": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "cluster_id": "c_8b751780"
+    },
+    {
+      "id": "amb-creating-luck-and-la-7",
+      "category": "industry",
+      "velocity": 13,
+      "heat": 43,
+      "headline": "Creating Luck and Latent Space ft Gergely Orosz",
+      "metric_label": "Latent Space",
+      "url": "https://latent.space/p/2026-recap/",
+      "cluster_id": "c_36bb13cc"
+    },
+    {
+      "id": "amb-the-data-foundations-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 48,
+      "headline": "The Data Foundations of Multimodal Intelligence",
+      "metric_label": "8 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.39124",
+      "cluster_id": "c_beeed44b"
+    },
+    {
+      "id": "amb-fossy-2026-copyright-9",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 38,
+      "headline": "FOSSY 2026: Copyright is bad, actually, and maybe not",
+      "metric_label": "10 ▲ Lobsters",
+      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "cluster_id": "c_1f3e0442"
+    },
+    {
+      "id": "amb-visioncoder-reinforc-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 46,
+      "headline": "VisionCoder: Reinforcing Physical Understanding",
+      "metric_label": "14 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.48731",
+      "cluster_id": "c_4c95e3b8"
+    },
+    {
+      "id": "amb-streamingr2v-towards-11",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 44,
+      "headline": "StreamingR2V: Towards Long and Interactive",
+      "metric_label": "10 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.46912",
+      "cluster_id": "c_72cc71af"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "webProgramBench",
+      "note": "A new execution-based benchmark evaluates whether.",
+      "metric": "11 HF upvotes",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "detail": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_d8548b0d"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "From Pixels to Sounds",
+      "note": "Omni-modal understanding requires jointly modeling.",
+      "metric": "9 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.46057",
+      "detail": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remain…",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_52457809"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Paidex",
+      "note": "A vision-language-action model pretrained",
+      "metric": "6 HF upvotes",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.44304",
+      "detail": "A vision-language-action model pretrained on large-scale egocentric human demonstrations with dense interaction captions and flow-matching action experts improves dexterous manipulation success across simulated and real-world benchmarks.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_2d9303d8"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "70",
+      "note": "Distinct AI topic clusters tracked across live feeds.",
+      "plain_note": "70 distinct AI developments tracked today.",
+      "source_label": "Live · Jan 1",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "detail": "70 AI topic clusters identified.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ddb452e7"
+        ]
+      }
+    }
+  ]
+}

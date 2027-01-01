@@ -1,0 +1,40 @@
+What's cooking in AI today (1 JAN 2027) — Pulse 86/100 (SEISMIC) · FRONTIER RELEASE DAY.
+
+Full briefing & broadsheet: https://jmcarbo.github.io/ai-trends-daily/editions/2027/01/01/
+
+Opus 5.5, Grok 5, and River-1-Base lead today.
+
+Top 7 signals from the last 48 hours:
+#1 Opus 5.5 is aggressively checking licenses — Drew 506 points and 370 comments across Hacker News and Hacker News.
+#2 Grok 5 — 926 HN pts and 650 replies via Spacexsi.
+#3 River-1-Base: 2.66T-parameter open-weight — 799 HN pts and 193 replies via River.
+#4 Good alternatives to Claude? — 303 HN pts and 178 replies via Hacker News.
+#5 Claude Sift Beacon Evidence — 859 HN pts and 606 replies via GitHub.
+#6 Honest errors or fraud? AI audits — 183 HN pts and 128 replies via Science.
+#7 HF Model: Agnes-AI/Agnes-3.1-Flash — image-text-to-text · transformers.
+
+Builder Radar:
+• TOP REPO: webProgramBench (11 HF upvotes) — A new execution-based benchmark evaluates whether.
+• STANDOUT PAPER: From Pixels to Sounds (9 HF upvotes) — Omni-modal understanding requires jointly modeling.
+• TRENDING MODEL: Paidex (6 HF upvotes) — A vision-language-action model pretrained
+• BY THE NUMBERS: 70 — Distinct AI topic clusters tracked across live feeds. (Live · Jan 1)
+
+Compiled from 18/23 live public feeds (204 signals -> 70 clusters).
+Primary links in the first comment below.
+
+Engineered by JM Carbo-Arnau, distilled by Neon.
+
+#AI #MachineLearning #OpenSourceAI #AIAgents #TechLeadership
+
+--- FIRST COMMENT (PRIMARY SOURCES) ---
+#1 Opus 5.5 is aggressively checking licenses: https://news.ycombinator.com/item?id=51139671
+#2 Grok 5: https://spacexsi.com/news/grok-5
+#3 River-1-Base: 2.66T-parameter open-weight: https://river.ai/river-1-base
+#4 Good alternatives to Claude?: https://news.ycombinator.com/item?id=51139409
+#5 Claude Sift Beacon Evidence: https://github.com/DavidBellamy/claude-sift-beacon-evidence
+#6 Honest errors or fraud? AI audits: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions
+#7 HF Model: Agnes-AI/Agnes-3.1-Flash: https://huggingface.co/Agnes-AI/Agnes-3.1-Flash
+[TOP REPO] webProgramBench: https://huggingface.co/papers/2612.44359
+[STANDOUT PAPER] From Pixels to Sounds: https://huggingface.co/papers/2612.46057
+[TRENDING MODEL] Paidex: https://huggingface.co/papers/2612.44304
+[BY THE NUMBERS] 70 (Live · Jan 1): https://huggingface.co/papers/2612.47935

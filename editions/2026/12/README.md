@@ -1,12 +1,14 @@
 # AI Trends Daily — December 2026
 
-[Home](../../../README.md) / [2026](../README.md) / **December 2026** &nbsp;|&nbsp; [← November 2026](../11/README.md) &nbsp;·&nbsp; Latest Month →
+[Home](../../../README.md) / [2026](../README.md) / **December 2026** &nbsp;|&nbsp; [← November 2026](../11/README.md) &nbsp;·&nbsp; [January 2027 →](../../2027/01/README.md)
 
 **Web Gallery (GitHub Pages):** [Open December 2026 Gallery](https://jmcarbo.github.io/ai-trends-daily/editions/2026/12/)
 
 **31 daily editions** archived for December 2026. Click any thumbnail or date to open full-resolution graphics, source tables, and LinkedIn captions.
 
 ## Week 53 (Dec 28 – Dec 31) — 4 editions
+
+*ISO Week 53 continues in [January 2027](../../2027/01/README.md).*
 
 <table>
   <thead>
@@ -271,4 +273,4 @@
 
 ---
 
-[← November 2026](../11/README.md) &nbsp;·&nbsp; [2026 Overview](../README.md) &nbsp;·&nbsp; Latest Month →
+[← November 2026](../11/README.md) &nbsp;·&nbsp; [2026 Overview](../README.md) &nbsp;·&nbsp; [January 2027 →](../../2027/01/README.md)
