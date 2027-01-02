@@ -1,0 +1,567 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2027-01-02",
+  "edition_number": 63,
+  "generated_at": "2027-01-02T08:00:07Z",
+  "timezone": "Europe/Madrid",
+  "window_hours": 48,
+  "masthead": {
+    "title": "AI TRENDS DAILY",
+    "kicker": "DAILY SIGNAL BRIEFING",
+    "mood_label": "POLICY & INFRA SHIFT",
+    "tagline": "2026 in LLMs, What tools, and Detecting speech lead today.",
+    "pulse_index": 89,
+    "pulse_band": "SEISMIC",
+    "pulse_delta_label": "+3 vs prior day · 1 surging",
+    "dominant_pillar": "industry"
+  },
+  "source_health": {
+    "ok": 17,
+    "degraded": 1,
+    "unavailable": 5,
+    "unavailable_names": [
+      "hn_recent",
+      "gh_repos",
+      "reddit_localllama",
+      "reddit_ml",
+      "rss_deepmind"
+    ],
+    "web_search_queries": 0,
+    "total_raw_signals": 204,
+    "total_clusters": 70
+  },
+  "pillars": [
+    {
+      "id": "models",
+      "label": "Frontier Models",
+      "share_pct": 0,
+      "trend_count": 0,
+      "signal_count": 2
+    },
+    {
+      "id": "agents",
+      "label": "Agents & Dev",
+      "share_pct": 26,
+      "trend_count": 2,
+      "signal_count": 4
+    },
+    {
+      "id": "opensource",
+      "label": "Open-Source",
+      "share_pct": 26,
+      "trend_count": 2,
+      "signal_count": 52
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "share_pct": 15,
+      "trend_count": 1,
+      "signal_count": 1
+    },
+    {
+      "id": "industry",
+      "label": "Industry",
+      "share_pct": 33,
+      "trend_count": 2,
+      "signal_count": 11
+    }
+  ],
+  "trends": [
+    {
+      "id": "2026-in-llms",
+      "rank": 1,
+      "category": "industry",
+      "heat": 96,
+      "velocity": 84,
+      "raw_heat": 100,
+      "stage": "breaking",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "2026 in LLMs",
+      "bubble_meta": "H96 · 202 HN · 2/5",
+      "headline": "2026 in LLMs: The year of tools",
+      "why_it_matters": "Drew 202 points and 93 comments across Simon Willison and Hacker News.",
+      "plain_headline": "2026 in LLMs: The year of tools.",
+      "key_metric": "202 HN · 93 cmt",
+      "detail": "2026 in LLMs: The year of tools in a loop",
+      "cross_source": {
+        "family_count": 2,
+        "families": [
+          "community",
+          "press"
+        ],
+        "signal_count": 2
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_ca07ed9e"
+        ]
+      },
+      "sources": [
+        {
+          "label": "2026 in LLMs: The year of tools",
+          "publisher": "Simon Willison",
+          "family": "community",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "metric_label": "202 pts · 93 cmt"
+        }
+      ],
+      "plain_summary": "Drew 202 points and 93 comments across Simon Willison and Hacker News."
+    },
+    {
+      "id": "what-tools",
+      "rank": 2,
+      "category": "industry",
+      "heat": 91,
+      "velocity": 68,
+      "raw_heat": 79,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI INDUSTRY",
+      "bubble_label": "What tools",
+      "bubble_meta": "H91 · 489 HN · 1/5",
+      "headline": "What tools are you using to avoid",
+      "why_it_matters": "489 HN pts and 441 replies via Hacker News.",
+      "plain_headline": "What tools are you using to avoid AI.",
+      "key_metric": "489 HN · 441 cmt",
+      "detail": "What tools are you using to avoid AI lock in?",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_0cd76b46"
+        ]
+      },
+      "sources": [
+        {
+          "label": "What tools are you using to avoid AI",
+          "publisher": "Hacker News",
+          "family": "community",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "metric_label": "489 pts · 441 cmt"
+        }
+      ],
+      "plain_summary": "489 HN pts and 441 replies via Hacker News."
+    },
+    {
+      "id": "detecting-speech",
+      "rank": 3,
+      "category": "research",
+      "heat": 85,
+      "velocity": 60,
+      "raw_heat": 73,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AI RESEARCH",
+      "bubble_label": "Detecting speech",
+      "bubble_meta": "H85 · 209 HN · 1/5",
+      "headline": "Detecting speech without AI in just 18",
+      "why_it_matters": "209 HN pts and 32 replies via arXiv.",
+      "plain_headline": "Detecting speech without AI in just 18 KiB.",
+      "key_metric": "209 HN · 32 cmt",
+      "detail": "Detecting speech without AI in just 18 KiB of C",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_15b363cd"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Detecting speech without AI in just 18 KiB",
+          "publisher": "arXiv",
+          "family": "community",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "metric_label": "209 pts · 32 cmt"
+        }
+      ],
+      "plain_summary": "209 HN pts and 32 replies via arXiv."
+    },
+    {
+      "id": "agents-don-t",
+      "rank": 4,
+      "category": "agents",
+      "heat": 81,
+      "velocity": 60,
+      "raw_heat": 68,
+      "stage": "heating",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "AGENTS & DEV",
+      "bubble_label": "Agents Don’t",
+      "bubble_meta": "H81 · Pocoo · 1/5",
+      "headline": "Agents Don’t Hallucinate",
+      "why_it_matters": "Covered by Pocoo in today's AI briefing.",
+      "plain_headline": "Agents Don’t Hallucinate.",
+      "key_metric": "72 ▲ Lobsters",
+      "detail": "Agents Don’t Hallucinate",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "community"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_4a1db507"
+        ]
+      },
+      "sources": [
+        {
+          "label": "Agents Don’t Hallucinate",
+          "publisher": "Pocoo",
+          "family": "community",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+          "metric_label": "72 ▲ Lobsters"
+        }
+      ],
+      "plain_summary": "Covered by Pocoo in today's AI briefing."
+    },
+    {
+      "id": "hf-dataset",
+      "rank": 5,
+      "category": "opensource",
+      "heat": 76,
+      "velocity": 40,
+      "raw_heat": 71,
+      "stage": "sustained",
+      "delta": {
+        "direction": "flat",
+        "heat_delta": -1,
+        "days_active": 3
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "HF Dataset",
+      "bubble_meta": "H76 · 275 HF · 1/5",
+      "headline": "HF Dataset: WaltonFuture/Riemann-8K-SFT",
+      "why_it_matters": "Trending HuggingFace dataset (WaltonFuture/Riemann-8K-SFT).",
+      "plain_headline": "HF Dataset: WaltonFuture/Riemann-8K-SFT.",
+      "key_metric": "275 HF likes",
+      "detail": "Trending HuggingFace dataset (WaltonFuture/Riemann-8K-SFT)",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_981df80f"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Dataset: WaltonFuture/Riemann-8K-SFT",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT",
+          "metric_label": "275 · dataset"
+        }
+      ],
+      "plain_summary": "Trending HuggingFace dataset (WaltonFuture/Riemann-8K-SFT)."
+    },
+    {
+      "id": "hf-model",
+      "rank": 6,
+      "category": "opensource",
+      "heat": 70,
+      "velocity": 52,
+      "raw_heat": 71,
+      "stage": "heating",
+      "delta": {
+        "direction": "up",
+        "heat_delta": 7,
+        "days_active": 8
+      },
+      "kicker": "OPEN-SOURCE AI",
+      "bubble_label": "HF Model",
+      "bubble_meta": "H70 · 368 HF · 1/5",
+      "headline": "HF Model: pewdsiepie/Ajax-9B-GGUF",
+      "why_it_matters": "Trending on Hugging Face with 368 likes.",
+      "plain_headline": "HF Model: pewdsiepie/Ajax-9B-GGUF.",
+      "key_metric": "368 HF likes",
+      "detail": "gguf · 574 dl",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "code"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_1b8280c2"
+        ]
+      },
+      "sources": [
+        {
+          "label": "HF Model: pewdsiepie/Ajax-9B-GGUF",
+          "publisher": "HuggingFace",
+          "family": "code",
+          "url": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF",
+          "metric_label": "368 · trend 270"
+        }
+      ],
+      "plain_summary": "Trending on Hugging Face with 368 likes."
+    },
+    {
+      "id": "reconviagen-agent",
+      "rank": 7,
+      "category": "agents",
+      "heat": 66,
+      "velocity": 40,
+      "raw_heat": 58,
+      "stage": "emerging",
+      "delta": {
+        "direction": "new",
+        "heat_delta": null,
+        "days_active": 1
+      },
+      "kicker": "RESEARCH PAPER",
+      "bubble_label": "ReconViaGen-Agent",
+      "bubble_meta": "H66 · 35 HF · 1/5",
+      "headline": "ReconViaGen-Agent",
+      "why_it_matters": "A framework improves open-weight vision-language models'.",
+      "plain_headline": "ReconViaGen-Agent: Enhancing Open-Weight VLMs.",
+      "key_metric": "35 HF upvotes",
+      "detail": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering and depth accuracy.",
+      "cross_source": {
+        "family_count": 1,
+        "families": [
+          "research"
+        ],
+        "signal_count": 1
+      },
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b9b79aee"
+        ]
+      },
+      "sources": [
+        {
+          "label": "ReconViaGen-Agent: Enhancing Open-Weight VLMs",
+          "publisher": "HuggingFace",
+          "family": "research",
+          "url": "https://huggingface.co/papers/2612.48539",
+          "metric_label": "35 ▲ HF Paper"
+        }
+      ],
+      "plain_summary": "A framework improves open-weight vision-language models'."
+    }
+  ],
+  "ambient_signals": [
+    {
+      "id": "amb-the-frustrations-of-1",
+      "category": "industry",
+      "velocity": 11,
+      "heat": 74,
+      "headline": "The frustrations of Show HN in the AI age",
+      "metric_label": "361 pts · 220 cmt",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "cluster_id": "c_0d418c92"
+    },
+    {
+      "id": "amb-ask-hn-what-career-w-2",
+      "category": "industry",
+      "velocity": 10,
+      "heat": 74,
+      "headline": "What career will you switch to when AI replaces",
+      "metric_label": "522 pts · 1036 cmt",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "cluster_id": "c_a4b09ac8"
+    },
+    {
+      "id": "amb-newer-claude-seems-m-3",
+      "category": "industry",
+      "velocity": 11,
+      "heat": 74,
+      "headline": "Newer Claude seems more willing to implement user tracking",
+      "metric_label": "296 pts · 106 cmt",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "cluster_id": "c_776a445a"
+    },
+    {
+      "id": "amb-hf-model-bytedance-d-4",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: ByteDance/DreamLite2",
+      "metric_label": "212 · trend 167",
+      "url": "https://huggingface.co/ByteDance/DreamLite2",
+      "cluster_id": "c_238a2f0c"
+    },
+    {
+      "id": "amb-hf-model-agnes-ai-ag-5",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Agnes-AI/Agnes-3.1-Pro",
+      "metric_label": "258 · trend 214",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+      "cluster_id": "c_3a695d7f"
+    },
+    {
+      "id": "amb-hf-model-pewdsiepie-6",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: pewdsiepie/Ajax-9B",
+      "metric_label": "252 · trend 204",
+      "url": "https://huggingface.co/pewdsiepie/Ajax-9B",
+      "cluster_id": "c_43c868c2"
+    },
+    {
+      "id": "amb-hf-model-alissonerdx-7",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 71,
+      "headline": "HF Model: Alissonerdx/MAGI-2-ComfyUI",
+      "metric_label": "293 · trend 167",
+      "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
+      "cluster_id": "c_783d44eb"
+    },
+    {
+      "id": "amb-hf-dataset-uchicagob-8",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 69,
+      "headline": "HF Dataset: uchicagobooth/SWE-Decision",
+      "metric_label": "352 · dataset",
+      "url": "https://huggingface.co/datasets/uchicagobooth/SWE-Decision",
+      "cluster_id": "c_199d85cc"
+    },
+    {
+      "id": "amb-metaenv-learning-to-9",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 61,
+      "headline": "MetaEnv: Learning to Build an Agent-Native World",
+      "metric_label": "47 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "cluster_id": "c_ee0f1760"
+    },
+    {
+      "id": "amb-abforge-advancing-ex-10",
+      "category": "opensource",
+      "velocity": 10,
+      "heat": 54,
+      "headline": "ABForge: Advancing Experimental Reasoning in LLMs",
+      "metric_label": "28 ▲ HF Paper",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "cluster_id": "c_8a938c59"
+    },
+    {
+      "id": "amb-my-ai-predictions-fo-11",
+      "category": "industry",
+      "velocity": 27,
+      "heat": 47,
+      "headline": "My AI Predictions for 2027",
+      "metric_label": "Ahead of AI",
+      "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+      "cluster_id": "c_83307abb"
+    }
+  ],
+  "radar": [
+    {
+      "slot": "repo",
+      "kicker": "TOP REPO",
+      "title": "It Takes Two: Learning",
+      "note": "RoboITT improves vision-language-action policies.",
+      "metric": "22 HF upvotes",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "detail": "RoboITT improves vision-language-action policies by replaying failed trials with proactive and reactive takeovers, training on masked action and defect segments to increase success in simulated and physical tasks.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_b68421e1"
+        ]
+      }
+    },
+    {
+      "slot": "paper",
+      "kicker": "STANDOUT PAPER",
+      "title": "Compiling Omni-Modality",
+      "note": "UniPR expresses omni-modal content as a shared.",
+      "metric": "9 HF upvotes",
+      "category": "research",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "detail": "UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and generation to remain semantically aligned across modalities, turns, inputs, and time.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_18765dd7"
+        ]
+      }
+    },
+    {
+      "slot": "model",
+      "kicker": "TRENDING MODEL",
+      "title": "Dropout Forcing",
+      "note": "A historical regularization method that randomly",
+      "metric": "9 HF upvotes",
+      "category": "opensource",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "detail": "A historical regularization method that randomly resamples masks per denoising step and applies unbiased dropout to historical values improves long-horizon autoregressive video generation by making models robust to incomplete history and enabling faster inference.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_e2cc4555"
+        ]
+      }
+    },
+    {
+      "slot": "figure",
+      "kicker": "BY THE NUMBERS",
+      "big_figure": "70",
+      "note": "Distinct AI topic clusters tracked across live feeds.",
+      "plain_note": "70 distinct AI developments tracked today.",
+      "source_label": "Live · Jan 2",
+      "category": "agents",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "detail": "70 AI topic clusters identified.",
+      "provenance": {
+        "origin": "feeds",
+        "cluster_ids": [
+          "c_8628b64c"
+        ]
+      }
+    }
+  ]
+}

@@ -9,11 +9,11 @@ Automated daily visual intelligence briefings for the AI ecosystem — generatin
 
 > *Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-## Latest Edition — 2027-01-01 (Ed. #062)
+## Latest Edition — 2027-01-02 (Ed. #063)
 
-**Opus 5.5 is aggressively checking licenses** — Pulse **86/100 (SEISMIC)** · **FRONTIER RELEASE DAY**  
-Opus 5.5, Grok 5, and River-1-Base lead today.  
-**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2027/01/01/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2027/01/01/edition.html)
+**2026 in LLMs: The year of tools** — Pulse **89/100 (SEISMIC)** · **POLICY & INFRA SHIFT**  
+2026 in LLMs, What tools, and Detecting speech lead today.  
+**Read Live on GitHub Pages:** [Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2027/01/02/) · [Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2027/01/02/edition.html)
 
 <table>
   <thead>
@@ -24,8 +24,8 @@ Opus 5.5, Grok 5, and River-1-Base lead today.
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="editions/2027/01/01/linkedin.png"><img src="editions/2027/01/01/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2027-01-01"></a><br><a href="editions/2027/01/01/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2027/01/01/linkedin-caption.txt">LinkedIn Caption</a></td>
-      <td align="center"><a href="editions/2027/01/01/edition.png"><img src="editions/2027/01/01/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2027-01-01"></a><br><a href="editions/2027/01/01/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2027/01/01/README.md">Day Briefing</a> · <a href="editions/2027/01/01/edition.html">HTML Source</a></td>
+      <td align="center"><a href="editions/2027/01/02/linkedin.png"><img src="editions/2027/01/02/thumbs/linkedin.jpg" width="320" alt="Latest LinkedIn poster 2027-01-02"></a><br><a href="editions/2027/01/02/linkedin.png">LinkedIn PNG (2160×2700)</a> · <a href="editions/2027/01/02/linkedin-caption.txt">LinkedIn Caption</a></td>
+      <td align="center"><a href="editions/2027/01/02/edition.png"><img src="editions/2027/01/02/thumbs/edition.jpg" width="480" alt="Latest broadsheet 2027-01-02"></a><br><a href="editions/2027/01/02/edition.png">Broadsheet PNG (3840×2160)</a> · <a href="editions/2027/01/02/README.md">Day Briefing</a> · <a href="editions/2027/01/02/edition.html">HTML Source</a></td>
     </tr>
   </tbody>
 </table>
@@ -34,10 +34,10 @@ Opus 5.5, Grok 5, and River-1-Base lead today.
 
 ## Browse Archive Hierarchically (`Year → Month → Day`)
 
-Covering **62 daily editions** from **2026-11-01** to **2027-01-01**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
+Covering **63 daily editions** from **2026-11-01** to **2027-01-02**. Open any **Month Gallery** for visual thumbnail grids grouped by week, or expand a month below for fast day-by-day links.
 
 <details open>
-<summary><strong>2027</strong> — 1 edition (2027-01-01)</summary>
+<summary><strong>2027</strong> — 2 editions (2027-01-01 → 2027-01-02)</summary>
 
 <p>Browse <a href="editions/2027/README.md"><strong>2027 Year Overview</strong></a> or open a Month Visual Gallery below:</p>
 
@@ -54,16 +54,16 @@ Covering **62 daily editions** from **2026-11-01** to **2027-01-01**. Open any *
   <tbody>
     <tr>
       <td><strong>January 2027</strong></td>
-      <td align="right">1</td>
-      <td>2027-01-01</td>
-      <td align="right">86/100</td>
+      <td align="right">2</td>
+      <td>2027-01-01 → 2027-01-02</td>
+      <td align="right">88/100</td>
       <td><a href="editions/2027/01/README.md">Open January Visual Gallery →</a></td>
     </tr>
   </tbody>
 </table>
 
 <details>
-<summary><strong>January 2027 — Day Index (1 edition)</strong></summary>
+<summary><strong>January 2027 — Day Index (2 editions)</strong></summary>
 
 <p><a href="editions/2027/01/README.md"><strong>Open January 2027 Visual Thumbnail Gallery →</strong></a></p>
 
@@ -78,6 +78,13 @@ Covering **62 daily editions** from **2026-11-01** to **2027-01-01**. Open any *
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="editions/2027/01/02/README.md"><strong>2027-01-02</strong></a></td>
+      <td>Ed. #063</td>
+      <td align="right"><strong>89</strong></td>
+      <td>2026 in LLMs: The year of tools</td>
+      <td><a href="editions/2027/01/02/README.md">Day Briefing</a> · <a href="editions/2027/01/02/linkedin.png">LinkedIn PNG</a> · <a href="editions/2027/01/02/edition.png">Broadsheet PNG</a></td>
+    </tr>
     <tr>
       <td><a href="editions/2027/01/01/README.md"><strong>2027-01-01</strong></a></td>
       <td>Ed. #062</td>

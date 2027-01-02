@@ -1,6 +1,6 @@
 # AI Trends Daily — Friday, 1 January 2027
 
-[Home](../../../../README.md) / [2027](../../README.md) / [January 2027](../README.md) &nbsp;|&nbsp; [← 2026-12-31](../../../2026/12/31/README.md) &nbsp;·&nbsp; Latest Edition →
+[Home](../../../../README.md) / [2027](../../README.md) / [January 2027](../README.md) &nbsp;|&nbsp; [← 2026-12-31](../../../2026/12/31/README.md) &nbsp;·&nbsp; [2027-01-02 →](../02/README.md)
 
 **Web Edition (GitHub Pages):** [Read Day Briefing](https://jmcarbo.github.io/ai-trends-daily/editions/2027/01/01/) · [Open Live Interactive Broadsheet](https://jmcarbo.github.io/ai-trends-daily/editions/2027/01/01/edition.html)
 
@@ -100,4 +100,4 @@ Engineered by JM Carbo-Arnau, distilled by Neon.
 
 *Compiled from 18/23 live public feeds (204 signals → 70 clusters). Engineered by JM Carbo-Arnau, distilled by Neon.*
 
-[← 2026-12-31](../../../2026/12/31/README.md) &nbsp;·&nbsp; [January 2027](../README.md) &nbsp;·&nbsp; Latest Edition →
+[← 2026-12-31](../../../2026/12/31/README.md) &nbsp;·&nbsp; [January 2027](../README.md) &nbsp;·&nbsp; [2027-01-02 →](../02/README.md)
